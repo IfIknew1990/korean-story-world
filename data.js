@@ -182,7 +182,8 @@ var VIDEOS = [
     { title: "아니거든, 바삭하거든!", youtube: "https://youtu.be/qIqn167HrEs", date: "2026-10-26" },
     { title: "토를 하고 나니까 속이 좀 시원해졌어요", youtube: "https://youtu.be/oHG9oL6wS6g", date: "2026-10-31" },
     { title: "맞아, 그래도 여기가 맛있긴 해", youtube: "https://youtu.be/FlwgbeQA-Eg", date: "2026-11-11" },
-    { title: "아무나 / 아무도 – 토니의 소개팅", youtube: "https://youtu.be/KvFmBMwAuQQ", date: "2026-11-27" },
+    { title: "아무나 / 아무도 – 토니의 소개팅 (Part 1/2)", youtube: "https://youtu.be/yL0xlupXIAg", date: "2026-11-27" },
+    { title: "아무나 / 아무도 – 토니의 소개팅 (Part 2/2)", youtube: "https://youtu.be/DG0VDVmcP7E", date: "2026-11-27" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Intermediate", ko: "중급", videos: [
     { title: "너 요즘에 소개팅녀랑 잘 되가냐?", youtube: "https://youtu.be/momhd8AzhW0" },
@@ -208,7 +209,9 @@ var VIDEOS = [
     { title: "F002 우리 내일 영화 볼까", youtube: "https://youtu.be/bosuXygZUYU" },
     { title: "F003  거든 /  잖아 반말", youtube: "https://youtu.be/VqglPFATXxM" },
     { title: "F004  거든요  잖아요 존댓말", youtube: "https://youtu.be/zsbY6KNjdhg" },
-    { title: "여기요 주문할게요", youtube: "https://youtu.be/IsCthFcIx00", date: "2026-11-20" },
+    { title: "여기요 주문할게요 (Part 1/3)", youtube: "https://youtu.be/5z03JktHJT8", date: "2026-11-20" },
+    { title: "여기요 주문할게요 (Part 2/3)", youtube: "https://youtu.be/WZqrpOq2pn4", date: "2026-11-20" },
+    { title: "여기요 주문할게요 (Part 3/3)", youtube: "https://youtu.be/TPrsCbh_PI0", date: "2026-11-20" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Real-Life Situations", ko: "상황별 한국어", videos: [
     { title: "식당 한국어", youtube: "https://youtu.be/c2iIca8ocYs" },
