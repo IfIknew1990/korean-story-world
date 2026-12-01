@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-11-27 11:57 KST",
+ "updated": "2026-12-01 23:13 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -691,6 +691,13 @@
    "letters": [
     "ㅇ"
    ]
+  },
+  "auto_97": {
+   "en": "what or something / where or somewhere / who or someone / when or sometime",
+   "ko": "뭐 / 어디 / 누구 / 언제",
+   "letters": [
+    "ㅁ"
+   ]
   }
  },
  "pattern_order": [
@@ -789,7 +796,8 @@
   "auto_93",
   "auto_94",
   "auto_95",
-  "auto_96"
+  "auto_96",
+  "auto_97"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -4364,6 +4372,54 @@
    "pattern_en": "it seems ~ / I think ~",
    "pattern_ko": "~(으)ㄴ 것 같아요",
    "added": "2026-11-12"
+  },
+  {
+   "id": "Kk2i3eljgzU",
+   "url": "https://youtu.be/Kk2i3eljgzU",
+   "title": "뭐 / 어디 / 누구 / 언제 – what? or something?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "뭐 / 어디 / 누구 / 언제 – what? or something?",
+    "뭐 먹어요? (what)",
+    "뭐 먹어요? (something)",
+    "뭐 해요? (what)",
+    "뭐 해요? (something)",
+    "어디 가요? (where)",
+    "어디 가요? (somewhere)",
+    "누구 만나? (who)",
+    "누구 만나? (someone)",
+    "언제 밥 먹어요? (when)",
+    "언제 밥 한번 먹어요. (sometime)"
+   ],
+   "en": [
+    "Who are you meeting?",
+    "When are we eating?",
+    "뭐 먹어요? (what)",
+    "What are you eating?",
+    "뭐 먹어요? (something)",
+    "Are you eating something?",
+    "뭐 해요? (what)",
+    "What are you doing?",
+    "뭐 해요? (something)",
+    "Are you doing something?",
+    "어디 가요? (where)",
+    "Where are you going?",
+    "어디 가요? (somewhere)",
+    "Are you going somewhere?",
+    "누구 만나? (someone)",
+    "Are you meeting someone?",
+    "언제 밥 한번 먹어요. (sometime)",
+    "Let's eat together sometime."
+   ],
+   "patterns": [
+    "auto_97"
+   ],
+   "pattern": "auto_97",
+   "pattern_en": "what or something / where or somewhere / who or someone / when or sometime",
+   "pattern_ko": "뭐 / 어디 / 누구 / 언제",
+   "added": "2026-12-01"
   },
   {
    "id": "tPYKTtj2vcM",
