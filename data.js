@@ -195,8 +195,10 @@ var VIDEOS = [
     { title: "서울에 맛집 좀 추천해 주세요.", youtube: "https://youtu.be/Mxh4MnC2mcU" },
     { title: "준호야 오랜만이야", youtube: "https://youtu.be/6JHuBziWL-k" },
     { title: "야, 햄버거가 당기는데땡기는데, 롯데리아 갈래", youtube: "https://youtu.be/WVjU24paufA" },
-    { title: "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고", youtube: "https://youtu.be/CECZnSE7H6U", date: "2026-11-15" },
-    { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고", youtube: "https://youtu.be/m5TNCI5RXsI", date: "2026-11-16" },
+    { title: "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 1/2)", youtube: "https://youtu.be/4LTAjZrG6aE", date: "2026-11-15" },
+    { title: "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 2/2)", youtube: "https://youtu.be/pPwzNgQ-Nrg", date: "2026-11-15" },
+    { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고 (Part 1/2)", youtube: "https://youtu.be/JlHzzNUCADI", date: "2026-11-16" },
+    { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고 (Part 2/2)", youtube: "https://youtu.be/3QlQ7xNaqkk", date: "2026-11-16" },
   ]},
   { section: "shadowing", playlist: "Beginner Korean Shadowing | Series 1", ko: "시리즈 1", videos: [
     { title: "Beginner Korean Shadowing | Where Is Jerry? | S0001", youtube: "https://youtu.be/zUzSxWer1bw", date: "2026-10-20" },
@@ -216,7 +218,10 @@ var VIDEOS = [
   { section: "shadowing", playlist: "Korean Shadowing | Real-Life Situations", ko: "상황별 한국어", videos: [
     { title: "식당 한국어", youtube: "https://youtu.be/c2iIca8ocYs" },
     { title: "상황별 미국 식당 1 순두부 식당", youtube: "https://youtu.be/p5FfHK1JB-Y", date: "2026-11-14" },
-    { title: "상황별 미국 식당 2 중국집", youtube: "https://youtu.be/gU-TRUjsuQQ", date: "2026-11-14" },
+    { title: "상황별 미국 식당 2 중국집 (Part 1/4)", youtube: "https://youtu.be/BfhatcTUeeo", date: "2026-11-14" },
+    { title: "상황별 미국 식당 2 중국집 (Part 2/4)", youtube: "https://youtu.be/jIruQK6brFE", date: "2026-11-14" },
+    { title: "상황별 미국 식당 2 중국집 (Part 3/4)", youtube: "https://youtu.be/vMuQKHxCPYA", date: "2026-11-14" },
+    { title: "상황별 미국 식당 2 중국집 (Part 4/4)", youtube: "https://youtu.be/DkqGHOKc3Gg", date: "2026-11-14" },
   ]},
 
   // ==================== Hangul ====================
@@ -894,7 +899,7 @@ var EPISODES = [
     images: ["gukbap-1.jpg", "gukbap-2.jpg", "gukbap-3.jpg", "gukbap-4.jpg", "gukbap-5.jpg", "gukbap-6.jpg", "gukbap-7.jpg"],   // 첫째는 글 맨 위, 나머지는 [그림] 줄 자리
     audio: "https://drive.google.com/file/d/1LPGruKxugQNemySdyicL7_v1kPYkvtjJ/view?usp=drivesdk",
     // 반복 영상: 유튜브에 올린 뒤 아래 빈 따옴표 안에 링크를 넣으면 버튼이 나타나요. (비어 있으면 버튼이 안 보여요)
-    repeatVideos: ["https://youtu.be/CECZnSE7H6U", "https://youtu.be/m5TNCI5RXsI"],
+    repeatVideos: ["https://youtu.be/4LTAjZrG6aE", "https://youtu.be/pPwzNgQ-Nrg", "https://youtu.be/JlHzzNUCADI", "https://youtu.be/3QlQ7xNaqkk"],
     target: {
       title: "-더라고",
       note: "Use it when you tell someone what you saw or experienced yourself. It sounds like \"I went there, and you know what, it was…\"",
