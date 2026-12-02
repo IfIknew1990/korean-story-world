@@ -231,7 +231,10 @@ var VIDEOS = [
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Real-Life Situations", ko: "상황별 한국어", videos: [
     { title: "식당 한국어", youtube: "https://youtu.be/c2iIca8ocYs" },
-    { title: "상황별 미국 식당 1 순두부 식당", youtube: "https://youtu.be/p5FfHK1JB-Y", date: "2026-11-14" },
+    { title: "상황별 미국 식당 1 순두부 식당 (Part 1/4)", youtube: "https://youtu.be/aDd0qHMxgCY", date: "2026-11-14" },
+    { title: "상황별 미국 식당 1 순두부 식당 (Part 2/4)", youtube: "https://youtu.be/SYvnJEyFeG0", date: "2026-11-14" },
+    { title: "상황별 미국 식당 1 순두부 식당 (Part 3/4)", youtube: "https://youtu.be/TJon_61rQ2M", date: "2026-11-14" },
+    { title: "상황별 미국 식당 1 순두부 식당 (Part 4/4)", youtube: "https://youtu.be/EnGlIROnBnQ", date: "2026-11-14" },
     { title: "상황별 미국 식당 2 중국집 (Part 1/4)", youtube: "https://youtu.be/BfhatcTUeeo", date: "2026-11-14" },
     { title: "상황별 미국 식당 2 중국집 (Part 2/4)", youtube: "https://youtu.be/jIruQK6brFE", date: "2026-11-14" },
     { title: "상황별 미국 식당 2 중국집 (Part 3/4)", youtube: "https://youtu.be/vMuQKHxCPYA", date: "2026-11-14" },
