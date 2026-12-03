@@ -99,6 +99,7 @@ var VIDEOS = [
     { title: "너 오늘도 게임할 거야?", youtube: "https://youtu.be/UvmqrS3ApRs", date: "2026-11-11" },
     { title: "민수가 자고 있어요", youtube: "https://youtu.be/SNMXROWVl0s", date: "2026-11-18" },
     { title: "제리가 울고 있어요.", youtube: "https://youtu.be/p82QZWmL5Gw", date: "2026-11-18" },
+    { title: "요코가 일요일에 일 안 해요.", youtube: "https://youtu.be/6kt6rTN8qMo", date: "2026-12-04" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 2", ko: "초급 2", videos: [
     { title: "S018-1 제리는 미국 사람이고 토니는 영국사람이에요", youtube: "https://youtu.be/Y9QlQyF8bWg" },
@@ -149,6 +150,8 @@ var VIDEOS = [
     { title: "민지가 여동생을 매일 학교에 데려다 줘요.", youtube: "https://youtu.be/x2JCPYQIu1M", date: "2026-11-09" },
     { title: "아기가 배가 고픈 것 같아요", youtube: "https://youtu.be/trw1cgzgOP0", date: "2026-11-12" },
     { title: "뭐 / 어디 / 누구 / 언제 – what? or something?", youtube: "https://youtu.be/Kk2i3eljgzU", date: "2026-12-01" },
+    { title: "이거 좀 비싸지 않아?", youtube: "https://youtu.be/8vBV5JDf2aQ", date: "2026-12-04" },
+    { title: "수지는 햄버거를 좋아하는데, 민수는 좋아하지 않아요.", youtube: "https://youtu.be/sU3VBiHysr4", date: "2026-12-04" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },

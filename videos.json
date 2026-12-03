@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-03 22:00 KST",
+ "updated": "2026-12-04 01:52 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -705,6 +705,20 @@
    "letters": [
     "ㄱ"
    ]
+  },
+  "auto_99": {
+   "en": "don't / doesn't / didn't ~",
+   "ko": "~지 않아요",
+   "letters": [
+    "ㅈ"
+   ]
+  },
+  "auto_100": {
+   "en": "isn't ~? / doesn't ~?",
+   "ko": "~지 않아?",
+   "letters": [
+    "ㅈ"
+   ]
   }
  },
  "pattern_order": [
@@ -805,7 +819,9 @@
   "auto_95",
   "auto_96",
   "auto_97",
-  "auto_98"
+  "auto_98",
+  "auto_99",
+  "auto_100"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -2165,6 +2181,36 @@
    "pattern_en": "while ~ing",
    "pattern_ko": "~고 있어요 (is/are ~ing) / ~(으)면서",
    "added": "2026-11-18"
+  },
+  {
+   "id": "6kt6rTN8qMo",
+   "url": "https://youtu.be/6kt6rTN8qMo",
+   "title": "요코가 일요일에 일 안 해요.",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "요코가 일요일에 일 안 해요.",
+    "요코가 동생이랑 일 안 해요. 레이디 가가랑 일해요.",
+    "요코가 맥도날드에서 공부 안 해요. 집에서 공부해요.",
+    "요코가 일본어를 공부 안 해요. 한국어를 공부해요.",
+    "요코가 책으로 한국어를 공부 안 해요. 줌으로 공부해요."
+   ],
+   "en": [
+    "Yoko doesn't work on Sundays.",
+    "Yoko doesn't work with her younger sibling. She works with Lady Gaga.",
+    "Yoko doesn't study at McDonald's. She studies at home.",
+    "Yoko doesn't study Japanese. She studies Korean.",
+    "Yoko doesn't study Korean with books. She studies with Zoom.",
+    "Yoko doesn't study Korean from books. She studies on Zoom."
+   ],
+   "patterns": [
+    "an"
+   ],
+   "pattern": "an",
+   "pattern_en": "not (do)",
+   "pattern_ko": "안 + 동사",
+   "added": "2026-12-04"
   },
   {
    "id": "Y9QlQyF8bWg",
@@ -4428,6 +4474,87 @@
    "pattern_en": "what or something / where or somewhere / who or someone / when or sometime",
    "pattern_ko": "뭐 / 어디 / 누구 / 언제",
    "added": "2026-12-01"
+  },
+  {
+   "id": "8vBV5JDf2aQ",
+   "url": "https://youtu.be/8vBV5JDf2aQ",
+   "title": "이거 좀 비싸지 않아?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "이거 좀 비싸지 않아?",
+    "민수하고 서준이가 백화점에 갔어요. (no audio)",
+    "민수가 흰색 티셔츠를 샀어요. (no audio)",
+    "티나 생일 선물이에요. (no audio)",
+    "티나는 민수 여자 친구예요. (no audio)",
+    "서준: 야, 티나(가) 블라우스만 입지 않아? / 민수: 아니야, 티셔츠도 입어.",
+    "서준: 근데 티나(가) 흰색 싫어하지 않아? / 민수: 아니야, 좋아해.",
+    "서준: 근데 이거 좀 비싸지 않아? / 민수: 괜찮아. 어제 알바비 받았어.",
+    "쇼핑 끝나고 두 사람이 식당에 갔어요. (no audio)",
+    "식당 앞에 기다리는 사람들이 많았어요.",
+    "서준: 야, 여기 줄이 너무 길지 않아? 다른 데(에) 가자.",
+    "두 사람이 다른 식당에 갔어요. (no audio)",
+    "그 식당은 좀 더러웠어요. (no audio)",
+    "서준: 야, 여기 좀 더럽지 않아? 다른 데(에) 가자."
+   ],
+   "en": [
+    "Minsu and Seojun went to a department store.",
+    "Minsu bought a white T-shirt.",
+    "It's a birthday present for Tina.",
+    "Tina is Minsu's girlfriend.",
+    "Seojun: Hey, doesn't Tina only wear blouses?",
+    "Minsu: No, she wears T-shirts too.",
+    "Seojun: But doesn't Tina hate white?",
+    "Minsu: No, she likes it.",
+    "Seojun: But isn't this kind of expensive?",
+    "Minsu: It's fine. I got my part-time pay yesterday.",
+    "After shopping, the two of them went to a restaurant.",
+    "There were a lot of people waiting in front of the restaurant.",
+    "Seojun: Hey, isn't the line here too long? Let's go somewhere else.",
+    "The two of them went to a different restaurant.",
+    "That restaurant was kind of dirty.",
+    "Seojun: Hey, isn't it kind of dirty here? Let's go somewhere else."
+   ],
+   "patterns": [
+    "auto_100"
+   ],
+   "pattern": "auto_100",
+   "pattern_en": "isn't ~? / doesn't ~?",
+   "pattern_ko": "~지 않아?",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sU3VBiHysr4",
+   "url": "https://youtu.be/sU3VBiHysr4",
+   "title": "수지는 햄버거를 좋아하는데, 민수는 좋아하지 않아요.",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "수지는 햄버거를 좋아하는데, 민수는 좋아하지 않아요.",
+    "호랑이는 고기를 먹는데 토끼는 먹지 않아요.",
+    "민지가 오늘 몸이 좋지 않아서 학교에 가지 않았어요.",
+    "아침에 밥을 먹고 싶지 않아서 밥 대신에 닭죽을 먹었어요.",
+    "민지가 요즘에 매일 조깅을 하는데 오늘은 하지 않았어요."
+   ],
+   "en": [
+    "Tigers eat meat, but rabbits don't.",
+    "Suji likes hamburgers, but Minsu doesn't.",
+    "Minji's body was not good today, so she did not go to school.",
+    "Minji wasn't feeling well today, so she didn't go to school.",
+    "In the morning, I did not want to eat rice, so instead of rice I ate chicken porridge.",
+    "I didn't feel like eating rice this morning, so I had chicken porridge instead.",
+    "Minji these days does jogging every day, but today she did not do it.",
+    "Minji goes jogging every day these days, but she didn't today."
+   ],
+   "patterns": [
+    "auto_99"
+   ],
+   "pattern": "auto_99",
+   "pattern_en": "don't / doesn't / didn't ~",
+   "pattern_ko": "~지 않아요",
+   "added": "2026-12-04"
   },
   {
    "id": "tPYKTtj2vcM",
