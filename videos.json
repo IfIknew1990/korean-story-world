@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-02 22:00 KST",
+ "updated": "2026-12-03 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -698,6 +698,13 @@
    "letters": [
     "ㅁ"
    ]
+  },
+  "auto_98": {
+   "en": "it's ~, but ... / maybe because ~ / you see, ... / telling a story",
+   "ko": "~기는 한데 / ~아/어서 그런지 / -거든(요) / -는 거야",
+   "letters": [
+    "ㄱ"
+   ]
   }
  },
  "pattern_order": [
@@ -797,7 +804,8 @@
   "auto_94",
   "auto_95",
   "auto_96",
-  "auto_97"
+  "auto_97",
+  "auto_98"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -5804,6 +5812,40 @@
    "pattern_en": "anyone / no one",
    "pattern_ko": "아무나 / 아무도",
    "added": "2026-11-27"
+  },
+  {
+   "id": "RXziWx__0AM",
+   "url": "https://youtu.be/RXziWx__0AM",
+   "title": "\"아니거든, 바삭하거든\" 막 이러는 거야.",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "\"아니거든, 바삭하거든\" 막 이러는 거야.",
+    "내가 이 집 파전이 비싸기는 해도 맛있다고 하니까 민수가 자기는 그저 그렇다고 하는 거야.",
+    "아니, 자기가 더 잘 만들 수 있을 것 같다고 하는 거야.",
+    "그래서 내가 \"니 파전은 맛있기는 한데 바삭하지가 않던데?\"라고 하니까",
+    "그래서 민수랑 막 티격태격하고 있는데 파전을 너무 빨리 먹어서 그런지, (속이) 조금씩 메슥거리기 시작하더라고."
+   ],
+   "en": [
+    "When I said this place's pajeon is pricey, sure, but delicious, Minsu says he himself thinks it's just so-so.",
+    "So I said this place's pajeon is pricey but tasty, and Minsu goes, \"Eh, it's just okay.\"",
+    "No, he says he thinks he himself could make it better.",
+    "And then he says he could make it better himself.",
+    "So when I said, \"Your pajeon is tasty, though, but it's not crispy, I noticed,\"",
+    "So I told him, \"Yours is good, I'll give you that, but it's not crispy, you know?\"",
+    "\"No, it's not. It's crispy,\" he just goes on like that.",
+    "He's like, \"No way, it IS crispy!\"",
+    "So while Minsu and I were bickering back and forth, maybe because I ate the pajeon too fast, (my stomach) started to feel a little queasy bit by bit.",
+    "So Minsu and I were squabbling, and maybe because I'd eaten the pajeon too fast, I started to feel a little queasy."
+   ],
+   "patterns": [
+    "auto_98"
+   ],
+   "pattern": "auto_98",
+   "pattern_en": "it's ~, but ... / maybe because ~ / you see, ... / telling a story",
+   "pattern_ko": "~기는 한데 / ~아/어서 그런지 / -거든(요) / -는 거야",
+   "added": "2026-12-03"
   },
   {
    "id": "momhd8AzhW0",

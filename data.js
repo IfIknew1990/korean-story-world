@@ -184,6 +184,7 @@ var VIDEOS = [
     { title: "맞아, 그래도 여기가 맛있긴 해", youtube: "https://youtu.be/FlwgbeQA-Eg", date: "2026-11-11" },
     { title: "아무나 / 아무도 – 토니의 소개팅 (Part 1/2)", youtube: "https://youtu.be/yL0xlupXIAg", date: "2026-11-27" },
     { title: "아무나 / 아무도 – 토니의 소개팅 (Part 2/2)", youtube: "https://youtu.be/DG0VDVmcP7E", date: "2026-11-27" },
+    { title: "\"아니거든, 바삭하거든\" 막 이러는 거야.", youtube: "https://youtu.be/RXziWx__0AM", date: "2026-12-03" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Intermediate", ko: "중급", videos: [
     { title: "너 요즘에 소개팅녀랑 잘 되가냐?", youtube: "https://youtu.be/momhd8AzhW0" },
