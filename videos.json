@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-05 01:33 KST",
+ "updated": "2026-12-05 02:12 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -4633,6 +4633,155 @@
     "The woman said, \"Please go to Haengbok Apartment in Seongsu-dong.\"",
     "But suddenly, in the rearview mirror, the woman was not seen.",
     "But suddenly, he couldn't see the woman in the rearview mirror.",
+    "Minwoo turned and looked back, and (then) that woman was there.",
+    "When Minwoo looked back, the woman was there.",
+    "Minwoo's heart beat fast, thump thump.",
+    "Minwoo's heart was pounding.",
+    "(His) hands shook. Goosebumps rose.",
+    "His hands were shaking. He got goosebumps.",
+    "Minwoo didn't look back anymore.",
+    "\"What is it? Is (it) a ghost?\" (he) thought inside.",
+    "\"What's going on? Is she a ghost?\" he thought to himself.",
+    "Minwoo, not saying any word anymore, drove until Seongsu-dong.",
+    "Minwoo didn't say another word and drove all the way to Seongsu-dong."
+   ],
+   "patterns": [
+    "auto_101"
+   ],
+   "pattern": "auto_101",
+   "pattern_en": "didn't ~ / didn't ~, but",
+   "pattern_ko": "-지 않았어요 / -지 않았는데",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "3XLFfgzyYEM",
+   "url": "https://youtu.be/3XLFfgzyYEM",
+   "title": "귀신 (Ghost) 1",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 1",
+    "작년 여름에 비 오는 날이었어요.",
+    "민우가 택시 기사인데, 그날은 손님이 너무 없었어요.",
+    "그런데 새벽 한 시쯤에 망우리 공원 근처에서 어떤 여자가 손을 흔들었어요.",
+    "비가 오는데 그 여자가 우산을 안 들고 있었어요.",
+    "그 여자가 택시에 탔어요. 그리고 뒷좌석에 앉았어요.",
+    "민우가 백미러로 여자를 봤어요."
+   ],
+   "en": [
+    "Last summer, (it) was a day (when) it rained.",
+    "It was a rainy day last summer.",
+    "Minwoo is a taxi driver, and that day, customers were too absent.",
+    "Minwoo is a taxi driver, and that day he had hardly any customers.",
+    "But around one o'clock at dawn, near Mangu-ri Park, a certain woman waved (her) hand.",
+    "Then around 1 a.m., near Mangu-ri Park, a woman waved her hand.",
+    "Rain is coming, but that woman was not holding an umbrella.",
+    "It was raining, but the woman wasn't holding an umbrella.",
+    "The woman got in the taxi. And (she) sat in the back seat.",
+    "The woman got in the taxi and sat in the back seat.",
+    "Minwoo looked at the woman with the rearview mirror.",
+    "Minwoo looked at the woman in the rearview mirror."
+   ],
+   "patterns": [
+    "auto_101"
+   ],
+   "pattern": "auto_101",
+   "pattern_en": "didn't ~ / didn't ~, but",
+   "pattern_ko": "-지 않았어요 / -지 않았는데",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "Af8cE64LRh8",
+   "url": "https://youtu.be/Af8cE64LRh8",
+   "title": "귀신 (Ghost) 2",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 2",
+    "여름인데 여자가 빨간 목도리를 하고 있었어요.",
+    "화장을 하지 않았는데 얼굴이 아주 하얬어요.",
+    "립스틱을 바르지 않았는데 입술이 빨갰어요.",
+    "우산을 들고 있지 않았는데 머리카락이 젖지 않았어요.",
+    "\"어디로 갈까요?\"",
+    "여자가 대답하지 않았어요. (no audio)"
+   ],
+   "en": [
+    "(It) is summer, but the woman was doing a red scarf.",
+    "It was summer, but the woman was wearing a red scarf.",
+    "(She) didn't do makeup, but (her) face was very white.",
+    "She wasn't wearing makeup, but her face was very white.",
+    "(She) didn't put on lipstick, but (her) lips were red.",
+    "She wasn't wearing lipstick, but her lips were red.",
+    "(She) was not holding an umbrella, but (her) hair didn't get wet.",
+    "She had no umbrella, but her hair wasn't wet.",
+    "To where shall (I) go?",
+    "Where to?",
+    "The woman didn't answer."
+   ],
+   "patterns": [
+    "auto_101"
+   ],
+   "pattern": "auto_101",
+   "pattern_en": "didn't ~ / didn't ~, but",
+   "pattern_ko": "-지 않았어요 / -지 않았는데",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "seQingsuKKc",
+   "url": "https://youtu.be/seQingsuKKc",
+   "title": "귀신 (Ghost) 3",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 3",
+    "여자가 눈도 깜빡이지 않았어요. 이상했어요.",
+    "\"손님? 어디로 갈까요?\" 민우가 다시 물었어요. (no audio)",
+    "여자가 아주 작은 목소리로 주소를 말했어요. 목소리가 잘 들리지 않았어요.",
+    "민우가 또 물었어요. \"손님, 다시 한 번 말해 주세요.\"",
+    "여자가 말했어요. \"성수동 행복 아파트로 가 주세요.\"",
+    "그런데 갑자기 백미러에 여자가 보이지 않았어요."
+   ],
+   "en": [
+    "The woman didn't blink even (her) eyes. (She) was strange.",
+    "The woman didn't even blink. She was strange.",
+    "\"Customer? To where shall (I) go?\" Minwoo asked again.",
+    "\"Ma'am? Where to?\" Minwoo asked again.",
+    "The woman said the address with a very small voice. The voice was not heard well.",
+    "The woman said the address in a very small voice. He couldn't hear her well.",
+    "Minwoo asked again. \"Customer, please say (it) one more time.\"",
+    "Minwoo asked again. \"Ma'am, could you say that one more time?\"",
+    "The woman said, \"Please go to Haengbok Apartment in Seongsu-dong.\"",
+    "But suddenly, in the rearview mirror, the woman was not seen.",
+    "But suddenly, he couldn't see the woman in the rearview mirror."
+   ],
+   "patterns": [
+    "auto_101"
+   ],
+   "pattern": "auto_101",
+   "pattern_en": "didn't ~ / didn't ~, but",
+   "pattern_ko": "-지 않았어요 / -지 않았는데",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "wERstAnv2s0",
+   "url": "https://youtu.be/wERstAnv2s0",
+   "title": "귀신 (Ghost) 4",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 4",
+    "민우가 뒤를 돌아보니까 그 여자가 있었어요.",
+    "민우 심장이 쿵쿵 빨리 뛰었어요.",
+    "손이 떨렸어요. 소름이 돋았어요.",
+    "민우가 더 이상 뒤를 돌아보지 않았어요.",
+    "'뭐지? 귀신인가?' 하고 속으로 생각했어요.",
+    "민우가 더 이상 아무 말도 하지 않고 성수동까지 달렸어요."
+   ],
+   "en": [
     "Minwoo turned and looked back, and (then) that woman was there.",
     "When Minwoo looked back, the woman was there.",
     "Minwoo's heart beat fast, thump thump.",
