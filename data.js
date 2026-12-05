@@ -4701,6 +4701,384 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 “그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.”
 `,
   },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #1 (1) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "토니, 여자 친구 부모님을 뵈러 가요", level: "Beginner 3", episode: 1, title: "",
+    en: "Tony Meets His Girlfriend's Parents",
+    date: "2026-12-06",
+    images: ["g3-01-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는 편이에요 / N 정도면",
+      banmal: "-는 편이야 / N 정도면",
+      note: "-는 편이에요 means 'tend to' or 'is on the … side'; it softens what you say. N 정도면 means 'at N's level' or 'for someone like N'.",
+      examples: [
+        ["토니가 한국말을 꽤 잘하는 편인데, 존댓말이 아직 서툴러요.", "Tony speaks Korean pretty well, but he's still not good at polite speech."],
+        ["너 정도면 한국말 진짜 잘하는 거야.", "For someone at your level, that's really good Korean."],
+      ],
+    },
+    text: `
+토니가 영국 사람인데, 여자친구가 한국 사람이에요.
+오늘 여자 친구 집에 부모님을 뵈러 가기로 했어요.
+토니가 한국말을 꽤 잘하는 편인데, 존댓말이 아직 서툴러요.
+“야, 나 긴장돼. 실수하면 어떡하지?”
+“괜찮아. 다 이해하실 거야. 너 정도면 한국말 진짜 잘하는 거야.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #2 (2–11) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "백화점 쇼핑", level: "Beginner 3", episode: 1, title: "",
+    en: "Shopping at the Department Store",
+    date: "2026-12-06",
+    images: ["g3-02-1.jpg", "g3-02-2.jpg", "g3-02-3.jpg", "g3-02-4.jpg"],
+    audioSoon: true,
+    target: {
+      title: "A-어/아 보이다",
+      banmal: "A-어/아 보여",
+      note: "Use A-어/아 보이다 to say how something looks to someone: 멋있어 보였어요 = 'it looked cool'. The person who sees it often takes -는 or -한테.",
+      examples: [
+        ["(제리는) 그 옷이 멋있어 보였어요.", "The clothes looked cool to Jerry."],
+        ["그렇지만 비싸 보였어요.", "But it looked expensive."],
+      ],
+    },
+    text: `
+제리하고 티나가 백화점에 쇼핑(을) 하러 갔어요
+제리가 3층에서 어떤 옷을 봤어요.
+(제리는) 그 옷이 멋있어 보였어요.
+그런데 티나는 그 옷이 이상해 보였어요.
+
+[그림]
+
+티나가 제리한테 “이 옷(이) 이상해. 사지 마.”라고 했어요.
+그렇지만 제리가 티나 말을 안 듣고 (옷을) 샀어요.
+제리가 신나했어요.
+티나가 여전히 그 옷이 이상해 보였어요.
+
+[그림]
+
+두 사람이 4층으로 올라갔어요.
+티나가 4층에서 어떤 가방을 봤어요.
+(티나는) 그 가방이 예뻐 보였어요.
+그렇지만 비싸 보였어요.
+제리한테도 그 가방이 예뻐 보였어요.
+“예쁘다. 이거 사.”
+“어, 근데 비싸 보여”
+티나는 가방 가격을 체크했어요.
+그런데 가방 가격이 생각보다 쌌어요.
+
+[그림]
+
+제리하고 티나가 8층으로 올라갔어요.
+8층에는 푸드코트가 있어요.
+두 사람은 음식을 주문하고 자리에 앉아서 기다렸어요.
+그런데 티나가 아파 보였어요.
+“괜찮아? 너 조금 아파 보여”
+“어, 조금 피곤해. 너도 피곤해 보여＂
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #3 (30–33) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "콘서트에 간 날", level: "Beginner 3", episode: 1, title: "",
+    en: "The Concert",
+    date: "2026-12-06",
+    images: ["g3-03-1.jpg", "g3-03-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "화가 나다 · 신이 나다 · 짜증이 나다",
+      banmal: "화가 나 · 신이 나 · 짜증이 나",
+      note: "Feelings like anger, excitement and annoyance use 나다: 화가 나요 = 'gets angry'. With -(으)면 it tells what usually makes someone feel that way.",
+      examples: [
+        ["티나는 사람들이 약속 시간에 늦으면 화가 나요.", "Tina gets angry when people are late."],
+        ["티나는 배가 고프면 짜증이 나요.", "Tina gets cranky when she's hungry."],
+      ],
+    },
+    text: `
+제리하고 티나가 오늘 콘서트를 보러 가기로 했어요.
+그런데 제리가 약속 시간에 한 시간 늦어서 티나가 화가 많이 났어요.
+티나는 사람들이 약속 시간에 늦으면 화가 나요.
+
+[그림]
+
+콘서트(장)에서 신나는 음악이 흘러나왔어요.
+두 사람이 콘서트장에 들어갔어요.
+제리는 신나는 음악을 들으면 신이 나요.
+그래서 오늘 많이 신이 났어요.
+다른 사람들도 신(이)나 보였어요.
+
+제리하고 티나가 2 시간 동안 콘서트장에 있었어요.
+그런데 콘서트가 아직 안 끝났어요.
+티나가 배가 고파서 콘서트를 그만 보고 싶어했어요.
+제리는 콘서트를 더 보고 싶어했어요.
+티나는 배가 고프면 짜증이 나요.
+티나가 배가 고파서 짜증이 났어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #4 (35–41) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "서준이와 상한 떡", level: "Beginner 3", episode: 1, title: "",
+    en: "Seojun and the Spoiled Rice Cake",
+    date: "2026-12-06",
+    images: ["g3-04-1.jpg", "g3-04-2.jpg", "g3-04-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/5QM8y4Kia7M"],
+    target: {
+      title: "-(으)려고 / -(으)려고 했어요",
+      banmal: "-(으)려고 했어",
+      note: "-(으)려고 means 'in order to'. -(으)려고 했어요 means 'was going to' or 'tried to' — often the plan didn't happen.",
+      examples: [
+        ["서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요.", "Seojun came home early today to watch the national team's soccer match."],
+        ["식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요.", "There was rice cake on the table, so Seojun was going to eat it."],
+      ],
+    },
+    text: `
+서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요.
+식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요.
+그 때 민지가 “먹지 마. 그거 상했어＂라고 했어요.
+서준이가 텔레비전으로 축구 경기를 보려고 했어요.
+그런데 민지가 “거실에서 텔레비전 보지 마. 나 거실에서 숙제 해야 돼.”라고 했어요.
+그래서 서준이가 방에 들어가서 축구를 봤어요.
+
+[그림]
+
+잠시 후에 아버지가 집에 왔어요.
+아버지도 식탁에 있는 떡을 먹으려고 했어요.
+서준이가 “그 떡 먹지 마세요. 상했어요＂라고 했어요.
+서준이는 냉장고에서 다른 떡을 꺼냈어요.
+“이거 드세요”
+
+[그림]
+
+서준이가 거실에서 숙제를 했어요.
+그런데 너무 졸려서 졸았어요.
+아버지가 서준이한테 “여기서 자지 마. 방에 들어가서 자”라고 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #5 (43) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "축구 하고 중국집 가자", level: "Beginner 3", episode: 1, title: "",
+    en: "Soccer, Then Chinese Food",
+    date: "2026-12-06",
+    images: ["g3-05-1.jpg", "g3-05-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-자 / -지 말자",
+      banmal: "-자 / -지 말자",
+      note: "-자 is the casual way to say 'let's …'. -지 말자 means 'let's not …'.",
+      examples: [
+        ["토니가 제리한테 “내일 축구 하자”라고 했어요.", "Tony said to Jerry, \"Let's play soccer tomorrow.\""],
+        ["“나 돈 없어. 탕수육은 먹지 말자”", "Tony: \"I don't have money. Let's not get the sweet and sour pork.\""],
+      ],
+    },
+    text: `
+토니가 제리한테 전화했어요.
+토니가 제리한테 “내일 축구 하자”라고 했어요.
+제리가 “그래, 하자”
+“축구 끝나고 중국집에 가자”
+
+[그림]
+
+“그래. 짜장면하고 탕수육(을) 먹자”
+“나 돈 없어. 탕수육은 먹지 말자”
+“괜찮아. 나 돈 있어”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #6 (44–64) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "롯데월드에 가자", level: "Beginner 3", episode: 1, title: "",
+    en: "Let's Go to Lotte World!",
+    date: "2026-12-06",
+    images: ["g3-06-1.jpg", "g3-06-2.jpg", "g3-06-3.jpg", "g3-06-4.jpg", "g3-06-5.jpg", "g3-06-6.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/59w1dyTxdqg", "https://youtu.be/-WR5O1aksE8"],
+    target: {
+      title: "-자고 / -ㄴ다고 / -냐고 / -(으)라고 했어요",
+      banmal: "-자고 / -ㄴ다고 / -냐고 / -(으)라고 했어",
+      note: "Indirect speech: 'let's' becomes -자고, a statement becomes -ㄴ/는다고, a question becomes -냐고, and a command becomes -(으)라고, followed by 했어요 or 물었어요.",
+      examples: [
+        ["= 제리가 티나한테 내일 롯데월드(에) 가자고 (말)했어요.", "= Jerry suggested to Tina that they go to Lotte World tomorrow."],
+        ["티나가 월요일에 돌아온다고 대답했어요.", "Tina answered that she'd be back on Monday."],
+      ],
+    },
+    text: `
+제리가 티나한테 전화(를) 했어요.
+제리가 “내일 롯데월드(에) 가자”라고 (말)했어요.
+= 제리가 티나한테 내일 롯데월드(에) 가자고 (말)했어요.
+
+[그림]
+
+티나가 “롯데월드? 아, 재미있겠다. 근데 나 내일 할머니 집에 가”라고 했어요.
+= 티나가 내일 할머니 집에 간다고 (말) 했어요.
+
+[그림]
+
+제리가 “아, 그래? 그러면 언제 돌아와?”라고 물었어요.
+제리가 (티나한테) 언제 돌아오냐고 물었어요/했어요.
+
+[그림]
+
+티나가 “월요일에 돌아와”라고 대답했어요.
+티나가 월요일에 돌아온다고 대답했어요.
+
+[그림]
+
+제리가 “그래? 아… 아쉽다.”
+제리가 아쉽다고 했어요.
+“그러면 다음에 가자.”
+그러면 다음에 가자고 했어요.
+
+[그림]
+
+제리가 “빨리 와~”라고 했어요.
+제리가 빨리 오라고 했어요.
+티나가 “알았어~”라고 했어요
+티나가 알았다고 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #7 (65–78) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "롯데월드에 못 가", level: "Beginner 3", episode: 1, title: "",
+    en: "Tina Can't Go to Lotte World",
+    date: "2026-12-06",
+    images: ["g3-07-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-냐고 물었어요 / -다고 했어요",
+      banmal: "-냐고 물었어 / -다고 했어",
+      note: "Report a question with -냐고 물었어요 and a statement with -다고 했어요. Past: 일했냐고, 일했다고. Can: 갈 수 있다고. Will: 일어날 거라고. Want: 타고 싶다고.",
+      examples: [
+        ["제리가 티나한테 몇 시까지 일했냐고 물었어요.", "Jerry asked Tina what time she worked until."],
+        ["티나가 밤 12시까지 일했다고 말했어요.", "Tina said she worked until midnight."],
+      ],
+    },
+    text: `
+제리하고 티나가 오늘 롯데월드에 가기로 했어요.
+그런데 아침에 티나한테서 전화(가) 왔어요.
+제리가 전화를 받았어요.
+티나가 “미안, 나 오늘 롯데월드(에) 못 가”라고 했어요.
+티나가 오늘 롯데월드에 못 간다고 했어요.
+= 티나가 오늘 롯데월드에 갈 수 없다고 했어요.
+
+제리가 티나한테 “왜 (못 가)?”라고 물었어요.
+제리가 티나한테 왜 못 가냐고 물었어요.
+티나가 “나 아파”라고 했어요.
+티나가 (자기가) 아프다고 했어요.
+티나가 “나 아파서 못 가”라고 했어요.
+티나가 제리한테 아파서 못 간다고 했어요.
+
+제리가 티나한테 “왜 (아파)?”라고 물었어요.
+제리가 티나한테 왜 아프냐고 물었어요.
+티나가 제리한테 “어제 일을 너무 많이 했어＂라고 했어요.
+티나가 제리한테 어제 일을 너무 많이 했다고 했어요.
+
+제리가 티나한테 “몇 시까지 일했어?”라고 물었어요.
+제리가 티나한테 몇 시까지 일했냐고 물었어요.
+티나가 “밤 12시까지 일했어”라고 말했어요.
+티나가 밤 12시까지 일했다고 말했어요.
+
+제리가 티나한테 “내일은 갈 수 있어?”라고 물었어요.
+제리가 티나한테 내일은 (롯데월드에) 갈 수 있냐고 물었어요.
+티나가 제리한테 “응, 내일은 갈 수 있어”라고 (말)했어요.
+티나가 제리한테 내일은 갈 수 있다고 (말)했어요.
+
+제리가 티나한테 “내일 몇 시에 일어날 거야?”라고 물었어요.
+제리가 티나한테 내일 몇 시에 일어날 거냐고 물었어요.
+티나가 제리한테 “내일 8시에 일어날 거야”라고 말했어요.
+티나가 제리한테 내일 8시에 일어날 거라고 (말)했어요.
+
+제리가 티나한테 “내일 롯데월드에서 뭐 하고 싶어?＂라고 물었어요.
+제리가 티나한테 내일 롯데월드에서 뭐 하고 싶냐고 물었어요.
+티나가 제리한테 “롤러코스터(를) 타고 싶어＂라고 했어요.
+티나가 제리한테 롤러코스터를 타고 싶다고 했어요
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #10 (101–104) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "요코의 소개팅", level: "Beginner 3", episode: 1, title: "",
+    en: "Yoko's Blind Date",
+    date: "2026-12-06",
+    images: ["g3-10-1.jpg", "g3-10-2.jpg", "g3-10-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "N을/를 좋아해요 vs N이/가 좋아요",
+      banmal: "N을/를 좋아해 / N이/가 좋아",
+      note: "좋아해요 is an action verb ('like') and takes 을/를. 좋아요 is a descriptive verb ('is good to me') and takes 이/가; use it for your own feelings, not for a third person. 무서워요 and 귀여워요 work like 좋아요.",
+      examples: [
+        ["“저는 BTS(를) 좋아해요.”", "Yoko: \"I like BTS.\""],
+        ["= “저는 BTS(가) 좋아요.”", "= Yoko: \"I like BTS.\""],
+      ],
+    },
+    text: `
+요코가 소개팅을 했어요.
+(요코는) 커피숍에서 그 남자를 만났어요.
+요코는 그 남자하고 이야기를 많이 했어요.
+남자가 물었어요. “가수 누구 좋아해요?”
+요코가 대답했어요.
+“저는 BTS(를) 좋아해요.”
+= “저는 BTS(가) 좋아요.”
+남자가 또 물었어요. “과일 뭐 좋아해요?”
+요코가 대답했어요.
+“저는 딸기(를) 좋아해요”
+= “저는 딸기(가) 좋아요＂
+
+[그림]
+
+요코는 그 남자하고 고깃집에 갔어요.
+그 남자가 물었어요.
+“삼겹살 (이) 좋아요?”
+“네, 좋아요”
+요코가 대답했어요.
+남자가 또 물었어요.
+“맥주가 (더) 좋아요? 소주가 (더) 좋아요?”
+“맥주가 (더) 좋아요＂
+
+[그림]
+
+요코하고 그 남자는 식당에서 이야기를 많이 했어요.
+그 남자가 물었어요.
+“무슨 영화 좋아해요?”
+“저는 한국 공포영화를 좋아해요. (저는) 서양 공포영화는 안 좋아해요.
+저는 한국 귀신이 무서워요. 저는 서양 귀신은 안 무서워요.”
+“그래요? 저는 서양 귀신도 무서워요＂
+“무슨 동물 좋아해요?”
+저는 햄스터를 좋아해요. 저는 햄스터가 귀여워요.
+“아, 그래요? 저는 햄스터가 별로 안 귀여워요”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #12 (111–113) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어렸을 때 제리와 우유", level: "Beginner 3", episode: 1, title: "",
+    en: "Little Jerry and His Milk",
+    date: "2026-12-06",
+    images: ["g3-12-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-던 / -았/었던",
+      banmal: "-던 / -았/었던",
+      note: "-던 and -았/었던 describe a noun with something that used to be true in the past: 가던 마트 = 'the store he used to go to'. -(으)ㄴ simply says it happened.",
+      examples: [
+        ["그 때 제리가 매일 가던/갔던/간 마트가 있는데 이름이 하나 마트였어요.", "Back then there was a store Jerry went to every day, and it was called Hana Mart."],
+        ["제리가 어렸을 때 귀여웠는데 이제는 그 귀엽던/귀여웠던/귀여운 얼굴이 안 남아있어요.", "Jerry was cute when he was little, but that cute face is gone now."],
+      ],
+    },
+    text: `
+제리가 지금은 반에서 제일 키가 큰 학생이지만 초등학교 때는 반에서 키가 제일 작던/작았던/작은 학생이었어요.
+그래서 키가 크려고 매일 우유를 사(서) 마셨어요.
+그 때 제리가 매일 가던/갔던/간 마트가 있는데 이름이 하나 마트였어요.
+거기서 매일 사던/샀던/산 우유가 있는데 이름이 “부산 우유”였어요.
+지금은 부산에 안 사니까 살 수가 없어요.
+제리가 어렸을 때 귀여웠는데 이제는 그 귀엽던/귀여웠던/귀여운 얼굴이 안 남아있어요.
+지금은 (제리 얼굴이) 상남자 얼굴이에요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------

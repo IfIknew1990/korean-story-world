@@ -20965,5 +20965,1779 @@ var READING = {
 "r": 2
 }
 ]
+},
+"토니, 여자 친구 부모님을 뵈러 가요 1": {
+"s": [
+[
+"토니가 영국 사람인데, 여자친구가 한국 사람이에요.",
+"Tony is British, and his girlfriend is Korean."
+],
+[
+"오늘 여자 친구 집에 부모님을 뵈러 가기로 했어요.",
+"Today he's going to his girlfriend's house to meet her parents.",
+"Today (he) decided to go to his girlfriend's house to see her parents."
+],
+[
+"토니가 한국말을 꽤 잘하는 편인데, 존댓말이 아직 서툴러요.",
+"Tony speaks Korean pretty well, but he's still not good at polite speech.",
+"Tony is on the side of speaking Korean quite well, but his polite speech is still clumsy."
+],
+[
+"“야, 나 긴장돼. 실수하면 어떡하지?”",
+"Tony: \"Hey, I'm nervous. What if I make a mistake?\"",
+"Tony: \"Hey, I'm nervous. If I make a mistake, what should I do?\""
+],
+[
+"“괜찮아. 다 이해하실 거야. 너 정도면 한국말 진짜 잘하는 거야.”",
+"Girlfriend: \"It's okay. They'll understand. Your Korean is really good.\"",
+"Girlfriend: \"It's okay. They'll understand everything. If it's at your level, you're really good at Korean.\""
+]
+],
+"w": [
+[
+"영국 사람",
+"British person"
+],
+[
+"여자 친구",
+"girlfriend"
+],
+[
+"부모님",
+"parents"
+],
+[
+"뵙다 (뵈러)",
+"to meet (an elder, humble)"
+],
+[
+"-기로 하다",
+"to decide/plan to"
+],
+[
+"한국말",
+"Korean (language)"
+],
+[
+"꽤",
+"quite, pretty"
+],
+[
+"잘하다",
+"to be good at"
+],
+[
+"-는 편이다",
+"to tend to, to be on the … side"
+],
+[
+"존댓말",
+"polite speech"
+],
+[
+"아직",
+"still, yet"
+],
+[
+"서툴다",
+"to be unskilled, clumsy"
+],
+[
+"능숙하다",
+"to be skilled, fluent"
+],
+[
+"긴장되다",
+"to be nervous"
+],
+[
+"실수하다",
+"to make a mistake"
+],
+[
+"어떡하지?",
+"what should I do?"
+],
+[
+"이해하다",
+"to understand"
+],
+[
+"정도",
+"level, degree"
+],
+[
+"너 정도면",
+"at your level, for someone like you"
+],
+[
+"진짜",
+"really"
+]
+],
+"p": [
+{
+"e": "-는 편이에요 (tend to / on the … side)",
+"s": "토니가 한국말을 꽤 잘하는 편인데, 존댓말이 아직 서툴러요."
+},
+{
+"e": "N 정도면 (at N's level)",
+"s": "“괜찮아. 다 이해하실 거야. 너 정도면 한국말 진짜 잘하는 거야.”"
+},
+{
+"e": "-(으)러 가기로 했어요 (planned to go and …)",
+"s": "오늘 여자 친구 집에 부모님을 뵈러 가기로 했어요.",
+"v": "x4dKLKf7Is0",
+"t": "S033 제리가 캠핑을 가기로 했어요",
+"ev": "오늘 민주하고 영화관에 영화를 보러 가기로 했어요."
+},
+{
+"e": "실수하면 어떡하지? (What if I make a mistake?)",
+"s": "“야, 나 긴장돼. 실수하면 어떡하지?”"
+}
+]
+},
+"백화점 쇼핑 1": {
+"s": [
+[
+"제리하고 티나가 백화점에 쇼핑(을) 하러 갔어요",
+"Jerry and Tina went shopping at a department store."
+],
+[
+"제리가 3층에서 어떤 옷을 봤어요.",
+"On the third floor, Jerry saw some clothes."
+],
+[
+"(제리는) 그 옷이 멋있어 보였어요.",
+"The clothes looked cool to Jerry.",
+"(As for Jerry,) those clothes looked cool."
+],
+[
+"그런데 티나는 그 옷이 이상해 보였어요.",
+"But to Tina, the clothes looked weird.",
+"But as for Tina, those clothes looked strange."
+],
+[
+"티나가 제리한테 “이 옷(이) 이상해. 사지 마.”라고 했어요.",
+"Tina said to Jerry, \"These clothes are weird. Don't buy them.\""
+],
+[
+"그렇지만 제리가 티나 말을 안 듣고 (옷을) 샀어요.",
+"But Jerry didn't listen to Tina and bought them.",
+"But Jerry didn't listen to Tina's words and bought (the clothes)."
+],
+[
+"제리가 신나했어요.",
+"Jerry was excited."
+],
+[
+"티나가 여전히 그 옷이 이상해 보였어요.",
+"The clothes still looked weird to Tina.",
+"To Tina, those clothes still looked strange."
+],
+[
+"두 사람이 4층으로 올라갔어요.",
+"The two of them went up to the fourth floor."
+],
+[
+"티나가 4층에서 어떤 가방을 봤어요.",
+"On the fourth floor, Tina saw a bag."
+],
+[
+"(티나는) 그 가방이 예뻐 보였어요.",
+"The bag looked pretty to Tina.",
+"(As for Tina,) that bag looked pretty."
+],
+[
+"그렇지만 비싸 보였어요.",
+"But it looked expensive."
+],
+[
+"제리한테도 그 가방이 예뻐 보였어요.",
+"The bag looked pretty to Jerry too.",
+"To Jerry too, that bag looked pretty."
+],
+[
+"“예쁘다. 이거 사.”",
+"Jerry: \"It's pretty. Buy it.\""
+],
+[
+"“어, 근데 비싸 보여”",
+"Tina: \"Yeah, but it looks expensive.\""
+],
+[
+"티나는 가방 가격을 체크했어요.",
+"Tina checked the price of the bag."
+],
+[
+"그런데 가방 가격이 생각보다 쌌어요.",
+"But the bag was cheaper than she expected.",
+"But the bag's price was cheap compared to what she thought."
+],
+[
+"제리하고 티나가 8층으로 올라갔어요.",
+"Jerry and Tina went up to the eighth floor."
+],
+[
+"8층에는 푸드코트가 있어요.",
+"There's a food court on the eighth floor."
+],
+[
+"두 사람은 음식을 주문하고 자리에 앉아서 기다렸어요.",
+"They ordered food, sat down, and waited.",
+"The two ordered food, sat in their seats, and waited."
+],
+[
+"그런데 티나가 아파 보였어요.",
+"But Tina looked sick."
+],
+[
+"“괜찮아? 너 조금 아파 보여”",
+"Jerry: \"Are you okay? You look a little sick.\""
+],
+[
+"“어, 조금 피곤해. 너도 피곤해 보여＂",
+"Tina: \"Yeah, I'm a little tired. You look tired too.\""
+]
+],
+"w": [
+[
+"백화점",
+"department store"
+],
+[
+"쇼핑(을) 하다",
+"to shop"
+],
+[
+"-층",
+"floor"
+],
+[
+"어떤",
+"some, a"
+],
+[
+"옷",
+"clothes"
+],
+[
+"멋있다",
+"to be cool, stylish"
+],
+[
+"이상하다",
+"to be strange, weird"
+],
+[
+"-어/아 보이다",
+"to look (A)"
+],
+[
+"사다",
+"to buy"
+],
+[
+"-지 마",
+"don't"
+],
+[
+"말을 듣다",
+"to listen to someone"
+],
+[
+"말을 안 듣다",
+"to not listen to someone"
+],
+[
+"신나하다",
+"to be excited (about someone else)"
+],
+[
+"여전히",
+"still, same as before"
+],
+[
+"올라가다",
+"to go up"
+],
+[
+"가방",
+"bag"
+],
+[
+"예쁘다",
+"to be pretty"
+],
+[
+"비싸다",
+"to be expensive"
+],
+[
+"싸다",
+"to be cheap"
+],
+[
+"근데",
+"but (spoken, = 그런데)"
+],
+[
+"가격",
+"price"
+],
+[
+"체크하다",
+"to check"
+],
+[
+"생각보다",
+"than expected"
+],
+[
+"푸드코트",
+"food court"
+],
+[
+"주문하다",
+"to order"
+],
+[
+"자리",
+"seat"
+],
+[
+"앉다",
+"to sit"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"피곤하다",
+"to be tired"
+]
+],
+"p": [
+{
+"e": "A-어/아 보였어요 (looked A)",
+"s": "그런데 티나는 그 옷이 이상해 보였어요.",
+"v": "oHG9oL6wS6g",
+"t": "토를 하고 나니까 속이 좀 시원해졌어요",
+"ev": "민수가 운동을 하고 나니까 기분이 좋아 보였어요."
+},
+{
+"e": "-지 마 (don't)",
+"s": "티나가 제리한테 “이 옷(이) 이상해. 사지 마.”라고 했어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "그 때 민지가 \"먹지 마. 그거 상했어\"라고 했어요."
+},
+{
+"e": "말을 안 듣다 (not listen to someone)",
+"s": "그렇지만 제리가 티나 말을 안 듣고 (옷을) 샀어요."
+},
+{
+"e": "생각보다 (than expected)",
+"s": "그런데 가방 가격이 생각보다 쌌어요."
+}
+]
+},
+"콘서트에 간 날 1": {
+"s": [
+[
+"제리하고 티나가 오늘 콘서트를 보러 가기로 했어요.",
+"Today Jerry and Tina planned to go to a concert."
+],
+[
+"그런데 제리가 약속 시간에 한 시간 늦어서 티나가 화가 많이 났어요.",
+"But Jerry was an hour late, so Tina got really angry.",
+"But Jerry was one hour late for the meeting time, so Tina got very angry."
+],
+[
+"티나는 사람들이 약속 시간에 늦으면 화가 나요.",
+"Tina gets angry when people are late.",
+"As for Tina, if people are late for the meeting time, she gets angry."
+],
+[
+"콘서트(장)에서 신나는 음악이 흘러나왔어요.",
+"Lively music was coming from the concert hall.",
+"From the concert (hall), exciting music flowed out."
+],
+[
+"두 사람이 콘서트장에 들어갔어요.",
+"The two of them went into the concert hall."
+],
+[
+"제리는 신나는 음악을 들으면 신이 나요.",
+"Jerry gets excited when he hears lively music.",
+"As for Jerry, if he listens to exciting music, he gets excited."
+],
+[
+"그래서 오늘 많이 신이 났어요.",
+"So today he got really excited."
+],
+[
+"다른 사람들도 신(이)나 보였어요.",
+"Other people looked excited too."
+],
+[
+"제리하고 티나가 2 시간 동안 콘서트장에 있었어요.",
+"Jerry and Tina were in the concert hall for two hours."
+],
+[
+"그런데 콘서트가 아직 안 끝났어요.",
+"But the concert still wasn't over."
+],
+[
+"티나가 배가 고파서 콘서트를 그만 보고 싶어했어요.",
+"Tina was hungry, so she wanted to stop watching the concert."
+],
+[
+"제리는 콘서트를 더 보고 싶어했어요.",
+"Jerry wanted to watch more of the concert."
+],
+[
+"티나는 배가 고프면 짜증이 나요.",
+"Tina gets cranky when she's hungry.",
+"As for Tina, if she's hungry, she gets annoyed."
+],
+[
+"티나가 배가 고파서 짜증이 났어요.",
+"Tina was hungry, so she got annoyed."
+]
+],
+"w": [
+[
+"콘서트",
+"concert"
+],
+[
+"콘서트장",
+"concert hall"
+],
+[
+"-기로 하다",
+"to decide/plan to"
+],
+[
+"약속하다",
+"to make plans, to promise"
+],
+[
+"약속 시간",
+"meeting time"
+],
+[
+"늦다",
+"to be late"
+],
+[
+"화가 나다",
+"to get angry"
+],
+[
+"화를 내다",
+"to show anger"
+],
+[
+"신나는 음악",
+"lively music"
+],
+[
+"흘러나오다",
+"to flow out (music)"
+],
+[
+"들어가다",
+"to go in"
+],
+[
+"듣다 (들으면)",
+"to listen, to hear"
+],
+[
+"신이 나다",
+"to get excited"
+],
+[
+"다른",
+"other"
+],
+[
+"동안",
+"for (a time)"
+],
+[
+"아직",
+"still, yet"
+],
+[
+"끝나다",
+"to end"
+],
+[
+"배가 고프다",
+"to be hungry"
+],
+[
+"그만 보다",
+"to stop watching"
+],
+[
+"더",
+"more"
+],
+[
+"짜증",
+"annoyance"
+],
+[
+"짜증이 나다",
+"to get annoyed"
+],
+[
+"-고 싶어하다",
+"(someone) wants to"
+]
+],
+"p": [
+{
+"e": "화가 나다 (to get angry)",
+"s": "그런데 제리가 약속 시간에 한 시간 늦어서 티나가 화가 많이 났어요.",
+"v": "SEfQFY4nl90",
+"t": "간접화법 5",
+"ev": "지훈이가 민수가 같이 부산에 가자고 해놓고 갑자기 못 간다고 해서 화가 났어요."
+},
+{
+"e": "신이 나다 (to get excited)",
+"s": "제리는 신나는 음악을 들으면 신이 나요."
+},
+{
+"e": "짜증이 나다 (to get annoyed)",
+"s": "티나가 배가 고파서 짜증이 났어요.",
+"v": "51PYqobRMB4",
+"t": "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요.",
+"ev": "민수가 조금 짜증이 났어요. (그렇지만) 그냥 그 옆 자리에 앉아서 공부를 했어요."
+},
+{
+"e": "-고 싶어하다 (he/she wants to)",
+"s": "제리는 콘서트를 더 보고 싶어했어요.",
+"v": "j8owXkzlmZw",
+"t": "제리가 강아지를 사고 싶어해요",
+"ev": "제리가 검은색 강아지를 사고 싶어해요."
+}
+]
+},
+"서준이와 상한 떡 1": {
+"s": [
+[
+"서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요.",
+"Seojun came home early today to watch the national team's soccer match.",
+"Seojun came home early today in order to watch the national team soccer game."
+],
+[
+"식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요.",
+"There was rice cake on the table, so Seojun was going to eat it.",
+"There was rice cake on the dining table, so Seojun tried to eat that rice cake."
+],
+[
+"그 때 민지가 “먹지 마. 그거 상했어＂라고 했어요.",
+"Just then Minji said, \"Don't eat that. It's gone bad.\""
+],
+[
+"서준이가 텔레비전으로 축구 경기를 보려고 했어요.",
+"Seojun was going to watch the soccer game on TV."
+],
+[
+"그런데 민지가 “거실에서 텔레비전 보지 마. 나 거실에서 숙제 해야 돼.”라고 했어요.",
+"But Minji said, \"Don't watch TV in the living room. I have to do my homework in the living room.\""
+],
+[
+"그래서 서준이가 방에 들어가서 축구를 봤어요.",
+"So Seojun went into his room and watched the soccer game.",
+"So Seojun went into the room and watched soccer."
+],
+[
+"잠시 후에 아버지가 집에 왔어요.",
+"A little later, Dad came home."
+],
+[
+"아버지도 식탁에 있는 떡을 먹으려고 했어요.",
+"Dad was also going to eat the rice cake on the table.",
+"Dad also tried to eat the rice cake that was on the table."
+],
+[
+"서준이가 “그 떡 먹지 마세요. 상했어요＂라고 했어요.",
+"Seojun said, \"Please don't eat that rice cake. It's gone bad.\""
+],
+[
+"서준이는 냉장고에서 다른 떡을 꺼냈어요.",
+"Seojun took a different rice cake out of the fridge."
+],
+[
+"“이거 드세요”",
+"Seojun: \"Please have this one.\""
+],
+[
+"서준이가 거실에서 숙제를 했어요.",
+"Seojun did his homework in the living room."
+],
+[
+"그런데 너무 졸려서 졸았어요.",
+"But he was so sleepy that he dozed off."
+],
+[
+"아버지가 서준이한테 “여기서 자지 마. 방에 들어가서 자”라고 했어요.",
+"Dad said to Seojun, \"Don't sleep here. Go to your room and sleep.\""
+]
+],
+"w": [
+[
+"국가대표",
+"national team"
+],
+[
+"축구 경기",
+"soccer match"
+],
+[
+"-(으)려고",
+"in order to"
+],
+[
+"-(으)려고 했어요",
+"was going to, tried to"
+],
+[
+"일찍",
+"early"
+],
+[
+"식탁",
+"dining table"
+],
+[
+"위에",
+"on top of"
+],
+[
+"떡",
+"rice cake"
+],
+[
+"그 때",
+"at that moment"
+],
+[
+"상하다",
+"to go bad, to spoil"
+],
+[
+"-지 마",
+"don't"
+],
+[
+"텔레비전",
+"TV"
+],
+[
+"거실",
+"living room"
+],
+[
+"숙제",
+"homework"
+],
+[
+"-아야/어야 돼",
+"have to"
+],
+[
+"방",
+"room"
+],
+[
+"들어가다",
+"to go in"
+],
+[
+"잠시 후에",
+"a little later"
+],
+[
+"냉장고",
+"refrigerator"
+],
+[
+"다른",
+"another, different"
+],
+[
+"꺼내다",
+"to take out"
+],
+[
+"드세요",
+"please eat (polite, = 먹으세요)"
+],
+[
+"-지 마세요",
+"please don't"
+],
+[
+"졸리다",
+"to be sleepy"
+],
+[
+"졸다",
+"to doze off"
+],
+[
+"자다",
+"to sleep"
+]
+],
+"p": [
+{
+"e": "-(으)려고 (in order to)",
+"s": "서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요.",
+"r": 1
+},
+{
+"e": "-(으)려고 했어요 (was going to)",
+"s": "식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요.",
+"r": 1
+},
+{
+"e": "-지 마 (don't)",
+"s": "그 때 민지가 “먹지 마. 그거 상했어＂라고 했어요.",
+"r": 1
+},
+{
+"e": "드세요 (please have it, polite)",
+"s": "“이거 드세요”"
+}
+]
+},
+"축구 하고 중국집 가자 1": {
+"s": [
+[
+"토니가 제리한테 전화했어요.",
+"Tony called Jerry."
+],
+[
+"토니가 제리한테 “내일 축구 하자”라고 했어요.",
+"Tony said to Jerry, \"Let's play soccer tomorrow.\""
+],
+[
+"제리가 “그래, 하자”",
+"Jerry: \"Sure, let's.\""
+],
+[
+"“축구 끝나고 중국집에 가자”",
+"Tony: \"After soccer, let's go to a Chinese restaurant.\"",
+"Tony: \"Soccer ends, and then let's go to a Chinese restaurant.\""
+],
+[
+"“그래. 짜장면하고 탕수육(을) 먹자”",
+"Jerry: \"Okay. Let's eat jjajangmyeon and sweet and sour pork.\""
+],
+[
+"“나 돈 없어. 탕수육은 먹지 말자”",
+"Tony: \"I don't have money. Let's not get the sweet and sour pork.\"",
+"Tony: \"I have no money. As for the sweet and sour pork, let's not eat it.\""
+],
+[
+"“괜찮아. 나 돈 있어”",
+"Jerry: \"It's okay. I have money.\""
+]
+],
+"w": [
+[
+"전화하다",
+"to call"
+],
+[
+"내일",
+"tomorrow"
+],
+[
+"축구(를) 하다",
+"to play soccer"
+],
+[
+"-자",
+"let's"
+],
+[
+"그래",
+"okay, sure"
+],
+[
+"하자",
+"let's do it"
+],
+[
+"끝나다",
+"to end, to finish"
+],
+[
+"끝나고",
+"after (it ends)"
+],
+[
+"중국집",
+"Chinese restaurant"
+],
+[
+"가자",
+"let's go"
+],
+[
+"짜장면",
+"black bean noodles"
+],
+[
+"탕수육",
+"sweet and sour pork"
+],
+[
+"먹자",
+"let's eat"
+],
+[
+"돈",
+"money"
+],
+[
+"없다",
+"to not have"
+],
+[
+"있다",
+"to have"
+],
+[
+"-지 말자",
+"let's not"
+],
+[
+"괜찮아",
+"it's okay"
+]
+],
+"p": [
+{
+"e": "-자 (let's)",
+"s": "토니가 제리한테 “내일 축구 하자”라고 했어요.",
+"v": "TJon_61rQ2M",
+"t": "상황별 미국 식당 1 순두부 식당 (Part 3/4)",
+"ev": "응, 주문하자."
+},
+{
+"e": "-지 말자 (let's not)",
+"s": "“나 돈 없어. 탕수육은 먹지 말자”"
+},
+{
+"e": "N 끝나고 (after N)",
+"s": "“축구 끝나고 중국집에 가자”",
+"v": "1EX2R9IzAjM",
+"t": "제리가 보통 안경을 끼고 학교에 가요",
+"ev": "그런데 오늘은 수업 끝나고 소개팅이 있어서 (콘택트) 렌즈를 끼고 학교에 갔어요."
+}
+]
+},
+"롯데월드에 가자 1": {
+"s": [
+[
+"제리가 티나한테 전화(를) 했어요.",
+"Jerry called Tina."
+],
+[
+"제리가 “내일 롯데월드(에) 가자”라고 (말)했어요.",
+"Jerry said, \"Let's go to Lotte World tomorrow.\""
+],
+[
+"= 제리가 티나한테 내일 롯데월드(에) 가자고 (말)했어요.",
+"= Jerry suggested to Tina that they go to Lotte World tomorrow.",
+"= Jerry said to Tina, let's go to Lotte World tomorrow."
+],
+[
+"티나가 “롯데월드? 아, 재미있겠다. 근데 나 내일 할머니 집에 가”라고 했어요.",
+"Tina said, \"Lotte World? Oh, that sounds fun. But I'm going to my grandma's house tomorrow.\""
+],
+[
+"= 티나가 내일 할머니 집에 간다고 (말) 했어요.",
+"= Tina said she was going to her grandma's house tomorrow.",
+"= Tina said that she goes to her grandma's house tomorrow."
+],
+[
+"제리가 “아, 그래? 그러면 언제 돌아와?”라고 물었어요.",
+"Jerry asked, \"Oh, really? Then when are you coming back?\""
+],
+[
+"제리가 (티나한테) 언제 돌아오냐고 물었어요/했어요.",
+"Jerry asked (Tina) when she was coming back."
+],
+[
+"티나가 “월요일에 돌아와”라고 대답했어요.",
+"Tina answered, \"I'll be back on Monday.\""
+],
+[
+"티나가 월요일에 돌아온다고 대답했어요.",
+"Tina answered that she'd be back on Monday.",
+"Tina answered that she comes back on Monday."
+],
+[
+"제리가 “그래? 아… 아쉽다.”",
+"Jerry: \"Really? Oh... that's too bad.\""
+],
+[
+"제리가 아쉽다고 했어요.",
+"Jerry said it was too bad."
+],
+[
+"“그러면 다음에 가자.”",
+"Jerry: \"Then let's go next time.\""
+],
+[
+"그러면 다음에 가자고 했어요.",
+"Then he said they should go next time.",
+"Then he said, let's go next time."
+],
+[
+"제리가 “빨리 와~”라고 했어요.",
+"Jerry said, \"Come back soon!\""
+],
+[
+"제리가 빨리 오라고 했어요.",
+"Jerry told her to come back soon."
+],
+[
+"티나가 “알았어~”라고 했어요",
+"Tina said, \"Okay!\""
+],
+[
+"티나가 알았다고 했어요.",
+"Tina said okay.",
+"Tina said that she got it."
+]
+],
+"w": [
+[
+"전화(를) 하다",
+"to call"
+],
+[
+"롯데월드",
+"Lotte World (theme park in Seoul)"
+],
+[
+"가자",
+"let's go"
+],
+[
+"-자고 하다",
+"to suggest (let's …)"
+],
+[
+"(말)하다",
+"to say"
+],
+[
+"재미있겠다",
+"that sounds fun"
+],
+[
+"근데",
+"but (spoken)"
+],
+[
+"할머니 집",
+"grandma's house"
+],
+[
+"-ㄴ다고/는다고 하다",
+"to say that …"
+],
+[
+"언제",
+"when"
+],
+[
+"돌아오다",
+"to come back"
+],
+[
+"묻다 (물었어요)",
+"to ask"
+],
+[
+"-냐고 묻다",
+"to ask (if/what …)"
+],
+[
+"대답하다",
+"to answer"
+],
+[
+"월요일",
+"Monday"
+],
+[
+"아쉽다",
+"to be a shame, too bad"
+],
+[
+"그러면",
+"then, in that case"
+],
+[
+"다음에",
+"next time"
+],
+[
+"빨리",
+"quickly, soon"
+],
+[
+"오다",
+"to come"
+],
+[
+"-(으)라고 하다",
+"to tell someone to …"
+],
+[
+"알았어",
+"okay, got it"
+]
+],
+"p": [
+{
+"e": "-자고 했어요 (suggested 'let's …')",
+"s": "= 제리가 티나한테 내일 롯데월드(에) 가자고 (말)했어요.",
+"r": 1
+},
+{
+"e": "-ㄴ다고 했어요 (said that …)",
+"s": "= 티나가 내일 할머니 집에 간다고 (말) 했어요.",
+"r": 1
+},
+{
+"e": "-냐고 물었어요 (asked …)",
+"s": "제리가 (티나한테) 언제 돌아오냐고 물었어요/했어요.",
+"r": 1
+},
+{
+"e": "-(으)라고 했어요 (told someone to …)",
+"s": "제리가 빨리 오라고 했어요.",
+"r": 1
+}
+]
+},
+"롯데월드에 못 가 1": {
+"s": [
+[
+"제리하고 티나가 오늘 롯데월드에 가기로 했어요.",
+"Jerry and Tina had planned to go to Lotte World today."
+],
+[
+"그런데 아침에 티나한테서 전화(가) 왔어요.",
+"But in the morning, Tina called.",
+"But in the morning, a call came from Tina."
+],
+[
+"제리가 전화를 받았어요.",
+"Jerry answered the phone."
+],
+[
+"티나가 “미안, 나 오늘 롯데월드(에) 못 가”라고 했어요.",
+"Tina said, \"Sorry, I can't go to Lotte World today.\""
+],
+[
+"티나가 오늘 롯데월드에 못 간다고 했어요.",
+"Tina said she couldn't go to Lotte World today."
+],
+[
+"= 티나가 오늘 롯데월드에 갈 수 없다고 했어요.",
+"= Tina said she wasn't able to go to Lotte World today."
+],
+[
+"제리가 티나한테 “왜 (못 가)?”라고 물었어요.",
+"Jerry asked Tina, \"Why (can't you go)?\""
+],
+[
+"제리가 티나한테 왜 못 가냐고 물었어요.",
+"Jerry asked Tina why she couldn't go."
+],
+[
+"티나가 “나 아파”라고 했어요.",
+"Tina said, \"I'm sick.\""
+],
+[
+"티나가 (자기가) 아프다고 했어요.",
+"Tina said she was sick.",
+"Tina said that (she herself) was sick."
+],
+[
+"티나가 “나 아파서 못 가”라고 했어요.",
+"Tina said, \"I'm sick, so I can't go.\""
+],
+[
+"티나가 제리한테 아파서 못 간다고 했어요.",
+"Tina told Jerry she couldn't go because she was sick."
+],
+[
+"제리가 티나한테 “왜 (아파)?”라고 물었어요.",
+"Jerry asked Tina, \"Why (are you sick)?\""
+],
+[
+"제리가 티나한테 왜 아프냐고 물었어요.",
+"Jerry asked Tina why she was sick."
+],
+[
+"티나가 제리한테 “어제 일을 너무 많이 했어＂라고 했어요.",
+"Tina said to Jerry, \"I worked too much yesterday.\""
+],
+[
+"티나가 제리한테 어제 일을 너무 많이 했다고 했어요.",
+"Tina told Jerry she had worked too much yesterday."
+],
+[
+"제리가 티나한테 “몇 시까지 일했어?”라고 물었어요.",
+"Jerry asked Tina, \"Until what time did you work?\""
+],
+[
+"제리가 티나한테 몇 시까지 일했냐고 물었어요.",
+"Jerry asked Tina what time she worked until."
+],
+[
+"티나가 “밤 12시까지 일했어”라고 말했어요.",
+"Tina said, \"I worked until midnight.\""
+],
+[
+"티나가 밤 12시까지 일했다고 말했어요.",
+"Tina said she worked until midnight."
+],
+[
+"제리가 티나한테 “내일은 갈 수 있어?”라고 물었어요.",
+"Jerry asked Tina, \"Can you go tomorrow?\""
+],
+[
+"제리가 티나한테 내일은 (롯데월드에) 갈 수 있냐고 물었어요.",
+"Jerry asked Tina if she could go (to Lotte World) tomorrow."
+],
+[
+"티나가 제리한테 “응, 내일은 갈 수 있어”라고 (말)했어요.",
+"Tina said to Jerry, \"Yeah, I can go tomorrow.\""
+],
+[
+"티나가 제리한테 내일은 갈 수 있다고 (말)했어요.",
+"Tina told Jerry she could go tomorrow."
+],
+[
+"제리가 티나한테 “내일 몇 시에 일어날 거야?”라고 물었어요.",
+"Jerry asked Tina, \"What time will you get up tomorrow?\""
+],
+[
+"제리가 티나한테 내일 몇 시에 일어날 거냐고 물었어요.",
+"Jerry asked Tina what time she would get up tomorrow."
+],
+[
+"티나가 제리한테 “내일 8시에 일어날 거야”라고 말했어요.",
+"Tina said to Jerry, \"I'll get up at 8 tomorrow.\""
+],
+[
+"티나가 제리한테 내일 8시에 일어날 거라고 (말)했어요.",
+"Tina told Jerry she would get up at 8 tomorrow."
+],
+[
+"제리가 티나한테 “내일 롯데월드에서 뭐 하고 싶어?＂라고 물었어요.",
+"Jerry asked Tina, \"What do you want to do at Lotte World tomorrow?\""
+],
+[
+"제리가 티나한테 내일 롯데월드에서 뭐 하고 싶냐고 물었어요.",
+"Jerry asked Tina what she wanted to do at Lotte World tomorrow."
+],
+[
+"티나가 제리한테 “롤러코스터(를) 타고 싶어＂라고 했어요.",
+"Tina said to Jerry, \"I want to ride the roller coaster.\""
+],
+[
+"티나가 제리한테 롤러코스터를 타고 싶다고 했어요",
+"Tina told Jerry she wanted to ride the roller coaster."
+]
+],
+"w": [
+[
+"-기로 하다",
+"to plan/agree to"
+],
+[
+"아침",
+"morning"
+],
+[
+"전화(가) 오다",
+"to get a call"
+],
+[
+"-한테서",
+"from (a person)"
+],
+[
+"전화를 받다",
+"to answer the phone"
+],
+[
+"미안",
+"sorry"
+],
+[
+"못 가다",
+"can't go"
+],
+[
+"-(으)ㄹ 수 없다",
+"cannot"
+],
+[
+"왜",
+"why"
+],
+[
+"묻다 (물었어요)",
+"to ask"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"자기",
+"oneself"
+],
+[
+"일(을) 하다",
+"to work"
+],
+[
+"너무 많이",
+"too much"
+],
+[
+"몇 시까지",
+"until what time"
+],
+[
+"밤 12시",
+"midnight"
+],
+[
+"-(으)ㄹ 수 있다",
+"can"
+],
+[
+"응",
+"yeah"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"-(으)ㄹ 거야",
+"will"
+],
+[
+"롤러코스터",
+"roller coaster"
+],
+[
+"타다",
+"to ride"
+],
+[
+"-고 싶다",
+"to want to"
+],
+[
+"말하다",
+"to say"
+],
+[
+"-냐고 묻다",
+"to ask (if/what …)"
+],
+[
+"-다고 하다",
+"to say that …"
+]
+],
+"p": [
+{
+"e": "-기로 했어요 (planned/agreed to)",
+"s": "제리하고 티나가 오늘 롯데월드에 가기로 했어요.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "그런데 기침을 많이 해서 담배를 끊기로 했어요."
+},
+{
+"e": "-다고 했어요 (said that …)",
+"s": "티나가 (자기가) 아프다고 했어요.",
+"v": "puLLAeS_4SI",
+"t": "간접화법 3",
+"ev": "티나가 아프다고 했어요."
+},
+{
+"e": "-았/었냐고 물었어요 (asked what … did)",
+"s": "제리가 티나한테 몇 시까지 일했냐고 물었어요.",
+"v": "KlmRMcPgBco",
+"t": "간접화법 2 Amended",
+"ev": "티나가 제리한테 어제 몇 시까지 일했냐고 물었어요."
+},
+{
+"e": "-고 싶다고 했어요 (said … wanted to)",
+"s": "티나가 제리한테 롤러코스터를 타고 싶다고 했어요",
+"v": "puLLAeS_4SI",
+"t": "간접화법 3",
+"ev": "티나가 햄버거(가) 먹고 싶다고 했어요."
+}
+]
+},
+"요코의 소개팅 1": {
+"s": [
+[
+"요코가 소개팅을 했어요.",
+"Yoko went on a blind date."
+],
+[
+"(요코는) 커피숍에서 그 남자를 만났어요.",
+"She met the man at a coffee shop."
+],
+[
+"요코는 그 남자하고 이야기를 많이 했어요.",
+"Yoko talked a lot with the man."
+],
+[
+"남자가 물었어요. “가수 누구 좋아해요?”",
+"The man asked, \"Which singer do you like?\"",
+"The man asked. \"Singers, who do you like?\""
+],
+[
+"요코가 대답했어요.",
+"Yoko answered."
+],
+[
+"“저는 BTS(를) 좋아해요.”",
+"Yoko: \"I like BTS.\""
+],
+[
+"= “저는 BTS(가) 좋아요.”",
+"= Yoko: \"I like BTS.\"",
+"= Yoko: \"As for me, BTS is good.\""
+],
+[
+"남자가 또 물었어요. “과일 뭐 좋아해요?”",
+"The man asked again, \"What fruit do you like?\""
+],
+[
+"요코가 대답했어요.",
+"Yoko answered."
+],
+[
+"“저는 딸기(를) 좋아해요”",
+"Yoko: \"I like strawberries.\""
+],
+[
+"= “저는 딸기(가) 좋아요＂",
+"= Yoko: \"I like strawberries.\"",
+"= Yoko: \"As for me, strawberries are good.\""
+],
+[
+"요코는 그 남자하고 고깃집에 갔어요.",
+"Yoko went to a Korean BBQ restaurant with the man."
+],
+[
+"그 남자가 물었어요.",
+"The man asked."
+],
+[
+"“삼겹살 (이) 좋아요?”",
+"The man: \"Do you like pork belly?\"",
+"The man: \"Is pork belly good (to you)?\""
+],
+[
+"“네, 좋아요”",
+"Yoko: \"Yes, I like it.\""
+],
+[
+"요코가 대답했어요.",
+"Yoko answered."
+],
+[
+"남자가 또 물었어요.",
+"The man asked again."
+],
+[
+"“맥주가 (더) 좋아요? 소주가 (더) 좋아요?”",
+"The man: \"Do you prefer beer or soju?\"",
+"The man: \"Is beer better? Is soju better?\""
+],
+[
+"“맥주가 (더) 좋아요＂",
+"Yoko: \"I prefer beer.\"",
+"Yoko: \"Beer is better.\""
+],
+[
+"요코하고 그 남자는 식당에서 이야기를 많이 했어요.",
+"Yoko and the man talked a lot at the restaurant."
+],
+[
+"그 남자가 물었어요.",
+"The man asked."
+],
+[
+"“무슨 영화 좋아해요?”",
+"The man: \"What kind of movies do you like?\""
+],
+[
+"“저는 한국 공포영화를 좋아해요. (저는) 서양 공포영화는 안 좋아해요.",
+"Yoko: \"I like Korean horror movies. I don't like Western horror movies."
+],
+[
+"저는 한국 귀신이 무서워요. 저는 서양 귀신은 안 무서워요.”",
+"Korean ghosts scare me. Western ghosts don't scare me.\"",
+"As for me, Korean ghosts are scary. As for me, Western ghosts are not scary.\""
+],
+[
+"“그래요? 저는 서양 귀신도 무서워요＂",
+"The man: \"Really? Western ghosts scare me too.\""
+],
+[
+"“무슨 동물 좋아해요?”",
+"The man: \"What animals do you like?\""
+],
+[
+"저는 햄스터를 좋아해요. 저는 햄스터가 귀여워요.",
+"Yoko: \"I like hamsters. I think hamsters are cute.\"",
+"Yoko: \"I like hamsters. To me, hamsters are cute.\""
+],
+[
+"“아, 그래요? 저는 햄스터가 별로 안 귀여워요”",
+"The man: \"Oh, really? I don't find hamsters very cute.\"",
+"The man: \"Oh, really? To me, hamsters are not very cute.\""
+]
+],
+"w": [
+[
+"소개팅",
+"blind date"
+],
+[
+"커피숍",
+"coffee shop"
+],
+[
+"남자",
+"man"
+],
+[
+"만나다",
+"to meet"
+],
+[
+"이야기(를) 하다",
+"to talk"
+],
+[
+"묻다 (물었어요)",
+"to ask"
+],
+[
+"가수",
+"singer"
+],
+[
+"누구",
+"who"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"좋다",
+"to be good, to like (one's own feeling)"
+],
+[
+"대답하다",
+"to answer"
+],
+[
+"또",
+"again"
+],
+[
+"과일",
+"fruit"
+],
+[
+"딸기",
+"strawberry"
+],
+[
+"고깃집",
+"Korean BBQ restaurant"
+],
+[
+"삼겹살",
+"pork belly"
+],
+[
+"맥주",
+"beer"
+],
+[
+"소주",
+"soju"
+],
+[
+"더",
+"more"
+],
+[
+"식당",
+"restaurant"
+],
+[
+"영화",
+"movie"
+],
+[
+"공포영화",
+"horror movie"
+],
+[
+"서양",
+"the West, Western"
+],
+[
+"귀신",
+"ghost"
+],
+[
+"무섭다",
+"to be scary, to be scared of"
+],
+[
+"동물",
+"animal"
+],
+[
+"햄스터",
+"hamster"
+],
+[
+"귀엽다",
+"to be cute"
+],
+[
+"별로 안",
+"not really, not very"
+]
+],
+"p": [
+{
+"e": "N을/를 좋아해요 (like N)",
+"s": "“저는 BTS(를) 좋아해요.”",
+"v": "Y7-my-X0j-w",
+"t": "티나가 고모 집에서 살아요",
+"ev": "티나가 BTS를 좋아해요. BTS 회사 빌딩이 서울에 있어요."
+},
+{
+"e": "N이/가 (더) 좋아요 (prefer N)",
+"s": "“맥주가 (더) 좋아요＂"
+},
+{
+"e": "N이/가 무서워요 (N scares me)",
+"s": "저는 한국 귀신이 무서워요."
+},
+{
+"e": "별로 안 (not very)",
+"s": "“아, 그래요? 저는 햄스터가 별로 안 귀여워요”"
+}
+]
+},
+"어렸을 때 제리와 우유 1": {
+"s": [
+[
+"제리가 지금은 반에서 제일 키가 큰 학생이지만 초등학교 때는 반에서 키가 제일 작던/작았던/작은 학생이었어요.",
+"Jerry is now the tallest student in his class, but in elementary school he was the shortest.",
+"Jerry is now the student who is tallest in the class, but in elementary school he was the student who used to be the smallest in the class."
+],
+[
+"그래서 키가 크려고 매일 우유를 사(서) 마셨어요.",
+"So he bought milk every day and drank it to grow taller.",
+"So in order to grow tall, he bought milk every day and drank it."
+],
+[
+"그 때 제리가 매일 가던/갔던/간 마트가 있는데 이름이 하나 마트였어요.",
+"Back then there was a store Jerry went to every day, and it was called Hana Mart.",
+"At that time there was a mart Jerry used to go to every day, and its name was Hana Mart."
+],
+[
+"거기서 매일 사던/샀던/산 우유가 있는데 이름이 “부산 우유”였어요.",
+"The milk he bought there every day was called \"Busan Milk.\"",
+"There was milk he used to buy there every day, and its name was \"Busan Milk.\""
+],
+[
+"지금은 부산에 안 사니까 살 수가 없어요.",
+"He doesn't live in Busan anymore, so he can't buy it.",
+"Now he doesn't live in Busan, so there's no way to buy it."
+],
+[
+"제리가 어렸을 때 귀여웠는데 이제는 그 귀엽던/귀여웠던/귀여운 얼굴이 안 남아있어요.",
+"Jerry was cute when he was little, but that cute face is gone now.",
+"Jerry was cute when he was young, but now that face that used to be cute doesn't remain."
+],
+[
+"지금은 (제리 얼굴이) 상남자 얼굴이에요.",
+"Now he has a really manly face.",
+"Now (Jerry's face) is a manly man's face."
+]
+],
+"w": [
+[
+"지금",
+"now"
+],
+[
+"반",
+"class"
+],
+[
+"제일",
+"the most"
+],
+[
+"키가 크다",
+"to be tall"
+],
+[
+"키가 작다",
+"to be short"
+],
+[
+"학생",
+"student"
+],
+[
+"-지만",
+"but"
+],
+[
+"초등학교",
+"elementary school"
+],
+[
+"때",
+"time, when"
+],
+[
+"-던 / -았/었던",
+"that used to …"
+],
+[
+"매일",
+"every day"
+],
+[
+"우유",
+"milk"
+],
+[
+"사(서) 마시다",
+"to buy and drink"
+],
+[
+"키가 크려고",
+"to grow taller"
+],
+[
+"마트",
+"supermarket"
+],
+[
+"이름",
+"name"
+],
+[
+"거기서",
+"there"
+],
+[
+"살다 (사니까)",
+"to live"
+],
+[
+"살 수가 없다",
+"can't buy"
+],
+[
+"어리다 (어렸을 때)",
+"to be young (when he was little)"
+],
+[
+"귀엽다",
+"to be cute"
+],
+[
+"이제는",
+"now (no longer)"
+],
+[
+"얼굴",
+"face"
+],
+[
+"남아 있다",
+"to remain"
+],
+[
+"상남자",
+"manly man"
+]
+],
+"p": [
+{
+"e": "-던 (that used to …)",
+"s": "그 때 제리가 매일 가던/갔던/간 마트가 있는데 이름이 하나 마트였어요.",
+"v": "dhf7yD2Z1so",
+"t": "S027 어렸을 때 자주 가던 식당 이름이 기억이 안나요",
+"ev": "엄마, 어렸을 때 우리 자주 가던 식당 이름이 뭐였죠? 기억이 안나요."
+},
+{
+"e": "-(으)려고 (in order to)",
+"s": "그래서 키가 크려고 매일 우유를 사(서) 마셨어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요."
+},
+{
+"e": "-는데 이름이 … (and its name was …)",
+"s": "거기서 매일 사던/샀던/산 우유가 있는데 이름이 “부산 우유”였어요."
+},
+{
+"e": "어렸을 때 (when he was little)",
+"s": "제리가 어렸을 때 귀여웠는데 이제는 그 귀엽던/귀여웠던/귀여운 얼굴이 안 남아있어요."
+}
+]
 }
 };
