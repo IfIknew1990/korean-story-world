@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-05 10:37 KST",
+ "updated": "2026-12-05 16:16 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -733,6 +733,13 @@
    "letters": [
     "ㅁ"
    ]
+  },
+  "auto_103": {
+   "en": "reported speech: said that ...",
+   "ko": "-다고 하다 / -겠다고 하다",
+   "letters": [
+    "ㄷ"
+   ]
   }
  },
  "pattern_order": [
@@ -837,7 +844,8 @@
   "auto_99",
   "auto_100",
   "auto_101",
-  "auto_102"
+  "auto_102",
+  "auto_103"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -4719,6 +4727,128 @@
    "pattern": "auto_101",
    "pattern_en": "didn't ~ / didn't ~, but",
    "pattern_ko": "-지 않았어요 / -지 않았는데",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "M0q4pf8qH0E",
+   "url": "https://youtu.be/M0q4pf8qH0E",
+   "title": "귀신 (Ghost) 5",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 5",
+    "그리고 아파트 앞에 도착했어요.",
+    "여자가 말했어요. \"아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 가지고 올게요.\"",
+    "여자가 자기가 101호에 사는데 지금 돈이 없으니까 집에 가서 가지고 오겠다고 했어요."
+   ],
+   "en": [
+    "And (he) arrived in front of the apartment.",
+    "Then he arrived in front of the apartment building.",
+    "The woman said, \"Sir, I don't have money now. (I) live in unit 101, so (I) will go and bring it.\"",
+    "The woman said, \"Sir, I don't have any money on me right now. I live in unit 101, so I'll go get it.\"",
+    "The woman said that she lives in unit 101, and since (she) doesn't have money now, (she) would go home and bring it.",
+    "The woman said she lived in unit 101 and didn't have any money on her, so she'd go home and get it."
+   ],
+   "patterns": [
+    "auto_103"
+   ],
+   "pattern": "auto_103",
+   "pattern_en": "reported speech: said that ...",
+   "pattern_ko": "-다고 하다 / -겠다고 하다",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "lFWq-q9x5TI",
+   "url": "https://youtu.be/lFWq-q9x5TI",
+   "title": "귀신 (Ghost) 6",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 6",
+    "민우가 무서워서 뒤를 돌아보지 않고 \"네, 알겠어요.\"라고 했어요.",
+    "민우가 무서워서 뒤를 돌아보지 않고 알겠다고 했어요.",
+    "10분이나 기다렸는데 여자가 돌아오지 않아서 민우가 101호로 갔어요.",
+    "문을 두드리니까 어떤 아주머니가 나왔어요."
+   ],
+   "en": [
+    "Minwoo, because (he) was scared, without looking back, said, \"Yes, okay.\"",
+    "Minwoo was too scared to look back, so he just said, \"Okay, sure.\"",
+    "Minwoo, because (he) was scared, without looking back, said that (he) understood.",
+    "Too scared to look back, Minwoo said okay.",
+    "(He) waited as long as 10 minutes, but the woman didn't come back, so Minwoo went to unit 101.",
+    "He waited a whole ten minutes, but she didn't come back, so Minwoo went to unit 101.",
+    "When (he) knocked on the door, a certain middle-aged woman came out.",
+    "When he knocked on the door, a middle-aged woman came out."
+   ],
+   "patterns": [
+    "auto_103"
+   ],
+   "pattern": "auto_103",
+   "pattern_en": "reported speech: said that ...",
+   "pattern_ko": "-다고 하다 / -겠다고 하다",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "_1hrLq5mygk",
+   "url": "https://youtu.be/_1hrLq5mygk",
+   "title": "귀신 (Ghost) 7",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 7",
+    "민우: \"제 택시를 탄 손님이 여기가 자기 집이라고 했어요. 근데 돈을 가지러 들어갔는데 안 나와서요…\"",
+    "아주머니: \"네? 여기는 저 혼자 살아요.\"",
+    "민우: \"네?\" 민우가 좀 혼란스러웠어요.",
+    "'여기가 아닌가?' 하고 돌아가려고 했어요."
+   ],
+   "en": [
+    "\"The customer who rode my taxi said here is her home. But (she) went in to get money, and (she) doesn't come out, so…\"",
+    "\"A passenger in my taxi said this was her home. But she went in to get money and never came out…\"",
+    "\"Yes? Here, I live alone.\"",
+    "\"What? I live here alone.\"",
+    "\"Yes?\" Minwoo was a little confused.",
+    "\"Sorry?\" Minwoo was a little confused.",
+    "Thinking, 'Is it not here?', (he) tried to go back.",
+    "Thinking, \"Maybe this isn't the place,\" he was about to leave."
+   ],
+   "patterns": [
+    "auto_103"
+   ],
+   "pattern": "auto_103",
+   "pattern_en": "reported speech: said that ...",
+   "pattern_ko": "-다고 하다 / -겠다고 하다",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "BO1kS1nceV0",
+   "url": "https://youtu.be/BO1kS1nceV0",
+   "title": "귀신 (Ghost) 8",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "귀신 (Ghost) 8",
+    "아주머니: \"혹시 그 여자 빨간 목도리 하고 있었어요?\" 민우: \"네, 맞아요.\"",
+    "그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요.",
+    "아주머니: \"제 딸이에요. 그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.\""
+   ],
+   "en": [
+    "\"By any chance, that woman, was (she) wearing a red scarf?\" Minwoo: \"Yes, that's right.\"",
+    "\"Was she wearing a red scarf, by any chance?\" Minwoo: \"Yes, she was.\"",
+    "Then suddenly the woman, while shedding tears, said:",
+    "Then suddenly, with tears in her eyes, the woman said:",
+    "\"(It's) my daughter. That scarf, I made (it) for (her). My daughter died last winter.\"",
+    "\"That's my daughter. I made that scarf for her. She died last winter.\""
+   ],
+   "patterns": [
+    "auto_103"
+   ],
+   "pattern": "auto_103",
+   "pattern_en": "reported speech: said that ...",
+   "pattern_ko": "-다고 하다 / -겠다고 하다",
    "added": "2026-12-05"
   },
   {
