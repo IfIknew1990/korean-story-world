@@ -6287,5 +6287,1378 @@ var READING = {
 "s": "40분 정도 걸렸어요."
 }
 ]
+},
+"민수의 강아지 1": {
+"s": [
+[
+"민수가 강아지를 사고 싶어해요.",
+"Minsu wants to buy a puppy."
+],
+[
+"민수가 강아지를 사러 갔어요.",
+"Minsu went to buy a puppy."
+],
+[
+"그런데 콘서트장에 강아지가 없었어요.",
+"But there were no puppies at the concert hall.",
+"But at the concert hall, puppies weren't there."
+],
+[
+"그래서 민수가 많이 실망했어요.",
+"So Minsu was very disappointed."
+],
+[
+"민수가 이번에(는) 펫샵에 강아지를 사러 갔어요.",
+"This time, Minsu went to a pet shop to buy a puppy.",
+"Minsu, this time, went to the pet shop in order to buy a puppy."
+],
+[
+"그 펫샵에 강아지가 한 마리 있었어요.",
+"That pet shop had one puppy.",
+"At that pet shop, there was one puppy."
+],
+[
+"그런데 (그 펫샵에) 흰색 강아지만 있었어요.",
+"But there was only a white puppy (at that pet shop).",
+"But (at that pet shop) only a white puppy was there."
+],
+[
+"검은색 강아지는 없었어요.",
+"There was no black puppy.",
+"As for a black puppy, there wasn't one."
+],
+[
+"민수가 검은색 강아지를 사고 싶어했어요.",
+"Minsu wanted to buy a black puppy."
+],
+[
+"그런데 검은색 강아지가 없어서 흰색 강아지를 샀어요.",
+"But there was no black puppy, so he bought a white puppy.",
+"But because a black puppy wasn't there, he bought a white puppy."
+]
+],
+"w": [
+[
+"강아지",
+"puppy"
+],
+[
+"사다",
+"to buy"
+],
+[
+"사고 싶어해요",
+"wants to buy"
+],
+[
+"-(으)러 가다",
+"to go (in order) to do"
+],
+[
+"콘서트장",
+"concert hall"
+],
+[
+"없다",
+"to not be there, to not have"
+],
+[
+"그런데",
+"but"
+],
+[
+"그래서",
+"so"
+],
+[
+"실망하다",
+"to be disappointed"
+],
+[
+"많이",
+"a lot, very"
+],
+[
+"이번에(는)",
+"this time"
+],
+[
+"펫샵",
+"pet shop"
+],
+[
+"한 마리",
+"one (animal)"
+],
+[
+"흰색",
+"white"
+],
+[
+"검은색",
+"black"
+],
+[
+"-만",
+"only"
+],
+[
+"없어서",
+"because there wasn't"
+],
+[
+"샀어요",
+"bought"
+]
+],
+"p": [
+{
+"e": "-고 싶어해요 (he/she wants to do ~)",
+"s": "민수가 강아지를 사고 싶어해요.",
+"v": "j8owXkzlmZw",
+"t": "제리가 강아지를 사고 싶어해요",
+"ev": "제리가 검은색 강아지를 사고 싶어해요."
+},
+{
+"e": "-(으)러 갔어요 (went to do ~)",
+"s": "민수가 강아지를 사러 갔어요.",
+"r": 1
+},
+{
+"e": "N만 있었어요 (there was only N)",
+"s": "그런데 (그 펫샵에) 흰색 강아지만 있었어요."
+},
+{
+"e": "N이/가 없어서 (because there was no N)",
+"s": "그런데 검은색 강아지가 없어서 흰색 강아지를 샀어요.",
+"v": "1Yy8DJlV_4Y",
+"t": "수영을 배우고 싶어요",
+"ev": "원래 아이폰 16을 사고 싶었어요. 근데 돈이 없어서 아이폰 14을 샀어요."
+}
+]
+},
+"민지의 부산 스시 1": {
+"s": [
+[
+"민지가 어제 부산에 놀러 갔어요.",
+"Yesterday Minji went to Busan for fun.",
+"Minji, yesterday, went to Busan in order to play."
+],
+[
+"민지가 부산에서 스시를 먹고 싶어했어요.",
+"Minji wanted to eat sushi in Busan."
+],
+[
+"그래서 (민지가) 스시를 먹으러 횟집에 갔어요.",
+"So Minji went to a raw fish restaurant to eat sushi.",
+"So (Minji) went to a raw fish restaurant in order to eat sushi."
+],
+[
+"그런데 그 횟집에 스시가 없었어요.",
+"But that restaurant didn't have sushi.",
+"But at that restaurant, there was no sushi."
+],
+[
+"회만 있었어요.",
+"It only had raw fish (hoe).",
+"Only raw fish was there."
+],
+[
+"그런데 민지가 회를 안 좋아해요.",
+"But Minji doesn't like raw fish."
+],
+[
+"그래서 민지가 다른 횟집에 갔어요.",
+"So Minji went to a different restaurant."
+],
+[
+"그래서 두 번째 횟집에 갔어요.",
+"So she went to a second restaurant."
+],
+[
+"두 번째 횟집에는 스시가 있었어요.",
+"The second restaurant had sushi.",
+"At the second restaurant, there was sushi."
+],
+[
+"그런데 그 횟집은 (스시가) 너무 비쌌어요.",
+"But the sushi at that restaurant was too expensive.",
+"But that restaurant, (the sushi) was too expensive."
+],
+[
+"그래서 그 횟집에서 스시를 안 먹었어요.",
+"So she didn't eat sushi at that restaurant."
+],
+[
+"그래서 다른 횟집에 갔어요.",
+"So she went to another restaurant."
+],
+[
+"세 번째 횟집에 갔어요.",
+"She went to a third restaurant."
+],
+[
+"그 횟집에도 스시가 있었어요.",
+"That restaurant had sushi too.",
+"At that restaurant too, there was sushi."
+],
+[
+"그리고 그 횟집은 (스시가) 안 비쌌어요.",
+"And the sushi there wasn't expensive.",
+"And that restaurant, (the sushi) wasn't expensive."
+],
+[
+"그래서 그 횟집에서 스시를 먹었어요.",
+"So she ate sushi at that restaurant."
+],
+[
+"민지가 드디어 스시를 먹었어요.",
+"Minji finally ate sushi."
+],
+[
+"그래서 민지가 기분이 좋았어요.",
+"So Minji felt good.",
+"So Minji's mood was good."
+]
+],
+"w": [
+[
+"부산",
+"Busan"
+],
+[
+"놀러 가다",
+"to go (somewhere) for fun"
+],
+[
+"스시",
+"sushi"
+],
+[
+"먹고 싶어했어요",
+"wanted to eat"
+],
+[
+"-(으)러 가다",
+"to go (in order) to do"
+],
+[
+"횟집",
+"raw fish restaurant"
+],
+[
+"회",
+"raw fish (sashimi)"
+],
+[
+"-만",
+"only"
+],
+[
+"안 좋아해요",
+"doesn't like"
+],
+[
+"다른",
+"other, different"
+],
+[
+"두 번째",
+"second"
+],
+[
+"세 번째",
+"third"
+],
+[
+"비싸다",
+"to be expensive"
+],
+[
+"비쌌어요",
+"was expensive"
+],
+[
+"너무",
+"too"
+],
+[
+"싸다",
+"to be cheap"
+],
+[
+"-에도",
+"at ~ too"
+],
+[
+"그리고",
+"and"
+],
+[
+"드디어",
+"finally"
+],
+[
+"기분이 좋다",
+"to feel good"
+],
+[
+"그런데",
+"but"
+],
+[
+"그래서",
+"so"
+]
+],
+"p": [
+{
+"e": "-(으)러 갔어요 (went to do ~)",
+"s": "그래서 (민지가) 스시를 먹으러 횟집에 갔어요.",
+"v": "zoFsR02O5Yg",
+"t": "S023 제리는 강아지를 사러 갔어요",
+"ev": "가족들하고 식당에 저녁(을) 먹으러 갔어요."
+},
+{
+"e": "-고 싶어했어요 (he/she wanted to do ~)",
+"s": "민지가 부산에서 스시를 먹고 싶어했어요.",
+"v": "C1upUISb21Q",
+"t": "S022 제리는 강아지를 가지고 싶어해요 Part 2",
+"ev": "제리는 어제 케이크를 먹고 싶어 했어요."
+},
+{
+"e": "N만 있었어요 (there was only N)",
+"s": "회만 있었어요."
+},
+{
+"e": "너무 비쌌어요 (was too expensive)",
+"s": "그런데 그 횟집은 (스시가) 너무 비쌌어요.",
+"v": "F9JEuWN_z9s",
+"t": "S031 제리는 오늘 비가 오는데 밖에서 축구를 해서 제리옷이 다 젖었어요",
+"ev": "토니집에 가다가 마트에 들러서 과일을 샀는데 (과일이) 너무 비쌌어요."
+}
+]
+},
+"민지와 민수의 맛있는 하루 1": {
+"s": [
+[
+"민지는 민수하고 오늘 오전에 탁구장에서 탁구를 쳤어요.",
+"This morning, Minji played ping pong with Minsu at a ping pong place."
+],
+[
+"9시 30분부터 11시 30분까지 쳤어요.",
+"They played from 9:30 to 11:30."
+],
+[
+"두 사람은 배가 고팠어요.",
+"The two of them were hungry.",
+"As for the two people, their stomachs were hungry."
+],
+[
+"그래서 탁구장 앞에 식당에 갔어요.",
+"So they went to the restaurant in front of the ping pong place."
+],
+[
+"민지와 민수는 떡볶이하고 라면을 주문했어요.",
+"Minji and Minsu ordered tteokbokki and ramyeon."
+],
+[
+"떡볶이가 많이 매웠어요.",
+"The tteokbokki was very spicy."
+],
+[
+"두 사람 다 매운 음식을 좋아해요.",
+"Both of them like spicy food.",
+"The two people, both, like spicy food."
+],
+[
+"그런데 라면은 너무 짰어요.",
+"But the ramyeon was too salty."
+],
+[
+"민수는 라면을 안 먹었어요.",
+"Minsu didn't eat the ramyeon."
+],
+[
+"민지만 라면을 먹었어요.",
+"Only Minji ate the ramyeon."
+],
+[
+"민지는 짠 음식을 좋아해요.",
+"Minji likes salty food."
+],
+[
+"민수는 짠 음식을 안 좋아해요.",
+"Minsu doesn't like salty food."
+],
+[
+"두 사람은 아직 배가 고팠어요.",
+"The two of them were still hungry."
+],
+[
+"그래서 아이스크림 가게에 갔어요.",
+"So they went to an ice cream shop."
+],
+[
+"민지는 단 음식을 좋아해요.",
+"Minji likes sweet food."
+],
+[
+"민지는 초콜릿 아이스크림을 주문했어요.",
+"Minji ordered chocolate ice cream."
+],
+[
+"초콜릿 아이스크림은 달았어요.",
+"The chocolate ice cream was sweet."
+],
+[
+"민수는 체리 아이스크림을 주문했어요.",
+"Minsu ordered cherry ice cream."
+],
+[
+"체리 아이스크림은 셨어요.",
+"The cherry ice cream was sour."
+],
+[
+"민수는 신 음식을 좋아해요.",
+"Minsu likes sour food."
+],
+[
+"민지하고 민수는 오후에 공부를 했어요.",
+"Minji and Minsu studied in the afternoon."
+],
+[
+"그런데 졸렸어요.",
+"But they were sleepy."
+],
+[
+"그래서 커피숍에 갔어요.",
+"So they went to a coffee shop."
+],
+[
+"민지는 카라멜 마끼아또를 마셨어요.",
+"Minji drank a caramel macchiato."
+],
+[
+"민지는 단 커피를 좋아해요.",
+"Minji likes sweet coffee."
+],
+[
+"민수는 에스프레소를 마셨어요.",
+"Minsu drank an espresso."
+],
+[
+"민수는 쓴 커피를 좋아해요.",
+"Minsu likes bitter coffee."
+]
+],
+"w": [
+[
+"오전",
+"morning (a.m.)"
+],
+[
+"탁구장",
+"ping pong place"
+],
+[
+"탁구를 치다",
+"to play ping pong"
+],
+[
+"~부터 ~까지",
+"from ~ to ~"
+],
+[
+"배가 고프다",
+"to be hungry"
+],
+[
+"앞",
+"front"
+],
+[
+"식당",
+"restaurant"
+],
+[
+"주문하다",
+"to order"
+],
+[
+"맵다",
+"to be spicy"
+],
+[
+"매운 음식",
+"spicy food"
+],
+[
+"두 사람 다",
+"both of them"
+],
+[
+"짜다",
+"to be salty"
+],
+[
+"짠 음식",
+"salty food"
+],
+[
+"-만",
+"only"
+],
+[
+"아직",
+"still"
+],
+[
+"가게",
+"shop"
+],
+[
+"달다",
+"to be sweet"
+],
+[
+"단 음식",
+"sweet food"
+],
+[
+"시다",
+"to be sour"
+],
+[
+"신 음식",
+"sour food"
+],
+[
+"오후",
+"afternoon (p.m.)"
+],
+[
+"졸리다",
+"to be sleepy"
+],
+[
+"커피숍",
+"coffee shop"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"쓰다",
+"to be bitter"
+],
+[
+"쓴 커피",
+"bitter coffee"
+]
+],
+"p": [
+{
+"e": "~부터 ~까지 (from ~ to ~)",
+"s": "9시 30분부터 11시 30분까지 쳤어요.",
+"v": "8FCa-GB_Qc4",
+"t": "민수가 지금 서울에 살아요 전에는 부산에 살았어요",
+"ev": "제리가 월요일부터 금요일까지 학교에 가요."
+},
+{
+"e": "배가 고팠어요 (was hungry)",
+"s": "두 사람은 배가 고팠어요.",
+"v": "2qX2iZCCe1M",
+"t": "민수가 오늘 아침을 조금밖에 안 먹었어요",
+"ev": "아침을 조금밖에 안 먹어서 점심 때 배가 고팠어요."
+},
+{
+"e": "두 사람 다 (both of them)",
+"s": "두 사람 다 매운 음식을 좋아해요.",
+"v": "Y9QlQyF8bWg",
+"t": "S018-1 제리는 미국 사람이고 토니는 영국사람이에요",
+"ev": "두 사람 다 미국 사람이에요?"
+},
+{
+"e": "단/짠/신/쓴 + N (sweet/salty/sour/bitter ~)",
+"s": "민지는 단 음식을 좋아해요."
+}
+]
+},
+"민지의 첫 헬스장 1": {
+"s": [
+[
+"민지가 어제 처음으로 헬스장에 갔어요.",
+"Yesterday Minji went to the gym for the first time."
+],
+[
+"처음에 런닝머신 (위)에서 천천히 걸었어요.",
+"At first, she walked slowly on the treadmill.",
+"At first, on (top of) the treadmill, she walked slowly."
+],
+[
+"3km로 걸었어요.",
+"She walked at 3 km/h.",
+"She walked at 3km."
+],
+[
+"그런데 (속도가) 너무 느렸어요.",
+"But it was too slow.",
+"But (the speed) was too slow."
+],
+[
+"그래서 민지가 빨리 달렸어요.",
+"So Minji ran fast."
+],
+[
+"12km로 달렸어요.",
+"She ran at 12 km/h.",
+"She ran at 12km."
+],
+[
+"그런데 이번에는 (속도가) 너무 빨랐어요.",
+"But this time it was too fast.",
+"But this time (the speed) was too fast."
+],
+[
+"그래서 민지가 조금 (더) 천천히 달렸어요.",
+"So Minji ran a little more slowly."
+],
+[
+"8km로 달렸어요.",
+"She ran at 8 km/h.",
+"She ran at 8km."
+],
+[
+"이번에는 적당했어요.",
+"This time it was just right."
+],
+[
+"러닝을 다 하고 웨이트를 했어요.",
+"After she finished running, she did weights.",
+"She finished all the running and did weights."
+],
+[
+"처음에 ‘10kg 바벨’을 들어봤어요.",
+"First, she tried lifting a 10kg barbell.",
+"At first, she lifted a '10kg barbell' to see."
+],
+[
+"그런데 (바벨이) 민지한테 너무 가벼웠어요.",
+"But the barbell was too light for Minji.",
+"But (the barbell) was too light to Minji."
+],
+[
+"그래서 너무 쉽게 들었어요.",
+"So she lifted it very easily."
+],
+[
+"그래서 민지가 이번에는 100kg 바벨을 들어봤어요.",
+"So this time, Minji tried lifting a 100kg barbell."
+],
+[
+"그런데 민지한테 너무 무거웠어요.",
+"But it was too heavy for Minji."
+],
+[
+"그래서 못 들었어요.",
+"So she couldn't lift it."
+],
+[
+"그래서 민지가 이번에는 50kg 바벨을 들어봤어요.",
+"So this time, Minji tried lifting a 50kg barbell."
+],
+[
+"(50kg) 바벨이 민지한테 적당했어요.",
+"The (50kg) barbell was just right for Minji."
+],
+[
+"그래서 민지가 이 날 50kg 바벨로 운동했어요.",
+"So that day, Minji worked out with the 50kg barbell.",
+"So Minji, on this day, exercised with the 50kg barbell."
+]
+],
+"w": [
+[
+"처음으로",
+"for the first time"
+],
+[
+"헬스장",
+"gym"
+],
+[
+"처음에",
+"at first"
+],
+[
+"런닝머신",
+"treadmill"
+],
+[
+"위",
+"top, on"
+],
+[
+"천천히",
+"slowly"
+],
+[
+"걷다 (걸었어요)",
+"to walk (walked)"
+],
+[
+"-(으)로",
+"at (a speed); with (a tool)"
+],
+[
+"속도",
+"speed"
+],
+[
+"느리다",
+"to be slow"
+],
+[
+"빨리",
+"fast, quickly"
+],
+[
+"달리다",
+"to run"
+],
+[
+"빠르다",
+"to be fast"
+],
+[
+"이번에는",
+"this time"
+],
+[
+"적당하다",
+"to be just right"
+],
+[
+"다 하고",
+"after finishing"
+],
+[
+"웨이트",
+"weights"
+],
+[
+"바벨",
+"barbell"
+],
+[
+"들다",
+"to lift"
+],
+[
+"들어봤어요",
+"tried lifting"
+],
+[
+"가볍다",
+"to be light"
+],
+[
+"-한테",
+"for (a person)"
+],
+[
+"쉽게",
+"easily"
+],
+[
+"무겁다",
+"to be heavy"
+],
+[
+"못 들었어요",
+"couldn't lift"
+],
+[
+"운동하다",
+"to exercise, to work out"
+]
+],
+"p": [
+{
+"e": "-아/어 봤어요 (tried ~ing)",
+"s": "처음에 ‘10kg 바벨’을 들어봤어요.",
+"r": 1
+},
+{
+"e": "너무 느렸어요 / 빨랐어요 (was too slow / too fast)",
+"s": "그런데 (속도가) 너무 느렸어요.",
+"v": "TTitkxebJ8k",
+"t": "S034 어제 공원에서 2시간 동안 걸었어요",
+"ev": "제리가 처음에 런닝머신 위에서 4km로 걸었어요. 그런데 너무 느렸어요."
+},
+{
+"e": "N한테 너무 가벼웠어요 (was too light for N)",
+"s": "그런데 (바벨이) 민지한테 너무 가벼웠어요.",
+"r": 1
+},
+{
+"e": "N한테 적당했어요 (was just right for N)",
+"s": "(50kg) 바벨이 민지한테 적당했어요.",
+"r": 1
+}
+]
+},
+"빠른 민지 1": {
+"s": [
+[
+"민지는 항상 밥을 빨리 먹어요.",
+"Minji always eats fast.",
+"Minji always eats rice fast."
+],
+[
+"오늘도 밥을 빨리 먹었어요.",
+"Today she ate fast again.",
+"Today too, she ate rice fast."
+],
+[
+"어머니가 “좀 천천히 먹어”라고 (말)했어요.",
+"Her mother said, \"Eat a little more slowly.\""
+],
+[
+"그래서 민지는 밥을 천천히 먹었어요.",
+"So Minji ate slowly."
+],
+[
+"민지는 오늘 학교에서 ‘달리기 연습’을 했어요.",
+"Today Minji had running practice at school.",
+"Minji, today, did 'running practice' at school."
+],
+[
+"민지는 반에서 제일 빨라요.",
+"Minji is the fastest in her class.",
+"Minji, in the class, is the most fast."
+],
+[
+"토니는 반에서 제일 느려요.",
+"Tony is the slowest in the class.",
+"Tony, in the class, is the most slow."
+]
+],
+"w": [
+[
+"항상",
+"always"
+],
+[
+"밥",
+"rice, a meal"
+],
+[
+"빨리",
+"fast, quickly"
+],
+[
+"천천히",
+"slowly"
+],
+[
+"-도",
+"too, also"
+],
+[
+"어머니",
+"mother"
+],
+[
+"좀",
+"a little"
+],
+[
+"“~”라고 (말)했어요",
+"said \"~\""
+],
+[
+"학교",
+"school"
+],
+[
+"달리기",
+"running"
+],
+[
+"연습",
+"practice"
+],
+[
+"반",
+"class"
+],
+[
+"제일",
+"the most"
+],
+[
+"빠르다",
+"to be fast"
+],
+[
+"느리다",
+"to be slow"
+]
+],
+"p": [
+{
+"e": "“~”라고 (말)했어요 (said \"~\")",
+"s": "어머니가 “좀 천천히 먹어”라고 (말)했어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "그 때 민지가 \"먹지 마. 그거 상했어\"라고 했어요."
+},
+{
+"e": "제일 (the most)",
+"s": "민지는 반에서 제일 빨라요.",
+"v": "8r6AmILfVjQ",
+"t": "S024 제리는 한국말을 할 수 있어요",
+"ev": "우리 반에서 누가 테니스를 제일 잘 쳐요?"
+},
+{
+"e": "천천히 먹었어요 (ate slowly)",
+"s": "그래서 민지는 밥을 천천히 먹었어요."
+}
+]
+},
+"민지네·민수네 태국 여행 1": {
+"s": [
+[
+"민지네 가족이 내일 민수네 가족하고 태국에 여행(을) 가요.",
+"Tomorrow, Minji's family is going on a trip to Thailand with Minsu's family.",
+"Minji's family, tomorrow, with Minsu's family, goes on a trip to Thailand."
+],
+[
+"민수네 가족은 전에 태국에 가 봤어요.",
+"Minsu's family has been to Thailand before.",
+"Minsu's family has tried going to Thailand before."
+],
+[
+"그런데 민지네 가족은 태국에 안 가 봤어요.",
+"But Minji's family has never been to Thailand.",
+"But Minji's family hasn't tried going to Thailand."
+],
+[
+"민지가 그린커리를 아직 안 먹어 봤어요.",
+"Minji hasn't eaten green curry yet."
+],
+[
+"그래서 민지가 태국에서 그린커리를 먹고 싶어해요.",
+"So Minji wants to eat green curry in Thailand."
+],
+[
+"그린커리는 매워요.",
+"Green curry is spicy."
+],
+[
+"민지가 매운 음식을 좋아해요.",
+"Minji likes spicy food."
+],
+[
+"그래서 민지가 이번에 그린커리를 먹어 보고 싶어해요.",
+"So Minji wants to try green curry this time.",
+"So Minji, this time, wants to try eating green curry."
+],
+[
+"민수는 그린커리를 먹어 봤어요.",
+"Minsu has eaten green curry before.",
+"Minsu has tried eating green curry."
+],
+[
+"민수는 작년에 태국에서 가족들하고 그린커리를 먹어 봤어요.",
+"Last year, Minsu had green curry in Thailand with his family.",
+"Minsu, last year, in Thailand, with his family, tried eating green curry."
+],
+[
+"그렇지만 이번에는 그린커리를 안 먹고 싶어해요.",
+"But this time, he doesn't want to eat green curry."
+],
+[
+"민수는 매운 음식을 안 좋아해요.",
+"Minsu doesn't like spicy food."
+],
+[
+"그런데 민수한테 그린커리는 매워요.",
+"And green curry is spicy for Minsu.",
+"But to Minsu, green curry is spicy."
+],
+[
+"이번에는 똠양꿍을 먹어 보고 싶어해요.",
+"This time, he wants to try tom yum goong.",
+"This time, he wants to try eating tom yum goong."
+],
+[
+"‘민지네 가족하고 민수네 가족’이 이번에/ 이번 여행 때 같이 스쿠버 다이빙을 할 거예요.",
+"Minji's family and Minsu's family are going to go scuba diving together on this trip.",
+"'Minji's family and Minsu's family' will do scuba diving together this time / during this trip."
+],
+[
+"민수네 가족은 스쿠버 다이빙을 해 봤어요.",
+"Minsu's family has gone scuba diving before.",
+"Minsu's family has tried doing scuba diving."
+],
+[
+"올해 뉴질랜드에서 스쿠버 다이빙을 해 봤어요.",
+"They went scuba diving in New Zealand this year.",
+"This year, in New Zealand, they tried doing scuba diving."
+],
+[
+"그런데 민지네 가족은 아직 스쿠버 다이빙을 안 해 봤어요.",
+"But Minji's family hasn't tried scuba diving yet."
+],
+[
+"민수는 스쿠버 다이빙을 할 수 있어요.",
+"Minsu can scuba dive.",
+"Minsu can do scuba diving."
+],
+[
+"그렇지만 잘 못해요.",
+"But he's not very good at it.",
+"But he can't do it well."
+],
+[
+"민지는 스쿠버 다이빙을 못 해요.",
+"Minji can't scuba dive.",
+"Minji can't do scuba diving."
+],
+[
+"그래서 민지하고 민수가 이번 여행 때 ‘스쿠버 다이빙 강사’한테(서) 같이 스쿠버 다이빙을 배울 거예요.",
+"So on this trip, Minji and Minsu will learn scuba diving together from a scuba diving instructor.",
+"So Minji and Minsu, during this trip, from the 'scuba diving instructor', will learn scuba diving together."
+],
+[
+"‘스쿠버 다이빙 강사’는 스쿠버 다이빙을 잘해요.",
+"The scuba diving instructor is good at scuba diving.",
+"The 'scuba diving instructor' does scuba diving well."
+],
+[
+"민수가 태국 마사지를 받아 봤어요.",
+"Minsu has had a Thai massage before.",
+"Minsu has tried receiving a Thai massage."
+],
+[
+"작년에 태국에서 가족들하고 태국 마사지를 받아 봤어요.",
+"Last year, he got a Thai massage in Thailand with his family."
+],
+[
+"민지는 태국 마사지를 아직 안 받아 봤어요.",
+"Minji hasn't had a Thai massage yet."
+],
+[
+"이번 여행 때 민지하고 민수가 같이 태국 마사지를 받을 거예요.",
+"On this trip, Minji and Minsu will get a Thai massage together."
+],
+[
+"민수는 ‘쑤타이’를 입어 봤어요.",
+"Minsu has worn chut thai (traditional Thai clothes) before.",
+"Minsu has tried wearing 'chut thai'."
+],
+[
+"작년 여행 때 입어 봤어요.",
+"He wore it on last year's trip.",
+"During last year's trip, he tried wearing it."
+],
+[
+"민지는 쑤타이를 아직 안 입어 봤어요.",
+"Minji hasn't worn chut thai yet."
+],
+[
+"남자 쑤타이는 멋있어요.",
+"Men's chut thai looks cool.",
+"Men's chut thai is cool."
+],
+[
+"여자 쑤타이는 예뻐요.",
+"Women's chut thai is pretty."
+]
+],
+"w": [
+[
+"-네 가족",
+"~'s family"
+],
+[
+"태국",
+"Thailand"
+],
+[
+"여행(을) 가다",
+"to go on a trip"
+],
+[
+"전에",
+"before"
+],
+[
+"가 봤어요",
+"have been (there)"
+],
+[
+"안 가 봤어요",
+"have never been"
+],
+[
+"아직",
+"yet, still"
+],
+[
+"그린커리",
+"green curry"
+],
+[
+"먹어 보다",
+"to try eating"
+],
+[
+"먹어 보고 싶어해요",
+"wants to try eating"
+],
+[
+"맵다",
+"to be spicy"
+],
+[
+"작년",
+"last year"
+],
+[
+"똠양꿍",
+"tom yum goong (Thai soup)"
+],
+[
+"스쿠버 다이빙",
+"scuba diving"
+],
+[
+"해 보다",
+"to try doing"
+],
+[
+"올해",
+"this year"
+],
+[
+"뉴질랜드",
+"New Zealand"
+],
+[
+"할 수 있어요",
+"can do"
+],
+[
+"잘 못해요",
+"not good at it"
+],
+[
+"못 해요",
+"can't do"
+],
+[
+"강사",
+"instructor"
+],
+[
+"-한테(서)",
+"from (a person)"
+],
+[
+"배울 거예요",
+"will learn"
+],
+[
+"잘하다",
+"to be good at"
+],
+[
+"마사지를 받다",
+"to get a massage"
+],
+[
+"쑤타이",
+"chut thai (traditional Thai clothes)"
+],
+[
+"입어 보다",
+"to try wearing"
+],
+[
+"멋있다",
+"to be cool, stylish"
+],
+[
+"예쁘다",
+"to be pretty"
+],
+[
+"같이",
+"together"
+]
+],
+"p": [
+{
+"e": "-아/어 봤어요 (have been / have tried before)",
+"s": "민수네 가족은 전에 태국에 가 봤어요.",
+"v": "4LTAjZrG6aE",
+"t": "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 1/2)",
+"ev": "수진이가 회사 앞 골목에 있는 작은 국밥집에 처음 가 봤어요."
+},
+{
+"e": "-아/어 보고 싶어해요 (he/she wants to try ~)",
+"s": "이번에는 똠양꿍을 먹어 보고 싶어해요."
+},
+{
+"e": "-(으)ㄹ 수 있어요 / 잘 못해요 (can / not good at)",
+"s": "민수는 스쿠버 다이빙을 할 수 있어요.",
+"v": "APyeZiKEfaM",
+"t": "민수가 수영을 할 수 있어요",
+"ev": "그 피아노 선생님이 수영도 할 수 있어요. 그렇지만 잘 못 해요."
+},
+{
+"e": "N한테(서) 배울 거예요 (will learn from N)",
+"s": "그래서 민지하고 민수가 이번 여행 때 ‘스쿠버 다이빙 강사’한테(서) 같이 스쿠버 다이빙을 배울 거예요."
+}
+]
+},
+"6시에 일어난 민지 1": {
+"s": [
+[
+"민지가 오늘 아침에 6시에 일어났어요.",
+"Minji got up at 6 this morning.",
+"Minji, this morning, got up at 6 o'clock."
+],
+[
+"오늘 날씨가 춥고 흐렸어요.",
+"Today the weather was cold and cloudy."
+],
+[
+"아침에 밥을 먹고 스트레칭을 했어요.",
+"In the morning, she ate and then stretched.",
+"In the morning, she ate rice and did stretching."
+],
+[
+"그리고 운동을 하고 샤워를 했어요.",
+"Then she worked out and took a shower.",
+"And she did exercise and did a shower."
+],
+[
+"12시에 점심을 먹었어요.",
+"She ate lunch at 12."
+],
+[
+"그리고 넷플릭스를 보고 게임을 했어요.",
+"Then she watched Netflix and played games."
+],
+[
+"3시에 스트레칭을 하고 낮잠을 잤어요.",
+"At 3, she stretched and took a nap.",
+"At 3 o'clock, she did stretching and slept a nap."
+],
+[
+"6시에 저녁을 먹었어요.",
+"She ate dinner at 6."
+],
+[
+"그리고 숙제를 하고 넷플릭스를 봤어요.",
+"Then she did her homework and watched Netflix."
+]
+],
+"w": [
+[
+"아침",
+"morning; breakfast"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"날씨",
+"weather"
+],
+[
+"춥다",
+"to be cold"
+],
+[
+"흐리다",
+"to be cloudy"
+],
+[
+"밥을 먹다",
+"to eat (a meal)"
+],
+[
+"스트레칭",
+"stretching"
+],
+[
+"그리고",
+"and (then)"
+],
+[
+"운동하다",
+"to exercise"
+],
+[
+"샤워하다",
+"to take a shower"
+],
+[
+"점심",
+"lunch"
+],
+[
+"넷플릭스",
+"Netflix"
+],
+[
+"게임하다",
+"to play games"
+],
+[
+"낮잠을 자다",
+"to take a nap"
+],
+[
+"저녁",
+"dinner; evening"
+],
+[
+"숙제",
+"homework"
+],
+[
+"-고",
+"and (then)"
+]
+],
+"p": [
+{
+"e": "N시에 일어났어요 (got up at N o'clock)",
+"s": "민지가 오늘 아침에 6시에 일어났어요.",
+"v": "2XZJMZI9C2M",
+"t": "티나가 몇 시에 일어났어요",
+"ev": "티나가 아침 다섯 시에 일어났어요."
+},
+{
+"e": "A고 B했어요 (did A and then B)",
+"s": "아침에 밥을 먹고 스트레칭을 했어요.",
+"v": "x4dKLKf7Is0",
+"t": "S033 제리가 캠핑을 가기로 했어요",
+"ev": "배가 너무 고파서 맥도날드에서 아침을 먹고 가기로 했어요."
+},
+{
+"e": "날씨가 A고 B (the weather was A and B)",
+"s": "오늘 날씨가 춥고 흐렸어요."
+}
+]
 }
 };
