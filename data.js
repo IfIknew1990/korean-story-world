@@ -4001,6 +4001,363 @@ var EPISODES = [
 한 강아지당 두 개(씩) 줬는데 더 달라고 했어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #34 (561–583) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "햄버거가 땡기는 날", level: "Beginner 2", episode: 1, title: "",
+    en: "Craving a Burger",
+    date: "2026-12-06",
+    images: ["g2b-34-1.jpg", "g2b-34-2.jpg", "g2b-34-3.jpg", "g2b-34-4.jpg", "g2b-34-5.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/WVjU24paufA"],
+    target: {
+      title: "-(으)ㄹ래요? / -(으)ㄹ까요?",
+      banmal: "-(으)ㄹ래? / -(으)ㄹ까?",
+      note: "-(으)ㄹ래? asks what the other person wants to do (\"Do you want to...?\"). -(으)ㄹ까? suggests doing something together (\"Shall we...?\").",
+      examples: [
+        ["“난 불고기 버거 먹을 건데 넌 뭐 먹을래?”", "I'm going to have a bulgogi burger. What do you want to eat?"],
+        ["“너겟 하나 시켜서 나눠 먹을까?”", "Shall we order some nuggets and share them?"],
+      ],
+    },
+    text: `
+“야, 햄버거(가) 당기는데, 롯데리아 갈래?”
+민지가 토니한테 롯데리아에 가자고 했어요.
+“콜”
+오늘따라 롯데리아에 사람이 많았어요.
+“아~ 오늘따라 왜 이렇게 사람이 많아? 자리가 없네”
+10분 정도 기다리니까 자리가 났어요.
+“야, 저기 자리 났다. 얼른 앉자”
+“난 불고기 버거 먹을 건데 넌 뭐 먹을래?”
+민지가 토니한테 물었어요.
+“난 빅맥 (먹을래/먹을게)”
+“너겟 하나 시켜서 나눠 먹을까?”
+“좋지”
+
+[그림]
+
+“내가 주문할 테니까 너는 자리 지켜”
+민지가 자기가 주문할 테니까 토니한테 (토니는) 자리를 지키라고 했어요.
+“그래. 알았어”
+민지가 가서 주문하고 토니가 자리를 지키기로 했어요.
+1분 뒤에 음식이 나왔어요.
+너겟이 총 여섯 개였어요.
+두 사람이 세 개씩 나눠서/나누어서/나누어/나눠 먹었어요.
+두 사람이 오랜만에 만나서 할 이야기가 많았어요.
+그래서 많은 대화를 나누었어요/나눴어요.
+
+[그림]
+
+민지가 배가 불러서 불고기 버거를 반밖에 못 먹었어요.
+“아, 배불러. 내 거 좀 먹어 줘.”
+민지가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.
+그래서 토니가 민지 버거를 먹어줬어요.
+“너 미술 숙제 다 했어?”
+민지가 토니한테 물었어요.
+“어, 다 했어. 너는 (다 했어)?”
+“아니, 아직. 너무 어렵더라구. 니가 좀 도와줄래?”
+“공짜로는 안 되고 빙수 사주면 도와주지”
+“좋아. 사줄게”
+“진짜지? 약속했다”
+“아, 알았어”
+
+[그림]
+
+민지가 토니하고 한 시간 정도 더 대화/이야기를 나누었어요.
+내일 숙제하러 다시 만나기로 하고 4시에 헤어졌어요.
+“안녕, 내일 보자”
+“어, 가라~”
+4시 반에 집에 도착했어요.
+집에 가족들이 다 있었어요.
+아버지가 케이크를 사(서)왔어요/사오셨어요.
+“얘들아! 케이크 먹자~”
+아버지가 케이크를 아이들한테 한 조각씩 나눠 줬어요/나눠 주셨어요.
+
+[그림]
+
+케이크를 다 먹고 (집) 대청소를 하기로 했어요.
+“자, 이제 청소하자”
+아버지가 아이들한테 일을 나누어 줬어요.
+“민지 너는 거실 청소해. 대니는 부엌 (청소)하고. 엘리스는… 어디 보자… 너는 화장실 청소해라”
+민지한테는 거실을 청소하라고 했어요.
+대니는 부엌을 청소하라고 했어요.
+엘리스는 화장실을 청소하라고 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #35 (591–592) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지 아버지의 젊은 시절", level: "Beginner 2", episode: 1, title: "",
+    en: "When Minji's Dad Was Young",
+    date: "2026-12-06",
+    images: ["g2b-35-1.jpg", "g2b-35-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-았었어요 / -었었어요",
+      banmal: "-았었어 / -었었어",
+      note: "Use -았었어요/-었었어요 for something that was true in the past but is not true anymore. Plain -았어요/-었어요 often works too, but -았었어요 stresses that things have changed.",
+      examples: [
+        ["민지 아버지가 어렸을 때 강남에 살았었어요.", "When Minji's father was young, he lived in Gangnam."],
+        ["민지 아버지는 고등학교 때 기타를 자주 쳤었어요.", "In high school, Minji's father often played the guitar."],
+      ],
+    },
+    text: `
+민지 아버지가 어렸을 때 강남에 살았었어요.
+그때는 강남에 논이 많았었어요.
+땅 가격이 쌌었어요.
+그런데 갑자기 땅 가격이 올랐어요.
+그때 민지 아버지네는 땅이 많았었어요.
+그 땅을 다 팔아서 부자가 됐어요.
+
+[그림]
+
+민지 아버지는 고등학교 때 기타를 자주 쳤었어요.
+친구들하고 같이 공연도 했었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #37 (595–598) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아빠, 스케이트 탈 줄 알아요?", level: "Beginner 2", episode: 1, title: "",
+    en: "Dad, Can You Skate?",
+    date: "2026-12-06",
+    images: ["g2b-37-1.jpg", "g2b-37-2.jpg", "g2b-37-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ 줄 알아요 / 몰라요",
+      banmal: "-(으)ㄹ 줄 알아 / 몰라",
+      note: "Use -(으)ㄹ 줄 알아요 to say you know how to do something, and -(으)ㄹ 줄 몰라요 to say you don't know how.",
+      examples: [
+        ["“아빠, 스케이트(를) 탈 줄 알아요?”", "Dad, do you know how to skate?"],
+        ["“네, 풀 줄 몰라요. 너무 어려워요”", "No, I don't know how to solve it. It's too hard."],
+      ],
+    },
+    text: `
+오늘 수학선생님이 수학 숙제를 많이 내줬어요.
+(민지가) 그 숙제를 내일까지 다 해야 돼요.
+그래서 집에 오자마자 숙제를 하기 시작했어요.
+그런데 문제가 너무 어려웠어요.
+“아빠, 이 문제(를) 푸는 거(를) 좀 도와주세요”
+“너 이거 풀 줄 몰라?”
+“네, 풀 줄 몰라요. 너무 어려워요”
+“어디 보자… 음… 어렵네. 아빠가 옛날에는 이거 풀 줄 알았는데 이제는 다 잊어버렸네.”
+
+[그림]
+
+아버지하고 민지가 3시간 만에 숙제를 끝냈어요.
+“아빠, 스케이트(를) 탈 줄 알아요?”
+“응, 탈 줄 알아. 왜?”
+“저(한테) 스케이트 좀 가르쳐 주세요. 제 친구들은 다 스케이트 탈 줄 아는데 저만 탈 줄 몰라요”
+
+[그림]
+
+“그래, 알았어. 너 구두 닦을 줄 알아? 아빠 구두를 닦아주면 스케이트 가르쳐 줄게.”
+“닦을 줄 몰라요. 그것도 좀 가르쳐 주세요.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #38 (600–603) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엄마의 크리스마스 선물 작전", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom's Secret Christmas Mission",
+    date: "2026-12-06",
+    images: ["g2b-38-1.jpg", "g2b-38-2.jpg", "g2b-38-3.jpg", "g2b-38-4.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-기 때문에 / -(으)ㄴ 채로",
+      banmal: "-기 때문에 / -(으)ㄴ 채로",
+      note: "-기 때문에 gives a reason (\"because\"). -(으)ㄴ 채로 means you do something while staying in a state, like still wearing pajamas.",
+      examples: [
+        ["노트북을 넣어야 하기 때문에 큰 걸로 샀어요.", "Because she had to fit laptops in them, she bought big ones."],
+        ["가족들이 오전 9시에 일어나서 잠옷을 입은 채로 다 같이 크리스마스 선물을 열어 봤어요.", "The family got up at 9 a.m. and, still in their pajamas, opened the Christmas presents together."],
+      ],
+    },
+    text: `
+12월 15일
+민지는 크리스마스 선물로 노트북을 가지고 싶어하고 엘리스는 키즈 노트북을 가지고 싶어했어요.
+그래서 민지 어머니는 아이들한테 주려고 쇼핑몰에 크리스마스 선물을 사러 갔어요.
+그런데 쇼핑몰에서 노트북을 세일 안 하고 있었어요.
+그래서 그냥 집에 돌아와서 아마존에서 가격을 체크했어요.
+아마존에서 파는 가격이 더 쌌어요.
+그래서 아마존으로 주문(을) 했어요.
+
+[그림]
+
+12월 23일
+오전에 택배가 왔어요.
+민지하고 엘리스 크리스마스 선물이었어요.
+어머니가 아이들 몰래 경비실 앞에 가서 택배를 가지고 왔어요.
+택배상자를 방 (안)에 숨기고 아이들하고 같이 크리스마스 트리를 장식했어요.
+
+[그림]
+
+12월 24일
+어머니가 크리스마스 양말을 사는 걸 잊어버렸어요.
+급하게 마트에 가서 크리스마스 양말을 사왔어요.
+노트북을 넣어야 하기 때문에 큰 걸로 샀어요.
+아이들 몰래 선물(들)을 포장하고 크리스마스 양말에 넣었어요.
+그리고 안 보이는 곳에 숨겼어요.
+민지 아버지는 오늘 연말 모임 때문에 집에 늦게 와서 엄마가 혼자 다 했어요.
+
+[그림]
+
+12월 25일
+가족들이 오전 9시에 일어나서 잠옷을 입은 채로 다 같이 크리스마스 선물을 열어 봤어요.
+민지는 산타 할아버지가 없는 걸 알아요.
+그런데 아직 엘리스는 산타 할아버지가 있다고 생각해요.
+그래서 ‘산타 할아버지 감사합니다’ 라고 말했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #40 (611–612) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "해도 지고 사랑도 지고", level: "Beginner 2", episode: 1, title: "",
+    en: "The Sun Sets, and So Does Love",
+    date: "2026-12-06",
+    images: ["g2b-40-1.jpg", "g2b-40-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-다가 / -는구나",
+      banmal: "-다가 / -는구나",
+      note: "-다가 means you were doing one thing when something else happened. -는구나 shows that you just noticed or realized something (\"Oh, I see...\").",
+      examples: [
+        ["고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요.", "He was walking with his head down, and when he looked up, he saw the sunset in front of him."],
+        ["“아… 해도 지고, 사랑도 지는구나”", "Ah... the sun is setting, and so is my love."],
+      ],
+    },
+    text: `
+“우리 이제 그만하자”
+티나가 심각한 목소리로 말했어요.
+“무슨 말이야?”
+“헤어지자고 (말했잖아)”
+30분 전에 민지가 티나하고 헤어졌어요.
+고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요.
+해가 지고 있었어요.
+“아… 해도 지고, 사랑도 지는구나”
+
+[그림]
+
+티나와의 지난 추억들이 생각났어요.
+특히 작년 새해 첫날에 바다에 해돋이를 보러 간 날이 생각났어요.
+그때 해가 뜨는 모습을 보면서 영원히 헤어지지 말자고 맹세했던 기억도 났어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #41 (613–614) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 모자 모으기", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Hat Collection",
+    date: "2026-12-06",
+    images: ["g2b-41-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "N밖에 없어요 / 안 사요",
+      banmal: "N밖에 없어 / 안 사",
+      note: "밖에 means \"only,\" but it always goes with a negative word like 없어요, 안, or 못.",
+      examples: [
+        ["돈이 없어서 싼 모자밖에 안 사요.", "He doesn't have money, so he only buys cheap hats."],
+        ["그런데 파란 모자는 한 개밖에 없어요.", "But he only has one blue hat."],
+      ],
+    },
+    text: `
+민지가 예쁜 모자를 모아요.
+그래서 모자를 많이 사요.
+그렇지만 비싼 모자는 안 사요.
+돈이 없어서 싼 모자밖에 안 사요.
+민지가 빨간 모자가 10개 있어요.
+검은 모자도 10개 있어요.
+그런데 파란 모자는 한 개밖에 없어요.
+노란 모자도 한 개밖에 없어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #42 (615–617) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 토요일 등산", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Saturday Hikes",
+    date: "2026-12-06",
+    images: ["g2b-42-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "A-(으)ㄴ + N",
+      banmal: "A-(으)ㄴ + N",
+      note: "To put a describing word in front of a noun, add -ㄴ or -은: 낮다 → 낮은 산 (a low mountain), 크다 → 큰 가방 (a big bag).",
+      examples: [
+        ["보통 낮은 산에 가요.", "He usually goes to low mountains."],
+        ["큰 가방을 멨어요.", "He carried a big backpack."],
+      ],
+    },
+    text: `
+민지가 등산을 좋아해요.
+그래서 매주 토요일에 등산을 가요.
+보통 낮은 산에 가요.
+높은 산에는 힘들어서 안 가요.
+남산은 낮은 산이에요.
+한라산은 높은 산이에요.
+민지가 맑은 날에만 등산 가요.
+흐린 날에는 등산 안 가요.
+오늘 날씨가 맑았어요.
+그래서 등산을 갔어요.
+큰 가방을 멨어요.
+그리고 편의점에서 작은 생수를 세 병 샀어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #43 (618–634) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "경포대 여행", level: "Beginner 2", episode: 1, title: "",
+    en: "A Trip to Gyeongpodae",
+    date: "2026-12-06",
+    images: ["g2b-43-1.jpg", "g2b-43-2.jpg", "g2b-43-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-(으)ㄴ + N",
+      banmal: "V-(으)ㄴ + N",
+      note: "Add -(으)ㄴ to an action verb to describe a noun with something that already happened: 사다 → 산 소주 (the soju he bought), 먹다 → 먹은 삼겹살 (the pork belly he ate).",
+      examples: [
+        ["편의점에서 산 소주를 한 잔 마셨어요.", "He drank a glass of the soju he had bought at the convenience store."],
+        ["아까 먹은 삼겹살을 다 토했어요.", "He threw up all the pork belly he had eaten earlier."],
+      ],
+    },
+    text: `
+민지가 친구들하고 경포대에 놀러 갔어요.
+민지가 수영을 못 해서 얕은 물에서 놀았어요.
+티나하고 토니는 수영을 잘 해서 깊은 물에서 수영을 했어요.
+민지가 친구들하고 따로 놀았어요.
+친구들이 민지한테 “야, 거기 너무 얕아. 여기로 와” 라고 했어요.
+민지가 “안 돼, 거기 너무 깊어. 나 수영 잘 못해” 라고 했어요.
+
+[그림]
+
+저녁에 삼겹살을 구웠어요.
+그런데 (삼겹살을) 너무 오래 구웠어요.
+그래서 (삼겹살이) 다 탔어요.
+민지가 “아… 다 탔다.” 라고 말했어요.
+어쩔 수 없이 탄 삼겹살을 먹었어요.
+맛이 없었어요.
+편의점에서 산 소주를 한 잔 마셨어요.
+“아~ 시원하다”
+소주 때문에 기분이 좋았어요.
+
+[그림]
+
+저녁을 다 먹고 민지가 기타를 치면서 노래를 불렀어요.
+December의 “깊은 밤 슬픈 노래”를 불렀어요.
+노래가 끝났어요.
+그런데 민지 앞에 어떤 여자들이 두 명 있었어요.
+한 여자는 머리가 길고 다른 여자는 머리가 짧았어요.
+짧은 머리 여자가 박수를 쳤어요.
+긴 머리 여자가 물었어요.
+“방금 부른 노래 이름이 뭐예요?”
+긴 머리 여자가 민지한테 민지가 부른 노래 이름을 물었어요.
+민지가 “December의 ‘깊은 밤 슬픈 노래’예요.”라고 대답했어요.
+민지가 그 여자들하고 10분 정도 한국말로 이야기했어요.
+그런데 갑자기 속이 안 좋았어요.
+그래서 화장실에 갔어요.
+그리고 토했어요.
+아까 먹은 삼겹살을 다 토했어요.
+아까 마신 소주를 다 토했어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
