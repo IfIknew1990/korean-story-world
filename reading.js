@@ -33074,5 +33074,1772 @@ var READING = {
 "ev": "아니야, 들어가 보니까 의외로 깨끗하더라고. 양도 엄청 넉넉해."
 }
 ]
+},
+"뉴저지에서 만난 제임스 1": {
+"s": [
+[
+"제리는 방금 뉴저지에 있는 뉴왁 공항에 도착했어요.",
+"Jerry has just arrived at Newark Airport in New Jersey."
+],
+[
+"제임스가 공항까지 (제리를) 마중(을) 나왔어요.",
+"James came to the airport to pick him up.",
+"James came out all the way to the airport to meet (Jerry)."
+],
+[
+"두 사람은 작년에도 만났지만 몇 년 동안 서로를 본 적이 없는 듯(이) 쉴 새 없이 수다를 떨었어요.",
+"They had met last year too, but they chatted nonstop as if they hadn't seen each other in years.",
+"The two met last year too, but as if they had never seen each other for several years, they chatted without a break."
+],
+[
+"“올 때 비행기에 사람 많았어?”",
+"James: \"Were there a lot of people on the plane on your way here?\"",
+"James: \"When you were coming, were there many people on the plane?\""
+],
+[
+"“작년에 올 때보다는 사람이 적었어. 근데 작년에 왔을 때보다 공항이 많이 좋아졌네?”",
+"Jerry: \"Fewer than on my flight last year. But the airport has gotten a lot nicer since I was here last year, huh?\"",
+"Jerry: \"Compared to when I was coming last year, there were fewer people. But compared to when I came last year, the airport got much better?\""
+],
+[
+"“어, 요즘 (공항에) 리모델링하고 있어. 근데 왜 이렇게 짐이 많아?”",
+"James: \"Yeah, they're remodeling it these days. But why do you have so much luggage?\""
+],
+[
+"“어, 엄마가 니네 식구 주라고 (하면서) 이것저것 많이 싸 줬어. 불고기도 있어”",
+"Jerry: \"Oh, my mom packed a bunch of stuff for me to give to your family. There's bulgogi, too.\"",
+"Jerry: \"Yeah, my mom, saying to give it to your family, packed lots of this and that for me. There's even bulgogi.\""
+],
+[
+"“그래? 그럼 내일 캠핑 갈 때 가지고 가자. 너 작년에도 캠핑 갈 때 니네 어머니가 만들어 주신 불고기 가지고 갔잖아.”",
+"James: \"Really? Then let's take it when we go camping tomorrow. Last year too, you brought the bulgogi your mom made when we went camping, remember?\""
+],
+[
+"“맞아. 그때 너무 많이 먹어서 배탈 났었지. 크크”",
+"Jerry: \"Right. I ate so much back then that I got an upset stomach. Hehe.\""
+],
+[
+"제리가 그때를 기억하며/하면서 웃었어요.",
+"Jerry laughed, remembering that time."
+],
+[
+"“아! 나 지난주에 일본 갔을 때 화과자 샀는데, 그거 가지고 왔어.”",
+"Jerry: \"Oh! I bought some wagashi (Japanese sweets) when I went to Japan last week. I brought them.\""
+],
+[
+"“그래? 아싸~, 다음 주에 학교 갈 때 가지고 가야지.”",
+"James: \"Really? Yay! I'll take them to school next week.\""
+],
+[
+"제리는 제임스가 좋아하는 모습이 보기 좋았어요.",
+"Jerry was happy to see James so pleased.",
+"Jerry found the sight of James being happy nice to see."
+],
+[
+"“그런데 이 차 작년에 캠핑 갈 때 니네 아버지가 운전하시던 차(가) 아니야? 이제 이거 니 차야?”",
+"Jerry: \"By the way, isn't this the car your dad was driving when we went camping last year? Is it yours now?\""
+],
+[
+"“어, 아버지가 새 차(를) 사셔서 이거 나한테 주셨어.”",
+"James: \"Yeah, my dad bought a new car, so he gave this one to me.\""
+]
+],
+"w": [
+[
+"방금",
+"just now"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"마중(을) 나오다",
+"to come out to meet someone"
+],
+[
+"서로",
+"each other"
+],
+[
+"-(으)ㄴ 듯(이)",
+"as if"
+],
+[
+"쉴 새 없이",
+"nonstop, without a break"
+],
+[
+"수다를 떨다",
+"to chat (a lot)"
+],
+[
+"리모델링하다",
+"to remodel"
+],
+[
+"짐",
+"luggage"
+],
+[
+"식구",
+"family members"
+],
+[
+"니네",
+"your (casual)"
+],
+[
+"이것저것",
+"this and that"
+],
+[
+"싸 주다",
+"to pack (for someone)"
+],
+[
+"캠핑",
+"camping"
+],
+[
+"배탈(이) 나다",
+"to get an upset stomach"
+],
+[
+"기억하다",
+"to remember"
+],
+[
+"화과자",
+"wagashi (Japanese sweets)"
+],
+[
+"아싸",
+"yay!"
+],
+[
+"모습",
+"look, sight"
+],
+[
+"A-는 모습이 보기 좋다",
+"to be happy to see A"
+],
+[
+"운전하다",
+"to drive"
+],
+[
+"니 차",
+"your car (casual)"
+]
+],
+"p": [
+{
+"e": "-(으)ㄹ 때 (while / on the way)",
+"s": "“그래? 그럼 내일 캠핑 갈 때 가지고 가자. 너 작년에도 캠핑 갈 때 니네 어머니가 만들어 주신 불고기 가지고 갔잖아.”",
+"v": "xKY9tm_v1yg",
+"t": "S028 누나, 내가 마시던 우유 못 봤어",
+"ev": "오늘 아침에 운동할 때 니가 마시던 음료수 이름(이) 뭐야?"
+},
+{
+"e": "-았/었을 때 (when ~ had happened)",
+"s": "“아! 나 지난주에 일본 갔을 때 화과자 샀는데, 그거 가지고 왔어.”",
+"v": "VvdpMBLnkAI",
+"t": "한 번도 돈을 안 내는 거야",
+"ev": "그래서 세번째 만났을 때, 내가 밥 값을 내면서 2차는 얻어 먹을 수 있냐고 농담으로 이야기했더니, 아니… 자기는 데이트 할 때 한 번도 돈을 내 본 적이 없다(고 말하)는 거야."
+},
+{
+"e": "쉴 새 없이 수다를 떨다 (to chat nonstop)",
+"s": "두 사람은 작년에도 만났지만 몇 년 동안 서로를 본 적이 없는 듯(이) 쉴 새 없이 수다를 떨었어요."
+},
+{
+"e": "A-는 모습이 보기 좋다 (happy to see A)",
+"s": "제리는 제임스가 좋아하는 모습이 보기 좋았어요."
+}
+]
+},
+"어느 취준생의 밤 1": {
+"s": [
+[
+"“하…” 민수의 한숨 소리가 방 안을 가득 채웠다.",
+"\"Haa...\" The sound of Minsu's sigh filled the room."
+],
+[
+"오늘 50번째 불합격 문자를 받았다.",
+"Today he got his 50th rejection text.",
+"Today (he) received the 50th fail message."
+],
+[
+"이번만은 정말 합격할 줄 알았다.",
+"He had really thought he'd make it this time.",
+"Just this time, (he) really thought (he) would pass."
+],
+[
+"이제는 더 이상 지원하고 싶은 회사도 없다.",
+"Now there wasn't a single company left that he wanted to apply to.",
+"Now there is no more company (he) wants to apply to."
+],
+[
+"지친 것이다.",
+"He was worn out.",
+"It's that (he) was exhausted."
+],
+[
+"민수가 절망하면서 담배만 피우던 그때, 전화벨이 울렸다.",
+"Just as Minsu sat in despair, doing nothing but smoking, the phone rang.",
+"At that moment when Minsu, in despair, was only smoking, the phone rang."
+],
+[
+"여자친구인 연지였다.",
+"It was Yeonji, his girlfriend.",
+"It was Yeonji, who is his girlfriend."
+],
+[
+"“오빠 어떻게 됐어? 합격했어?”",
+"Yeonji: \"Oppa, how did it go? Did you get in?\""
+],
+[
+"조심스럽게 연지가 물었다.",
+"Yeonji asked carefully."
+],
+[
+"“미안…”",
+"Minsu: \"Sorry...\""
+],
+[
+"민수가 한숨을 쉬며 말했다.",
+"Minsu said with a sigh."
+],
+[
+"“괜찮아. 또 도전하면 되지. 너무 걱정하지 마. 그래도 우리 이번 여행은 계획대로 가는 거지? 합격하건 안 하건 가기로 했잖아”",
+"Yeonji: \"It's okay. You can just try again. Don't worry too much. But we're still going on our trip as planned, right? We decided to go whether you got in or not.\""
+],
+[
+"“어… 그래야지”",
+"Minsu: \"Yeah... we should.\""
+],
+[
+"자신 없는 목소리로 민수가 대답을 했다.",
+"Minsu answered in an unsure voice.",
+"In a voice without confidence, Minsu answered."
+],
+[
+"그때 어머니가 노크도 없이 방문을 열고 들어왔다.",
+"Just then, his mother opened his door and came in without knocking."
+],
+[
+"민수는 연지한테 나중에 통화하자고 하면서 전화를 급하게 끊었다.",
+"Minsu told Yeonji they'd talk later and quickly hung up.",
+"Minsu, saying to Yeonji 'let's talk later,' hurriedly hung up."
+],
+[
+"민수의 표정을 본 어머니는 불합격을 바로 예감했다.",
+"One look at Minsu's face, and his mother knew right away he hadn't gotten in.",
+"Mother, who saw Minsu's expression, sensed the failure right away."
+],
+[
+"“떨어졌냐?”",
+"Mom: \"You didn't get in?\"",
+"Mom: \"Did you fail?\""
+],
+[
+"“네…”",
+"Minsu: \"No...\"",
+"Minsu: \"Yes (I failed)...\""
+],
+[
+"“학교도 좋고 성적도 괜찮은데 왜 취직을 못할까?”",
+"Mom: \"You went to a good school and your grades are fine. Why can't you get a job?\"",
+"Mom: \"The school is good and the grades are okay too, so why can't (you) get a job, I wonder?\""
+],
+[
+"속상한 마음에 한숨을 쉬며 어머니가 말했다.",
+"His mother said with a sigh, upset.",
+"In an upset heart, sighing, mother said."
+],
+[
+"“에이… 엄마, 취직을 못 한다기보다는 안 하는 거지. 대기업에 들어가려고.”",
+"Minsu: \"Come on, Mom. It's not that I can't get a job. I'm just not taking one, because I want to get into a big company.\"",
+"Minsu: \"Ei... Mom, rather than I can't get a job, it's that I don't. To get into a big company.\""
+],
+[
+"엄마의 마음을 풀어주려고 민수가 어색한 농담을 해 보았다.",
+"Minsu tried an awkward joke to cheer his mother up.",
+"To loosen Mom's heart, Minsu tried making an awkward joke."
+],
+[
+"“대기업만 지원해서 계속 떨어지느니 작은 회사라도 들어가는 게 더 낫지 않을까?”",
+"Mom: \"Instead of applying only to big companies and failing again and again, wouldn't it be better to join a smaller company?\"",
+"Mom: \"Rather than applying only to big companies and continuing to fail, wouldn't it be better to get into even a small company?\""
+],
+[
+"“아니에요, 작은 회사에 들어가서 몇 달 만에 관둘 바에야 처음부터 대기업(에) 들어가는 게 더 나아요, 엄마.”",
+"Minsu: \"No, Mom. If I'm just going to quit a small company after a few months, I'd rather get into a big company from the start.\"",
+"Minsu: \"No, rather than getting into a small company and quitting after a few months, getting into a big company from the start is better, Mom.\""
+],
+[
+"“알았다. 작은 회사건 큰 회사건 일단 계속 지원해 봐. 너무 속상해하지 말고.”",
+"Mom: \"All right. Small company or big company, just keep applying for now. And don't be too upset.\""
+],
+[
+"아들이 상처받을까 봐 걱정이 된 어머니는 애타는 마음을 억지로 감추며 상냥히 말했다.",
+"Worried that her son would get hurt, his mother forced herself to hide her anxious heart and spoke gently.",
+"Mother, who became worried that her son might get hurt, forcibly hiding her anxious heart, said gently."
+],
+[
+"어머니가 나간 후 민수는 깊은 절망에 빠졌다.",
+"After his mother left, Minsu fell into deep despair."
+],
+[
+"중소기업에 들어가느니 차라리 백수로 지내는 게 낫다는 것이 민수의 생각이었다.",
+"Minsu thought he'd rather stay jobless than join a small company.",
+"That rather than joining a small company, it's better to live as a jobless person was Minsu's thought."
+],
+[
+"연지는 민수가 중소기업에 다니건 대기업에 다니건 상관없다고 했지만 민수의 자존심이 허락을 하지 않았다.",
+"Yeonji said she didn't care whether he worked at a small company or a big one, but Minsu's pride wouldn't allow it."
+],
+[
+"‘(도)대체 왜 합격이 안 되는 거지?’",
+"'Why on earth can't I get in?'"
+],
+[
+"몹시 화가 났다.",
+"He was furious.",
+"(He) got very angry."
+],
+[
+"그 회사에 화가 났다기보다는 자기 자신에게 화가 났다.",
+"He wasn't so much angry at the company as angry at himself.",
+"Rather than being angry at the company, he was angry at himself."
+]
+],
+"w": [
+[
+"한숨(을) 쉬다",
+"to sigh"
+],
+[
+"가득 채우다",
+"to fill up"
+],
+[
+"불합격",
+"failing, rejection"
+],
+[
+"문자",
+"text message"
+],
+[
+"합격하다",
+"to pass, get accepted"
+],
+[
+"지원하다",
+"to apply"
+],
+[
+"지치다",
+"to be worn out"
+],
+[
+"절망하다",
+"to despair"
+],
+[
+"조심스럽게",
+"carefully"
+],
+[
+"도전하다",
+"to try, take on a challenge"
+],
+[
+"계획대로",
+"as planned"
+],
+[
+"자신(이) 없다",
+"to lack confidence"
+],
+[
+"통화하다",
+"to talk on the phone"
+],
+[
+"표정",
+"facial expression"
+],
+[
+"예감하다",
+"to sense"
+],
+[
+"떨어지다",
+"to fail (a test), be rejected"
+],
+[
+"성적",
+"grades"
+],
+[
+"취직하다",
+"to get a job"
+],
+[
+"속상하다",
+"to be upset"
+],
+[
+"마음을 풀어 주다",
+"to cheer someone up"
+],
+[
+"어색하다",
+"to be awkward"
+],
+[
+"대기업",
+"big company"
+],
+[
+"관두다",
+"to quit"
+],
+[
+"일단",
+"for now"
+],
+[
+"상처받다",
+"to get hurt"
+],
+[
+"애타다",
+"to be anxious"
+],
+[
+"억지로",
+"forcibly, against one's will"
+],
+[
+"감추다",
+"to hide"
+],
+[
+"절망에 빠지다",
+"to fall into despair"
+],
+[
+"중소기업",
+"small or mid-sized company"
+],
+[
+"차라리",
+"rather"
+],
+[
+"백수",
+"jobless person (slang)"
+],
+[
+"자존심",
+"pride"
+],
+[
+"허락하다",
+"to allow"
+],
+[
+"(도)대체",
+"on earth"
+],
+[
+"몹시",
+"extremely"
+]
+],
+"p": [
+{
+"e": "-건 -건 (whether A or B)",
+"s": "“알았다. 작은 회사건 큰 회사건 일단 계속 지원해 봐. 너무 속상해하지 말고.”"
+},
+{
+"e": "-기보다는 (not so much A as B)",
+"s": "그 회사에 화가 났다기보다는 자기 자신에게 화가 났다."
+},
+{
+"e": "-(으)면 되다 (you can just ~)",
+"s": "“괜찮아. 또 도전하면 되지. 너무 걱정하지 마. 그래도 우리 이번 여행은 계획대로 가는 거지? 합격하건 안 하건 가기로 했잖아”",
+"v": "ofh9H4HdIzA",
+"t": "민수가 오늘 저녁에 부산에 가야 돼요",
+"ev": "여자 친구가 \"선물 안 사도 돼. 그냥 저녁 같이 먹으면 돼\"라고 했어요."
+},
+{
+"e": "-(으)ㄹ까 봐 (worried that ~)",
+"s": "아들이 상처받을까 봐 걱정이 된 어머니는 애타는 마음을 억지로 감추며 상냥히 말했다."
+}
+]
+},
+"아기 아라 1": {
+"s": [
+[
+"민준 씨랑 제니 씨한테 아라라는 딸이 있어요.",
+"Minjun and Jenny have a daughter named Ara.",
+"To Minjun and Jenny, there is a daughter called Ara."
+],
+[
+"아라는 이제 한 살이에요.",
+"Ara is one year old now."
+],
+[
+"요즘 아라가 말을 하기 시작했어요.",
+"These days, Ara has started to talk."
+],
+[
+"“맘마”, “아빠” 이런 말들을 해요.",
+"She says words like \"mamma\" (food) and \"appa\" (daddy)."
+],
+[
+"민준 씨가 너무 좋아서 영상을 찍었어요.",
+"Minjun was so happy that he took a video.",
+"Minjun liked it so much that he filmed a video."
+],
+[
+"“자기야, 빨리 와봐! 아라가 또 말한다!”",
+"Minjun: \"Honey, come here quick! Ara's talking again!\""
+],
+[
+"아라가 걸음마를 뗐어요.",
+"Ara has taken her first steps."
+],
+[
+"아직 좀 비틀비틀하지만 혼자 걸어요.",
+"She's still a little wobbly, but she walks by herself."
+],
+[
+"아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.",
+"Every time Ara took a step, the two of them clapped.",
+"Every time Ara stepped forward one step, the two clapped."
+],
+[
+"“잘한다, 잘한다! 그렇지! 우리 아라 최고!”",
+"\"Good job, good job! That's it! Our Ara is the best!\""
+]
+],
+"w": [
+[
+"딸",
+"daughter"
+],
+[
+"한 살",
+"one year old"
+],
+[
+"말을 하다",
+"to talk"
+],
+[
+"맘마",
+"food (baby word)"
+],
+[
+"영상",
+"video"
+],
+[
+"찍다",
+"to film, take (a photo)"
+],
+[
+"자기야",
+"honey (to a partner)"
+],
+[
+"걸음마를 떼다",
+"to take one's first steps"
+],
+[
+"비틀비틀하다",
+"to be wobbly"
+],
+[
+"혼자",
+"alone, by oneself"
+],
+[
+"한 발짝",
+"one step"
+],
+[
+"내디디다",
+"to step forward"
+],
+[
+"박수를 치다",
+"to clap"
+],
+[
+"잘한다!",
+"good job!"
+],
+[
+"최고",
+"the best"
+]
+],
+"p": [
+{
+"e": "-기 시작하다 (to start ~ing)",
+"s": "요즘 아라가 말을 하기 시작했어요.",
+"v": "x2JCPYQIu1M",
+"t": "민지가 여동생을 매일 학교에 데려다 줘요.",
+"ev": "두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요."
+},
+{
+"e": "-(으)ㄹ 때마다 (every time ~)",
+"s": "아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요."
+},
+{
+"e": "N(이)라는 N (a N named ~)",
+"s": "민준 씨랑 제니 씨한테 아라라는 딸이 있어요."
+}
+]
+},
+"아기 아라 2": {
+"s": [
+[
+"아라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.",
+"Ara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't.",
+"Ara originally slept well, but these days there are times she sleeps well and times she can't."
+],
+[
+"어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.",
+"Sometimes she doesn't wake up at all, sometimes only once, and sometimes many times.",
+"Sometimes she doesn't wake even once, sometimes she wakes only once, and sometimes she wakes several times."
+],
+[
+"그리고 어떨 때는 수유하면 바로 자는데 어떨 때는 수유를 해도 바로 안 자요.",
+"And sometimes she falls asleep right after nursing, but other times she doesn't fall asleep right away even after nursing.",
+"And sometimes if (Jenny) nurses her, she sleeps right away, but sometimes even if (she) nurses, she doesn't sleep right away."
+],
+[
+"낮잠은 하루에 두 번 자요.",
+"She takes two naps a day.",
+"As for naps, (she) sleeps twice a day."
+],
+[
+"오전에 한 번, 오후에 한 번이에요.",
+"Once in the morning and once in the afternoon."
+],
+[
+"아라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
+"Jenny should rest while Ara naps, but she has so much work that she can't.",
+"When Ara naps, (I) should rest, but because there is a lot of work, (I) can't rest."
+]
+],
+"w": [
+[
+"원래",
+"originally, used to"
+],
+[
+"잠을 자다",
+"to sleep"
+],
+[
+"깨다",
+"to wake up"
+],
+[
+"어떨 때는",
+"sometimes"
+],
+[
+"한 번도 (안)",
+"(not) even once"
+],
+[
+"한 번만",
+"only once"
+],
+[
+"여러 번",
+"many times"
+],
+[
+"수유하다",
+"to nurse, breastfeed"
+],
+[
+"바로",
+"right away"
+],
+[
+"-아/어도",
+"even if"
+],
+[
+"낮잠",
+"nap"
+],
+[
+"하루에",
+"a day"
+],
+[
+"오전",
+"morning (a.m.)"
+],
+[
+"오후",
+"afternoon (p.m.)"
+],
+[
+"쉬다",
+"to rest"
+],
+[
+"-아/어야 되다",
+"should, have to"
+],
+[
+"일이 많다",
+"to have a lot of work"
+]
+],
+"p": [
+{
+"e": "어떨 때는 (sometimes)",
+"s": "어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요."
+},
+{
+"e": "-아/어도 (even if)",
+"s": "그리고 어떨 때는 수유하면 바로 자는데 어떨 때는 수유를 해도 바로 안 자요."
+},
+{
+"e": "-아/어야 되는데 (should ~, but)",
+"s": "아라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
+"v": "U3QPfe8c-So",
+"t": "F001 먹을래?",
+"ev": "나 지금 일해야 되는데, 미안하지만 오늘 니가 설거지 좀 할래?"
+}
+]
+},
+"아기 아라 3": {
+"s": [
+[
+"제니 씨가 아직 아라한테 모유 수유를 해요.",
+"Jenny is still breastfeeding Ara."
+],
+[
+"가끔 분유도 같이 먹여요.",
+"Sometimes she gives her formula, too.",
+"Sometimes (she) also feeds formula together."
+],
+[
+"전에는 한국산을 먹였는데 요즘은 엔파밀(미국산)을 먹여요.",
+"She used to feed her a Korean brand, but these days she feeds her Enfamil (made in the USA).",
+"Before, (she) fed Korean-made, but these days (she) feeds Enfamil (American-made)."
+],
+[
+"분유는 베이비브레짜로 타요.",
+"She makes the formula with a Baby Brezza.",
+"As for formula, (she) mixes it with a Baby Brezza."
+],
+[
+"자동으로 타줘서 너무 편해요.",
+"It mixes the formula automatically, so it's really convenient.",
+"Because it mixes it automatically for her, it's very convenient."
+]
+],
+"w": [
+[
+"아직",
+"still"
+],
+[
+"모유 수유",
+"breastfeeding"
+],
+[
+"분유",
+"baby formula"
+],
+[
+"가끔",
+"sometimes"
+],
+[
+"먹이다",
+"to feed"
+],
+[
+"같이",
+"together, also"
+],
+[
+"한국산",
+"made in Korea"
+],
+[
+"미국산",
+"made in the USA"
+],
+[
+"수입",
+"imported"
+],
+[
+"타다",
+"to mix (formula, coffee) with water"
+],
+[
+"베이비브레짜",
+"Baby Brezza (formula machine)"
+],
+[
+"자동으로",
+"automatically"
+],
+[
+"-아/어 주다",
+"to do for someone"
+],
+[
+"편하다",
+"to be convenient"
+]
+],
+"p": [
+{
+"e": "먹이다 (to feed)",
+"s": "가끔 분유도 같이 먹여요.",
+"v": "NefAkDv8NCk",
+"t": "아기가 배가 고픈 것 같아요 (Part 1/2)",
+"ev": "그래서 엄마가 아기한테 분유를 먹였어요."
+},
+{
+"e": "-았/었는데 (used to ~, but)",
+"s": "전에는 한국산을 먹였는데 요즘은 엔파밀(미국산)을 먹여요."
+},
+{
+"e": "-아/어 줘서 (because it does ~ for you)",
+"s": "자동으로 타줘서 너무 편해요."
+}
+]
+},
+"아기 아라 4": {
+"s": [
+[
+"아라는 지금 12개월이에요.",
+"Ara is 12 months old now."
+],
+[
+"아라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.",
+"Ara's mom and dad need someone to look after her while they work, so they have a nanny.",
+"Because (they) need a person who will look after (her) when Ara's mom and dad work, (they) are using a childcare helper."
+],
+[
+"육아 도우미가 매일 10시에 와요.",
+"The nanny comes every day at ten."
+],
+[
+"이유식도 먹여 주고, 기저귀도 갈아 줘요.",
+"She feeds Ara baby food and changes her diapers.",
+"She feeds (her) baby food for them, and changes diapers too."
+],
+[
+"낮에는 아라하고 놀아 줘요.",
+"During the day, she plays with Ara."
+],
+[
+"낮잠도 재워 줘요.",
+"She also puts her down for naps.",
+"(She) also puts (her) to sleep for naps."
+],
+[
+"아라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.",
+"When Ara goes out for some fresh air, her mom and dad take her out in the stroller themselves.",
+"When going out for Ara to get some air, mom and dad themselves put her in the stroller and go out."
+],
+[
+"아라가 도우미 이모를 많이 좋아해요.",
+"Ara really likes her nanny, her \"auntie.\""
+],
+[
+"내년에는 어린이집에 보낼 거예요.",
+"Next year, they're going to send her to daycare."
+]
+],
+"w": [
+[
+"개월",
+"months (of age)"
+],
+[
+"돌보다 / 돌봐 주다",
+"to look after"
+],
+[
+"필요하다",
+"to need"
+],
+[
+"육아 도우미",
+"nanny, childcare helper"
+],
+[
+"쓰다",
+"to hire, use"
+],
+[
+"매일",
+"every day"
+],
+[
+"이유식",
+"baby food"
+],
+[
+"기저귀",
+"diaper"
+],
+[
+"갈다",
+"to change"
+],
+[
+"놀아 주다",
+"to play with (a child)"
+],
+[
+"낮잠",
+"nap"
+],
+[
+"재우다",
+"to put to sleep"
+],
+[
+"바람(을) 쐬다",
+"to get some fresh air"
+],
+[
+"직접",
+"in person, oneself"
+],
+[
+"유모차",
+"stroller"
+],
+[
+"태우다",
+"to put in (a car, stroller)"
+],
+[
+"이모",
+"auntie (friendly word for a woman)"
+],
+[
+"어린이집",
+"daycare"
+],
+[
+"보내다",
+"to send"
+]
+],
+"p": [
+{
+"e": "-(으)ㄹ 사람 (someone who will ~)",
+"s": "아라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요."
+},
+{
+"e": "기저귀를 갈다 (to change a diaper)",
+"s": "이유식도 먹여 주고, 기저귀도 갈아 줘요.",
+"v": "NefAkDv8NCk",
+"t": "아기가 배가 고픈 것 같아요 (Part 1/2)",
+"ev": "그래서 엄마가 아기 기저귀를 갈았어요."
+},
+{
+"e": "바람(을) 쐬러 나가다 (to go out for fresh air)",
+"s": "아라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요."
+}
+]
+},
+"아기 아라 5": {
+"s": [
+[
+"아라는 책 읽어 주는 걸 아주 좋아해요.",
+"Ara loves being read to.",
+"Ara likes (people) reading books (to her) very much."
+],
+[
+"책을 읽어 주면 눈을 반짝이면서 집중해요.",
+"When someone reads to her, her eyes light up and she focuses.",
+"If (you) read a book to her, she focuses while her eyes sparkle."
+],
+[
+"신기한 건, 책장에서 직접 책을 꺼내서 가져와요.",
+"What's amazing is that she takes books off the shelf and brings them herself.",
+"The amazing thing is, she takes books out of the bookshelf herself and brings them."
+],
+[
+"요즘은 동물에 관심이 많아요.",
+"These days, she's very interested in animals.",
+"These days, (she) has a lot of interest in animals."
+],
+[
+"그래서 동물 그림책을 제일 좋아해요.",
+"So animal picture books are her favorite.",
+"So (she) likes animal picture books the most."
+]
+],
+"w": [
+[
+"읽어 주다",
+"to read (to someone)"
+],
+[
+"-는 걸 좋아하다",
+"to like ~ing"
+],
+[
+"반짝이다",
+"to sparkle, light up"
+],
+[
+"집중하다",
+"to focus"
+],
+[
+"신기하다",
+"to be amazing, fascinating"
+],
+[
+"신기한 건",
+"what's amazing is"
+],
+[
+"책장",
+"bookshelf"
+],
+[
+"직접",
+"by oneself"
+],
+[
+"꺼내다",
+"to take out"
+],
+[
+"가져오다",
+"to bring"
+],
+[
+"동물",
+"animal"
+],
+[
+"관심이 많다",
+"to be very interested"
+],
+[
+"그림책",
+"picture book"
+],
+[
+"제일",
+"the most"
+]
+],
+"p": [
+{
+"e": "-(으)면서 (while ~)",
+"s": "책을 읽어 주면 눈을 반짝이면서 집중해요.",
+"v": "BO1kS1nceV0",
+"t": "귀신 (Ghost) 8",
+"ev": "그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요."
+},
+{
+"e": "-는 걸 좋아하다 (to like ~ing)",
+"s": "아라는 책 읽어 주는 걸 아주 좋아해요."
+},
+{
+"e": "N에 관심이 많다 (to be very interested in N)",
+"s": "요즘은 동물에 관심이 많아요."
+}
+]
+},
+"아기 아라 6": {
+"s": [
+[
+"아라는 보통 일곱 시쯤 일어나요.",
+"Ara usually wakes up around seven."
+],
+[
+"아침 먹이기 전에 옷을 갈아입혀요.",
+"Before giving her breakfast, Jenny changes her clothes.",
+"Before feeding (her) breakfast, (Jenny) changes her clothes."
+],
+[
+"여덟 시쯤에는 아침을 먹여요.",
+"Around eight, she feeds her breakfast."
+],
+[
+"아라가 아침을 먹고 나면 놀아요.",
+"After Ara eats breakfast, she plays."
+],
+[
+"날씨가 좋으면 밖에 나가기도 해요.",
+"If the weather is nice, they sometimes go outside."
+],
+[
+"열 시 반쯤 되면 졸려하기 시작해요.",
+"Around ten-thirty, she starts getting sleepy.",
+"When it's about ten-thirty, she begins to act sleepy."
+],
+[
+"열두 시까지 낮잠을 자요.",
+"She naps until twelve."
+],
+[
+"낮잠에서 깨면 점심을 먹여요.",
+"When she wakes up from her nap, Jenny feeds her lunch."
+],
+[
+"점심 먹고 나서 또 놀아요.",
+"After lunch, she plays again."
+],
+[
+"오후 세 시에서 네 시 사이에 두 번째 낮잠을 자요.",
+"Between three and four in the afternoon, she takes her second nap."
+],
+[
+"낮잠에서 깨면 또 놀아요.",
+"When she wakes up from her nap, she plays again."
+],
+[
+"날씨가 좋으면 밖에 나가기도 해요.",
+"If the weather is nice, they sometimes go outside."
+],
+[
+"다섯 시 반쯤에 저녁을 준비해서 먹여요.",
+"Around five-thirty, Jenny makes dinner and feeds her."
+],
+[
+"여섯 시 반에서 일곱 시 사이에 목욕시키고 책을 읽어 줘요.",
+"Between six-thirty and seven, she gives her a bath and reads to her."
+],
+[
+"그리고 일곱 시 반에서 여덟 시 사이에 재워요.",
+"And between seven-thirty and eight, she puts her to bed."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"-쯤",
+"around, about"
+],
+[
+"일어나다",
+"to wake up, get up"
+],
+[
+"-기 전에",
+"before ~"
+],
+[
+"갈아입히다",
+"to change someone's clothes"
+],
+[
+"먹이다",
+"to feed"
+],
+[
+"-고 나면",
+"after ~"
+],
+[
+"나가기도 하다",
+"to sometimes go out"
+],
+[
+"졸려하다",
+"to look sleepy (about someone else)"
+],
+[
+"-기 시작하다",
+"to start ~ing"
+],
+[
+"낮잠을 자다",
+"to take a nap"
+],
+[
+"깨다",
+"to wake up"
+],
+[
+"-고 나서",
+"after ~"
+],
+[
+"사이에",
+"between"
+],
+[
+"두 번째",
+"second"
+],
+[
+"준비하다",
+"to prepare"
+],
+[
+"목욕시키다",
+"to give a bath"
+],
+[
+"재우다",
+"to put to bed"
+]
+],
+"p": [
+{
+"e": "갈아입히다 · 먹이다 (causative: make someone ~)",
+"s": "아침 먹이기 전에 옷을 갈아입혀요."
+},
+{
+"e": "-기 시작하다 (to start ~ing)",
+"s": "열 시 반쯤 되면 졸려하기 시작해요.",
+"v": "x2JCPYQIu1M",
+"t": "민지가 여동생을 매일 학교에 데려다 줘요.",
+"ev": "두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요."
+},
+{
+"e": "-고 나서 (after ~)",
+"s": "점심 먹고 나서 또 놀아요."
+},
+{
+"e": "재우다 (to put to sleep)",
+"s": "그리고 일곱 시 반에서 여덟 시 사이에 재워요."
+}
+]
+},
+"태호의 운전면허 시험 1": {
+"s": [
+[
+"태호가 운전면허 시험에서 벌써 세 번이나 떨어졌어요.",
+"Taeho has already failed his driving test three times."
+],
+[
+"연습을 정말 많이 했는데도 시험장에만 가면 손이 떨렸어요.",
+"Even though he practiced a lot, his hands shook every time he got to the test site.",
+"Even though he practiced really a lot, whenever he just went to the test site, his hands shook."
+],
+[
+"준기: 야, 그냥 포기해. 서울에서는 차 없어도 돼.",
+"Jungi: \"Hey, just give up. You don't need a car in Seoul.\""
+],
+[
+"태호: 싫어. 이번에 또 떨어지더라도 한 번 더 볼 거야.",
+"Taeho: \"No. Even if I fail again this time, I'm taking it one more time.\""
+],
+[
+"준기: 또 떨어지더라도 본다고? 야, 그렇게 연습했는데도 떨어졌잖아. 이제 그만하는 게 좋을 것 같은데.",
+"Jungi: \"You'd take it even if you fail again? Dude, you failed even though you practiced that much. I think you should stop now.\""
+],
+[
+"태호: 그래도 하면 할수록 조금씩 나아지는 게 느껴져.",
+"Taeho: \"Still, the more I do it, the more I can feel myself getting better, little by little.\"",
+"Taeho: \"Still, the more I do it, I can feel it getting a little better.\""
+],
+[
+"준기: 하면 할수록 더 긴장되는 거 아니고?",
+"Jungi: \"Isn't it that the more you do it, the more nervous you get?\""
+],
+[
+"태호: 이렇게 계속 하다 보면 될 거야.",
+"Taeho: \"If I keep at it like this, it'll work out.\"",
+"Taeho: \"If I keep doing it like this, it will happen.\""
+],
+[
+"태호: 세 번 떨어졌다고 해서 내가 운전을 못 하는 건 아니야.",
+"Taeho: \"Just because I failed three times doesn't mean I can't drive.\""
+],
+[
+"그냥 긴장을 많이 하는 거지.",
+"Taeho: \"I just get really nervous.\""
+],
+[
+"준기: 알았어. 니 선택이니까 존중할게. 근데 또 떨어지면 나한테 와서 울지 마.",
+"Jungi: \"Okay. It's your choice, so I'll respect it. But if you fail again, don't come crying to me.\""
+],
+[
+"네 번째 시험 날, 태호는 또 손이 떨렸어요.",
+"On the day of the fourth test, Taeho's hands shook again."
+],
+[
+"그래도 포기하지 않고 끝까지 해냈어요.",
+"But he didn't give up and made it through to the end."
+],
+[
+"태호: 나 붙었어. 거봐. 나 결국 해냈잖아. 하다 보면 된다고 했잖아.",
+"Taeho: \"I passed. See? I did it in the end, didn't I? I told you it works out if you keep at it.\""
+],
+[
+"준기: 축하해. 근데 사실 나도 다섯 번 떨어졌었다.",
+"Jungi: \"Congrats. But actually, I failed five times too, back then.\""
+],
+[
+"태호: 뭐? 근데 왜 포기하라고 했어?",
+"Taeho: \"What? Then why did you tell me to give up?\""
+],
+[
+"준기: 니가 나처럼 고생할까 봐 그랬지.",
+"Jungi: \"Because I didn't want you to struggle like I did.\"",
+"Jungi: \"I did it because I was worried you might have a hard time like me.\""
+]
+],
+"w": [
+[
+"운전면허",
+"driver's license"
+],
+[
+"시험",
+"test, exam"
+],
+[
+"떨어지다",
+"to fail (a test)"
+],
+[
+"벌써",
+"already"
+],
+[
+"~(이)나",
+"as many as"
+],
+[
+"연습",
+"practice"
+],
+[
+"시험장",
+"test site"
+],
+[
+"손이 떨리다",
+"hands shake"
+],
+[
+"포기하다",
+"to give up"
+],
+[
+"시험을 보다",
+"to take a test"
+],
+[
+"그렇게",
+"that much"
+],
+[
+"그만하다",
+"to stop, quit"
+],
+[
+"조금씩",
+"little by little"
+],
+[
+"나아지다",
+"to get better"
+],
+[
+"느껴지다",
+"to be felt"
+],
+[
+"긴장되다",
+"to get nervous"
+],
+[
+"긴장하다",
+"to be nervous"
+],
+[
+"-다 보면",
+"if you keep ~ing"
+],
+[
+"선택",
+"choice"
+],
+[
+"존중하다",
+"to respect"
+],
+[
+"울다",
+"to cry"
+],
+[
+"네 번째",
+"fourth"
+],
+[
+"끝까지",
+"to the end"
+],
+[
+"해내다",
+"to manage to do, pull off"
+],
+[
+"붙다",
+"to pass (a test)"
+],
+[
+"거봐",
+"see? told you"
+],
+[
+"결국",
+"in the end"
+],
+[
+"축하하다",
+"to congratulate"
+],
+[
+"사실",
+"actually"
+],
+[
+"-았/었었-",
+"had (done, back then)"
+],
+[
+"고생하다",
+"to have a hard time"
+]
+],
+"p": [
+{
+"e": "벌써 ~(이)나 (already as many as)",
+"s": "태호가 운전면허 시험에서 벌써 세 번이나 떨어졌어요.",
+"v": "lFWq-q9x5TI",
+"t": "귀신 (Ghost) 6",
+"ev": "10분이나 기다렸는데 여자가 돌아오지 않아서 민우가 101호로 갔어요."
+},
+{
+"e": "-(으)면 -(으)ㄹ수록 (the more ~, the more ~)",
+"s": "태호: 그래도 하면 할수록 조금씩 나아지는 게 느껴져.",
+"v": "47vHnJ25CTQ",
+"t": "하면 할수록 재미있어",
+"ev": "수현: 어, 그냥 회사 끝나고 심심해서 회사 사람들하고 같이 시작했는데, (하면) 할수록 (더) 재미있어."
+},
+{
+"e": "-다고 해서 -는 건 아니다 (just because ~ doesn't mean ~)",
+"s": "태호: 세 번 떨어졌다고 해서 내가 운전을 못 하는 건 아니야."
+},
+{
+"e": "-(으)ㄹ까 봐 (worried that ~)",
+"s": "준기: 니가 나처럼 고생할까 봐 그랬지."
+}
+]
+},
+"딸기 우유 대신 케이크 1": {
+"s": [
+[
+"하은: 나 잠깐 편의점에 갔다 올게.",
+"Ha-eun: \"I'm going to run to the convenience store.\"",
+"Ha-eun: \"I'll go to the convenience store for a moment and come back.\""
+],
+[
+"서연: 나가는 김에 딸기 우유 하나만 사 와 줘.",
+"Seo-yeon: \"While you're out, can you grab me a strawberry milk?\"",
+"Seo-yeon: \"Since you're going out anyway, buy and bring me just one strawberry milk.\""
+],
+[
+"하은: 또? 니가 좀 나가. 하루 종일 누워만 있잖아.",
+"Ha-eun: \"Again? You go out for once. You've been lying around all day.\""
+],
+[
+"서연: 나 오늘은 그냥 집에서 쉴까 싶어. 어제 너무 피곤했거든.",
+"Seo-yeon: \"I'm thinking I'll just stay home and rest today. I was so tired yesterday.\""
+],
+[
+"하은: 그럼 저녁에 역 앞에 새로 생긴 카페 가자.",
+"Ha-eun: \"Then let's go to the new café in front of the station tonight.\""
+],
+[
+"거기 진짜 가 볼 만하대. 케이크가 그렇게 맛있대.",
+"Ha-eun: \"I heard it's really worth checking out. Apparently the cake is amazing.\"",
+"Ha-eun: \"They say it's really worth going to. They say the cake is so delicious.\""
+],
+[
+"서연: 음… 생각해 볼게. 일단 딸기 우유.",
+"Seo-yeon: \"Hmm... I'll think about it. Strawberry milk first.\""
+],
+[
+"그런데 하은이는 한 시간이 지나도 안 왔어요.",
+"But an hour went by, and Ha-eun still wasn't back.",
+"But even after an hour passed, Ha-eun didn't come."
+],
+[
+"가는 김에 그 카페에도 들렀는데, 사람이 너무 많이 몰리는 바람에 늦은 거였어요.",
+"While she was out, she dropped by that café too, but it got so crowded that she ended up late.",
+"Since she was going anyway, she stopped by that café too, but because too many people crowded in, she was late."
+],
+[
+"하은이가 문을 열고 들어왔어요.",
+"Ha-eun opened the door and came in."
+],
+[
+"손에는 딸기 우유 대신 케이크 상자가 있었어요.",
+"Instead of strawberry milk, she had a cake box in her hand.",
+"In her hand, instead of strawberry milk, there was a cake box."
+],
+[
+"서연: 딸기 우유는?",
+"Seo-yeon: \"Where's my strawberry milk?\"",
+"Seo-yeon: \"And the strawberry milk?\""
+],
+[
+"하은: 아, 맞다. 까먹었어.",
+"Ha-eun: \"Oh, right. I forgot.\""
+],
+[
+"서연이는 마음이 좀 상했어요.",
+"Seo-yeon's feelings were a little hurt.",
+"Seo-yeon's heart was a little hurt."
+],
+[
+"서연: 나 하나만 부탁했잖아. 딱 그거 하나만.",
+"Seo-yeon: \"I only asked you for one thing. Just that one thing.\""
+],
+[
+"하은: 미안, 미안. 대신 이거 먹어 봐. 줄 서서 산 거야.",
+"Ha-eun: \"Sorry, sorry. Try this instead. I waited in line to get it.\"",
+"Ha-eun: \"Sorry, sorry. Instead, try eating this. It's something I stood in line and bought.\""
+],
+[
+"서연이가 한 입 먹었어요.",
+"Seo-yeon took a bite."
+],
+[
+"그리고 아무 말도 안 했어요.",
+"Then she didn't say a word."
+],
+[
+"하은: 왜? 맛없어?",
+"Ha-eun: \"What? Is it not good?\""
+],
+[
+"서연: …아니. 오히려 잘됐어. 딸기 우유보다 이게 훨씬 낫네.",
+"Seo-yeon: \"...No. If anything, it turned out better. This is way better than strawberry milk.\""
+],
+[
+"하은: 그치? 오히려 나한테 고마워해야 돼. 줄 설 만했지?",
+"Ha-eun: \"Right? If anything, you should be thanking me. It was worth waiting in line for, right?\""
+],
+[
+"서연: 응. 근데 이제 나 이거 없으면 못 살 것 같아. 니가 책임져.",
+"Seo-yeon: \"Yeah. But now I don't think I can live without this. It's your responsibility.\"",
+"Seo-yeon: \"Yeah. But now I think I can't live without this. You take responsibility.\""
+],
+[
+"하은: 뭘 책임져?",
+"Ha-eun: \"Take responsibility for what?\""
+],
+[
+"서연: 다음 주에도 사 와. 나가는 김에.",
+"Seo-yeon: \"Bring me one next week too. While you're out.\""
+]
+],
+"w": [
+[
+"잠깐",
+"for a moment"
+],
+[
+"편의점",
+"convenience store"
+],
+[
+"갔다 오다",
+"to go and come back"
+],
+[
+"딸기 우유",
+"strawberry milk"
+],
+[
+"사 오다",
+"to buy and bring"
+],
+[
+"-는 김에",
+"while you're at it"
+],
+[
+"하루 종일",
+"all day"
+],
+[
+"눕다 / 누워 있다",
+"to lie down / be lying down"
+],
+[
+"쉬다",
+"to rest"
+],
+[
+"-(으)ㄹ까 싶다",
+"I'm thinking maybe ~"
+],
+[
+"역",
+"station"
+],
+[
+"새로 생기다",
+"to newly open"
+],
+[
+"-(으)ㄹ 만하다",
+"to be worth ~ing"
+],
+[
+"-대",
+"they say, I heard"
+],
+[
+"일단",
+"first, for now"
+],
+[
+"지나다",
+"to pass (time)"
+],
+[
+"들르다",
+"to drop by"
+],
+[
+"몰리다",
+"to crowd in"
+],
+[
+"-는 바람에",
+"because (something unexpected)"
+],
+[
+"상자",
+"box"
+],
+[
+"N 대신",
+"instead of N"
+],
+[
+"아, 맞다",
+"oh, right"
+],
+[
+"까먹다",
+"to forget (casual)"
+],
+[
+"마음이 상하다",
+"to have hurt feelings"
+],
+[
+"부탁하다",
+"to ask a favor"
+],
+[
+"딱",
+"just, exactly"
+],
+[
+"줄(을) 서다",
+"to wait in line"
+],
+[
+"한 입",
+"one bite"
+],
+[
+"아무 말도",
+"not a word"
+],
+[
+"잘됐다",
+"it worked out"
+],
+[
+"오히려",
+"rather, if anything"
+],
+[
+"훨씬",
+"much (more)"
+],
+[
+"낫다",
+"to be better"
+],
+[
+"그치?",
+"right?"
+],
+[
+"고마워하다",
+"to be thankful"
+],
+[
+"책임지다",
+"to take responsibility"
+]
+],
+"p": [
+{
+"e": "갔다 오다 (to go and come back)",
+"s": "하은: 나 잠깐 편의점에 갔다 올게.",
+"v": "qIqn167HrEs",
+"t": "아니거든, 바삭하거든!",
+"ev": "\"야, 나 속이 좀 메슥거려. 화장실 좀 갔다 올게.\""
+},
+{
+"e": "-(으)ㄹ까 싶다 (I'm thinking maybe ~)",
+"s": "서연: 나 오늘은 그냥 집에서 쉴까 싶어. 어제 너무 피곤했거든."
+},
+{
+"e": "-는 바람에 (because of something unexpected)",
+"s": "가는 김에 그 카페에도 들렀는데, 사람이 너무 많이 몰리는 바람에 늦은 거였어요."
+},
+{
+"e": "N 대신 (instead of N)",
+"s": "손에는 딸기 우유 대신 케이크 상자가 있었어요.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "담배 대신에 커피를 마시기 시작했어요."
+}
+]
 }
 };

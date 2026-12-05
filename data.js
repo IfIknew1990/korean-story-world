@@ -7334,6 +7334,367 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 엘리스는 귀찮다는 듯이 소리를 질렀어요.
 `,
   },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #15 (183–186) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "뉴저지에서 만난 제임스", level: "Intermediate 1", episode: 1, title: "",
+    en: "Meeting James in New Jersey",
+    date: "2026-12-06",
+    images: ["m1-15-1.jpg", "m1-15-2.jpg", "m1-15-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ 때 / -았/었을 때",
+      banmal: "-(으)ㄹ 때 / -았/었을 때",
+      note: "-(으)ㄹ 때 = while doing it or on the way (not finished yet). -았/었을 때 = after it's done (for example, after you arrived).",
+      examples: [
+        ["“올 때 비행기에 사람 많았어?”", "Were there a lot of people on the plane on your way here?"],
+        ["“아! 나 지난주에 일본 갔을 때 화과자 샀는데, 그거 가지고 왔어.”", "Oh! I bought some Japanese sweets when I was in Japan last week, and I brought them."],
+      ],
+    },
+    text: `
+제리는 방금 뉴저지에 있는 뉴왁 공항에 도착했어요.
+제임스가 공항까지 (제리를) 마중(을) 나왔어요.
+두 사람은 작년에도 만났지만 몇 년 동안 서로를 본 적이 없는 듯(이) 쉴 새 없이 수다를 떨었어요.
+“올 때 비행기에 사람 많았어?”
+“작년에 올 때보다는 사람이 적었어. 근데 작년에 왔을 때보다 공항이 많이 좋아졌네?”
+“어, 요즘 (공항에) 리모델링하고 있어. 근데 왜 이렇게 짐이 많아?”
+“어, 엄마가 니네 식구 주라고 (하면서) 이것저것 많이 싸 줬어. 불고기도 있어”
+
+[그림]
+
+“그래? 그럼 내일 캠핑 갈 때 가지고 가자. 너 작년에도 캠핑 갈 때 니네 어머니가 만들어 주신 불고기 가지고 갔잖아.”
+“맞아. 그때 너무 많이 먹어서 배탈 났었지. 크크”
+제리가 그때를 기억하며/하면서 웃었어요.
+“아! 나 지난주에 일본 갔을 때 화과자 샀는데, 그거 가지고 왔어.”
+“그래? 아싸~, 다음 주에 학교 갈 때 가지고 가야지.”
+제리는 제임스가 좋아하는 모습이 보기 좋았어요.
+
+[그림]
+
+“그런데 이 차 작년에 캠핑 갈 때 니네 아버지가 운전하시던 차(가) 아니야? 이제 이거 니 차야?”
+“어, 아버지가 새 차(를) 사셔서 이거 나한테 주셨어.”
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #16-1 (187–192) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어느 취준생의 밤", level: "Intermediate 1", episode: 1, title: "50번째 불합격",
+    en: "A Job Seeker's Night",
+    date: "2026-12-06",
+    images: ["m1-16-1-1.jpg", "m1-16-1-2.jpg", "m1-16-1-3.jpg", "m1-16-1-4.jpg", "m1-16-1-5.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-느니 / -(으)ㄹ 바에야",
+      banmal: "-느니 / -(으)ㄹ 바에야",
+      note: "Both mean 'rather than A (which is bad), B is better.' Use them when neither choice is great, but you still pick B.",
+      examples: [
+        ["“대기업만 지원해서 계속 떨어지느니 작은 회사라도 들어가는 게 더 낫지 않을까?”", "Rather than applying only to big companies and failing again and again, wouldn't it be better to join even a small company?"],
+        ["“아니에요, 작은 회사에 들어가서 몇 달 만에 관둘 바에야 처음부터 대기업(에) 들어가는 게 더 나아요, 엄마.”", "No, Mom. Rather than join a small company and quit after a few months, it's better to get into a big company from the start."],
+      ],
+    },
+    text: `
+“하…” 민수의 한숨 소리가 방 안을 가득 채웠다.
+오늘 50번째 불합격 문자를 받았다.
+이번만은 정말 합격할 줄 알았다.
+이제는 더 이상 지원하고 싶은 회사도 없다.
+지친 것이다.
+민수가 절망하면서 담배만 피우던 그때, 전화벨이 울렸다.
+여자친구인 연지였다.
+
+[그림]
+
+“오빠 어떻게 됐어? 합격했어?”
+조심스럽게 연지가 물었다.
+“미안…”
+민수가 한숨을 쉬며 말했다.
+“괜찮아. 또 도전하면 되지. 너무 걱정하지 마. 그래도 우리 이번 여행은 계획대로 가는 거지? 합격하건 안 하건 가기로 했잖아”
+“어… 그래야지”
+자신 없는 목소리로 민수가 대답을 했다.
+
+[그림]
+
+그때 어머니가 노크도 없이 방문을 열고 들어왔다.
+민수는 연지한테 나중에 통화하자고 하면서 전화를 급하게 끊었다.
+민수의 표정을 본 어머니는 불합격을 바로 예감했다.
+“떨어졌냐?”
+“네…”
+
+[그림]
+
+“학교도 좋고 성적도 괜찮은데 왜 취직을 못할까?”
+속상한 마음에 한숨을 쉬며 어머니가 말했다.
+“에이… 엄마, 취직을 못 한다기보다는 안 하는 거지. 대기업에 들어가려고.”
+엄마의 마음을 풀어주려고 민수가 어색한 농담을 해 보았다.
+“대기업만 지원해서 계속 떨어지느니 작은 회사라도 들어가는 게 더 낫지 않을까?”
+“아니에요, 작은 회사에 들어가서 몇 달 만에 관둘 바에야 처음부터 대기업(에) 들어가는 게 더 나아요, 엄마.”
+“알았다. 작은 회사건 큰 회사건 일단 계속 지원해 봐. 너무 속상해하지 말고.”
+아들이 상처받을까 봐 걱정이 된 어머니는 애타는 마음을 억지로 감추며 상냥히 말했다.
+
+[그림]
+
+어머니가 나간 후 민수는 깊은 절망에 빠졌다.
+중소기업에 들어가느니 차라리 백수로 지내는 게 낫다는 것이 민수의 생각이었다.
+연지는 민수가 중소기업에 다니건 대기업에 다니건 상관없다고 했지만 민수의 자존심이 허락을 하지 않았다.
+‘(도)대체 왜 합격이 안 되는 거지?’
+몹시 화가 났다.
+그 회사에 화가 났다기보다는 자기 자신에게 화가 났다.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-1 (218–221) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 1, title: "말과 걸음마",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-1-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-기 시작하다 / -(으)ㄹ 때마다",
+      banmal: "-기 시작해 / -(으)ㄹ 때마다",
+      note: "-기 시작하다 = to start doing something. -(으)ㄹ 때마다 = every time ~.",
+      examples: [
+        ["요즘 아라가 말을 하기 시작했어요.", "These days, Ara has started to talk."],
+        ["아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.", "Every time Ara took a step, the two of them clapped."],
+      ],
+    },
+    text: `
+민준 씨랑 제니 씨한테 아라라는 딸이 있어요.
+아라는 이제 한 살이에요.
+요즘 아라가 말을 하기 시작했어요.
+“맘마”, “아빠” 이런 말들을 해요.
+민준 씨가 너무 좋아서 영상을 찍었어요.
+“자기야, 빨리 와봐! 아라가 또 말한다!”
+
+아라가 걸음마를 뗐어요.
+아직 좀 비틀비틀하지만 혼자 걸어요.
+아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.
+“잘한다, 잘한다! 그렇지! 우리 아라 최고!”
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-2 (222–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 2, title: "잠과 낮잠",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-2-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ 때도 있고 -(으)ㄹ 때도 있다",
+      banmal: "-(으)ㄹ 때도 있고 -(으)ㄹ 때도 있어",
+      note: "Use this to say 'sometimes A, sometimes B.' 어떨 때는 means 'sometimes / at times.'",
+      examples: [
+        ["아라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.", "Ara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't."],
+        ["어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.", "Sometimes she doesn't wake up at all, sometimes only once, and sometimes many times."],
+      ],
+    },
+    text: `
+아라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.
+어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.
+그리고 어떨 때는 수유하면 바로 자는데 어떨 때는 수유를 해도 바로 안 자요.
+낮잠은 하루에 두 번 자요.
+오전에 한 번, 오후에 한 번이에요.
+아라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-3 (226–228) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 3, title: "모유와 분유",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-3-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "먹다 → 먹이다",
+      banmal: "먹여",
+      note: "먹이다 = to feed (to make someone eat). It is the causative form of 먹다.",
+      examples: [
+        ["가끔 분유도 같이 먹여요.", "Sometimes she gives her formula, too."],
+        ["전에는 한국산을 먹였는데 요즘은 엔파밀(미국산)을 먹여요.", "She used to feed her a Korean brand, but these days she feeds her Enfamil (made in the USA)."],
+      ],
+    },
+    text: `
+제니 씨가 아직 아라한테 모유 수유를 해요.
+가끔 분유도 같이 먹여요.
+전에는 한국산을 먹였는데 요즘은 엔파밀(미국산)을 먹여요.
+분유는 베이비브레짜로 타요.
+자동으로 타줘서 너무 편해요.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-4 (229–231) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 4, title: "육아 도우미",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-4-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "먹여 주다 · 재워 주다 (-아/어 주다)",
+      banmal: "먹여 줘 · 재워 줘",
+      note: "-아/어 주다 = to do something for someone. It often goes with causative verbs: 먹이다 (to feed), 재우다 (to put to sleep), 태우다 (to put in, give a ride).",
+      examples: [
+        ["이유식도 먹여 주고, 기저귀도 갈아 줘요.", "She feeds Ara baby food and changes her diapers."],
+        ["낮잠도 재워 줘요.", "She also puts her down for naps."],
+      ],
+    },
+    text: `
+아라는 지금 12개월이에요.
+아라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.
+육아 도우미가 매일 10시에 와요.
+이유식도 먹여 주고, 기저귀도 갈아 줘요.
+낮에는 아라하고 놀아 줘요.
+낮잠도 재워 줘요.
+아라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.
+아라가 도우미 이모를 많이 좋아해요.
+내년에는 어린이집에 보낼 거예요.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-5 (232–234) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 5, title: "그림책",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-5-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)면서 / 신기한 건",
+      banmal: "-(으)면서 / 신기한 건",
+      note: "-(으)면서 = while doing ~ (two things at the same time). 신기한 건 = 'What's amazing is…' Use it to start a surprising fact.",
+      examples: [
+        ["책을 읽어 주면 눈을 반짝이면서 집중해요.", "When someone reads to her, her eyes light up and she focuses."],
+        ["신기한 건, 책장에서 직접 책을 꺼내서 가져와요.", "What's amazing is that she takes books off the shelf and brings them herself."],
+      ],
+    },
+    text: `
+아라는 책 읽어 주는 걸 아주 좋아해요.
+책을 읽어 주면 눈을 반짝이면서 집중해요.
+신기한 건, 책장에서 직접 책을 꺼내서 가져와요.
+요즘은 동물에 관심이 많아요.
+그래서 동물 그림책을 제일 좋아해요.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #19-6 (235–237) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기 아라", level: "Intermediate 1", episode: 6, title: "아라의 하루",
+    en: "Baby Ara",
+    date: "2026-12-06",
+    images: ["m1-19-6-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-기도 하다 / -고 나면",
+      banmal: "-기도 해 / -고 나면",
+      note: "-기도 하다 = also / sometimes do ~. -고 나면 = after (finishing) ~.",
+      examples: [
+        ["날씨가 좋으면 밖에 나가기도 해요.", "If the weather is nice, they sometimes go outside."],
+        ["아라가 아침을 먹고 나면 놀아요.", "After Ara eats breakfast, she plays."],
+      ],
+    },
+    text: `
+아라는 보통 일곱 시쯤 일어나요.
+아침 먹이기 전에 옷을 갈아입혀요.
+여덟 시쯤에는 아침을 먹여요.
+아라가 아침을 먹고 나면 놀아요.
+날씨가 좋으면 밖에 나가기도 해요.
+열 시 반쯤 되면 졸려하기 시작해요.
+열두 시까지 낮잠을 자요.
+낮잠에서 깨면 점심을 먹여요.
+점심 먹고 나서 또 놀아요.
+오후 세 시에서 네 시 사이에 두 번째 낮잠을 자요.
+낮잠에서 깨면 또 놀아요.
+날씨가 좋으면 밖에 나가기도 해요.
+다섯 시 반쯤에 저녁을 준비해서 먹여요.
+여섯 시 반에서 일곱 시 사이에 목욕시키고 책을 읽어 줘요.
+그리고 일곱 시 반에서 여덟 시 사이에 재워요.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #21 (257–263) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "태호의 운전면허 시험", level: "Intermediate 1", episode: 1, title: "",
+    en: "Taeho's Driving Test",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-는데도 / -더라도",
+      banmal: "-는데도 / -더라도",
+      note: "-는데도 = even though (it already happened). -더라도 = even if (it hasn't happened yet).",
+      examples: [
+        ["연습을 정말 많이 했는데도 시험장에만 가면 손이 떨렸어요.", "Even though he practiced a lot, his hands shook every time he got to the test site."],
+        ["이번에 또 떨어지더라도 한 번 더 볼 거야.", "Even if I fail again this time, I'm taking it one more time."],
+      ],
+    },
+    text: `
+태호가 운전면허 시험에서 벌써 세 번이나 떨어졌어요.
+연습을 정말 많이 했는데도 시험장에만 가면 손이 떨렸어요.
+
+준기: 야, 그냥 포기해. 서울에서는 차 없어도 돼.
+태호: 싫어. 이번에 또 떨어지더라도 한 번 더 볼 거야.
+준기: 또 떨어지더라도 본다고? 야, 그렇게 연습했는데도 떨어졌잖아. 이제 그만하는 게 좋을 것 같은데.
+태호: 그래도 하면 할수록 조금씩 나아지는 게 느껴져.
+준기: 하면 할수록 더 긴장되는 거 아니고?
+태호: 이렇게 계속 하다 보면 될 거야.
+태호: 세 번 떨어졌다고 해서 내가 운전을 못 하는 건 아니야.
+그냥 긴장을 많이 하는 거지.
+준기: 알았어. 니 선택이니까 존중할게. 근데 또 떨어지면 나한테 와서 울지 마.
+
+네 번째 시험 날, 태호는 또 손이 떨렸어요.
+그래도 포기하지 않고 끝까지 해냈어요.
+태호: 나 붙었어. 거봐. 나 결국 해냈잖아. 하다 보면 된다고 했잖아.
+준기: 축하해. 근데 사실 나도 다섯 번 떨어졌었다.
+태호: 뭐? 근데 왜 포기하라고 했어?
+준기: 니가 나처럼 고생할까 봐 그랬지.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 1.pptx 중급 1 #22 (264–272) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "딸기 우유 대신 케이크", level: "Intermediate 1", episode: 1, title: "",
+    en: "Cake Instead of Strawberry Milk",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-는 김에",
+      banmal: "-는 김에",
+      note: "-는 김에 = while you're doing A anyway, also do B (since you have the chance).",
+      examples: [
+        ["나가는 김에 딸기 우유 하나만 사 와 줘.", "While you're out, can you grab me a strawberry milk?"],
+        ["가는 김에 그 카페에도 들렀는데, 사람이 너무 많이 몰리는 바람에 늦은 거였어요.", "While she was out, she dropped by that café too, but it got so crowded that she ended up late."],
+      ],
+    },
+    text: `
+하은: 나 잠깐 편의점에 갔다 올게.
+서연: 나가는 김에 딸기 우유 하나만 사 와 줘.
+하은: 또? 니가 좀 나가. 하루 종일 누워만 있잖아.
+서연: 나 오늘은 그냥 집에서 쉴까 싶어. 어제 너무 피곤했거든.
+하은: 그럼 저녁에 역 앞에 새로 생긴 카페 가자.
+거기 진짜 가 볼 만하대. 케이크가 그렇게 맛있대.
+서연: 음… 생각해 볼게. 일단 딸기 우유.
+
+그런데 하은이는 한 시간이 지나도 안 왔어요.
+가는 김에 그 카페에도 들렀는데, 사람이 너무 많이 몰리는 바람에 늦은 거였어요.
+하은이가 문을 열고 들어왔어요.
+손에는 딸기 우유 대신 케이크 상자가 있었어요.
+서연: 딸기 우유는?
+하은: 아, 맞다. 까먹었어.
+서연이는 마음이 좀 상했어요.
+서연: 나 하나만 부탁했잖아. 딱 그거 하나만.
+하은: 미안, 미안. 대신 이거 먹어 봐. 줄 서서 산 거야.
+서연이가 한 입 먹었어요.
+그리고 아무 말도 안 했어요.
+하은: 왜? 맛없어?
+서연: …아니. 오히려 잘됐어. 딸기 우유보다 이게 훨씬 낫네.
+하은: 그치? 오히려 나한테 고마워해야 돼. 줄 설 만했지?
+서연: 응. 근데 이제 나 이거 없으면 못 살 것 같아. 니가 책임져.
+하은: 뭘 책임져?
+서연: 다음 주에도 사 와. 나가는 김에.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
