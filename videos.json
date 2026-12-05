@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-05 09:42 KST",
+ "updated": "2026-12-05 10:37 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -726,6 +726,13 @@
    "letters": [
     "ㅈ"
    ]
+  },
+  "auto_102": {
+   "en": "the more ..., the more ...",
+   "ko": "-(으)면 -(으)ㄹ수록",
+   "letters": [
+    "ㅁ"
+   ]
   }
  },
  "pattern_order": [
@@ -829,7 +836,8 @@
   "auto_98",
   "auto_99",
   "auto_100",
-  "auto_101"
+  "auto_101",
+  "auto_102"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -6130,6 +6138,81 @@
    "pattern_en": "it's ~, but ... / maybe because ~ / you see, ... / telling a story",
    "pattern_ko": "~기는 한데 / ~아/어서 그런지 / -거든(요) / -는 거야",
    "added": "2026-12-03"
+  },
+  {
+   "id": "47vHnJ25CTQ",
+   "url": "https://youtu.be/47vHnJ25CTQ",
+   "title": "하면 할수록 재미있어",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "하면 할수록 재미있어",
+    "유진: 너 요즘에 런닝한다고 들었는데 진짜야?",
+    "수현: 어, 그냥 회사 끝나고 심심해서 회사 사람들하고 같이 시작했는데, (하면) 할수록 (더) 재미있어.",
+    "수현: 너도 할래? 사람이 (많으면) 많을수록 (더) 재미있을 것 같은데.",
+    "유진: 그래? 어디서 하는데?",
+    "수현: 항상 다른 데서 하는데, 너 편한 데로 맞출 수도 있어.",
+    "유진: 나는 회사에서 가까우면 가까울수록 (더) 좋지."
+   ],
+   "en": [
+    "You, these days, I heard that (you) run, is it true?",
+    "I heard you've been running lately. Is that true?",
+    "Yeah, after work (I was) just bored, so (I) started together with people from work, and the more (I) do (it), the more fun (it is).",
+    "Yeah, I was bored after work, so I started with some coworkers, and the more I do it, the more fun it gets.",
+    "You too, want to do (it)? The more people (there are), the more fun it seems (it would be).",
+    "Want to join? I think the more people, the more fun it'll be.",
+    "Really? Where do (you) do it?",
+    "(We) always do (it) at a different place, and (we) can also adjust to a place convenient for you.",
+    "It's always somewhere different, so we can pick a place that works for you.",
+    "As for me, the closer (it is) from the office, the better.",
+    "For me, the closer to work, the better."
+   ],
+   "patterns": [
+    "auto_102"
+   ],
+   "pattern": "auto_102",
+   "pattern_en": "the more ..., the more ...",
+   "pattern_ko": "-(으)면 -(으)ㄹ수록",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "3LkCSpr0cls",
+   "url": "https://youtu.be/3LkCSpr0cls",
+   "title": "많으면 많을수록 좋아",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "많으면 많을수록 좋아",
+    "유진: 너 돈 좀 있냐?",
+    "수현: 갑자기 돈은 왜? 얼마나 필요한데?",
+    "유진: 많으면 많을수록 좋아.",
+    "수현: 음… 다음 달에 나 적금(이) 만기라서 목돈이 좀 생기기는 한데...",
+    "수현: 언제까지 필요한데?",
+    "유진: 빠르면 빠를수록 좋아."
+   ],
+   "en": [
+    "You, do (you) have some money?",
+    "Do you have any money?",
+    "Suddenly, money, why? How much (do you) need?",
+    "Why are you asking about money all of a sudden? How much do you need?",
+    "The more (it is), the better.",
+    "The more, the better.",
+    "Hmm... next month my savings plan matures, so a lump sum of money does come to me, but...",
+    "Hmm... my savings account matures next month, so I will have some money coming in, but...",
+    "Until when (do you) need (it)?",
+    "When do you need it by?",
+    "The faster (it is), the better.",
+    "The sooner, the better."
+   ],
+   "patterns": [
+    "auto_102"
+   ],
+   "pattern": "auto_102",
+   "pattern_en": "the more ..., the more ...",
+   "pattern_ko": "-(으)면 -(으)ㄹ수록",
+   "added": "2026-12-05"
   },
   {
    "id": "momhd8AzhW0",
