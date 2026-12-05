@@ -3624,6 +3624,383 @@ var EPISODES = [
 그래서 (비싼 선물을 사면) (민수가) 여자친구한테 혼나요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #21 (466–467) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 한국어 수업", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Korean Class",
+    date: "2026-12-06",
+    images: ["g2b-21-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어도 돼요 / -(으)면 안 돼요",
+      banmal: "-아/어도 돼 / -(으)면 안 돼",
+      note: "-아/어도 돼요 means something is allowed: \"it's okay to ...\". -(으)면 안 돼요 means it is not allowed: \"you must not ...\".",
+      examples: [
+        ["수업시간에 물을 마셔도 돼요.", "It's okay to drink water during class."],
+        ["그렇지만 음식을 먹으면 안 돼요.", "But you must not eat food."],
+      ],
+    },
+    text: `
+민지가 오늘 ‘한국어 수업’을 들었어요.
+수업 시간에 물을 마셨어요.
+수업시간에 물을 마셔도 돼요.
+그렇지만 음식을 먹으면 안 돼요.
+민지가 수업시간에 하품을 했어요.
+수업시간에 하품을 해도 돼요.
+그렇지만 자면 안 돼요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #22 (472–474) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "BTS 알아요?", level: "Beginner 2", episode: 1, title: "",
+    en: "Do You Know BTS?",
+    date: "2026-12-06",
+    images: ["g2b-22-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-죠? / -네요",
+      banmal: "-지? / -네",
+      note: "-죠? (short for -지요?) asks the listener to agree: \"..., right?\" -네요 shows you have just noticed something or agree: \"Oh, it really is ...!\"",
+      examples: [
+        ["토니: 노래 좋죠?", "Toni: The song is good, right?"],
+        ["미정: 네 좋네요.", "Mijeong: Yes, it really is good!"],
+      ],
+    },
+    text: `
+토니: BTS 알아요?
+미정: 아니요. 몰라요.
+토니: 그래요? 제가 사진(을) 보여 줄게요. 잠깐만요.
+토니가 미정한테 BTS 사진을 보여 줬어요.
+토니: 잘 생겼죠?
+미정: 네 잘 생겼네요.
+
+토니: 블랙핑크 알아요?
+미정: 아니요. 몰라요.
+토니: 그래요? 제가 노래(를) 들려 줄게요. 잠깐만요.
+토니가 미정한테 블랙핑크 노래를 들려 줬어요.
+토니: 노래 좋죠?
+미정: 네 좋네요.
+
+토니: BTS 콘서트 갈 거죠?
+미정: 네 갈 거예요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #23 (500–512) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 토니의 추억", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and Toni's Memories",
+    date: "2026-12-06",
+    images: ["g2b-23-1.jpg", "g2b-23-2.jpg", "g2b-23-3.jpg", "g2b-23-4.jpg", "g2b-23-5.jpg", "g2b-23-6.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ 때 / -았/었을 때",
+      banmal: "-(으)ㄹ 때 / -았/었을 때",
+      note: "-(으)ㄹ 때 means \"when / while (doing)\", often for habits or actions in progress. -았/었을 때 means \"when (something had already happened)\" for a finished action.",
+      examples: [
+        ["그런데 민지가 버스에 탔을 때 누가 민지를 불렀어요.", "But when Minji got on the bus, someone called her."],
+        ["민지는 버스(를) 탈 때 보통 음악을 들어요.", "Minji usually listens to music when she rides the bus."],
+      ],
+    },
+    text: `
+오늘은 일요일이지만 민지가 오늘 도서관에 공부하러 가기로 했어요.
+민지는 보통 집 근처에 있는 도서관에서 공부하지만 오늘은 토니 집 근처에 있는 도서관에서 토니하고 같이 공부하기로 했어요.
+(집에서) 그 도서관까지 버스를 타면 50분 걸리고 지하철을 타면 40분 걸려요.
+그런데 민지는 지하철(을) 타는 거(를) 별로 안 좋아해서 오늘 버스를 타고 가기로 했어요.
+민지가 8시에 집에서 출발했어요.
+8시 10분에 버스 정류장에 도착해서 버스를 기다렸어요.
+(버스를) 기다리는 동안 심심해서 핸드폰 게임을 했어요.
+잠시 후에 버스가 왔어요.
+민지가 핸드폰을 바지 주머니에 넣고 버스에 탔어요.
+그런데 민지가 버스에 탔을 때 누가 민지를 불렀어요.
+
+[그림]
+
+엄마였어요.
+민지가 가방을 안 가지고 가서 엄마가 버스로 급하게 민지 가방을 가지고 왔어요.
+민지가 엄마한테(서) 가방을 받았어요.
+사람들이 민지를 쳐다봤어요.
+조금 창피해서 뒷자리로 갔어요.
+민지는 버스(를) 탈 때 보통 음악을 들어요.
+그래서 오늘도 이어폰을 끼고 음악을 들었어요.
+그런데 너무 졸려서 잠이 들었어요.
+
+[그림]
+
+10분 정도가 지났어요.
+민지가 잠에서 깼어요.
+민지가 (잠에서) 깼을 때, 버스가 이미 성수동에 와(서) 있었어요.
+민지가 버스에서 급하게 내렸어요.
+그런데 (버스에서) 내릴 때 너무 급하게 내려서 발목을 접질렸어요.
+민지가 발목이 너무 아파서 빨리 걷지 못했어요.
+그래서 민지가 도서관에 천천히 걸어갔어요.
+두 사람이 9시에 만나기로 했어요.
+그런데 민지가 도서관에 도착했을 때(는) 벌써 9시 10분이었어요.
+“어? 너 왜 그래?”
+민지가 이상하게 걸어서 토니가 민지를 보고 놀라서 물었어요.
+
+[그림]
+
+“버스에서 내릴 때 발목을 접질렸어.”
+“너 병원(에) 안 가도 돼?”
+“괜찮아. 오늘은 그냥 공부하고 내일 시험 끝나고 병원에 갈 거야.”
+“집에 갈 때는 어떻게 할 거야?”
+“엄마한테 전화했어. 이따가 엄마가 나(를) 데리러 올 거야”
+민지가 발목이 아팠지만 참고 12시까지 도서관에서 공부했어요.
+12시에 민지하고 토니가 식당에 밥을 먹으러 갔어요.
+‘민지 발목’ 때문에 두 사람이 천천히 걸어서 식당에 갔어요.
+식당에 도착해서 라면하고 김밥을 주문했어요.
+
+[그림]
+
+“너 기억 나? 너 초등학교 6학년 때도 발목 다쳤잖아”
+“어, 기억나. 그 때 니가 학교에서 우리 집까지 데려다 줬잖아”
+민지하고 토니가 어렸을 때부터/어릴 때부터 친구예요/였어요.
+민지가 초등학교 6학년 때 토니네 학교로 전학왔어요.
+두 사람이 어렸을 때/어릴 때 키가 아주 컸어요.
+민지가 전학왔을 때 토니가 제일 뒤에 앉아 있었어요.
+그리고 그 때 토니가 짝이 없었어요.
+그래서 민지가 토니하고 같이 앉았어요/앉기 시작했어요.
+민지가 한국으로 이사올 때 미국에서 플레이밍 핫 치토스를 많이 가지고 왔어요.
+플레이밍 핫 치토스는 오리지날 치토스보다 (더) 매워요.
+민지가 그날 토니한테 치토스를 좀 줬어요.
+토니가 너무 좋아했어요.
+그 날 민지가 체육 시간에 발목을 다쳤어요.
+그래서 토니가 민지를 집에/집까지 데려다 줬어요.
+
+[그림]
+
+그날부터 민지하고 토니가 친구가 됐어요.
+“너 중학교 1학년 때 우리 둘이 댄스 대회에서 3등 할 때/ 했을 때(가) 기억 나?”
+민지가 물었어요.
+“어 기억 나. 갑자기 왜 (물어/ 물어봐?)”
+“그 때 진짜 재미있었어. 그치 (그렇지?)?”
+“그치. 재미있었지”
+“중학교 2학년 때 한강에서 캠핑할 때/했을 때(가) 기억 나?”
+“어 기억 나지. 너 근데 오늘 조금 이상하다. 왜 자꾸 옛날 이야기 해?”
+민지가 조금 슬퍼 보였어요.
+“나 이민 가”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #24 (513–514) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "시험 끝난 날", level: "Beginner 2", episode: 1, title: "",
+    en: "The Day the Exam Ended",
+    date: "2026-12-06",
+    images: ["g2b-24-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "A-거나 B",
+      banmal: "A-거나 B",
+      note: "A-거나 B joins two actions with \"or\": do A or do B.",
+      examples: [
+        ["민지는 오늘 축구를 하거나 골프를 칠 거예요.", "Today Minji is going to play soccer or golf."],
+      ],
+    },
+    text: `
+민지는 2주(일) 전부터 ‘영어 시험 공부’를 했어요.
+민지는 오늘 영어 시험을 봤어요/쳤어요.
+오늘 1시에 시험이 끝났어요.
+그래서 민지네 학교 학생들은 이번 주에 시간이 많아요.
+민지는 오늘 축구를 하거나 골프를 칠 거예요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #25 (516–519) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "심심한 민수", level: "Beginner 2", episode: 1, title: "",
+    en: "Bored Minsu",
+    date: "2026-12-06",
+    images: ["g2b-25-1.jpg", "g2b-25-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-고 싶어 하다 / -(으)ㄹ 수 없었어요",
+      banmal: "-고 싶어 해 / -(으)ㄹ 수 없었어",
+      note: "Use -고 싶어 하다 to say what someone else (he/she) wants to do. -(으)ㄹ 수 없었어요 means \"could not\".",
+      examples: [
+        ["(민수가) 민지하고 같이 놀고 싶어 했어요.", "Minsu wanted to hang out with Minji."],
+        ["바빠서 민지가 민수하고 놀 수 없었어요.", "Minji was busy, so she couldn't hang out with Minsu."],
+      ],
+    },
+    text: `
+어제는 일요일이었어요.
+민수가 심심해 했어요.
+(민수가) 민지하고 같이 놀고 싶어 했어요.
+민지하고 같이 놀고 싶어서 민지한테 전화했어요.
+그런데 민지는 세 달 전부터 “TOPIK 공부”를 시작했어요.
+3주(일) 뒤에 TOPIK시험이 있어요.
+그래서 어제 바빴어요.
+바빠서 민지가 민수하고 놀 수 없었어요.
+
+[그림]
+
+민지가 바빠서 민수하고 놀 수 없었어요.
+그래서 민수가 토니한테 전화했어요.
+토니는 한 달 전부터 축구 연습을 시작했어요.
+2주 (일) 뒤에 다른 학교하고 시합이 있었어요.
+그래서 바빴어요.
+바빠서 민수하고 놀 수 없었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #28 (531–534) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 피자 네 조각", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Four Slices of Pizza",
+    date: "2026-12-06",
+    images: ["g2b-28-1.jpg", "g2b-28-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "남기다 / 남다",
+      banmal: "남겼어 / 남았어",
+      note: "남기다 means someone leaves (saves) some food: 민지가 피자를 남겼어요. 남다 means something is left over: 피자가 남았어요.",
+      examples: [
+        ["그렇지만 오늘은 내일 먹으려고 네 조각(을) 남겼어요.", "But today she saved four slices to eat tomorrow."],
+        ["“아, 나 오늘 피자 먹었는데, 네 조각 남았어. 니가 먹어.”", "Minji: Oh, I had pizza today, and there are four slices left. You eat them."],
+      ],
+    },
+    text: `
+민지가 오늘 피자를 주문했어요.
+민지는 피자를 진짜 좋아해서 여덟 조각 다 먹을 수 있어요.
+그렇지만 오늘은 내일 먹으려고 네 조각(을) 남겼어요.
+
+[그림]
+
+그 때 토니가 집에 놀러 왔어요.
+“아, 배고파. 야, 먹을 거 (좀) 있냐?”
+“아, 나 오늘 피자 먹었는데, 네 조각 남았어. 니가 먹어.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #29 (535–536) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "남은 라면", level: "Beginner 2", episode: 1, title: "",
+    en: "The Leftover Ramyeon",
+    date: "2026-12-06",
+    images: ["g2b-29-1.jpg", "g2b-29-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "남다 / 남은 N",
+      banmal: "남았어 / 남은 N",
+      note: "남다 means something is left over. 남은 N means \"the leftover N\".",
+      examples: [
+        ["라면이 반 정도 남았어요.", "About half of the ramyeon was left."],
+        ["민지가 남은 라면을 싱크대에 버렸어요.", "Minji threw the leftover ramyeon into the sink."],
+      ],
+    },
+    text: `
+“엄마, 라면 먹고 싶어요”
+민지가 엄마한테 라면이 먹고 싶다고 했어요.
+그래서 엄마가 (민지한테) 라면을 두 개 끓여 줬어요.
+
+[그림]
+
+민지는 보통 라면을 두 개 먹어요.
+그런데 아까 과자를 먹어서 라면을 다 못 먹었어요.
+라면이 반 정도 남았어요.
+민지가 남은 라면을 싱크대에 버렸어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #30 (537–544) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "게임 벌칙", level: "Beginner 2", episode: 1, title: "",
+    en: "The Game Penalty",
+    date: "2026-12-06",
+    images: ["g2b-30-1.jpg", "g2b-30-2.jpg", "g2b-30-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/zDV5zTmAKBA", "https://youtu.be/uRtQ0Xvehog"],
+    target: {
+      title: "-(으)려고 / -(으)ㄹ 때까지",
+      banmal: "-(으)려고 / -(으)ㄹ 때까지",
+      note: "-(으)려고 means \"in order to\". -(으)ㄹ 때까지 means \"until\". Also see 때리다 (to hit): 한 대 (one hit), 살살 (softly), 세게 (hard).",
+      examples: [
+        ["그래서 (티나가) 복수하려고 자기가 이길 때까지 기다렸어요.", "So, to get revenge, Tina waited until she won."],
+        ["그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.", "So, as the penalty, Tina hit Minji's wrist once."],
+      ],
+    },
+    text: `
+티나가 민지하고 게임을 했어요.
+처음에 티나가 이겼어요.
+그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.
+살살 때렸어요.
+
+[그림]
+
+그 다음에는 민지가 이겼어요.
+민지가 티나(의) 이마를 한 대 때렸어요.
+근데 세게 때렸어요.
+
+[그림]
+
+티나가 화가 났어요.
+그래서 (티나가) 복수하려고 자기가 이길 때까지 기다렸어요.
+마침내 이겨서 티나가 민지의 뺨을 때렸어요.
+진짜 세게 때렸어요.
+민지가 많이 아파했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #31 (545–549) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엄마의 쿠키", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom's Cookies",
+    date: "2026-12-06",
+    images: ["g2b-31-1.jpg", "g2b-31-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/EL0FAHmog2s"],
+    target: {
+      title: "-아/어 달라고 하다 / -당",
+      banmal: "-아/어 달라고 해 / -당",
+      note: "-아/어 달라고 하다 reports a request: \"asked (someone) to do ... for me\". -당 means \"per\": 한 사람당 두 개 = two per person.",
+      examples: [
+        ["어제 저하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든요.", "Yesterday my younger siblings and I begged Mom to make cookies."],
+        ["쿠키를 한 사람당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어요.", "She gave us two cookies each, but it was too few, so I wanted to eat more."],
+      ],
+    },
+    text: `
+어제 저하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든요.
+그래서 엄마가 쿠키를 6 개 만들어서 우리한테 똑같이 나눠 줬어요.
+
+[그림]
+
+쿠키를 한 사람당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어요.
+그래서 엄마한테 더 만들어 달라고 하니까 엄마가 오늘은 안 된다고 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2b #32 (550–555) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "티나의 강아지 쿠키", level: "Beginner 2", episode: 1, title: "",
+    en: "Tina's Dog Cookies",
+    date: "2026-12-06",
+    images: ["g2b-32-1.jpg", "g2b-32-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/f_zus_HmkDM", "https://youtu.be/RELFnmDTdO0"],
+    target: {
+      title: "-(으)ㄹ 줄 모르다 / -아/어 달라고 하다",
+      banmal: "-(으)ㄹ 줄 몰라 / -아/어 달라고 해",
+      note: "-(으)ㄹ 줄 모르다 means \"to not know how to\". -아/어 달라고 하다 reports a request: \"asked for ... / asked someone to do ...\".",
+      examples: [
+        ["근데 만들 줄 몰라서 엄마한테 (쿠키를) 만드는 거(를) 도와달라고 했어요.", "But she didn't know how to make them, so she asked her mom to help her."],
+        ["한 강아지당 두 개(씩) 줬는데 더 달라고 했어요.", "She gave each dog two, but they wanted more."],
+      ],
+    },
+    text: `
+티나한테 강아지가 다섯 마리 있는데 생일이 다 똑같아요.
+어제가 생일이어서 티나가 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었어요.
+근데 만들 줄 몰라서 엄마한테 (쿠키를) 만드는 거(를) 도와달라고 했어요.
+그래서 엄마가 (쿠키를) 만드는 거 도와줬어요.
+
+[그림]
+
+쿠키를 열 개 만들어서 강아지들한테 쿠키를 똑같이 나눠 줬어요.
+한 강아지당 두 개(씩) 줬는데 더 달라고 했어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
