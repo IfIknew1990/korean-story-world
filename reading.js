@@ -34841,5 +34841,836 @@ var READING = {
 "ev": "담배 대신에 커피를 마시기 시작했어요."
 }
 ]
+},
+"웬 호박전이에요? 1": {
+"s": [
+[
+"제리: 웬 호박전이에요?",
+"Jerry: What's with the zucchini pancakes?",
+"Jerry: What kind of zucchini pancakes are these?"
+],
+[
+"엄마: 마트에 갔는데 호박이 세일 하더라구. (그래서 좀 샀지).",
+"Mom: I went to the supermarket, and zucchini was on sale. (So I bought some.)",
+"Mom: I went to the mart, and I saw zucchini was on sale. (So I bought some, of course.)"
+],
+[
+"제리: 아, 그래요? 엘리스하고 같이 갔어요?",
+"Jerry: Oh, really? Did you go with Alice?"
+],
+[
+"엄마: 아니, 엘리스가 갑자기 친구 만나야 된다(고) 하더라구. 그래서 혼자 갔지.",
+"Mom: No, Alice said she suddenly had to meet a friend. So I went alone.",
+"Mom: No, Alice said she suddenly has to meet a friend. So I went by myself, you know."
+]
+],
+"w": [
+[
+"웬",
+"what kind of ~ / why is there ~ (surprise)"
+],
+[
+"호박전",
+"zucchini pancakes"
+],
+[
+"호박",
+"zucchini; pumpkin"
+],
+[
+"마트",
+"supermarket"
+],
+[
+"세일하다",
+"to be on sale"
+],
+[
+"-더라구",
+"I noticed that ~ (spoken -더라고)"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"만나야 되다",
+"to have to meet"
+],
+[
+"혼자",
+"alone"
+],
+[
+"어느 거",
+"which one"
+],
+[
+"누구 거",
+"whose (thing)"
+],
+[
+"거",
+"thing (spoken form of 것)"
+],
+[
+"제 거",
+"mine"
+]
+],
+"p": [
+{
+"e": "웬 ~? (what's with ~? / where did ~ come from?)",
+"s": "제리: 웬 호박전이에요?"
+},
+{
+"e": "-더라구 (I noticed that ~)",
+"s": "마트에 갔는데 호박이 세일 하더라구.",
+"v": "A3gp6p15oaQ",
+"t": "이번에는  100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구",
+"ev": "근데 (바벨이) 나한테 너무 가볍더라구. 그래서 너무 쉽게 들었어."
+},
+{
+"e": "-다고/-라고 하더라구 (he/she said that ~)",
+"s": "엘리스가 갑자기 친구 만나야 된다(고) 하더라구.",
+"v": "yub5cU9E3oI",
+"t": "어제 가족들이랑 다 같이 햄버거를 시켜서 먹었는데 엘리스가 또 햄버거를 다 안 먹고 남긴 거야",
+"ev": "그러니까 엘리스가 자기는 배부르다고 하면서 나한테 자기 거 먹으라고 하더라구."
+}
+]
+},
+"소개팅녀랑 잘 돼 가냐? 1": {
+"s": [
+[
+"제리: 너 요즘에 소개팅녀랑 잘 돼 가냐?",
+"Jerry: So how's it going with the girl from your blind date these days?",
+"Jerry: Are things going well with the blind-date girl these days?"
+],
+[
+"토니: 아니. 더 이상 안 만나려고 (해).",
+"Tony: No. I'm not going to see her anymore."
+],
+[
+"제리: 왜? 완전 니 스타일이라며?",
+"Jerry: Why? I thought you said she was totally your type.",
+"Jerry: Why? You said she was totally your style?"
+],
+[
+"토니: 아니, 걔가 술을 너무 좋아하더라구. 이 때까지 세 번 만났는데 세 번 다 꽐라될 때까지 마셨다니까?",
+"Tony: No, it turns out she likes drinking way too much. We've met three times so far, and all three times she drank until she was wasted. I'm telling you!",
+"Tony: No, I found she likes alcohol too much. Until now we met three times, and all three times she drank until she got wasted, I'm telling you?"
+],
+[
+"제리: 근데 너 이미 알고 있었잖아. 괜찮다며?",
+"Jerry: But you already knew that. You said it was fine, didn't you?"
+],
+[
+"토니: 아니, 나는 맥주만 마시는 줄 알았지. 알고 보니까 완전 소주광이더라구.",
+"Tony: No, I thought she only drank beer. Turns out she's a total soju lover.",
+"Tony: No, I thought she only drinks beer. When I found out, she was a complete soju maniac."
+],
+[
+"토니: 그게 다가 아냐(=아니야). 이 때까지 세 번 만났잖아. 세 번 다 1차로 저녁 먹고 2차로 호프집에 갔거든.",
+"Tony: That's not all. We've met three times, right? All three times we had dinner first and then went to a beer pub.",
+"Tony: That isn't all. Until now we met three times, you know. All three times, as the first round we ate dinner, and as the second round we went to a beer pub, you see."
+],
+[
+"근데 (이 여자가) 한 번도 돈을 안 내는 거야.",
+"But she never paid, not even once. Can you believe it?",
+"But (this woman) doesn't pay money even once, you know."
+],
+[
+"그래서 세번째 만났을 때, 내가 밥 값을 내면서 2차는 얻어 먹을 수 있냐고 농담으로 이야기했더니, 아니… 자기는 데이트 할 때 한 번도 돈을 내 본 적이 없다(고 말하)는 거야.",
+"So the third time we met, I paid for dinner and joked, \"Can you treat me at the second place?\" And she said... she has never once paid on a date!",
+"So when we met the third time, while I paid for the meal I talked as a joke asking if I could get treated for the second round, and no... she says she has never paid money even once on a date."
+],
+[
+"완전 어이 없지 않냐?",
+"Isn't that totally ridiculous?"
+],
+[
+"제리: 어, 진짜 어이 없네.",
+"Jerry: Yeah, that's really ridiculous."
+],
+[
+"토니: 그치? 그래서 나도 n분의 1 안 한거 이번이 처음이라고 했더니 막 똥 씹은 표정 짓는 거 있지.",
+"Tony: Right? So I said this was my first time not splitting the bill too, and you know what? She made a face like she'd bitten into something nasty.",
+"Tony: Right? So when I said it's my first time too not doing 1/n, she made a face like she chewed poop, you know."
+],
+[
+"“2차는 얻어 먹을 수 있는 거죠?ㅋ”",
+"\"So you'll treat me at the second place, right? Haha\""
+],
+[
+"“어… 저는 데이트할 때 한번도 돈을 내본 적이 없는데요?”",
+"\"Um... I've never paid on a date, not even once.\""
+],
+[
+"“그래요? 저도 n분의 1 안 한 거 처음인데요”",
+"\"Really? Well, this is my first time not splitting the bill too.\""
+],
+[
+"(여자가 똥 씹은 표정을 지으면서 아무 말도 안 한다)",
+"(The woman makes a sour face and doesn't say anything.)",
+"(The woman, making a face like she chewed poop, doesn't say any word.)"
+],
+[
+"“......”",
+"\"......\""
+]
+],
+"w": [
+[
+"소개팅녀",
+"the girl from a blind date"
+],
+[
+"잘 돼 가다",
+"to be going well"
+],
+[
+"더 이상",
+"(not) anymore"
+],
+[
+"스타일",
+"type (of person)"
+],
+[
+"걔",
+"he/she (= 그 애)"
+],
+[
+"이때까지",
+"until now, so far"
+],
+[
+"꽐라가 되다",
+"to get wasted (slang)"
+],
+[
+"알고 보니까",
+"it turned out"
+],
+[
+"소주광",
+"soju lover"
+],
+[
+"1차 / 2차",
+"first round / second round (of a night out)"
+],
+[
+"호프집",
+"beer pub"
+],
+[
+"밥값",
+"the bill for a meal"
+],
+[
+"얻어 먹다",
+"to get a meal for free (someone treats you)"
+],
+[
+"농담",
+"joke"
+],
+[
+"진담",
+"serious talk"
+],
+[
+"어이없다",
+"to be ridiculous, absurd"
+],
+[
+"그치",
+"right? (= 그렇지)"
+],
+[
+"n분의 1",
+"splitting the bill equally"
+],
+[
+"씹다",
+"to chew"
+],
+[
+"표정을 짓다",
+"to make a facial expression"
+],
+[
+"똥 씹은 표정",
+"a sour, disgusted face"
+]
+],
+"p": [
+{
+"e": "-다며? / -(이)라며? (but you said ~, didn't you?)",
+"s": "왜? 완전 니 스타일이라며?",
+"r": 1
+},
+{
+"e": "알고 보니까 (it turned out)",
+"s": "알고 보니까 완전 소주광이더라구.",
+"r": 1
+},
+{
+"e": "-는 거야 (and she ~, can you believe it?)",
+"s": "근데 (이 여자가) 한 번도 돈을 안 내는 거야.",
+"r": 2
+},
+{
+"e": "-는 거 있지 (you know what she did?)",
+"s": "막 똥 씹은 표정 짓는 거 있지.",
+"r": 2
+}
+]
+},
+"장화홍련 보러 간 날 1": {
+"s": [
+[
+"A: 나 목요일에 민수랑 모모코랑 영화 보러 다녀왔거든? 뭐 봤는 줄 알아?",
+"A: I went to see a movie with Minsu and Momoko on Thursday. Guess what we saw?",
+"A: On Thursday I went and came back from seeing a movie with Minsu and Momoko, you see? Do you know what we saw?"
+],
+[
+"B: 뭐 봤는데?",
+"B: What did you see?"
+],
+[
+"A: 장화홍련.",
+"A: A Tale of Two Sisters (Janghwa Hongryeon)."
+],
+[
+"B: 어? 그거 옛날 영화 아냐?",
+"B: Huh? Isn't that an old movie?"
+],
+[
+"A: 맞아. 20년도 넘은 영환데 재개봉 한다는 소리 듣고 깜짝 놀랐잖아.",
+"A: Yeah. It's more than 20 years old, so I was so surprised when I heard it was being re-released.",
+"A: Right. It's a movie over 20 years old, and hearing the news that it's re-released, I was really surprised, you know."
+],
+[
+"A: 쨌든 영화 보기 전에 민수랑 코엑스에서 만나기로 해서, 삼성역에서 내려서 코엑스(로) 가는데, 아 삼성역 꽤 복잡하더라.",
+"A: Anyway, I was meeting Minsu at COEX before the movie, so I got off at Samseong Station and headed to COEX, and wow, that station is really confusing.",
+"A: Anyway, since I planned to meet Minsu at COEX before seeing the movie, I got off at Samseong Station and was going to COEX, and ah, Samseong Station was pretty complicated."
+],
+[
+"나 가는 데 좀 헤맸잖아.",
+"I got a little lost on the way.",
+"I wandered a bit going there, you know."
+],
+[
+"B: 아, 거기 요즘에 공사해서 좀 헷갈려.",
+"B: Oh, there's construction there these days, so it's a bit confusing.",
+"B: Oh, they're doing construction there these days, so it's a bit confusing."
+],
+[
+"A: 어, 그렇더라구. 겨우 민수 만나서 영화관으로 올라갔어.",
+"A: Yeah, I noticed. I finally met Minsu, and we went up to the theater."
+],
+[
+"(그 영화관을) 겉에서 볼 땐 영화관(이) 아닌 줄 알았는데, 들어가니까 와.. 팝콘 냄새 죽이더라.",
+"From the outside I didn't think it was a movie theater, but when we went in, wow... the popcorn smelled amazing.",
+"When I saw (the theater) from the outside, I thought it wasn't a movie theater, but when I went in, wow.. the popcorn smell was killing it."
+],
+[
+"다이어트만 아니었어도 폭풍흡입 하는 건데. 아..",
+"If I weren't on a diet, I would have wolfed it all down. Ugh..",
+"If only it weren't for the diet, I would have done storm-suction. Ah.."
+],
+[
+"B: 야, 니가 무슨 다이어트야. 엄청 날씬한데.",
+"B: Hey, why would you need a diet? You're super slim.",
+"B: Hey, what kind of diet are you on? You're very slim."
+],
+[
+"A: 아니야. 니가 몰라서 그래. 나 요즘에 살 많이 쪘어.",
+"A: No. You just don't know. I've gained a lot of weight lately.",
+"A: No. You say that because you don't know. I gained a lot of weight these days."
+],
+[
+"어쨌든 키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구.",
+"Anyway, when I went to buy tickets at the kiosk, the good seats were already sold out."
+],
+[
+"그래서 그나마 괜찮은 자리(를) 사서 자리에 앉아서 모모코를 기다렸어.",
+"So I bought the best seats that were left, sat down, and waited for Momoko.",
+"So I bought the at-least-okay seats, sat in the seats, and waited for Momoko."
+],
+[
+"근데 모모코가 아무리 기다려도 안 오는 거야!!",
+"But no matter how long we waited, Momoko just didn't come!!"
+],
+[
+"제임스가 모모코(가) 길치라고 (말했어).. 그래서 좀 걱정이 됐어.",
+"James told me Momoko is bad with directions.. so I got a little worried.",
+"James (said) that Momoko is a person who gets lost easily.. so I became a bit worried."
+],
+[
+"B: 맞아. 걔 좀 길치야.",
+"B: Right. She's kind of bad with directions."
+],
+[
+"A: 결국엔 영화 시작이 6시인데 6시 넘어서 도착했어.",
+"A: In the end, the movie started at 6, and she got there after 6.",
+"A: In the end, the movie start was 6, and she arrived past 6."
+],
+[
+"B: 근데 보통 영화하기 전에 광고 하지 않아?",
+"B: But don't they usually show ads before the movie?"
+],
+[
+"A: 어, 맞아. 광고 시간이 꽤 길더라. 그래서 영화 시작하기 전에 왔어.",
+"A: Yeah, right. The ads were pretty long. So she got there before the movie started."
+],
+[
+"A: (영화가) 재개봉한 옛날 영화라(서) 크게 기대가 없었는데 민수가 젤 좋아하는 영화라고도 (말)하고 염정아랑 문근영 같은 유명한 배우들도 나온다고(도) (말)해서 좀 기대감이 생겼어.",
+"A: Since it was an old movie being re-released, I didn't expect much, but Minsu said it was his favorite movie, and he also said famous actors like Yum Jung-ah and Moon Geun-young are in it, so I started to look forward to it.",
+"A: Because (the movie) was a re-released old movie, I didn't have big expectations, but Minsu said it's the movie he likes best, and also said famous actors like Yum Jung-ah and Moon Geun-young come out, so some expectation came up."
+],
+[
+"영화 시작 전에 민수가 이 영화 OST 좋아한다고 했는데, 시작할 때 나오는 노래 듣고 ‘아 이 노래~’ 했지.",
+"Before the movie, Minsu said he loves its soundtrack, and when I heard the song at the beginning, I went, \"Oh, this song~\"",
+"Before the movie started, Minsu said he likes this movie's OST, and hearing the song that plays at the start, I went 'Ah, this song~', of course."
+],
+[
+"B: 아, 나도 그 영화 OST 좋다고 들은 것 같아.",
+"B: Oh, I think I've heard that movie's soundtrack is good too."
+],
+[
+"A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약간 지브리 영화 도입부랑 비슷하다 싶었는데 (계속 보니까) 아니더라?….. 완전 반전의 반전…",
+"A: The very beginning felt a bit like the opening of a Ghibli movie, so much that I thought, \"This is a horror movie?\" But (as I kept watching) it wasn't... twist after twist...",
+"A: The first starting part, to the point of thinking 'This is a horror movie?', I felt was a bit similar to a Ghibli movie's opening, but (as I kept watching) it wasn't?..... A complete twist of a twist..."
+],
+[
+"‘어? 살아 있는 게 아니라구? 어? 진짜 사람이 아니었다구? 에? 왜 그렇게 된 건데? 왜? 왜? 왜?’ 싶은 영화였어.",
+"It was the kind of movie that makes you go, \"Huh? She's not alive? Huh? She really wasn't a person? What? How did that happen? Why? Why? Why?\"",
+"It was a movie where I felt, 'Huh? You say she isn't alive? Huh? You say she really wasn't a person? What? Why did it become like that? Why? Why? Why?'"
+],
+[
+"영화가 너무 좋아서 깜짝 놀래키는 부분을 왜 넣었나 싶을 정도였다니까?",
+"The movie was so good that I even wondered why they put in the jump scares, I'm telling you!",
+"The movie was so good that it was to the point of wondering why they put in the parts that startle you, I'm telling you?"
+],
+[
+"좀 더 찾아보고 싶어지는 영화였고 너무 만족스러운 영화였어.",
+"It made me want to look up more about it, and I was really satisfied with it.",
+"It was a movie that makes you want to look up more, and it was a very satisfying movie."
+],
+[
+"역시 유명한 건 그냥 유명한 게 아니구나 싶은(영화였어)?",
+"It was the kind of movie that makes you think, \"Famous things aren't famous for nothing.\"",
+"(It was a movie) where I felt, 'As expected, a famous thing isn't just famous for no reason'?"
+]
+],
+"w": [
+[
+"다녀오다",
+"to go and come back"
+],
+[
+"재개봉하다",
+"to be re-released (a movie)"
+],
+[
+"소리",
+"talk, news (here)"
+],
+[
+"깜짝 놀라다",
+"to be very surprised"
+],
+[
+"어쨌든 (쨌든)",
+"anyway"
+],
+[
+"내리다",
+"to get off"
+],
+[
+"복잡하다",
+"to be crowded, confusing"
+],
+[
+"헤매다",
+"to wander around, get lost"
+],
+[
+"공사하다",
+"to do construction work"
+],
+[
+"헷갈리다",
+"to be confusing"
+],
+[
+"겨우",
+"barely, finally"
+],
+[
+"겉 / 속",
+"outside / inside"
+],
+[
+"죽이다",
+"to be amazing (slang; lit. to kill)"
+],
+[
+"폭풍흡입",
+"wolfing food down (lit. storm suction)"
+],
+[
+"날씬하다",
+"to be slim"
+],
+[
+"살이 찌다",
+"to gain weight"
+],
+[
+"팔리다",
+"to be sold"
+],
+[
+"그나마",
+"at least (not the best, but better)"
+],
+[
+"아무리 -아/어도",
+"no matter how much ~"
+],
+[
+"길치",
+"someone with no sense of direction"
+],
+[
+"결국엔 (결국에는)",
+"in the end"
+],
+[
+"넘다",
+"to go past, exceed"
+],
+[
+"광고",
+"commercial, ad"
+],
+[
+"기대감",
+"expectation"
+],
+[
+"젤 (제일)",
+"the most"
+],
+[
+"도입부",
+"opening part"
+],
+[
+"반전",
+"twist"
+],
+[
+"놀래키다",
+"to startle, scare (spoken)"
+],
+[
+"만족스럽다",
+"to be satisfying"
+],
+[
+"역시",
+"as expected"
+]
+],
+"p": [
+{
+"e": "-거든? (you see / I'm telling you)",
+"s": "나 목요일에 민수랑 모모코랑 영화 보러 다녀왔거든?",
+"r": 1
+},
+{
+"e": "-잖아 (you know)",
+"s": "나 가는 데 좀 헤맸잖아.",
+"r": 1
+},
+{
+"e": "-는 거야 (and then ~, can you believe it?)",
+"s": "근데 모모코가 아무리 기다려도 안 오는 거야!!",
+"r": 2
+},
+{
+"e": "-(이)라고도 하고 -다고도 해서 (because they said ~ and also said ~)",
+"s": "민수가 젤 좋아하는 영화라고도 (말)하고 염정아랑 문근영 같은 유명한 배우들도 나온다고(도) (말)해서 좀 기대감이 생겼어.",
+"r": 3
+}
+]
+},
+"아라의 돌잔치 1": {
+"s": [
+[
+"고모: 어머, 디나 더 예뻐졌네~ 잘 지냈어?",
+"Aunt: Oh my, Dina, you've gotten even prettier! How have you been?"
+],
+[
+"나: 고모님도 잘 지내셨어요? 바쁘신데 와주셔서 감사합니다.",
+"Me: Have you been well too? Thank you for coming even though you're busy.",
+"Me: Aunt, have you also been well? You're busy, but thank you for coming."
+],
+[
+"고모: 아이고, 우리 아라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!",
+"Aunt: Oh my, look at our Ara! How can she look so exactly like her mom? But her eyes are just like her dad's when he was little!",
+"Aunt: Aigo, look at our Ara! How does she so completely take after her mom? Her eye shape is exactly the same as dad's when he was young!"
+],
+[
+"나: 네, 다들 붕어빵이래요. 그래도 웃을 때 아빠 모습도 있는 것 같아요. (웃음)",
+"Me: Yes, everyone says she's my spitting image. But I think when she smiles, you can see her dad in her too. (laughs)",
+"Me: Yes, everyone says she's a fish-shaped bun. Still, when she smiles, it seems there's her dad's look too. (laughter)"
+],
+[
+"고모: 그래, 그래, 엄마 닮아서 피부도 뽀얗고 예쁘네. 벌써 돌이라니 시간 참 빠르다. 그동안 키우느라 고생 많았어.",
+"Aunt: Yes, yes, she takes after her mom, so her skin is fair and pretty. I can't believe she's already one. Time flies. You've worked so hard raising her all this time.",
+"Aunt: Yes, yes, she resembles mom, so her skin is fair and pretty too. Already first birthday, time is really fast. All this time, you had a lot of hardship raising her."
+],
+[
+"아기 엄마: 아니에요. 어머님, 아버님께서 많이 도와주셔서 잘 키울 수 있었어요. 바쁘신데 이렇게 와주셔서 정말 감사합니다.",
+"Baby's mom: Not at all. Mother and Father helped me a lot, so I could raise her well. Thank you so much for coming even though you're busy."
+]
+],
+"w": [
+[
+"고모",
+"aunt (father's sister)"
+],
+[
+"예뻐지다",
+"to become prettier"
+],
+[
+"와주다",
+"to come (for someone)"
+],
+[
+"어쩜",
+"how (on earth) (surprise)"
+],
+[
+"쏙 빼닮다",
+"to look exactly like"
+],
+[
+"닮다",
+"to resemble"
+],
+[
+"눈매",
+"the shape of the eyes"
+],
+[
+"어릴 때",
+"when (someone) was little"
+],
+[
+"똑같다",
+"to be exactly the same"
+],
+[
+"붕어빵",
+"spitting image (lit. fish-shaped bun)"
+],
+[
+"모습",
+"look, appearance"
+],
+[
+"피부",
+"skin"
+],
+[
+"뽀얗다",
+"to be fair and milky (skin)"
+],
+[
+"돌",
+"a baby's first birthday"
+],
+[
+"돌잔치",
+"first birthday party"
+],
+[
+"-라니",
+"I can't believe ~"
+],
+[
+"키우다",
+"to raise (a child)"
+],
+[
+"고생하다",
+"to go through hardship, work hard"
+],
+[
+"어머님, 아버님",
+"mother, father (polite; often in-laws)"
+]
+],
+"p": [
+{
+"e": "쏙 빼닮다 (to look exactly like)",
+"s": "어쩜 이렇게 엄마를 쏙 빼닮았니?"
+},
+{
+"e": "붕어빵이래요 (they say she's a spitting image)",
+"s": "네, 다들 붕어빵이래요."
+},
+{
+"e": "벌써 ~(이)라니 (I can't believe it's already ~)",
+"s": "벌써 돌이라니 시간 참 빠르다."
+},
+{
+"e": "-느라 고생 많았어 (you worked hard ~ing)",
+"s": "그동안 키우느라 고생 많았어."
+}
+]
+},
+"민수의 후회 1": {
+"s": [
+[
+"민수가 민지한테 화를 냈어.",
+"Minsu got angry at Minji."
+],
+[
+"그런데 지금 민수는 후회해.",
+"But now Minsu regrets it.",
+"But now Minsu regrets."
+],
+[
+"“그 말을 하지 말 걸 그랬어.”",
+"\"I shouldn't have said that.\"",
+"\"I should have not said that word.\""
+],
+[
+"민수는 약속에 늦을 뻔했어.",
+"Minsu was almost late for the appointment."
+],
+[
+"급하게 뛰어가다가 넘어질 뻔했어.",
+"Running in a hurry, he almost fell down.",
+"While running in a hurry, he almost fell down."
+],
+[
+"민지 얼굴을 보고 울 뻔했어.",
+"He almost cried when he saw Minji's face.",
+"Seeing Minji's face, he almost cried."
+],
+[
+"민수는 화가 나서 다 말해 버렸어.",
+"Minsu got angry and ended up saying everything.",
+"Minsu got angry, so he went and said it all."
+],
+[
+"민지는 울면서 가 버렸어.",
+"Minji left in tears.",
+"Minji, while crying, went away."
+],
+[
+"그래서 민수는 후회했어.",
+"So Minsu regretted it.",
+"So Minsu regretted."
+]
+],
+"w": [
+[
+"화를 내다",
+"to get angry (at someone)"
+],
+[
+"화가 나다",
+"to get mad"
+],
+[
+"후회하다",
+"to regret"
+],
+[
+"그 말",
+"that remark"
+],
+[
+"사과하다",
+"to apologize"
+],
+[
+"먼저",
+"first"
+],
+[
+"약속",
+"appointment, plans"
+],
+[
+"늦다",
+"to be late"
+],
+[
+"급하게",
+"in a hurry"
+],
+[
+"뛰어가다",
+"to run (to)"
+],
+[
+"넘어지다",
+"to fall down"
+],
+[
+"울다",
+"to cry"
+],
+[
+"얼굴",
+"face"
+],
+[
+"다",
+"all, everything"
+],
+[
+"울면서",
+"while crying"
+],
+[
+"가 버리다",
+"to go away, leave"
+]
+],
+"p": [
+{
+"e": "화를 내다 (to get angry at someone)",
+"s": "민수가 민지한테 화를 냈어.",
+"v": "ep6u4ypk3N4",
+"t": "미주가 강아지를 집에 데리고 왔어요",
+"ev": "엄마가 강아지를 보고 미주한테 화를 냈어요."
+},
+{
+"e": "-지 말 걸 그랬어 (I shouldn't have ~)",
+"s": "“그 말을 하지 말 걸 그랬어.”"
+},
+{
+"e": "-(으)ㄹ 뻔했어 (almost ~)",
+"s": "급하게 뛰어가다가 넘어질 뻔했어."
+},
+{
+"e": "-아/어 버렸어 (ended up ~ / went and ~)",
+"s": "민지는 울면서 가 버렸어."
+}
+]
 }
 };

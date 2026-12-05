@@ -7695,6 +7695,192 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 서연: 다음 주에도 사 와. 나가는 김에.
 `,
   },
+
+  {
+    // 뉴스타일 중급 2.pptx 중급 2 #37 (1–3) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "웬 호박전이에요?", level: "Intermediate 2", episode: 1, title: "",
+    en: "What's with the Zucchini Pancakes?",
+    date: "2026-12-06",
+    images: ["m2-37-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-더라고요 (-더라구요)",
+      banmal: "-더라고 (-더라구)",
+      note: "-더라구 (= -더라고) tells something you saw or found out yourself in the past, like \"I noticed that ~.\" With -다고 하더라구 you pass on what someone said.",
+      examples: [
+        ["마트에 갔는데 호박이 세일 하더라구.", "I went to the supermarket, and zucchini was on sale."],
+        ["엘리스가 갑자기 친구 만나야 된다(고) 하더라구.", "Alice said she suddenly had to meet a friend."],
+      ],
+    },
+    text: `
+제리: 웬 호박전이에요?
+엄마: 마트에 갔는데 호박이 세일 하더라구. (그래서 좀 샀지).
+제리: 아, 그래요? 엘리스하고 같이 갔어요?
+엄마: 아니, 엘리스가 갑자기 친구 만나야 된다(고) 하더라구. 그래서 혼자 갔지.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 2.pptx 중급 2 #38 (4–5, 9–10) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "소개팅녀랑 잘 돼 가냐?", level: "Intermediate 2", episode: 1, title: "",
+    en: "How's It Going with Your Blind Date?",
+    date: "2026-12-06",
+    images: ["m2-38-1.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/momhd8AzhW0", "https://youtu.be/VvdpMBLnkAI"],
+    target: {
+      title: "-다면서요? / -(이)라면서요?",
+      banmal: "-다며? / -(이)라며?",
+      note: "-다며? / -(이)라며? is short for -다면서? / -(이)라면서?. You use it to bring up what the other person said before: \"But you said ~, didn't you?\"",
+      examples: [
+        ["왜? 완전 니 스타일이라며?", "Why? I thought you said she was totally your type."],
+        ["근데 너 이미 알고 있었잖아. 괜찮다며?", "But you already knew that. You said it was fine, didn't you?"],
+      ],
+    },
+    text: `
+제리: 너 요즘에 소개팅녀랑 잘 돼 가냐?
+토니: 아니. 더 이상 안 만나려고 (해).
+제리: 왜? 완전 니 스타일이라며?
+토니: 아니, 걔가 술을 너무 좋아하더라구. 이 때까지 세 번 만났는데 세 번 다 꽐라될 때까지 마셨다니까?
+제리: 근데 너 이미 알고 있었잖아. 괜찮다며?
+토니: 아니, 나는 맥주만 마시는 줄 알았지. 알고 보니까 완전 소주광이더라구.
+
+토니: 그게 다가 아냐(=아니야). 이 때까지 세 번 만났잖아. 세 번 다 1차로 저녁 먹고 2차로 호프집에 갔거든.
+근데 (이 여자가) 한 번도 돈을 안 내는 거야.
+그래서 세번째 만났을 때, 내가 밥 값을 내면서 2차는 얻어 먹을 수 있냐고 농담으로 이야기했더니, 아니… 자기는 데이트 할 때 한 번도 돈을 내 본 적이 없다(고 말하)는 거야.
+완전 어이 없지 않냐?
+제리: 어, 진짜 어이 없네.
+토니: 그치? 그래서 나도 n분의 1 안 한거 이번이 처음이라고 했더니 막 똥 씹은 표정 짓는 거 있지.
+
+“2차는 얻어 먹을 수 있는 거죠?ㅋ”
+“어… 저는 데이트할 때 한번도 돈을 내본 적이 없는데요?”
+“그래요? 저도 n분의 1 안 한 거 처음인데요”
+(여자가 똥 씹은 표정을 지으면서 아무 말도 안 한다)
+“......”
+`,
+  },
+
+  {
+    // 뉴스타일 중급 2.pptx 중급 2 #39 (11–19, 22–27) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "장화홍련 보러 간 날", level: "Intermediate 2", episode: 1, title: "",
+    en: "The Day We Saw A Tale of Two Sisters",
+    date: "2026-12-06",
+    images: ["m2-39-1.jpg", "m2-39-2.jpg", "m2-39-3.jpg", "m2-39-4.jpg", "m2-39-5.jpg", "m2-39-6.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/IZda9ebomtQ", "https://youtu.be/rsnrmAJMlP0", "https://youtu.be/C0F8A9XZf-0"],
+    target: {
+      title: "-더라고요 (-더라구요)",
+      banmal: "-더라 / -더라구",
+      note: "-더라(구) tells about something you saw, heard, or felt yourself in the past. It's very common when you tell a friend about your day.",
+      examples: [
+        ["아 삼성역 꽤 복잡하더라.", "Man, Samseong Station was pretty confusing."],
+        ["좋은 자리는 이미 다 팔렸더라구.", "The good seats were already all sold out."],
+      ],
+    },
+    text: `
+A: 나 목요일에 민수랑 모모코랑 영화 보러 다녀왔거든? 뭐 봤는 줄 알아?
+B: 뭐 봤는데?
+A: 장화홍련.
+B: 어? 그거 옛날 영화 아냐?
+A: 맞아. 20년도 넘은 영환데 재개봉 한다는 소리 듣고 깜짝 놀랐잖아.
+
+[그림]
+
+A: 쨌든 영화 보기 전에 민수랑 코엑스에서 만나기로 해서, 삼성역에서 내려서 코엑스(로) 가는데, 아 삼성역 꽤 복잡하더라.
+나 가는 데 좀 헤맸잖아.
+B: 아, 거기 요즘에 공사해서 좀 헷갈려.
+A: 어, 그렇더라구. 겨우 민수 만나서 영화관으로 올라갔어.
+(그 영화관을) 겉에서 볼 땐 영화관(이) 아닌 줄 알았는데, 들어가니까 와.. 팝콘 냄새 죽이더라.
+다이어트만 아니었어도 폭풍흡입 하는 건데. 아..
+
+[그림]
+
+B: 야, 니가 무슨 다이어트야. 엄청 날씬한데.
+A: 아니야. 니가 몰라서 그래. 나 요즘에 살 많이 쪘어.
+어쨌든 키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구.
+그래서 그나마 괜찮은 자리(를) 사서 자리에 앉아서 모모코를 기다렸어.
+근데 모모코가 아무리 기다려도 안 오는 거야!!
+제임스가 모모코(가) 길치라고 (말했어).. 그래서 좀 걱정이 됐어.
+B: 맞아. 걔 좀 길치야.
+
+[그림]
+
+A: 결국엔 영화 시작이 6시인데 6시 넘어서 도착했어.
+B: 근데 보통 영화하기 전에 광고 하지 않아?
+A: 어, 맞아. 광고 시간이 꽤 길더라. 그래서 영화 시작하기 전에 왔어.
+
+[그림]
+
+A: (영화가) 재개봉한 옛날 영화라(서) 크게 기대가 없었는데 민수가 젤 좋아하는 영화라고도 (말)하고 염정아랑 문근영 같은 유명한 배우들도 나온다고(도) (말)해서 좀 기대감이 생겼어.
+영화 시작 전에 민수가 이 영화 OST 좋아한다고 했는데, 시작할 때 나오는 노래 듣고 ‘아 이 노래~’ 했지.
+B: 아, 나도 그 영화 OST 좋다고 들은 것 같아.
+
+[그림]
+
+A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약간 지브리 영화 도입부랑 비슷하다 싶었는데 (계속 보니까) 아니더라?….. 완전 반전의 반전…
+‘어? 살아 있는 게 아니라구? 어? 진짜 사람이 아니었다구? 에? 왜 그렇게 된 건데? 왜? 왜? 왜?’ 싶은 영화였어.
+영화가 너무 좋아서 깜짝 놀래키는 부분을 왜 넣었나 싶을 정도였다니까?
+좀 더 찾아보고 싶어지는 영화였고 너무 만족스러운 영화였어.
+역시 유명한 건 그냥 유명한 게 아니구나 싶은(영화였어)?
+`,
+  },
+
+  {
+    // 뉴스타일 중급 2.pptx 중급 2 #40 (29) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아라의 돌잔치", level: "Intermediate 2", episode: 1, title: "",
+    en: "Ara's First Birthday Party",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-(이)래요 / -느라(고) 고생하다",
+      banmal: "-(이)래 / -느라(고) 고생했어",
+      note: "-(이)래요 is short for -(이)라고 해요: \"people say it's ~.\" -느라 고생 많았어 thanks someone for the hard work of doing something.",
+      examples: [
+        ["네, 다들 붕어빵이래요.", "Yes, everyone says she's my spitting image."],
+        ["그동안 키우느라 고생 많았어.", "You've worked so hard raising her all this time."],
+      ],
+    },
+    text: `
+고모: 어머, 디나 더 예뻐졌네~ 잘 지냈어?
+나: 고모님도 잘 지내셨어요? 바쁘신데 와주셔서 감사합니다.
+고모: 아이고, 우리 아라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!
+나: 네, 다들 붕어빵이래요. 그래도 웃을 때 아빠 모습도 있는 것 같아요. (웃음)
+고모: 그래, 그래, 엄마 닮아서 피부도 뽀얗고 예쁘네. 벌써 돌이라니 시간 참 빠르다. 그동안 키우느라 고생 많았어.
+아기 엄마: 아니에요. 어머님, 아버님께서 많이 도와주셔서 잘 키울 수 있었어요. 바쁘신데 이렇게 와주셔서 정말 감사합니다.
+`,
+  },
+
+  {
+    // 뉴스타일 중급 2.pptx 중급 2 #43 (37–39) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수의 후회", level: "Intermediate 2", episode: 1, title: "",
+    en: "Minsu's Regret",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-지 말 걸 그랬어요 / -(으)ㄹ 뻔했어요",
+      banmal: "-지 말 걸 그랬어 / -(으)ㄹ 뻔했어",
+      note: "-(으)ㄹ 걸 그랬어 / -지 말 걸 그랬어 means \"I should have / shouldn't have ~\" (regret). -(으)ㄹ 뻔했어 means \"almost did ~\" (but didn't).",
+      examples: [
+        ["“그 말을 하지 말 걸 그랬어.”", "\"I shouldn't have said that.\""],
+        ["민수는 약속에 늦을 뻔했어.", "Minsu was almost late for the appointment."],
+      ],
+    },
+    text: `
+민수가 민지한테 화를 냈어.
+그런데 지금 민수는 후회해.
+“그 말을 하지 말 걸 그랬어.”
+
+민수는 약속에 늦을 뻔했어.
+급하게 뛰어가다가 넘어질 뻔했어.
+민지 얼굴을 보고 울 뻔했어.
+
+민수는 화가 나서 다 말해 버렸어.
+민지는 울면서 가 버렸어.
+그래서 민수는 후회했어.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
