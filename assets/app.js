@@ -171,7 +171,7 @@
       if (!v) return;
       var id = youtubeId(v.youtube);
       if (!id) return problems.push(where + ' video #' + (j + 1) + ' "' + (v.title || '') + '": YouTube link not recognised.');
-      var item = { section: section, tab: tab, title: v.title || 'Untitled video', id: id, date: v.date || '' };
+      var item = { section: section, tab: tab, title: v.title || 'Untitled video', id: id, date: v.date || '', full: v.full ? youtubeId(v.full) : '' };
       if (!byId[id]) byId[id] = item;
       tab.videos.push(item);
       allVideos.push(item);
@@ -308,6 +308,7 @@
       '<a class="tile-link" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener" title="' + esc(v.title) + '">' + thumb(v.id) +
       (videoIsNew(v) ? '<span class="badge-new">New</span>' : '') +
       '<div class="tile-body">' + (label ? '<span class="rail-kind">' + (KIND[v.section] || '') + '</span>' : '') + titleHtml(v.title) + '</div></a>' +
+      (v.full ? '<a class="tile-full" href="https://www.youtube.com/watch?v=' + v.full + '" target="_blank" rel="noopener" aria-label="Full version: ' + name + '">' + icon('external') + '<span>Full version</span></a>' : '') +
       '<div class="tile-actions">' +
       '<button type="button" class="tile-btn" data-copy="' + v.id + '" aria-label="Copy title and link: ' + name + '">' + icon('link') + '<span>Copy</span></button>' +
       '<button type="button" class="tile-btn pick" data-pick="' + v.id + '" aria-pressed="' + picked + '" aria-label="Pick: ' + name + '">' + icon(picked ? 'check' : 'plus') + '<span>' + (picked ? 'Picked' : 'Pick') + '</span></button>' +
