@@ -5079,6 +5079,428 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 지금은 (제리 얼굴이) 상남자 얼굴이에요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #13 (114–115) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아버지의 옛날 동네", level: "Beginner 3", episode: 1, title: "",
+    en: "Dad's Old Neighborhood",
+    date: "2026-12-06",
+    images: ["g3-13-1.jpg", "g3-13-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ + noun / -던 + noun",
+      banmal: "살 집 / 다니던 학교",
+      note: "-(으)ㄹ before a noun points to the future (살 집 = the house we will live in). -던 (or -았/었던) looks back at the past (다니던 학교 = the school I used to go to).",
+      examples: [
+        ["“여기가 다음 달부터 우리가 살 집이야“", "\"This is the house we'll live in starting next month.\""],
+        ["“사실 이 학교는 옛날에 내가 다니던/다녔던/다닌 학교야.”", "\"Actually, this is the school I went to a long time ago.\""],
+      ],
+    },
+    text: `
+제리네 가족이 아버지 회사 때문에 곧 이사가요.
+최근 두달 동안 아버지가 이사갈 집을 찾아 다녔어요.
+드디어 마음에 드는 집을 찾아서 오늘 계약하기로 했어요.
+“저도 따라가도 돼요?”
+“그래, 같이 가자“
+아버지 차를 타고 30분 정도 가다가 어떤 예쁜 집에 도착했는데, 아버지가 그 집을 가리키면서 “여기가 다음 달부터 우리가 살 집이야“ 라고 했어요.
+집 구경이 끝나고 그 집 근처에 있는 어떤 학교에 갔어요 .
+아버지가 그 학교를 가리키면서 “여기가 앞으로 너희들이 다닐 학교야” 라고 말했어요.
+“사실 이 학교는 옛날에 내가 다니던/다녔던/다닌 학교야.”
+
+[그림]
+
+‘학교 구경’을 다 하고 중국집에 갔어요.
+“여기는 아빠가 옛날에 자주 짜장면(을) 먹던/먹었던/먹은 식당인데 주인이 바뀌어서 그런지 맛이 좀 다르네“
+사실 이 동네는 아버지가 옛날에 살던/살았던 동네였어요.
+그래서 아버지가 이 동네에 대한 추억이 많았어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #14 (116–117) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "없어진 수박", level: "Beginner 3", episode: 1, title: "",
+    en: "The Missing Watermelon",
+    date: "2026-12-06",
+    images: ["g3-14-1.jpg", "g3-14-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-던 + noun",
+      banmal: "먹던 수박 / 하던 거",
+      note: "-던 before a noun means something was in the middle of happening and got stopped. 먹던 수박 = the watermelon I was eating (and didn't finish).",
+      examples: [
+        ["그래서 (제리가) 먹던 수박을 식탁 위에 두고 방에 들어가서 전화를 받았어요.", "So Jerry left the watermelon he was eating on the table and went into his room to take the call."],
+        ["“야, 내가 아까 먹던 수박 (못) 봤냐?“", "\"Hey, did you see the watermelon I was eating earlier?\""],
+      ],
+    },
+    text: `
+제리가 부엌에서 수박을 먹고 있었어요.
+그 때 티나한테(서) 전화가 왔어요.
+그래서 (제리가) 먹던 수박을 식탁 위에 두고 방에 들어가서 전화를 받았어요.
+그 때 누가 제리 방(문)을 노크했어요.
+“똑똑” 엘리스였어요.
+“왜?” 제리가 문을 열었어요.
+“아니야, 하던 거 해.” 엘리스가 묘한 표정을 지으면서 문을 닫았어요.
+제리가 전화를 다 하고 다시 부엌으로 왔어요.
+그런데 아까 먹던 수박이 안 보였어요.
+“야, 내가 아까 먹던 수박 (못) 봤냐?“
+
+[그림]
+
+엘리스가 다시 알 수 없는 표정을 지었어요.
+엘리스가 제일 좋아하는 과일은 수박이에요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #15 (118–121) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "강남 데이트", level: "Beginner 3", episode: 1, title: "",
+    en: "A Date in Gangnam",
+    date: "2026-12-06",
+    images: ["g3-15-1.jpg", "g3-15-2.jpg", "g3-15-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-았/었던 + noun / -는 동안",
+      banmal: "지난 번에 갔던 중국집 / 가 있는 동안",
+      note: "-았/었던 (or -(으)ㄴ) before a noun recalls one time in the past: 지난 번에 갔던 중국집 = the Chinese restaurant we went to last time. -는 동안 means 'while'.",
+      examples: [
+        ["두 사람이 타로 점 보고 나서 지난 번에 갔던/간 중국 식당에 갔어요.", "After getting their tarot reading, the two of them went to the Chinese restaurant they had been to last time."],
+        ["제리가 화장실에 가 있는 동안 티나가 제리가 지난 번에 먹은/먹었던/먹던 탕수육하고 자기가 먹은/먹었던/먹던 쟁반짜장을 주문했어요.", "While Jerry was in the bathroom, Tina ordered the sweet and sour pork Jerry had last time and the tray jajangmyeon she had."],
+      ],
+    },
+    text: `
+제리가 오늘 티나하고 강남에서 데이트를 하기로 했어요.
+그래서 오전 11시에 강남역 2번 출구 앞에 있는 (한) 커피숍에서 티나를 만났어요.
+“오늘 먹고 싶은 거 있어?”
+“어, 짜장면 먹고 싶어. 아, 그리고 나 오늘 하고 싶은 거 있어.“
+“뭔데?”
+“타로 카페에서 타로 점 보고 싶어.”
+“그래, 알았어. 타로점 보고 지난 번에 갔던/간 중국집에 갈래? “
+“어, 그래. 그 때 먹었던/먹던(?)/ 먹은 탕수육(이) 진짜 맛있었어.”
+
+[그림]
+
+두 사람이 타로 점 보고 나서 지난 번에 갔던/간 중국 식당에 갔어요.
+식당에 사람들이 많았어요.
+지난 번에 서빙했던/서빙한/서빙하던(?) 직원도 있었어요.
+(그)직원이 하던 일을 멈추고 제리네 테이블로 주문을 받으러 왔어요.
+그런데 제리가 화장실이 너무 급해서 주문을 하지 않고 화장실에 갔어요.
+
+[그림]
+
+“나는 지난 번에 먹었던 거/먹던 거/먹은 거 주문해 줘.”
+제리가 화장실에 가면서 티나한테 부탁했어요.
+제리가 화장실에 가 있는 동안 티나가 제리가 지난 번에 먹은/먹었던/먹던 탕수육하고 자기가 먹은/먹었던/먹던 쟁반짜장을 주문했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #17 (124–135) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "플레이스테이션 약속", level: "Beginner 3", episode: 1, title: "",
+    en: "The PlayStation Plan",
+    date: "2026-12-06",
+    images: ["g3-17-1.jpg", "g3-17-2.jpg", "g3-17-3.jpg", "g3-17-4.jpg", "g3-17-5.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ게요 vs -(으)ㄹ 거예요",
+      banmal: "-(으)ㄹ게 / -(으)ㄹ 거야",
+      note: "-(으)ㄹ게요 is a promise you make to the listener right now (I'll do it). -(으)ㄹ 거예요 tells a plan you already had.",
+      examples: [
+        ["제리: 그래,(그러면 내일 니네 집에) 갈게.", "Jerry: Okay, I'll come (to your place tomorrow)."],
+        ["제리: 그냥 집에서 넷플릭스 볼 거야.", "Jerry: I'm just going to watch Netflix at home."],
+      ],
+    },
+    text: `
+요코가 제리한테 전화를 했어요.
+요코: 내일 뭐 할 거야?
+제리: 그냥 집에서 넷플릭스 볼 거야.
+요코: 그래? 그러면 우리 집에서 놀자. 나 어제 플레이스테이션 5 (를) 샀어.
+제리: 그래,(그러면 내일 니네 집에) 갈게.
+요코: 근데 나 오전에는 태권도 학원에 가. 오후에 보자.
+제리: 그래, 그럼(=그러면) 오후 2시까지 갈게.
+요코: 알았어. 내일 보자.
+제리: 어, 내일 보자~
+제리가 전화를 끊었어요.
+제리가 전화를 끊자마자 토니한테(서) 전화가 왔어요.
+토니: 내일 뭐 해?
+제리: 나 내일 요코 집에 가서 플레이스테이션 할 거야. 너도 (나랑) 같이 가자.
+토니: 그래, 갈게
+
+[그림]
+
+-다음 날-
+제리하고 요코하고 토니가 요코 집에서 플레이스테이션을 했어요.
+게임을 하고 나서 식당에 갔어요.
+
+[그림]
+
+금요일이라서 식당에 사람들이 많았어요.
+“여기요, 주문할게요“.
+제리가 주문을 하려고 식당 직원을 불렀어요.
+“네~”
+“여기(는) 뭐가 맛있어요?”
+“ 다 맛있어요.＂
+“추천 좀 해주세요.”
+“저희 가게는 피자가 맛있어요”
+“그래요? 그러면, 피자로 (주문)할게요”
+- 한 시간 뒤-
+제리하고 친구들이 저녁을 다 먹었어요.
+그리고 제리가 계산을 하려고 카운터로 갔어요.
+카운터에 사람이 없었어요.
+“여기요~, 계산할게요”
+
+[그림]
+
+제리가 친구들하고 저녁을 먹고 나서 집에 왔어요.
+제리가 현관문을 닫자마자 엄마가 화난 목소리로 말했어요.
+“야, 너 오늘 왜 ‘방청소’ 안 했어?”
+“아, 지금 청소할게요.”
+“지금 청소할 거예요. 아까 청소기 배터리가 없었어요“
+제리가 한 시간 동안 방청소를 했어요.
+방청소를 하고 나서 샤워를 했어요.
+
+[그림]
+
+제리가 샤워를 하고 나서 넷플릭스를 보려고 침대에 누웠어요.
+침대에 눕자마자 토니한테(서) 전화가 왔어요.
+사실 토니가 요코를 좋아해요.
+그런데 좋아한다고 아직 말을 못 했어요.
+“(요코한테) 좋아한다고 말 해. (니가) 말 안 하면 요코가 몰라“
+“알았어… 말할게.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #18 (144–146) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "대니랑 엘리스는 뭐 해?", level: "Beginner 3", episode: 1, title: "",
+    en: "What Are Danny and Alice Doing?",
+    date: "2026-12-06",
+    images: ["g3-18-1.jpg", "g3-18-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는 것 같아요",
+      banmal: "-는 것 같아",
+      note: "Use -는 것 같아요 with action verbs to guess what is happening now: 'I think ... / It seems ...'.",
+      examples: [
+        ["“지금 (대니는) 방에서 공부하는 것 같아요“ 라고 제리가 말했어요.", "\"I think (Danny's) studying in his room right now,\" Jerry said."],
+        ["“엘리스는 마당에서 강아지하고 노는 것 같아요.” 라고 제리가 말했어요.", "\"I think Alice is playing with the dog in the yard,\" Jerry said."],
+      ],
+    },
+    text: `
+어머니가 일이 끝나고 집에 왔어요.
+“지금 대니 뭐 하고 있어?” 어머니가 제리한테 물었어요.
+“지금 (대니는) 방에서 공부하는 것 같아요“ 라고 제리가 말했어요.
+
+[그림]
+
+“엘리스는 뭐해?” 라고 어머니가 물었어요.
+“엘리스는 마당에서 강아지하고 노는 것 같아요.” 라고 제리가 말했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #19 (147–149) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어머니의 물김치", level: "Beginner 3", episode: 1, title: "",
+    en: "Mom's Water Kimchi",
+    date: "2026-12-06",
+    images: ["g3-19-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄴ 것 같아요",
+      banmal: "-(으)ㄴ 것 같아",
+      note: "With descriptive verbs (adjectives), use -(으)ㄴ 것 같아요 to say what you think or feel softly: 짠 것 같아요 = I think it's salty.",
+      examples: [
+        ["대니는 “조금 짠 것 같아요“ 라고 말했어요.", "Danny said, \"I think it's a little salty.\""],
+        ["어머니가 제리하고 대니한테 “맛이 어때?” 라고 물었어요.", "Mom asked Jerry and Danny, \"How does it taste?\""],
+      ],
+    },
+    text: `
+오늘 어머니가 물김치를 만들었어요.
+어머니가 제리하고 대니한테 “맛이 어때?” 라고 물었어요.
+제리가 “맛있어요” 라고 대답했어요.
+대니는 “조금 짠 것 같아요“ 라고 말했어요.
+그래서 어머니는 물김치에 물을 조금 더 넣었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #20 (157–159) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어디 있는지 몰라요", level: "Beginner 3", episode: 1, title: "",
+    en: "I Don't Know Where It Is",
+    date: "2026-12-06",
+    images: ["g3-20-1.jpg", "g3-20-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는지 (간접 의문)",
+      banmal: "어디에 있는지 모르겠어",
+      note: "-는지 turns a question into part of a sentence: 대니가 어디에 있는지 = where Danny is. It often goes with 모르다, 묻다 and 알려 주다.",
+      examples: [
+        ["어머니가 (제리한테) 대니가 지금 어디에 있는지 물었어요.", "Mom asked (Jerry) where Danny was."],
+        ["제리가 (자기도) 대니가 어디에 있는지 모르겠다고 했어요.", "Jerry said he didn't know where Danny was (either)."],
+      ],
+    },
+    text: `
+제리가 거실에서 텔레비전을 보고 있었어요.
+그 때 어머니가 집에 돌아왔어요.
+“대니(는) 지금 어디에 있어?“
+어머니가 (제리한테) 대니가 지금 어디에 있는지 물었어요.
+“저도 (대니가 어디에 있는지) 잘 모르겠어요“
+제리가 (자기도) 대니가 어디에 있는지 모르겠다고 했어요.
+
+[그림]
+
+“너 혹시 엄마 핸드폰 봤어? (내가) 핸드폰을 어디에 두었는지 잊어버렸어.“
+엄마가 제리한테 자기 핸드폰이 어디에 있는지 물었어요.
+“저도 못 봤어요. (제가 핸드폰을 ) 보면 (핸드폰이 어디에 있는지) 알려 줄게요”
+제리가 핸드폰을 보면 (엄마한테) (핸드폰이) 어디에 있는지 알려 주겠다고 했어요.
+제리는 텔레비전을 다 보고 자기 방에 들어갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #21 (160–161) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "요코 집에 어떻게 가요?", level: "Beginner 3", episode: 1, title: "",
+    en: "How Do I Get to Yoko's House?",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-는지 + 모르다 / 알려 주다",
+      banmal: "어떻게 가는지 몰라 / 알려 줘",
+      note: "어떻게 가는지 = how to get there. Put -는지 before 모르다 (not know) or 알려 주다 (tell, let someone know).",
+      examples: [
+        ["“나 요코 집에 어떻게 가는지 몰라.“", "Tony: \"I don't know how to get to Yoko's house.\""],
+        ["그래서 제리가 토니한테 요코 집에 어떻게 가는지 알려줬어요.", "So Jerry told Tony how to get to Yoko's house."],
+      ],
+    },
+    text: `
+제리가 내일 토니하고 요코 집에 놀러 가기로 했어요.
+그런데 토니는 요코 집이 어디에 있는지 몰라요.
+“나 요코 집에 어떻게 가는지 몰라.“
+토니가 제리한테 요코 집에 어떻게 가는지 모른다고 말했어요.
+“어떻게 가는지 (좀) 알려 줘“ 토니가 말했어요.
+그래서 제리가 토니한테 요코 집에 어떻게 가는지 알려줬어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #22 (162–163) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "데이트 준비", level: "Beginner 3", episode: 1, title: "",
+    en: "Getting Ready for a Date",
+    date: "2026-12-06",
+    images: ["g3-22-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ지",
+      banmal: "어디서 먹을지 / 뭘 입을지",
+      note: "-(으)ㄹ지 is used for something not decided yet: 어디서 먹을지 = where to eat. It often comes before 정하다 (decide), 고민하다 (think hard about) and 물어보다 (ask).",
+      examples: [
+        ["그런데 (제리가) 오늘 어디서 저녁을 먹을지 아직 못 정했어요.", "But Jerry still hadn't decided where to have dinner tonight."],
+        ["그리고 제리가 오늘 무슨 옷을 입을지 고민 했어요.", "Jerry also thought hard about what to wear today."],
+      ],
+    },
+    text: `
+제리가 오늘 티나하고 저녁 6시에 데이트를 하기로 했어요.
+그런데 (제리가) 오늘 어디서 저녁을 먹을지 아직 못 정했어요.
+그래서 토니한테 전화해서 어디가 좋을지/좋은지 물어봤어요.
+토니가 강남에 있는 한 스테이크집을 추천해 줬어요.
+그리고 제리가 오늘 무슨 옷을 입을지 고민 했어요.
+레스토랑에 가니까 정장을 입고 가기로 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #23 (164–171) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "망설이는 제리", level: "Beginner 3", episode: 1, title: "",
+    en: "Jerry Can't Decide",
+    date: "2026-12-06",
+    images: ["g3-23-1.jpg", "g3-23-2.jpg", "g3-23-3.jpg", "g3-23-4.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ지 (말지) 망설이다 / 결국 -기로 했어요",
+      banmal: "갈지 말지 망설였어 / 결국 가기로 했어",
+      note: "-(으)ㄹ지 (말지) 망설이다 means to hesitate over whether to do something (or not). 결국 -기로 했어요 tells what you finally decided.",
+      examples: [
+        ["그래서 조깅을 갈지 (말지) 잠시 망설였어요.", "So he hesitated for a moment about whether to go jogging (or not)."],
+        ["결국 화해하기로 했어요.", "In the end, he decided to make up with Minsu."],
+      ],
+    },
+    text: `
+제리가 아침에 일어나니까 비가 조금 오고 있었어요.
+그래서 조깅을 갈지 (말지) 잠시 망설였어요.
+결국 조깅을 가기로 했어요.
+조깅을 하고 있는데 비가 더 많이 오기 시작했어요.
+그래서 조깅을 계속할지 그만할지 망설였어요.
+결국 그만하기로 했어요.
+
+[그림]
+
+집에 오니까 엄마가 팬케이크를 만들고 있었어요.
+그래서 팬케이크에 시럽을 발라(서) 한 개 먹었어요.
+너무 맛이 있어서 한 개 더 먹을지 고민했어요.
+그런데 요즘에 단 거(를) 너무 많이 먹는 것 같아서 그만 먹기로 했어요.
+
+[그림]
+
+그 때 전화가 왔어요.
+민수였어요.
+어제 싸운 것 때문에 (민수가) 전화한 것 같았어요.
+제리가 전화를 받을지 (말지) 잠시 망설였어요.
+받기 싫었지만 받았어요.
+
+[그림]
+
+“어”
+“우리 동네에 냉면집(이) 새로 생겼는데 갈래?“
+“… “
+제리가 대답을 할지 망설였어요.
+“그래, 가자“
+결국 가기로 했어요.
+결국 화해하기로 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 3.pptx 기초 3 #24 (173–175) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "편의점 알바 첫날", level: "Beginner 3", episode: 1, title: "",
+    en: "First Day at the Convenience Store",
+    date: "2026-12-06",
+    images: ["g3-24-1.jpg", "g3-24-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는지 물었어요 / -(으)라고 했어요",
+      banmal: "있는지 물었어 / 하라고 했어",
+      note: "To report a question, use -는지 물었어요 (asked whether/where ...). To report an order, use -(으)라고 했어요 (told someone to ...).",
+      examples: [
+        ["그 손님이 (제리한테) 편의점에 타이레놀이 있는지 물었어요.", "The customer asked (Jerry) if the store had Tylenol."],
+        ["사장님이 제리한테 청소를 하라고 했어요.", "The boss told Jerry to clean."],
+      ],
+    },
+    text: `
+제리가 오늘부터 편의점에서 일을 시작했어요.
+한 손님이 편의점에 들어왔어요.
+“(여기) 타이레놀 있어요?”
+그 손님이 (제리한테) 편의점에 타이레놀이 있는지 물었어요.
+“사장님, 우리 타이레놀 있어요?”
+제리가 사장님한테 전화해서 편의점에 타이레놀이 있는지 물었어요.
+사장님이 타이레놀이 있다고 말했어요.
+“어디에 있어요?”
+제리가 사장님한테 타이레놀이 어디에 있는지 물었어요.
+사장님이 타이레놀이 계산대 옆에 있다고 했어요.
+
+[그림]
+
+8시 반이 됐어요.
+사장님한테(서) 전화가 왔어요.
+“이제 슬슬 마무리 해. 청소도 하고”
+사장님이 제리한테 청소를 하라고 했어요.
+그런데 제리가 어디서부터 청소할지 몰랐어요.
+“아, 가르쳐 주지도 않고 어떻게 청소하라는 거야?”
+그래서 청소를 제대로 안 했어요.
+9시에 사장님이 왔어요.
+“야, 이게 뭐야? 일 똑바로 안 해?”
+사장님이 화가 나서 제리한테 똑바로 일을 하라고 했어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
