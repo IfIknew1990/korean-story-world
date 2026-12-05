@@ -2878,6 +2878,405 @@ var EPISODES = [
 그래서 머리를 안 자르고 싶어해요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #2 (353–356) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수의 소개팅", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu's Blind Date",
+    date: "2026-12-06",
+    images: ["g2b-02-1.jpg", "g2b-02-2.jpg", "g2b-02-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "N을/를 좋아해요 / N이/가 좋아요",
+      banmal: "N을/를 좋아해 / N이/가 좋아",
+      note: "좋아해요 is a verb (to like), so the thing you like takes 을/를. 좋아요 is an adjective (to be good/liked), so the thing takes 이/가. When you talk about someone else, use only 좋아해요.",
+      examples: [
+        ["“저는 BTS(를) 좋아해요.”", "I like BTS."],
+        ["“삼겹살 (이) 좋아요?”", "Do you like pork belly?"],
+      ],
+    },
+    text: `
+민수가 소개팅을 했어요.
+(민수는) 커피숍에서 그 남자를 만났어요.
+민수는 그 남자하고 이야기를 많이 했어요.
+남자가 물었어요. “가수 누구 좋아해요?”
+민수가 대답했어요.
+“저는 BTS(를) 좋아해요.”
+남자가 또 물었어요. “과일 뭐 좋아해요?”
+민수가 대답했어요.
+“저는 딸기(를) 좋아해요”
+
+[그림]
+
+민수는 그 남자하고 고깃집에 갔어요.
+그 남자가 물었어요.
+“삼겹살 (이) 좋아요?”
+“네, 좋아요“
+민수가 대답했어요.
+남자가 또 물었어요.
+“맥주가 (더) 좋아요? 소주가 (더) 좋아요?”
+“맥주가 (더) 좋아요＂
+
+[그림]
+
+민수하고 그 남자는 식당에서 이야기를 많이 했어요.
+그 남자가 물었어요.
+“무슨 영화 좋아해요?”
+“저는 한국 공포영화를 좋아해요. (저는) 서양 공포영화는 안 좋아해요.
+저는 한국 귀신이 무서워요. 저는 서양 귀신은 안 무서워요.”
+“그래요? 저는 서양 귀신도 무서워요＂
+“무슨 동물 좋아해요?“
+저는 햄스터를 좋아해요. 저는 햄스터가 귀여워요.
+“아, 그래요? 저는 햄스터가 별로 안 귀여워요”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #3 (357–362) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 큰 개", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and the Big Dog",
+    date: "2026-12-06",
+    images: ["g2b-03-1.jpg", "g2b-03-2.jpg", "g2b-03-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "A-아/어지다 (점점)",
+      banmal: "A-아/어졌어",
+      note: "Add -아/어지다 to an adjective to say something changes: 따뜻하다 (warm) → 따뜻해지다 (to get warm). 점점 means 'little by little'.",
+      examples: [
+        ["낮에는 날씨가 따뜻해졌어요.", "In the afternoon, it got warmer."],
+        ["얼굴이 점점 빨개졌어요.", "His face got redder and redder."],
+      ],
+    },
+    text: `
+오늘 아침에 날씨가 추웠어요.
+너무 추워서 민지가 조깅하러 안 갔어요.
+낮에는 날씨가 따뜻해졌어요.
+그래서 민지가 공원에 조깅을 하러 갔어요.
+처음에는 천천히 달렸어요.
+천천히 숨을 쉬면서 달렸어요.
+
+[그림]
+
+그런데 갑자기 어떤 큰 개가 민지를 따라왔어요.
+민지가 (그 개가) 너무 무서웠어요.
+그래서 빨리 달렸어요.
+점점 숨이 빨라졌어요.
+얼굴이 점점 빨개졌어요.
+그 개가 계속 따라왔어요.
+5분 동안 계속 따라왔어요.
+개가 으르렁대면서 따라왔어요.
+민지가 너무 오래 달렸어요.
+다리가 점점 무거워졌어요.
+‘민지의 달리는 속도’가 점점 느려졌어요.
+민지가 (그 개가) 너무 무서웠어요.
+그렇지만 (민지는) 힘(이) 들어서 더 이상 달릴 수 없었어요.
+
+[그림]
+
+그 때 갑자기 어떤 여자 목소리가 들렸어요.
+“해피야~” “해피야~”
+그 여자가 그 개를 불렀어요.
+그 목소리가 점점 커졌어요.
+민지가 무서웠지만 (뒤를) 돌아봤어요.
+그 개가 어느새 그 여자한테 달려가고 있었어요.
+개의 모습이 점점 작아졌어요.
+민지의 숨소리도 점점 작아졌어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #4 (363–370) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 시험 공부와 데이트", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Study Day and a Date",
+    date: "2026-12-06",
+    images: ["g2b-04-1.jpg", "g2b-04-2.jpg", "g2b-04-3.jpg", "g2b-04-4.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-기로 하다",
+      banmal: "V-기로 했어",
+      note: "Use -기로 하다 to say someone decided, planned, or promised to do something: 택시를 타기로 했어요 = (he) decided to take a taxi.",
+      examples: [
+        ["그래서 택시를 타기로 했어요.", "So he decided to take a taxi."],
+        ["(민지가) 오늘 티나하고 데이트를 하기로 했어요.", "Minji had planned a date with Tina today."],
+      ],
+    },
+    text: `
+민지가 내일 영어 시험이 있어요.
+이 영어 시험이 어려워요
+그래서 오늘 도서관에서 공부(를) 하기로 했어요.
+아침에 도서관에 공부하러 갔어요.
+민지 집에서 도서관이 멀어요.
+지하철로 한 시간 반 걸려요.
+민지 집에서 도서관까지 택시로 40분 (정도) 걸려요.
+그래서 택시를 타기로 했어요.
+민지가 8시 50분에 도서관에 도착했어요.
+9시에 공부를 시작했어요.
+
+[그림]
+
+“아, 맞다!”
+갑자기 데이트 약속이 생각났어요.
+(민지가) 오늘 티나하고 데이트를 하기로 했어요.
+(민지가) 오전 10시에 강남에서 티나하고 (같이) 영화를 보기로 했어요.
+그런데 지금은 9시 반이에요.
+민지는 지금 수원에 있어요.
+수원에서 강남까지 버스로 1 시간 정도 걸려요.
+수원에서 강남까지 차로 35분 정도 걸려요.
+영화 시간까지 30분 남았어요.
+민지가 시간이 (많이) 없었어요.
+그래서 택시를 타고 가기로 했어요.
+민지는 비싸지만 택시를 탔어요.
+
+[그림]
+
+민지가 10시 5분에 영화관 앞에 도착했어요.
+민지가 5분 늦었어요.
+영화가 벌써 시작했어요.
+그래서 티나가 조금 화가 났어요.
+그렇지만 화를 내지(는) 않았어요.
+“미안, 미안” 시간이 없어서 민지가 급하게 사과했어요.
+영화관이 4층에 있었어요.
+처음에는 엘리베이터를 기다렸어요.
+“왜 이렇게 안 와?”
+두 사람은 엘리베이터가 빨리 안 내려와서 에스컬레이터를 타고 올라가기로 했어요.
+
+[그림]
+
+두 사람이 12시까지 영화를 봤어요.
+티나가 배가 고팠어요.
+그래서 스파게티를 먹고 싶어 했어요.
+티나가 “우리 스파게티 먹자” 라고 말했어요.
+그런데 민지가 오늘부터 헬스장에서 웨이트를 (/ 웨이트 트레이닝을) 하기로 했어요.
+“미안, 나 오늘부터 헬스장에서 헬스(를) 하기로 했어.＂
+민지가 티나하고 (같이) 스파게티를 먹으러 안 갔어요.
+혼자 헬스장에 운동하러 갔어요.
+민지는 이상해요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #5 (371–372) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 새해 결심", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's New Year's Resolutions",
+    date: "2026-12-06",
+    images: ["g2b-05-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-기로 (결심)하다",
+      banmal: "V-기로 했어",
+      note: "-기로 하다 can mean 'to make up your mind (to do something)'. Use it for plans and resolutions.",
+      examples: [
+        ["민지가 오늘부터 매일 아침에 조깅을 하기로 했어요.", "Minji decided to go jogging every morning starting today."],
+        ["한 달에 두 번(씩) 등산도 가기로 했어요.", "He also decided to go hiking twice a month."],
+      ],
+    },
+    text: `
+오늘은 새해 첫날이에요.
+민지가 오늘부터 매일 아침에 조깅을 하기로 했어요.
+그리고 하루에 50분(씩) 일본어를 공부하기로 했어요.
+일주일에 세 번(씩) 수영도 배우기로 했어요.
+한 달에 두 번(씩) 등산도 가기로 했어요.
+한 달이 지났어요.
+그런데 민지는 아무것도 안 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #6 (376–377, 526–527) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어머니께 커피 타 드리기", level: "Beginner 2", episode: 1, title: "",
+    en: "Making Coffee for Mom",
+    date: "2026-12-06",
+    images: ["g2b-06-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-아/어 드리다",
+      banmal: "V-아/어 줘",
+      note: "Use -아/어 주다 when you do something for someone. For parents or older people, use the polite 드리다: 커피를 타 드렸어요 = made coffee for her.",
+      examples: [
+        ["그리고 (민지가) 어머니한테 커피를 타 드렸어요.", "Then Minji made coffee for his mother."],
+        ["그래서 민지가 어머니 것도/어머니 거도 끓여 드렸어요.", "So Minji made some for his mother too."],
+      ],
+    },
+    text: `
+“아, 커피 마시고 싶다“
+어머니가 커피를 마시고 싶다고 (말)하셨어요.
+그래서 민지가 물을 끓였어요.
+그리고 (민지가) 어머니한테 커피를 타 드렸어요.
+민지가 자주 라면을 끓여(서) 먹어요.
+아침에 민지가 라면을 끓이고 있었어요.
+그런데 어머니도 라면을 먹고 싶다고 하셨어요.
+그래서 민지가 어머니 것도/어머니 거도 끓여 드렸어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #7 (379–384) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엘리스는 음식을 남겨요", level: "Beginner 2", episode: 1, title: "",
+    en: "Alice Always Leaves Food",
+    date: "2026-12-06",
+    images: ["g2b-07-1.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/6fgBL8GjgeQ", "https://youtu.be/yub5cU9E3oI"],
+    target: {
+      title: "절대 안 V / N을/를 남기다",
+      banmal: "절대 안 V / N을/를 남겨",
+      note: "남기다 means to leave something (like food) instead of finishing it. 절대 + a negative means 'never'.",
+      examples: [
+        ["민지는 절대 음식을 안 남겨요.", "Minji never leaves food on his plate."],
+        ["그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.", "But today, too, Alice didn't finish her hamburger and left some."],
+      ],
+    },
+    text: `
+민지는 절대 음식을 안 남겨요.
+근데 엘리스는 항상 음식을 남겨요.
+오늘 민지가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.
+그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.
+“야, 너 왜 다 안 먹고 남겨?”
+엄마가 짜증난 목소리로 엘리스를 혼냈어요.
+“배불러요. 오빠, 내 거 먹을래?”
+“콜!“
+민지가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #8 (388–389) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "너무 더운 날", level: "Beginner 2", episode: 1, title: "",
+    en: "A Really Hot Day",
+    date: "2026-12-06",
+    images: ["g2b-08-1.jpg", "g2b-08-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-(으)ㄹ까요?",
+      banmal: "V-(으)ㄹ까?",
+      note: "Use -(으)ㄹ까요? to offer or suggest something: 'Shall I ~? / Shall we ~?' The answer can be -자 (let's) or -아/어 줄래? (will you ~ for me?).",
+      examples: [
+        ["“우와… 너무 덥다. 아버지 창문 좀 열까요?”", "Wow... it's so hot. Dad, shall I open the window?"],
+        ["“설탕 넣을까요?”", "Shall I put in sugar?"],
+      ],
+    },
+    text: `
+오늘 날씨가 너무 더웠어요.
+민지가 아버지하고 거실에서 영화를 보고 있었어요.
+“우와… 너무 덥다. 아버지 창문 좀 열까요?”
+“응, 열자”
+그런데 여전히 더웠어요.
+“아직도 덥네. 아버지, 베란다 문도 열까요?”
+“어, 좀 열어 줄래?”
+여전히 더웠어요.
+“아직도 덥네. 아버지, 창문하고 베란다 문 닫고 에어컨 틀까요/켤까요?”
+“그래, 에어컨 틀자/켜자”
+
+[그림]
+
+민지 집 에어컨은 오래 됐어요.
+그래서 여전히 더웠어요.
+민지가 커피를 마시고 싶었어요.
+“아직도 덥네. 아버지, 아이스 커피 드실래요?” 민지가 물었어요.
+“어, 한 잔 만들어 줄래?” 아버지가 대답했어요.
+“설탕 넣을까요?”
+“어, 두 스푼만 넣어줘“
+“얼음 많이 넣을까요?”
+“아니, 조금만 넣어“
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #9 (391–398) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "미주가 배가 아파요", level: "Beginner 2", episode: 1, title: "",
+    en: "Miju Has a Stomachache",
+    date: "2026-12-06",
+    images: ["g2b-09-1.jpg", "g2b-09-2.jpg", "g2b-09-3.jpg", "g2b-09-4.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/s3U9-j2fl3s"],
+    target: {
+      title: "N을/를 데리고 가다 / N을/를 가지고 가다·오다",
+      banmal: "데리고 가 / 가지고 가·와",
+      note: "Use 데리고 가다 when you take a person or an animal somewhere. Use 가지고 가다/오다 when you take or bring a thing.",
+      examples: [
+        ["그래서 엄마가 미주를 작은 병원에 데리고 갔어요.", "So her mom took Miju to a small clinic."],
+        ["아빠가 점집에 현금을 가지고 왔어요.", "Dad brought cash to the fortune-teller's."],
+      ],
+    },
+    text: `
+미주가 아침에 배가 아팠어요.
+점심에도 배가 아팠어요.
+하루 종일 배가 아팠어요.
+다음 날까지 아팠어요.
+이틀 동안 배가 아팠어요.
+그래서 엄마가 미주를 작은 병원에 데리고 갔어요.
+
+[그림]
+
+의사 선생님이 미주를 진찰했어요.
+아무 문제가 없었어요.
+의사 선생님이 “아무 문제도 없어요“ 라고 (말)했어요.
+의사 선생님이 아무 문제도 없다고 (말)했어요.
+그래서 엄마가 미주를 더 큰 병원으로 데리고 갔어요.
+
+[그림]
+
+큰 병원 의사가 미주를 진찰했어요.
+이번에도 아무 문제가 없었어요.
+의사가 “아무 문제도 없어요“ 라고 말했어요.
+의사가 아무 문제도 없다고 말했어요.
+그래서 이번에는 엄마가 미주를 점집에 데리고 갔어요.
+
+[그림]
+
+그런데 엄마가 점집에 현금을 안 가지고 갔어요.
+이 점집은 카드가 안 돼요.
+그래서 아빠한테 전화했어요.
+"나 지금 점집에 있는데, 현금(을) 안 가지고 왔어. 현금 좀 가지고 (여기로) 와.“
+아빠가 점집에 현금을 가지고 왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #10 (399–404) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "미주와 주인 없는 강아지", level: "Beginner 2", episode: 1, title: "",
+    en: "Miju Brings Home a Puppy",
+    date: "2026-12-06",
+    images: ["g2b-10-1.jpg", "g2b-10-2.jpg", "g2b-10-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/ep6u4ypk3N4", "https://youtu.be/nS9T5G3mznQ"],
+    target: {
+      title: "데리고 오다 / 데려다 주다",
+      banmal: "데리고 와 / 데려다 줘",
+      note: "데리고 오다 = to bring a person or animal with you. 데려다 주다 = to take someone (or an animal) to a place for them.",
+      examples: [
+        ["그런데 (강아지가) 너무 귀여워서 (강아지를) 집에 데리고 왔어요.", "The puppy was so cute that she brought it home."],
+        ["태형이가 미주를 학원에 (차로) 데려다 줬어요.", "Taehyung drove Miju to her academy."],
+      ],
+    },
+    text: `
+미주가 강아지를 너무 좋아해요.
+오늘 밖에서 주인(이) 없는 강아지를 봤어요.
+그런데 (강아지가) 너무 귀여워서 (강아지를) 집에 데리고 왔어요.
+“왜 더러운 강아지를 집에 데리고 왔어?“
+엄마가 강아지를 보고 미주한테 화를 냈어요.
+“어디서 데리고 왔어?“
+“공원에서 데리고 왔어요“
+강아지 목에 목걸이가 있었어요.
+목걸이에 전화번호가 있었어요.
+목걸이에 ‘강아지 주인 전화번호’가 있었어요.
+그래서 엄마가 강아지 주인한테 전화했어요.
+
+[그림]
+
+<잠시 뒤>
+“태형아, 이 강아지(를) 주인한테 데려다 줘.”
+엄마가 태형이한테 강아지를 주인한테 데려다 주라고 했어요.
+그래서 태형이가 미주하고 같이 강아지를 주인한테 데려다 줬어요.
+
+[그림]
+
+“오빠, 지금 몇 시야?”
+“지금 4시 반(이야)“
+“아, 나(가) 지금 학원(에) 갈 시간이야. 나(를) 학원(에) 좀 데려다 줘“
+태형이가 미주를 학원에 (차로) 데려다 줬어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
