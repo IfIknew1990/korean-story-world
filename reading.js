@@ -24702,5 +24702,2071 @@ var READING = {
 "s": "“이제 슬슬 마무리 해. 청소도 하고”"
 }
 ]
+},
+"고등학생 같은 손님 1": {
+"s": [
+[
+"한 손님이 편의점에 들어왔어요.",
+"A customer came into the convenience store."
+],
+[
+"그 남자가 어려 보였어요.",
+"The man looked young."
+],
+[
+"고등학생 같이 보였어요.",
+"He looked like a high school student."
+],
+[
+"“말보로 레드 한 갑 주세요”",
+"Customer: A pack of Marlboro Red, please."
+],
+[
+"그 남자가 말보로 레드를 한 갑 달라고 했어요.",
+"The man asked for a pack of Marlboro Red.",
+"The man said to give him one pack of Marlboro Red."
+],
+[
+"“신분증 좀 보여 주세요”",
+"Jerry: Can I see your ID, please?"
+],
+[
+"제리가 남자한테 신분증을 보여 달라고 했어요.",
+"Jerry asked the man to show his ID.",
+"Jerry said to the man to show him his ID."
+],
+[
+"“신분증 안 가지고 왔어요”",
+"Customer: I didn't bring my ID."
+],
+[
+"그 남자가 신분증을 안 가지고 왔다고 했어요.",
+"The man said he hadn't brought his ID."
+],
+[
+"“신분증 가지고 오세요. 안 그러면 담배 못 사요”",
+"Jerry: Please bring your ID. Otherwise, you can't buy cigarettes."
+],
+[
+"제리가 (그 손님한테) 신분증을 가지고 오라고 했어요.",
+"Jerry told (the customer) to bring his ID."
+],
+[
+"“알았어요, 신분증 가지고 올게요”",
+"Customer: Okay, I'll bring my ID."
+],
+[
+"남자가 신분증을 가지고 오겠다고 (말)하고 갔어요.",
+"The man said he would bring his ID and left."
+],
+[
+"십 분 정도(가) 지났어요.",
+"About ten minutes passed."
+],
+[
+"그 남자가 다시 편의점 안으로 들어왔어요.",
+"The man came back into the convenience store."
+],
+[
+"“여기요, 신분증(이)요”",
+"Customer: Here's my ID."
+],
+[
+"남자가 신분증을 보여줬어요.",
+"The man showed his ID."
+],
+[
+"그런데 신분증에 있는 사진이 남자 얼굴하고 조금 달랐어요.",
+"But the photo on the ID looked a little different from the man's face."
+],
+[
+"“어…얼굴이 조금 다른데요?...”",
+"Jerry: Uh... the face looks a little different...?"
+],
+[
+"“어… 내 신분증이 아니네? 아, 죄송해요. 제 신분증인 줄 알았어요. 그거 룸메이트 거예요. 다시 가져 올게요.”",
+"Customer: Oh... this isn't my ID? Oh, I'm sorry. I thought it was mine. It's my roommate's. I'll go get it again."
+],
+[
+"그 남자가 조금 당황해 했어요. 그리고 다시 편의점 밖으로 나갔어요.",
+"The man looked a little flustered. Then he went back out of the store."
+],
+[
+"‘크크크’ 제리가 속으로 웃었어요.",
+"'Hehehe.' Jerry laughed to himself.",
+"'Hehehe.' Jerry laughed inside."
+],
+[
+"(제리는) 고등학생이 형 신분증으로 담배를 사려고 한 거라고 생각했어요.",
+"(Jerry) thought a high school student had tried to buy cigarettes with his older brother's ID."
+],
+[
+"그런데 잠시 후에 그 학생이 다시 나타났어요.",
+"But a little later, the student showed up again."
+],
+[
+"“어? 또 오셨네요?”",
+"Jerry: Oh? You came back again?"
+],
+[
+"“아, 네. 신분증 가지고 왔어요. 여기요”",
+"Customer: Ah, yes. I brought my ID. Here."
+],
+[
+"그 남자는 여권을 가지고 왔어요.",
+"The man had brought his passport."
+],
+[
+"그 여권은 진짜 그 남자 여권이었어요.",
+"The passport really was his."
+],
+[
+"남자(의) 나이는 스물 두 살이었어요.",
+"The man was twenty-two years old.",
+"The man's age was twenty-two."
+],
+[
+"그리고 한국 사람이 아니라 일본 사람이었어요.",
+"And he wasn't Korean. He was Japanese.",
+"And he was not a Korean person but a Japanese person."
+],
+[
+"제리가 조금 놀라서 말했어요.",
+"Jerry was a little surprised and said,"
+],
+[
+"“사실 다시 안 올 줄 알았어요. 고등학생이 형 신분증으로 담배 사려고 하는 줄 알았어요.”",
+"Jerry: Honestly, I thought you wouldn't come back. I thought you were a high school student trying to buy cigarettes with your older brother's ID."
+],
+[
+"“괜찮아요. 고등학생 같이 보인다는 소리 많이 들어요.”",
+"Customer: It's okay. People often tell me I look like a high school student.",
+"Customer: It's okay. I hear the comment that I look like a high school student a lot."
+],
+[
+"“한국말을 너무 잘해서 한국 사람인 줄 알았어요.”",
+"Jerry: You speak Korean so well that I thought you were Korean."
+],
+[
+"“정말요? 감사합니다.”",
+"Customer: Really? Thank you."
+],
+[
+"“한국에 언제 왔어요?”",
+"Jerry: When did you come to Korea?"
+],
+[
+"“2년 전에 왔어요. 금방 일본에 돌아갈 줄 알았는데 벌써 2년이 지났네요. 근데 서울은 원래 겨울에 이렇게 추워요? 저는 도쿄하고 비슷한 줄/비슷할 줄 알았어요.”",
+"Customer: I came two years ago. I thought I'd go back to Japan soon, but two years have already passed. By the way, is Seoul always this cold in winter? I thought it would be similar to Tokyo."
+],
+[
+"그 남자가 추위에 몸을 떨면서 말했어요.",
+"The man said this, shivering in the cold."
+],
+[
+"제리가 6시에 알바를 마치고 집에 왔어요.",
+"Jerry finished his part-time job at six and came home."
+],
+[
+"그런데 집에 아무도 없었어요.",
+"But nobody was home."
+],
+[
+"집에 엄마가 있을 줄 알았는데 없었어요.",
+"He thought his mom would be home, but she wasn't."
+],
+[
+"제리가 방에서 플레이스테이션을 했어요.",
+"Jerry played PlayStation in his room."
+],
+[
+"30분 뒤에 엄마가 돌아왔어요.",
+"Thirty minutes later, his mom came back."
+],
+[
+"“엄마, 밥 주세요. 배고파요.”",
+"Jerry: Mom, give me something to eat. I'm hungry."
+],
+[
+"“밥 안 먹고 왔어? 밥 먹고 올 줄 알고 저녁 준비 안 했는데?”",
+"Mom: You didn't eat? I thought you'd eat before coming home, so I didn't make dinner. (What should we do?)"
+],
+[
+"“그럼, 피자 주문해도 돼요?”",
+"Jerry: Then can I order pizza?"
+],
+[
+"“아버지 금방 올 거야. 그때 주문하자”",
+"Mom: Your dad will be home soon. Let's order then."
+],
+[
+"“어? 아버지(가) 오늘 출장 간 줄 알았는데 안 갔어요?”",
+"Jerry: Huh? I thought Dad went on a business trip today. He didn't go?"
+],
+[
+"“어, 내일 출장 가. 대니 방에 가서 대니 깨울래?”",
+"Mom: No, he goes on the trip tomorrow. Can you go to Danny's room and wake him up?"
+],
+[
+"“어? 집에 아무도 없는 줄 알았는데, 대니(가) 집에 있었어요?”",
+"Jerry: Huh? I thought nobody was home. Danny was home?"
+]
+],
+"w": [
+[
+"손님",
+"customer"
+],
+[
+"편의점",
+"convenience store"
+],
+[
+"어리다",
+"to be young"
+],
+[
+"어려 보이다",
+"to look young"
+],
+[
+"고등학생",
+"high school student"
+],
+[
+"같이 보이다",
+"to look like"
+],
+[
+"담배",
+"cigarette"
+],
+[
+"한 갑",
+"one pack"
+],
+[
+"신분증",
+"ID card"
+],
+[
+"-아/어 달라고 하다",
+"to ask (someone) to do something for you"
+],
+[
+"가지고 오다 = 가져오다",
+"to bring"
+],
+[
+"안 그러면",
+"otherwise"
+],
+[
+"지나다",
+"to pass (time)"
+],
+[
+"당황하다",
+"to be flustered"
+],
+[
+"룸메이트",
+"roommate"
+],
+[
+"속으로 웃다",
+"to laugh to oneself"
+],
+[
+"형",
+"older brother (for a male)"
+],
+[
+"나타나다",
+"to appear; to show up"
+],
+[
+"여권",
+"passport"
+],
+[
+"A가/이 아니라 B",
+"not A but B"
+],
+[
+"놀라다",
+"to be surprised"
+],
+[
+"소리",
+"comment; remark"
+],
+[
+"금방",
+"soon; right away"
+],
+[
+"추위에 몸을 떨다",
+"to shiver in the cold"
+],
+[
+"알바",
+"part-time job"
+],
+[
+"마치다",
+"to finish"
+],
+[
+"아무도 없다",
+"there is no one"
+],
+[
+"주문하다",
+"to order"
+],
+[
+"출장(을) 가다",
+"to go on a business trip"
+],
+[
+"깨우다",
+"to wake (someone) up"
+]
+],
+"p": [
+{
+"e": "-(으)ㄴ/는 줄 알았어요 (I thought (wrongly) that...)",
+"s": "“한국말을 너무 잘해서 한국 사람인 줄 알았어요.”",
+"v": "momhd8AzhW0",
+"t": "너 요즘에 소개팅녀랑 잘 되가냐?",
+"ev": "아니, 나는 (걔가) 맥주만 마시는 줄 알았지. 알고보니까 완전 소주광이더라구."
+},
+{
+"e": "-아/어 달라고 했어요 (asked someone to do something)",
+"s": "제리가 남자한테 신분증을 보여 달라고 했어요.",
+"v": "SEfQFY4nl90",
+"t": "간접화법 5",
+"ev": "아빠, 저 레고 만드는 거 좀 도와주세요. 윤후가 아버지한테 레고 만드는 거 좀 도와달라고 했어요."
+},
+{
+"e": "A-아/어 보이다 (to look ~)",
+"s": "그 남자가 어려 보였어요.",
+"v": "oHG9oL6wS6g",
+"t": "토를 하고 나니까 속이 좀 시원해졌어요",
+"ev": "민수가 운동을 하고 나니까 기분이 좋아 보였어요."
+},
+{
+"e": "A가/이 아니라 B (not A but B)",
+"s": "그리고 한국 사람이 아니라 일본 사람이었어요."
+}
+]
+},
+"토니의 소개팅 1": {
+"s": [
+[
+"“나 (한테/를) 여자 소개해 줘”",
+"Tony: Introduce me to a girl."
+],
+[
+"토니가 제리한테 (자기한테) 여자를 소개해 달라고 했어요.",
+"Tony asked Jerry to introduce him to a girl."
+],
+[
+"“너 아무나 안 만나잖아.”",
+"Jerry: You don't just date anybody, you know."
+],
+[
+"“아니야, 아무나 소개해 줘도 돼.”",
+"Tony: No, you can introduce me to anyone."
+],
+[
+"“너 작년에 소개팅 많이 했잖아. 그런데 아무도 마음에 안 들었어?”",
+"Jerry: You went on lots of blind dates last year. And you didn't like any of them?",
+"Jerry: You did a lot of blind dates last year, you know. But nobody was to your liking?"
+],
+[
+"“…” 토니가 아무 대답도 안 했어요.",
+"\"...\" Tony didn't answer at all.",
+"\"...\" Tony didn't give any answer."
+],
+[
+"“너는 눈이 너무 높아”",
+"Jerry: Your standards are too high.",
+"Jerry: Your eyes are too high."
+],
+[
+"“아니야, 이제 많이 낮아졌어”",
+"Tony: No, they've come down a lot now."
+],
+[
+"“진짜 아무나 소개해 줘도 돼?”",
+"Jerry: Is it really okay if I introduce you to anyone?"
+],
+[
+"“에이… 그래도 사진은 보여줘야지”",
+"Tony: Come on... you still have to show me her photo."
+],
+[
+"제리가 잠시 생각했어요.",
+"Jerry thought for a moment."
+],
+[
+"그리고 (토니한테) 여동생 친구 사진을 보여줬어요.",
+"Then he showed (Tony) a photo of his younger sister's friend."
+],
+[
+"“얘(가) 최근에 남자 친구랑 헤어졌어. 어때? 마음에 들어?”",
+"Jerry: She recently broke up with her boyfriend. What do you think? Do you like her?"
+],
+[
+"“야, ‘아무나’가 아니잖아! 완전 마음에 들어”",
+"Tony: Hey, she's not just 'anyone'! I totally like her."
+],
+[
+"토니가 일주일 뒤에 홍대에 있는 커피숍에서 그 여자를 만났어요.",
+"A week later, Tony met her at a coffee shop in Hongdae."
+],
+[
+"토니가 소개팅녀하고 많은 이야기를 했어요.",
+"Tony talked a lot with his blind date."
+],
+[
+"“무슨 음식 좋아해요?” 토니가 물었어요.",
+"\"What kind of food do you like?\" Tony asked."
+],
+[
+"“아무거나 (다) 잘 먹어요.”",
+"Woman: I eat anything."
+],
+[
+"“취미가 뭐예요?”",
+"Tony: What are your hobbies?"
+],
+[
+"“여행가는 거하고 노래하는 거 좋아해요. 저는 아무데서나 노래해요.” 소개팅녀가 대답했어요.",
+"\"I like traveling and singing. I sing anywhere,\" his date answered."
+],
+[
+"“아, 온라인 게임도 좋아해요. 그런데 학교에서는 아무도 제가 게임을 좋아하는지 몰라요. 아직(제가) 아무한테도 말 안 했어요.” 여자가 계속(해서) 말했어요.",
+"\"Oh, I also like online games. But at school, nobody knows I like games. I haven't told anyone yet,\" she went on."
+],
+[
+"“그런데 요즘에는 시험 때문에 바빠서 게임을 많이 못 해요. 요즘에 주말에 아무데도 못 가고 집에서 공부만 해요. 다음 주에 시험이 끝나면 게임도 하고 여행도 갈 수 있을 것 같아요”",
+"Woman: But these days I'm busy with exams, so I can't play games much. These days I can't go anywhere on weekends, and I only study at home. When my exams finish next week, I think I'll be able to play games and travel too."
+],
+[
+"두 사람이 계속해서 많은 이야기를 했어요.",
+"The two of them kept talking a lot."
+],
+[
+"소개팅녀가 토니가 마음에 든 것 같았어요.",
+"It seemed his date liked Tony."
+],
+[
+"“핸드폰 좀 주세요.” 여자가 말했어요.",
+"\"Can I have your phone?\" the woman said."
+],
+[
+"토니가 여자한테 자기 핸드폰을 줬어요.",
+"Tony gave her his phone."
+],
+[
+"“이거 제 번호예요. 같이 게임하고 싶으면 아무 때나 연락해요.”",
+"Woman: This is my number. If you want to play games together, contact me anytime."
+]
+],
+"w": [
+[
+"소개하다",
+"to introduce"
+],
+[
+"소개해 주다",
+"to set someone up (with someone)"
+],
+[
+"-아/어 달라고 하다",
+"to ask (someone) to do something for you"
+],
+[
+"아무나",
+"anyone"
+],
+[
+"아무도 + 안/못",
+"no one"
+],
+[
+"아무 대답도 안 하다",
+"to give no answer at all"
+],
+[
+"아무거나",
+"anything"
+],
+[
+"아무데서나",
+"anywhere"
+],
+[
+"아무데도 + 안/못",
+"nowhere"
+],
+[
+"아무한테도",
+"(to) no one"
+],
+[
+"아무 때나",
+"anytime"
+],
+[
+"-잖아",
+"..., you know"
+],
+[
+"소개팅",
+"blind date"
+],
+[
+"소개팅녀",
+"blind-date woman"
+],
+[
+"마음에 들다",
+"to like; to be satisfied with"
+],
+[
+"눈이 높다",
+"to have high standards; to be picky"
+],
+[
+"낮아지다",
+"to get lower"
+],
+[
+"그래도",
+"even so; still"
+],
+[
+"-아/어야지",
+"should (of course)"
+],
+[
+"잠시",
+"for a moment"
+],
+[
+"얘",
+"this person (casual)"
+],
+[
+"최근에",
+"recently"
+],
+[
+"헤어지다",
+"to break up"
+],
+[
+"완전",
+"totally"
+],
+[
+"취미",
+"hobby"
+],
+[
+"계속(해서)",
+"continuously; on and on"
+],
+[
+"시험",
+"exam"
+],
+[
+"연락하다",
+"to contact"
+],
+[
+"번호",
+"(phone) number"
+]
+],
+"p": [
+{
+"e": "아무나 (anyone)",
+"s": "“아니야, 아무나 소개해 줘도 돼.”",
+"r": 1
+},
+{
+"e": "아무도 + 안 (no one)",
+"s": "“너 작년에 소개팅 많이 했잖아. 그런데 아무도 마음에 안 들었어?”",
+"r": 2
+},
+{
+"e": "-잖아 (..., you know)",
+"s": "“너 아무나 안 만나잖아.”",
+"r": 1
+},
+{
+"e": "아무 때나 (anytime)",
+"s": "“이거 제 번호예요. 같이 게임하고 싶으면 아무 때나 연락해요.”"
+}
+]
+},
+"제리의 꼬이는 하루 1": {
+"s": [
+[
+"제리는 매일 일찍 일어나서 학교에 가요.",
+"Every day, Jerry gets up early and goes to school."
+],
+[
+"그런데 오늘은 늦게 일어났어요.",
+"But today he woke up late."
+],
+[
+"제리는 밥을 안 먹고 집을 나왔어요.",
+"Jerry left home without eating."
+],
+[
+"버스 정류장에서 3000번 버스를 타려고 했어요.",
+"He was going to take the number 3000 bus at the bus stop."
+],
+[
+"그런데 버스가 오지 않았어요.",
+"But the bus didn't come."
+],
+[
+"그래서 지하철 역에 갔어요.",
+"So he went to the subway station."
+],
+[
+"그런데 지갑을 안 가지고 왔어요.",
+"But he hadn't brought his wallet."
+],
+[
+"그래서 다시 집에 갔어요.",
+"So he went back home."
+],
+[
+"시간이 없어서 택시를 탔어요.",
+"He didn't have time, so he took a taxi."
+],
+[
+"그런데 차가 많이 막혔어요.",
+"But the traffic was really bad.",
+"But the cars were very blocked."
+],
+[
+"그래서 학교에 늦었어요.",
+"So he was late for school."
+],
+[
+"제리는 점심 시간에 맥도날드에 갔어요.",
+"At lunchtime, Jerry went to McDonald's."
+],
+[
+"그런데 불고기 버거가 없었어요.",
+"But they didn't have the bulgogi burger.",
+"But there was no bulgogi burger."
+]
+],
+"w": [
+[
+"매일",
+"every day"
+],
+[
+"일찍",
+"early"
+],
+[
+"늦게",
+"late"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"집을 나오다",
+"to leave home"
+],
+[
+"버스 정류장",
+"bus stop"
+],
+[
+"타다",
+"to ride; to take (a bus, taxi)"
+],
+[
+"-(으)려고 하다",
+"to try to; to be going to"
+],
+[
+"지하철 역",
+"subway station"
+],
+[
+"지갑",
+"wallet"
+],
+[
+"가지고 오다",
+"to bring"
+],
+[
+"다시",
+"again; back"
+],
+[
+"시간이 없다",
+"to have no time"
+],
+[
+"택시",
+"taxi"
+],
+[
+"차가 막히다",
+"traffic is heavy"
+],
+[
+"늦다",
+"to be late"
+],
+[
+"점심 시간",
+"lunchtime"
+],
+[
+"맥도날드",
+"McDonald's"
+],
+[
+"불고기 버거",
+"bulgogi burger"
+],
+[
+"그런데",
+"but; but then"
+],
+[
+"그래서",
+"so"
+]
+],
+"p": [
+{
+"e": "그런데 (but then, something unexpected)",
+"s": "그런데 버스가 오지 않았어요.",
+"v": "0bjJatCxJWM",
+"t": "돈이 2천원 밖에 없었어요",
+"ev": "그런데 편의점에 김치김밥밖에 없었어요."
+},
+{
+"e": "-(으)려고 했어요 (was going to; tried to)",
+"s": "버스 정류장에서 3000번 버스를 타려고 했어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요."
+},
+{
+"e": "차가 막히다 (traffic is heavy)",
+"s": "그런데 차가 많이 막혔어요."
+}
+]
+},
+"제리가 대신 받은 전화 1": {
+"s": [
+[
+"대니가 밖에서 집에 있는 엄마한테 전화했어요.",
+"Danny called his mom at home from outside."
+],
+[
+"엄마가 설거지를 하고 있어서 제리가 대신 받았어요.",
+"Mom was doing the dishes, so Jerry answered instead."
+],
+[
+"“여보세요” 제리가 전화를 받아서 말했어요.",
+"\"Hello,\" Jerry said, answering the phone."
+],
+[
+"“엄마 바빠?” 대니가 물었어요.",
+"\"Is Mom busy?\" Danny asked."
+],
+[
+"“어, 지금 설거지 해. 왜?” 제리가 대답했어요.",
+"\"Yeah, she's doing the dishes now. Why?\" Jerry answered."
+],
+[
+"“엄마한테 언제 (엄마가) 나 데리러 오는지 좀 물어봐죠”",
+"Danny: Ask Mom when she's coming to pick me up."
+],
+[
+"“엄마~ 대니가 언제 자기 데리러 오냬요.” 제리가 엄마한테 물었어요.",
+"\"Mom~ Danny's asking when you're coming to pick him up,\" Jerry asked his mom."
+],
+[
+"“지금 간다고 (말)해~” 라고 엄마가 대답했어요.",
+"\"Tell him I'm going now~\" Mom answered."
+],
+[
+"“엄마가 지금 간대”",
+"Jerry: Mom says she's going now."
+],
+[
+"“엄마한테 출발할 때 전화하라고 말해줘” 대니가 제리한테 말했어요.",
+"\"Tell Mom to call me when she leaves,\" Danny said to Jerry."
+],
+[
+"“엄마~ (대니가) 출발할 때 전화하래요~”",
+"Jerry: Mom~ (Danny) says to call him when you leave~"
+],
+[
+"“알았다고 (말)해~” 엄마가 제리한테 말했어요.",
+"\"Tell him okay~\" Mom said to Jerry.",
+"\"Tell him that I got it~\" Mom said to Jerry."
+],
+[
+"“엄마가 알았대” 제리가 그렇게 말하고 전화를 끊었어요.",
+"\"Mom says okay,\" Jerry said, and hung up."
+],
+[
+"제리가 대니 전화를 끊자마자 아버지한테서 전화가 왔어요.",
+"As soon as Jerry hung up on Danny, his dad called."
+],
+[
+"“엄마 뭐 해?”",
+"Dad: What's Mom doing?"
+],
+[
+"“지금 설거지 해요”",
+"Jerry: She's doing the dishes now."
+],
+[
+"“엄마한테 오늘 밖에서 외식하자고 (말)해 줄래?”",
+"Dad: Could you tell Mom we should eat out tonight?"
+],
+[
+"“네~잠깐만요”",
+"Jerry: Okay~ just a moment."
+],
+[
+"“엄마~ 아빠가 오늘 외식하재요~”",
+"Jerry: Mom~ Dad says let's eat out tonight~"
+],
+[
+"“갑자기? 어디서?”",
+"Mom: All of a sudden? Where?"
+],
+[
+"“아빠, 엄마가 어디서 먹냬요.”",
+"Jerry: Dad, Mom's asking where you're eating."
+],
+[
+"“회사 앞에 있는 일식 집에서 스시 먹자고 (말)해”",
+"Dad: Tell her let's have sushi at the Japanese restaurant in front of my office."
+],
+[
+"“엄마~ 아빠가 회사 앞에 있는 일식 집에서 스시 먹재요~”",
+"Jerry: Mom~ Dad says let's have sushi at the Japanese restaurant in front of his office~"
+],
+[
+"“몇 시에 만날지 물어 봐”",
+"Mom: Ask him what time we'll meet."
+],
+[
+"“아빠, 엄마가 몇 시에 만날 거냬요”",
+"Jerry: Dad, Mom's asking what time you'll meet."
+],
+[
+"“7시까지 회사 앞으로 오라고 (말)해죠”",
+"Dad: Tell her to come to the front of my office by seven."
+],
+[
+"“엄마~ 아빠가 7시까지 회사 앞으로 오래요~”",
+"Jerry: Mom~ Dad says to come to the front of his office by seven~"
+]
+],
+"w": [
+[
+"전화하다",
+"to call"
+],
+[
+"설거지(를) 하다",
+"to do the dishes"
+],
+[
+"대신",
+"instead"
+],
+[
+"전화를 받다",
+"to answer the phone"
+],
+[
+"전화를 끊다",
+"to hang up"
+],
+[
+"데리러 오다",
+"to come to pick (someone) up"
+],
+[
+"물어보다",
+"to ask"
+],
+[
+"물어봐 줘 / 물어봐죠",
+"ask (for me) (물어봐죠 is spoken only)"
+],
+[
+"-냬요 = -냐고 했어요",
+"(someone) asked"
+],
+[
+"-대요 = -다고 했어요",
+"(someone) said"
+],
+[
+"-래요 = -라고 했어요",
+"(someone) told (me) to"
+],
+[
+"-재요 = -자고 했어요",
+"(someone) suggested"
+],
+[
+"출발하다",
+"to leave; to set off"
+],
+[
+"-자마자",
+"as soon as"
+],
+[
+"-한테서 전화가 오다",
+"to get a call from"
+],
+[
+"외식하다",
+"to eat out"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"일식 집",
+"Japanese restaurant"
+],
+[
+"스시",
+"sushi"
+],
+[
+"회사 앞",
+"in front of the office"
+],
+[
+"잠깐만요",
+"just a moment"
+]
+],
+"p": [
+{
+"e": "-대 (says that...)",
+"s": "“엄마가 지금 간대”",
+"v": "SEfQFY4nl90",
+"t": "간접화법 5",
+"ev": "\"민수가 같이 부산에 가자고 해놓고 갑자기 안 간대요.\""
+},
+{
+"e": "-냬요 (is asking...)",
+"s": "“아빠, 엄마가 어디서 먹냬요.”"
+},
+{
+"e": "-재요 (suggests that we...)",
+"s": "“엄마~ 아빠가 오늘 외식하재요~”"
+},
+{
+"e": "-자마자 (as soon as)",
+"s": "제리가 대니 전화를 끊자마자 아버지한테서 전화가 왔어요."
+}
+]
+},
+"할머니가 갑자기 오셨어요 1": {
+"s": [
+[
+"제리는 오늘 아침에 밥 먹고 나서 방에서 음악을 들었어요.",
+"This morning, after eating, Jerry listened to music in his room."
+],
+[
+"9시쯤에 할머니가 오셨어요.",
+"Around nine, his grandma came."
+],
+[
+"할머니는 부산에 사시는데 갑자기 예고 없이 오셨어요.",
+"His grandma lives in Busan, but she came suddenly, without any notice."
+],
+[
+"“어쩐 일이세요?” 제리가 물었어요.",
+"\"What brings you here?\" Jerry asked."
+],
+[
+"“어, 오늘 친구들하고 서울에 놀러 왔다가 잠깐 들렀어.”",
+"Grandma: Oh, I came to Seoul with my friends today, so I stopped by for a minute.",
+"Grandma: Oh, I came to Seoul to have fun with my friends today, and on the way I dropped by for a moment."
+],
+[
+"할머니가 제리 어머니한테 김치를 주셨어요.",
+"Grandma gave Jerry's mother some kimchi."
+],
+[
+"“할머니, 저 다음 주에 부산에 출장 가요”",
+"Jerry: Grandma, I'm going to Busan on a business trip next week."
+],
+[
+"“그래? 부산 오면 들러”",
+"Grandma: Really? Stop by when you come to Busan."
+],
+[
+"“네, 꼭 들를게요”",
+"Jerry: Yes, I'll definitely stop by."
+],
+[
+"할머니는 다시 친구분들이 기다리고 있는 식당으로 가셨어요.",
+"Grandma went back to the restaurant where her friends were waiting."
+],
+[
+"제리는 방으로 가서 다시 음악을 들었어요.",
+"Jerry went to his room and listened to music again."
+],
+[
+"1시까지 학원에 가야 돼서 12시까지만 음악을 들었어요.",
+"He had to go to his academy by one, so he only listened to music until twelve."
+],
+[
+"제리는 학원에 가기 전에 편의점에 잠깐 들렀어요.",
+"Before going to the academy, Jerry stopped by a convenience store for a minute."
+]
+],
+"w": [
+[
+"-고 나서",
+"after doing"
+],
+[
+"음악을 듣다",
+"to listen to music"
+],
+[
+"-쯤",
+"around (time)"
+],
+[
+"오시다",
+"to come (honorific)"
+],
+[
+"사시다",
+"to live (honorific)"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"예고 없이",
+"without notice"
+],
+[
+"어쩐 일이세요?",
+"What brings you here?"
+],
+[
+"놀러 오다",
+"to come to have fun; to visit"
+],
+[
+"-았/었다가",
+"did ... and then (on the way)"
+],
+[
+"잠깐",
+"for a moment"
+],
+[
+"들르다",
+"to stop by"
+],
+[
+"주시다",
+"to give (honorific)"
+],
+[
+"출장(을) 가다",
+"to go on a business trip"
+],
+[
+"꼭",
+"surely; definitely"
+],
+[
+"-(으)ㄹ게요",
+"I will (promise)"
+],
+[
+"친구분",
+"friend (honorific)"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"식당",
+"restaurant"
+],
+[
+"학원",
+"private academy; cram school"
+],
+[
+"-아/어야 되다",
+"to have to"
+],
+[
+"-까지만",
+"only until"
+],
+[
+"-기 전에",
+"before doing"
+],
+[
+"편의점",
+"convenience store"
+]
+],
+"p": [
+{
+"e": "들르다 (to stop by)",
+"s": "제리는 학원에 가기 전에 편의점에 잠깐 들렀어요.",
+"v": "QnVll_ZWJwM",
+"t": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"ev": "배(가) 고파서 편의점에 들러서 샌드위치를 샀어요."
+},
+{
+"e": "-았/었다가 (did ... and then, on the way)",
+"s": "“어, 오늘 친구들하고 서울에 놀러 왔다가 잠깐 들렀어.”"
+},
+{
+"e": "-(으)ㄹ게요 (I will - a promise)",
+"s": "“네, 꼭 들를게요”"
+},
+{
+"e": "-아/어야 돼서 (because I have to)",
+"s": "1시까지 학원에 가야 돼서 12시까지만 음악을 들었어요."
+}
+]
+},
+"제리 생일과 파전집 1": {
+"s": [
+[
+"제리가 오늘 생일이라서 오랜만에 토니하고 민수, 그리고 희철이를 만났어요.",
+"Today was Jerry's birthday, so he met Tony, Minsu, and Heecheol for the first time in a while."
+],
+[
+"1차는 갈비집에서 하고, 2차로 파전집에 갔어요.",
+"They had the first round at a galbi restaurant, and for the second round they went to a pajeon place."
+],
+[
+"비 오는 날에는 역시 파전이니까요.",
+"Because on a rainy day, pajeon is the obvious choice.",
+"Because on rainy days, as expected, it's pajeon."
+],
+[
+"먼저 파전 세 장하고 막걸리를 두 병 시켰어요.",
+"First they ordered three pajeon and two bottles of makgeolli."
+],
+[
+"비가 와서 그런지 파전이 더 맛있었어요.",
+"Maybe because it was raining, the pajeon tasted even better."
+],
+[
+"“이 집 파전은 좀 비싸기는 한데 맛있어.” 제리가 파전을 한 입 먹고 말했어요.",
+"\"The pajeon here is a bit pricey, but it's tasty,\" Jerry said after taking a bite."
+],
+[
+"“나는 그저 그런데… 내가 더 잘 만들 것 같아” 민수가 막걸리를 한 모금 마시고 말했어요.",
+"\"I think it's just okay... I could make it better,\" Minsu said after a sip of makgeolli."
+],
+[
+"민수가 요리 학원에 다녀서 요리를 잘해요.",
+"Minsu goes to a cooking school, so he's good at cooking."
+],
+[
+"“니 파전은 맛있기는 한데, 바삭하지(가) 않아.”",
+"Jerry: Your pajeon is tasty, but it's not crispy."
+],
+[
+"“아니거든. 바삭하거든.”",
+"Minsu: No, it is not. It IS crispy."
+],
+[
+"제리하고 민수는 만나기만 하면 티격태격해요.",
+"Whenever Jerry and Minsu meet, they bicker."
+],
+[
+"제리가 민수랑 신나게 티격태격하고 있는데 (제리가) 파전을 너무 빨리 먹어서 그런지, (속이) 조금씩 메슥거리기 시작했어요.",
+"While Jerry was happily bickering with Minsu, maybe because he ate the pajeon too fast, his stomach started to feel a little queasy."
+],
+[
+"“야, 나 속이 좀 메슥거려. 화장실 좀 갔다 올게.”",
+"Jerry: Hey, I feel a bit sick. I'm going to the bathroom."
+],
+[
+"제리가 화장실에 가서 먹은 걸 다 토해냈어요.",
+"Jerry went to the bathroom and threw up everything he had eaten."
+],
+[
+"토를 하고 나니까 속이 좀 시원해졌어요.",
+"After throwing up, his stomach felt a bit better.",
+"After he threw up, his stomach became a bit refreshed."
+],
+[
+"총 8만 7천원(이) 나왔는데 오늘은 제리 생일이라서 제리는 안 내고 토니하고 민수, 그리고 희철이가 한 명당 2만 9천원씩 냈어요.",
+"The bill came to 87,000 won in total. It was Jerry's birthday, so Jerry didn't pay, and Tony, Minsu, and Heecheol paid 29,000 won each."
+],
+[
+"희철이가 귓속말로 (작게) 토니한테 말했어요.",
+"Heecheol whispered (quietly) to Tony."
+],
+[
+"“야, 왜 이렇게 많이 나왔어? 파전 한 장당 얼만데?(= 얼마인데)”",
+"Heecheol: Hey, why is it so much? How much is one pajeon?"
+],
+[
+"토니도 귓속말로 대답했어요.",
+"Tony whispered back."
+],
+[
+"“파전은 한 장당 2만 5천원이고, 막걸리는 한 병당 6천원이야.”",
+"Tony: Pajeon is 25,000 won each, and makgeolli is 6,000 won a bottle."
+],
+[
+"“엄청 비싸네”",
+"Heecheol: That's really expensive."
+],
+[
+"“맞아, 그래도 여기가 맛있긴 해”",
+"Tony: Right, but it is tasty here."
+],
+[
+"“아이씨… 이번 주 용돈 다 썼네. 편의점이든(지) 카페든(지) 빨리 알바 시작해야겠다.” 희철이가 한숨을 내쉬었어요.",
+"\"Ugh... I've spent all my allowance for this week. Convenience store or café, I'd better start a part-time job soon.\" Heecheol sighed."
+],
+[
+"“3차 갈 사람?” 민수가 물었어요.",
+"\"Who's up for a third round?\" Minsu asked."
+],
+[
+"“3차? 어디 갈 건데?” 제리가 지친 목소리로 물었어요.",
+"\"A third round? Where are we going?\" Jerry asked in a tired voice."
+],
+[
+"“노래방”",
+"Minsu: Karaoke."
+],
+[
+"“야, 노래방 말고 그냥 술 더 마시자” 토니는 노래 부르는 걸 별로 안 좋아해서 별로 안 가고 싶어했어요.",
+"\"Hey, not karaoke. Let's just drink more.\" Tony doesn't really like singing, so he didn't really want to go."
+],
+[
+"“노래방이든 술집이든 빨리 가자. 앉고 싶다.” 제리가 서 있는 게 힘이 들었어요.",
+"\"Karaoke or a bar, let's just go quickly. I want to sit down.\" Standing was hard for Jerry."
+]
+],
+"w": [
+[
+"오랜만에",
+"after a long time"
+],
+[
+"1차 / 2차 / 3차",
+"1st / 2nd / 3rd round (of a night out)"
+],
+[
+"갈비집",
+"galbi restaurant"
+],
+[
+"파전",
+"green onion pancake"
+],
+[
+"역시",
+"as expected; of course"
+],
+[
+"막걸리",
+"makgeolli (rice wine)"
+],
+[
+"시키다",
+"to order"
+],
+[
+"-아/어서 그런지",
+"maybe because"
+],
+[
+"-기는 하다",
+"it is (true) ..., but"
+],
+[
+"한 입",
+"a bite"
+],
+[
+"그저 그렇다",
+"to be just okay"
+],
+[
+"한 모금",
+"a sip"
+],
+[
+"바삭하다",
+"to be crispy"
+],
+[
+"-거든",
+"(I'm telling you) because / you see"
+],
+[
+"-기만 하면",
+"whenever"
+],
+[
+"티격태격하다",
+"to bicker"
+],
+[
+"메슥거리다",
+"to feel queasy"
+],
+[
+"속",
+"stomach"
+],
+[
+"토하다 / 토해내다",
+"to throw up"
+],
+[
+"-고 나니까",
+"after doing ..., (I found)"
+],
+[
+"시원해지다",
+"to feel relieved"
+],
+[
+"총",
+"total"
+],
+[
+"-당",
+"per"
+],
+[
+"-씩",
+"each"
+],
+[
+"내다",
+"to pay"
+],
+[
+"귓속말",
+"whisper"
+],
+[
+"용돈",
+"allowance; pocket money"
+],
+[
+"A든(지) B든(지)",
+"whether A or B"
+],
+[
+"알바",
+"part-time job"
+],
+[
+"-아/어야겠다",
+"I should (decision)"
+],
+[
+"한숨을 내쉬다",
+"to sigh"
+],
+[
+"지치다",
+"to be exhausted"
+],
+[
+"노래방",
+"karaoke room"
+],
+[
+"술집",
+"bar; pub"
+],
+[
+"힘이 들다",
+"to be hard"
+]
+],
+"p": [
+{
+"e": "-아/어서 그런지 (maybe because)",
+"s": "비가 와서 그런지 파전이 더 맛있었어요.",
+"r": 1
+},
+{
+"e": "-기는 한데 (it is ..., but)",
+"s": "“이 집 파전은 좀 비싸기는 한데 맛있어.” 제리가 파전을 한 입 먹고 말했어요.",
+"r": 2
+},
+{
+"e": "-기만 하면 (whenever)",
+"s": "제리하고 민수는 만나기만 하면 티격태격해요.",
+"r": 3
+},
+{
+"e": "A든(지) B든(지) (whether A or B)",
+"s": "“아이씨… 이번 주 용돈 다 썼네. 편의점이든(지) 카페든(지) 빨리 알바 시작해야겠다.” 희철이가 한숨을 내쉬었어요.",
+"r": 5
+}
+]
+},
+"같이 런닝할래? 1": {
+"s": [
+[
+"유진: 너 요즘에 런닝한다고 들었는데 진짜야?",
+"Yujin: I heard you're running these days. Is it true?",
+"Yujin: I heard that you do running these days. Is it true?"
+],
+[
+"수현: 어, 그냥 회사 끝나고 심심해서 회사 사람들하고 같이 시작했는데, (하면) 할수록 (더) 재미있어.",
+"Suhyeon: Yeah, I was bored after work, so I just started with people from my company, and the more I do it, the more fun it is."
+],
+[
+"너도 할래? 사람이 (많으면) 많을수록 (더) 재미있을 것 같은데.",
+"Want to join? I think the more people there are, the more fun it'll be."
+],
+[
+"유진: 그래? 어디서 하는데?",
+"Yujin: Really? Where do you run?"
+],
+[
+"수현: 항상 다른 데서 하는데, 너 편한 데로 맞출 수도 있어.",
+"Suhyeon: It's always somewhere different, but we can pick a place that suits you.",
+"Suhyeon: We always do it in a different place, but we can also adjust it to a place convenient for you."
+],
+[
+"유진: 나는 회사에서 가까우면 가까울수록 (더) 좋지.",
+"Yujin: For me, the closer to my office, the better."
+],
+[
+"유진: 너 돈 좀 있냐?",
+"Yujin: Do you have some money?"
+],
+[
+"수현: 갑자기 돈은 왜? 얼마나 필요한데?",
+"Suhyeon: Money? Why all of a sudden? How much do you need?"
+],
+[
+"유진: 많으면 많을수록 좋아.",
+"Yujin: The more, the better."
+],
+[
+"수현: 음… 다음 달에 나 적금(이) 만기라서 목돈이 좀 생기기는 한데... 언제까지 필요한데?",
+"Suhyeon: Hmm... my savings plan matures next month, so I'll get a lump sum... When do you need it by?",
+"Suhyeon: Hmm... next month my installment savings reach maturity, so I will get some lump sum, but... until when do you need it?"
+],
+[
+"유진: 빠르면 빠를수록 좋아.",
+"Yujin: The sooner, the better."
+],
+[
+"유진은 결국 수현을 따라 나갔어요.",
+"In the end, Yujin went out running with Suhyeon.",
+"In the end, Yujin followed Suhyeon out."
+],
+[
+"첫날은 너무 힘들었어요.",
+"The first day was really hard."
+],
+[
+"“야, 너 왜 이렇게 빨리 뛰는 거야?” 유진이 헥헥거리면서 물었어요.",
+"\"Hey, why are you running so fast?\" Yujin asked, panting."
+],
+[
+"“미안, 미안”",
+"Suhyeon: Sorry, sorry."
+],
+[
+"“아니 대체 어떻게 5km를 뛰는 거야?”",
+"Yujin: How on earth do you run 5 km?"
+],
+[
+"“두 달 정도 하면, 너도 뛸 수 있을 거야”",
+"Suhyeon: If you do it for about two months, you'll be able to run it too."
+],
+[
+"“야, 근데 너무 숨이 차. 숨 쉬는 거 어떻게 하는 거야?”",
+"Yujin: Hey, but I'm so out of breath. How do you breathe?",
+"Yujin: Hey, but I'm so out of breath. How is breathing done?"
+],
+[
+"“발걸음에 맞춰서 두 번 들이쉬고 두 번 내쉬는 거야. / 내쉬면 돼”",
+"Suhyeon: You breathe in twice and breathe out twice, in time with your steps. / Just breathe out.",
+"Suhyeon: Matching your steps, it's breathing in two times and breathing out two times. / You can just breathe out."
+]
+],
+"w": [
+[
+"런닝(러닝)",
+"running; jogging"
+],
+[
+"요즘에",
+"these days"
+],
+[
+"-ㄴ다고 듣다",
+"to hear that"
+],
+[
+"회사 끝나고",
+"after work"
+],
+[
+"심심하다",
+"to be bored"
+],
+[
+"-(으)면 -(으)ㄹ수록",
+"the more ..., the more ..."
+],
+[
+"재미있다",
+"to be fun"
+],
+[
+"데",
+"place"
+],
+[
+"편하다",
+"to be convenient; comfortable"
+],
+[
+"맞추다",
+"to adjust (to suit)"
+],
+[
+"가깝다",
+"to be close"
+],
+[
+"-냐?",
+"(casual question ending)"
+],
+[
+"필요하다",
+"to need"
+],
+[
+"적금",
+"installment savings"
+],
+[
+"만기",
+"maturity (end of term)"
+],
+[
+"목돈",
+"lump sum of money"
+],
+[
+"생기다",
+"to come up; to get"
+],
+[
+"빠르다",
+"to be fast; soon"
+],
+[
+"결국",
+"in the end"
+],
+[
+"따라 나가다",
+"to follow (someone) out"
+],
+[
+"첫날",
+"the first day"
+],
+[
+"뛰다",
+"to run"
+],
+[
+"헥헥거리다",
+"to pant"
+],
+[
+"-는 거야?",
+"(asking for an explanation)"
+],
+[
+"대체",
+"on earth"
+],
+[
+"숨이 차다",
+"to be out of breath"
+],
+[
+"숨(을) 쉬다",
+"to breathe"
+],
+[
+"발걸음",
+"step"
+],
+[
+"들이쉬다",
+"to breathe in"
+],
+[
+"내쉬다",
+"to breathe out"
+]
+],
+"p": [
+{
+"e": "(하면) 할수록 (the more you do it)",
+"s": "수현: 어, 그냥 회사 끝나고 심심해서 회사 사람들하고 같이 시작했는데, (하면) 할수록 (더) 재미있어.",
+"r": 1
+},
+{
+"e": "가까우면 가까울수록 (the closer, the ...)",
+"s": "유진: 나는 회사에서 가까우면 가까울수록 (더) 좋지.",
+"r": 1
+},
+{
+"e": "많으면 많을수록 좋아 (the more, the better)",
+"s": "유진: 많으면 많을수록 좋아.",
+"r": 2
+},
+{
+"e": "-는 거야? (asking for an explanation)",
+"s": "“야, 너 왜 이렇게 빨리 뛰는 거야?” 유진이 헥헥거리면서 물었어요."
+}
+]
+},
+"헤어지자는 말 1": {
+"s": [
+[
+"“우리 이제 그만 할까?”",
+"Minseo: Should we stop now?"
+],
+[
+"민서가 커피 잔을 내려놓으면서 말했다.",
+"Minseo said, putting down her coffee cup."
+],
+[
+"지훈은 잘못 들은 줄 알았다.",
+"Jihun thought he had heard wrong."
+],
+[
+"“무슨 말이야?”",
+"Jihun: What do you mean?"
+],
+[
+"“(“이제 그만 할까”는) 헤어지자는 말이야.”",
+"Minseo: (\"Should we stop now\") means let's break up.",
+"Minseo: (\"Should we stop now\" is) the words \"let's break up.\""
+],
+[
+"민서의 헤어지자는 말에 지훈은 한참 동안 아무 말도 못 했다.",
+"At Minseo's words, \"Let's break up,\" Jihun couldn't say anything for a long time."
+],
+[
+"지난주까지만 해도 여름에 같이 제주도에 가자는 이야기를 하던 사람은 민서였다.",
+"Just last week, Minseo was the one talking about going to Jeju Island together in the summer.",
+"Even until last week, the person who was talking about going to Jeju Island together in summer was Minseo."
+],
+[
+"“농담이지? 갑자기 왜 그래?”",
+"Jihun: You're joking, right? Why are you saying this all of a sudden?"
+],
+[
+"(지훈의) 갑자기 왜 그러냐는 말에 민서는 바로 대답을 하지 않고 창밖을 봤다.",
+"When (Jihun) asked why all of a sudden, Minseo didn't answer right away and looked out the window.",
+"At (Jihun's) words asking why she was doing this suddenly, Minseo didn't answer right away and looked out the window."
+],
+[
+"비가 온다는 뉴스는 없었는데, 빗방울이 떨어지기 시작했다.",
+"There was no news saying it would rain, but raindrops started to fall."
+],
+[
+"“나 부산 지사(로) 가라는 통보(를) 받았어.”",
+"Minseo: I've been told to transfer to the Busan branch.",
+"Minseo: I got a notice telling me to go to the Busan branch."
+],
+[
+"지훈은 더 이상 아무 말도 할 수 없었다.",
+"Jihun couldn't say anything more."
+],
+[
+"지난번 여자친구와도 장거리 연애를 하다가 헤어졌기 때문에 민서를 붙잡을 수 없었다.",
+"He had broken up with his last girlfriend during a long-distance relationship too, so he couldn't ask Minseo to stay.",
+"Because he had broken up with his last girlfriend too while having a long-distance relationship, he couldn't hold on to Minseo."
+],
+[
+"-8개월 후-",
+"- Eight months later -"
+],
+[
+"지훈은 가끔 친구들에게(서) 민서가 부산에서 잘 지낸다는 이야기를 들었다.",
+"Now and then, Jihun heard from friends that Minseo was doing well in Busan."
+],
+[
+"몇 달 전에 승진했다는 소식도 들었다.",
+"He also heard the news that she had been promoted a few months ago."
+],
+[
+"그리고 다음 달에 서울로 다시 돌아온다는 이야기를 들었다.",
+"And he heard that she was coming back to Seoul next month."
+],
+[
+"사실 지훈은 그동안 민서에게 딱 한 번 연락을 했다.",
+"Actually, in all that time Jihun had contacted Minseo only once."
+],
+[
+"“잘 지내?”",
+"Jihun: How are you doing?"
+],
+[
+"그런데 민서는 (지훈이의) 잘 지내냐는 문자에 답장을 하지 않았다.",
+"But Minseo didn't reply to (Jihun's) text asking how she was."
+]
+],
+"w": [
+[
+"그만 하다",
+"to stop doing"
+],
+[
+"커피 잔",
+"coffee cup"
+],
+[
+"내려놓다",
+"to put down"
+],
+[
+"잘못 듣다",
+"to mishear"
+],
+[
+"-(으)ㄴ 줄 알았다",
+"thought (wrongly) that"
+],
+[
+"헤어지다",
+"to break up"
+],
+[
+"-자는 말",
+"the words 'let's ...'"
+],
+[
+"한참 동안",
+"for a long time"
+],
+[
+"지난주까지만 해도",
+"just last week; even until last week"
+],
+[
+"제주도",
+"Jeju Island"
+],
+[
+"-던 사람",
+"the person who used to / was ..."
+],
+[
+"농담",
+"joke"
+],
+[
+"왜 그래?",
+"Why are you doing/saying this?"
+],
+[
+"-냐는 말",
+"the words asking ..."
+],
+[
+"바로",
+"right away"
+],
+[
+"창밖",
+"outside the window"
+],
+[
+"빗방울",
+"raindrop"
+],
+[
+"떨어지다",
+"to fall"
+],
+[
+"지사",
+"branch office"
+],
+[
+"-(으)라는 통보",
+"a notice telling (someone) to"
+],
+[
+"더 이상",
+"any more"
+],
+[
+"장거리 연애",
+"long-distance relationship"
+],
+[
+"붙잡다",
+"to hold on to; to ask to stay"
+],
+[
+"-개월 후",
+"... months later"
+],
+[
+"가끔",
+"sometimes"
+],
+[
+"잘 지내다",
+"to be doing well"
+],
+[
+"승진하다",
+"to get promoted"
+],
+[
+"소식",
+"news"
+],
+[
+"그동안",
+"in the meantime"
+],
+[
+"딱 한 번",
+"just once"
+],
+[
+"연락하다",
+"to contact"
+],
+[
+"문자",
+"text message"
+],
+[
+"답장(을) 하다",
+"to reply"
+]
+],
+"p": [
+{
+"e": "-자는 말 (the words 'let's ...')",
+"s": "“(“이제 그만 할까”는) 헤어지자는 말이야.”",
+"r": 1
+},
+{
+"e": "-냐는 말에 (at the words asking ...)",
+"s": "(지훈의) 갑자기 왜 그러냐는 말에 민서는 바로 대답을 하지 않고 창밖을 봤다.",
+"r": 1
+},
+{
+"e": "-(으)라는 통보 (a notice telling someone to ...)",
+"s": "“나 부산 지사(로) 가라는 통보(를) 받았어.”",
+"r": 1
+},
+{
+"e": "지난주까지만 해도 (just last week)",
+"s": "지난주까지만 해도 여름에 같이 제주도에 가자는 이야기를 하던 사람은 민서였다."
+}
+]
+},
+"설악산 캠핑 1": {
+"s": [
+[
+"“일요일에 캠핑 가자” 아버지가 가족들한테 말했어요.",
+"\"Let's go camping on Sunday,\" Dad said to the family."
+],
+[
+"캠핑 가자는 말에 민수는 너무 신이 났어요.",
+"When his dad said, \"Let's go camping,\" Minsu got really excited.",
+"At the words \"let's go camping,\" Minsu became very excited."
+],
+[
+"“설악산에서 캠핑할 거야.” 아버지가 계속해서 말했어요.",
+"\"We're going to camp at Seoraksan,\" Dad went on."
+],
+[
+"설악산에서 캠핑할 거라는 말에 울상이 됐어요.",
+"At the mention of Seoraksan, his face fell.",
+"At the words that they would camp at Seoraksan, he got a crying face."
+],
+[
+"설악산에서 캠핑을 한다는 건 등산을 한다는 말이에요.",
+"Camping at Seoraksan means hiking.",
+"Saying we will camp at Seoraksan means saying we will hike."
+],
+[
+"“아빠, 등산 꼭 해야 돼요?”",
+"Minsu: Dad, do we really have to hike?"
+],
+[
+"“당연하지”",
+"Dad: Of course we do."
+],
+[
+"아버지는 등산을 꼭 해야 되냐는 질문에 당연하다고 말했어요.",
+"To the question of whether they really had to hike, Dad said, \"Of course.\""
+],
+[
+"“설악산에 가면 저는 캠핑 안 갈 거예요”",
+"Minsu: If we go to Seoraksan, I'm not going camping."
+],
+[
+"아버지는 민수가 캠핑을 안 간다는 말에 화가 났어요.",
+"Dad got angry when Minsu said he wouldn't go camping.",
+"Dad got angry at the words that Minsu wouldn't go camping."
+]
+],
+"w": [
+[
+"캠핑(을) 가다",
+"to go camping"
+],
+[
+"가족",
+"family"
+],
+[
+"-자는 말에",
+"at the words 'let's ...'"
+],
+[
+"신이 나다",
+"to get excited"
+],
+[
+"설악산",
+"Seoraksan (a mountain)"
+],
+[
+"계속해서",
+"continuing; went on"
+],
+[
+"-(으)ㄹ 거라는 말에",
+"at the words that ... will"
+],
+[
+"울상이 되다",
+"one's face falls"
+],
+[
+"-ㄴ다는 건 -ㄴ다는 말이에요",
+"... means ..."
+],
+[
+"등산(을) 하다",
+"to hike"
+],
+[
+"꼭",
+"surely; must"
+],
+[
+"-아/어야 되다",
+"to have to"
+],
+[
+"당연하다",
+"to be natural; of course"
+],
+[
+"-냐는 질문에",
+"to the question '...?'"
+],
+[
+"-ㄴ다는 말에",
+"at the words that ..."
+],
+[
+"화가 나다",
+"to get angry"
+]
+],
+"p": [
+{
+"e": "-자는 말에 (at the words 'let's ...')",
+"s": "캠핑 가자는 말에 민수는 너무 신이 났어요.",
+"v": "yrc7Arrtie4",
+"t": "헤어지자는 말이야",
+"ev": "민서의 헤어지자는 말에 지훈이가 아무 말도 못 했어요."
+},
+{
+"e": "-(으)ㄹ 거라는 말에 (at the words that ... will)",
+"s": "설악산에서 캠핑할 거라는 말에 울상이 됐어요."
+},
+{
+"e": "-ㄴ다는 건 -ㄴ다는 말이에요 (... means ...)",
+"s": "설악산에서 캠핑을 한다는 건 등산을 한다는 말이에요."
+},
+{
+"e": "-냐는 질문에 (to the question '...?')",
+"s": "아버지는 등산을 꼭 해야 되냐는 질문에 당연하다고 말했어요.",
+"v": "yrc7Arrtie4",
+"t": "헤어지자는 말이야",
+"ev": "갑자기 왜 그러냐는 말에 민서는 바로 대답을 하지 않고 창밖을 봤어요."
+}
+]
 }
 };
