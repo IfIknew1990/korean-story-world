@@ -3769,5 +3769,192 @@ var READING = {
 "r": 3
 }
 ]
+},
+"민지의 수영 배우기 1": {
+"s": [
+[
+"민수가 수영을 할 수 있어요.",
+"Minsu can swim."
+],
+[
+"그런데 민지는 수영을 못 해요.",
+"But Minji can't swim."
+],
+[
+"그래서 민지가 수영을 배우고 싶어해요.",
+"So Minji wants to learn how to swim."
+],
+[
+"그래서 민지가 영어 선생님한테 수영을 배우러 갔어요.",
+"So Minji went to an English teacher to learn how to swim.",
+"So Minji went to the English teacher in order to learn swimming."
+],
+[
+"그 영어 선생님이 영어를 할 수 있어요.",
+"That English teacher can speak English.",
+"That English teacher can do English."
+],
+[
+"그런데 그 영어 선생님이 수영은 못 해요.",
+"But that English teacher can't swim.",
+"But that English teacher, swimming, can't do."
+],
+[
+"그래서 민지가 실망했어요.",
+"So Minji was disappointed."
+],
+[
+"이번에는 민지가 피아노 선생님한테 수영을 배우러 갔어요.",
+"This time, Minji went to a piano teacher to learn how to swim.",
+"This time, Minji went to the piano teacher in order to learn swimming."
+],
+[
+"그 피아노 선생님이 피아노를 칠 수 있어요.",
+"That piano teacher can play the piano.",
+"That piano teacher can hit the piano."
+],
+[
+"수영도 할 수 있어요. 그렇지만 잘 못 해요.",
+"She can swim too, but not very well.",
+"Swimming too, she can do. But she can't do it well."
+],
+[
+"그래서 민지가 이번에도 또 실망했어요.",
+"So Minji was disappointed again this time.",
+"So Minji, this time too, was disappointed again."
+],
+[
+"드디어 민지가 수영 선생님한테 수영을 배우러 갔어요.",
+"Finally, Minji went to a swimming teacher to learn how to swim.",
+"Finally, Minji went to the swimming teacher in order to learn swimming."
+],
+[
+"수영 선생님은 수영을 할 수 있어요.",
+"The swimming teacher can swim."
+],
+[
+"그래서 오늘 민지가 수영 선생님한테(서) 수영을 배웠어요.",
+"So today Minji learned how to swim from the swimming teacher."
+],
+[
+"그래서 민지가 기분이 좋았어요.",
+"So Minji felt good.",
+"So Minji's mood was good."
+]
+],
+"w": [
+[
+"수영",
+"swimming"
+],
+[
+"수영(을) 하다",
+"to swim"
+],
+[
+"-(으)ㄹ 수 있어요",
+"can (do)"
+],
+[
+"못 해요",
+"can't (do)"
+],
+[
+"그런데",
+"but"
+],
+[
+"그래서",
+"so"
+],
+[
+"배우다",
+"to learn"
+],
+[
+"배우고 싶어해요",
+"wants to learn"
+],
+[
+"영어 선생님",
+"English teacher"
+],
+[
+"-한테",
+"to (a person)"
+],
+[
+"배우러 가다",
+"to go (in order) to learn"
+],
+[
+"실망하다",
+"to be disappointed"
+],
+[
+"이번에(는)",
+"this time"
+],
+[
+"피아노 선생님",
+"piano teacher"
+],
+[
+"피아노를 치다",
+"to play the piano"
+],
+[
+"-도",
+"too, also"
+],
+[
+"그렇지만",
+"but"
+],
+[
+"잘 못 해요",
+"can't do it well, not good at"
+],
+[
+"또",
+"again"
+],
+[
+"드디어",
+"finally"
+],
+[
+"수영 선생님",
+"swimming teacher"
+],
+[
+"-한테(서)",
+"from (a person)"
+],
+[
+"배웠어요",
+"learned"
+],
+[
+"기분이 좋다",
+"to feel good"
+]
+],
+"p": [
+{
+"e": "-(으)ㄹ 수 있어요 / 못 해요 (can / can't)",
+"s": "민수가 수영을 할 수 있어요.",
+"r": 1
+},
+{
+"e": "N한테 -(으)러 갔어요 (went to someone to do ~)",
+"s": "그래서 민지가 영어 선생님한테 수영을 배우러 갔어요.",
+"r": 1
+},
+{
+"e": "N한테(서) 배웠어요 (learned from someone)",
+"s": "그래서 오늘 민지가 수영 선생님한테(서) 수영을 배웠어요."
+}
+]
 }
 };
