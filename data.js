@@ -3277,6 +3277,353 @@ var EPISODES = [
 태형이가 미주를 학원에 (차로) 데려다 줬어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #11 (405–419) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "비 오는 날 학교 가는 길", level: "Beginner 2", episode: 1, title: "",
+    en: "A Rainy Walk to School",
+    date: "2026-12-06",
+    images: ["g2b-11-1.jpg", "g2b-11-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/x2JCPYQIu1M"],
+    target: {
+      title: "데려다 주다 / 데리러 가다",
+      banmal: "데려다 줘 / 데리러 가",
+      note: "데려다 주다 means to take someone somewhere and drop them off. 데리러 가다 means to go and pick someone up.",
+      examples: [
+        ["그래서 민지가 (여동생을) 매일 학교에 데려다 줘요.", "So Minji takes her sister to school every day."],
+        ["어머니가 매일 엘리스를 데리러 학교에 가요.", "Mom goes to school every day to pick up Alice."],
+      ],
+    },
+    text: `
+민지 여동생이 다섯 살이에요.
+어려요.
+그래서 민지가 (여동생을) 매일 학교에 데려다 줘요.
+오늘 아침에 비가 안 와서 민지가 우산을 안 가지고 (집에서) 나갔어요.
+두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요.
+그래서 우산을 가지러 집에 돌아갔어요.
+이번에는 (집에서) 우산을 두 개 가지고 나왔어요.
+민지가 동생을 (동생) 학교에 데려다 주고 (자기) 학교에 갔어요.
+
+[그림]
+
+오후 3시가 됐어요.
+어머니가 매일 엘리스를 데리러 학교에 가요.
+밖에 아직(도) 비가 오고 있었어요.
+그래서 어머니가 우산을 두 개 가지고 나갔어요.
+3시 15분에 학교에 도착하니까 엘리스가 학교 현관에서 어머니를 기다리고 있었어요.
+어머니가 (학교에서) 엘리스를 집에 데리고 왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #12 (420–424) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엘리스의 캠핑과 버너", level: "Beginner 2", episode: 1, title: "",
+    en: "Alice's Camping Trip and the Burner",
+    date: "2026-12-06",
+    images: ["g2b-12-1.jpg", "g2b-12-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "가지고 오다 / 가지러 가다",
+      banmal: "가지고 와 / 가지러 가",
+      note: "가지고 오다 means you bring a thing with you. 가지러 가다 means you go somewhere to get a thing you don't have yet.",
+      examples: [
+        ["그래서 (캠핑장에) 삼겹살을 가지고 왔어요.", "So she brought pork belly (to the campsite)."],
+        ["그래서 버너를 가지러 다시 집에 돌아갔어요.", "So they went back home to get the burner."],
+      ],
+    },
+    text: `
+엘리스가 오늘 친구들하고 캠핑을 했어요.
+민지가 엘리스를 캠핑장에 데려다 줬어요.
+두 사람이 오전 10시에 캠핑장에 도착했어요.
+엘리스가 삼겹살을 좋아해요.
+그래서 (캠핑장에) 삼겹살을 가지고 왔어요.
+
+[그림]
+
+그런데 버너를 (잊어버리고) 안 가지고 왔어요.
+그래서 버너를 가지러 다시 집에 돌아갔어요.
+민지가 집 앞에 주차를 하고 집 (안)에 들어갔어요.
+집에서 버너를 가지고 나왔어요.
+민지가 버너를 가지고 차에 탔어요.
+
+민지가 엘리스를 (캠핑장에) 데려다 주고 집에 돌아갔어요.
+그리고 다음 날 아침에 엘리스를 데리러 캠핑장에 다시 갔어요.
+엘리스가 캠핑장 입구에서 민지를 기다렸어요.
+민지가 엘리스를 데리고 집에 왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #13 (425–427) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엄마, 우산 좀 가져다 주세요", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom, Please Bring Me an Umbrella",
+    date: "2026-12-06",
+    images: ["g2b-13-1.jpg", "g2b-13-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "가져다 주다 / 가지고 오다",
+      banmal: "가져다 줘 / 가지고 와",
+      note: "가져다 주다 means to bring something to someone for them. 가지고 오다 means to come with something.",
+      examples: [
+        ["이따가 우산 좀 가져다 주세요.", "Please bring me an umbrella later."],
+        ["엄마가 우산을 가지고 왔어요.", "Her mom brought the umbrella."],
+      ],
+    },
+    text: `
+민지가 오늘 8시 반에 학교에 도착했어요.
+첫 번째 수업이 영어였어요.
+첫 번째 수업이 9시에 시작했어요.
+그리고 9시 45분에 끝났어요.
+그 때 갑자기 비가 오기 시작했어요.
+그런데 민지가 오늘 학교에 우산을 안 가지고 왔어요.
+그래서 엄마한테 전화했어요.
+“엄마, 저 오늘 우산 안 가지고 왔어요. 이따가 우산 좀 가져다 주세요.”
+
+[그림]
+
+3시에 마지막 수업이 끝났어요.
+선생님이 민지한테 물으셨어요.
+“너 우산 가지고 왔어?”
+“아니요. 근데 엄마가 우산을 가지고 올 거예요”
+민지가 학교 현관에서 엄마를 기다렸어요.
+엄마가 우산을 가지고 왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #14 (428–433) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "또 못 한 데이트", level: "Beginner 2", episode: 1, title: "",
+    en: "The Date That Keeps Getting Canceled",
+    date: "2026-12-06",
+    images: ["g2b-14-1.jpg", "g2b-14-2.jpg", "g2b-14-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고 했어요 / -기로 했어요",
+      banmal: "-(으)려고 했어 / -기로 했어",
+      note: "-(으)려고 했어요 means someone was going to do something (but it didn't happen). -기로 했어요 means someone decided or agreed to do something.",
+      examples: [
+        ["민지가 오늘 종로에서 티나랑 뮤지컬을 보려고 했어요.", "Minji was going to see a musical with Tina in Jongno today."],
+        ["이틀 뒤에 데이트를 하기로 했어요.", "They decided to go on a date two days later."],
+      ],
+    },
+    text: `
+오늘은 일요일이에요.
+민지가 오늘 종로에서 티나랑 뮤지컬을 보려고 했어요.
+그런데 아침에 티나한테(서) 전화가 왔어요.
+민지가 전화를 받았어요.
+티나가 “미안, 나 오늘 바빠서 못 가”라고 했어요.
+그래서 (두 사람이) 일주일 뒤에 데이트 하기로 했어요.
+
+[그림]
+
+일주일이 지났어요.
+민지가 오늘 티나하고 등산을 하려고 했어요.
+그런데 갑자기 아침에 비가 왔어요.
+그래서 등산을 안 하기로 했어요.
+이틀 뒤에 데이트를 하기로 했어요.
+
+[그림]
+
+이틀이 지났어요.
+오늘은 공휴일이에요.
+민지는 오늘 티나하고 에버랜드에 가려고 했어요.
+그런데 아침에 티나한테 전화가 왔어요.
+티나가 “미안, 나 오늘 아파서 못 가.”라고 했어요.
+그래서 다음 주에 데이트를 하기로 했어요.
+민지가 불쌍해요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #15 (434–441) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 바쁜 하루", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Busy Day",
+    date: "2026-12-06",
+    images: ["g2b-15-1.jpg", "g2b-15-2.jpg", "g2b-15-3.jpg", "g2b-15-4.jpg", "g2b-15-5.jpg", "g2b-15-6.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고",
+      banmal: "-(으)려고",
+      note: "A-(으)려고 B means you do B in order to do A. It shows the purpose of an action.",
+      examples: [
+        ["그래서 (내일) 일찍 일어나려고 (오늘) 일찍 잤어요.", "So she went to bed early so she could get up early."],
+        ["돈을 모으려고 알바를 해요.", "She works part-time to save money."],
+      ],
+    },
+    text: `
+민지가 내일부터 아침에 조깅을 하기로 했어요.
+그래서 (내일) 일찍 일어나려고 (오늘) 일찍 잤어요.
+
+[그림]
+
+다음 날 아침에 일찍 일어나서 공원에서 조깅을 했어요.
+
+[그림]
+
+집에 와서 샤워를 했어요.
+오믈렛을 만들려고 냉장고에서 계란을 네 개 꺼냈어요.
+
+[그림]
+
+동생하고 같이 먹으려고 오믈렛을 두 개 만들었어요.
+그리고 동생하고 같이 오믈렛을 먹었어요.
+
+[그림]
+
+민지가 햄버거 가게에서 알바를 해요.
+그래서 아침을 먹고 햄버거 가게에 알바 하러 갔어요.
+
+[그림]
+
+민지가 나이키 에어맥스를 사고 싶어해요.
+그래서 그 신발을 사려고 요즘에 돈을 모아요.
+돈을 모으려고 알바를 해요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #16 (444–447) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 태국 비행기표", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Plane Ticket to Thailand",
+    date: "2026-12-06",
+    images: ["g2b-16-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고 / 가격이 N(으)로 올랐어요",
+      banmal: "-(으)려고 / 가격이 N(으)로 올랐어",
+      note: "-(으)려고 shows a purpose: in order to. 가격이 N(으)로 올랐어요 means the price went up to N.",
+      examples: [
+        ["그래서 민지가 태국에 가려고 돈을 모았어요.", "So Minji saved money to go to Thailand."],
+        ["그런데 비행기 티켓 가격이 70만원으로 올랐어요.", "But the ticket price went up to 700,000 won."],
+      ],
+    },
+    text: `
+민지가 태국에 가고 싶어 했어요.
+태국에 가는 비행기 티켓이 50만원이었어요.
+그래서 민지가 태국에 가려고 돈을 모았어요.
+(민지가) 돈을 모으려고 두 달 동안 일(을) 했어요.
+마침내 50만원을 다 모았어요.
+그런데 비행기 티켓 가격이 70만원으로 올랐어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #17 (448–449) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 에어 조던", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Air Jordans",
+    date: "2026-12-06",
+    images: ["g2b-17-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고 / N이/가 모자라다",
+      banmal: "-(으)려고 / N이/가 모자라",
+      note: "-(으)려고 shows a purpose: in order to. 모자라다 means there is not enough of something.",
+      examples: [
+        ["그래서 그 신발을 사려고 돈을 모았어요.", "So she saved money to buy those shoes."],
+        ["돈이 10만원(이) 모자랐어요.", "She was 100,000 won short."],
+      ],
+    },
+    text: `
+민지가 나이키 에어 조던을 사고 싶어 했어요.
+그런데 신발 가격이 100만원이었어요.
+그래서 그 신발을 사려고 돈을 모았어요.
+돈을 모으려고 네 달 동안 일을 했어요.
+마침내 100만원을 다 모았어요.
+그런데 신발 가격이 110만원으로 올랐어요.
+돈이 10만원(이) 모자랐어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #18 (450–451) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 토니의 철권", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and Tony Play Tekken",
+    date: "2026-12-06",
+    images: ["g2b-18-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고",
+      banmal: "-(으)려고",
+      note: "A-(으)려고 B means you do B in order to do A. In casual speech, 가려고? asks about someone's plan: \"Are you going to leave?\"",
+      examples: [
+        ["오늘 게임을 하려고 숙제를 빨리 했어요.", "Today she did her homework quickly so she could play games."],
+        ["그래서 (민지가) 토니한테 이기려고 연습을 많이 했어요.", "So Minji practiced a lot to beat Tony."],
+      ],
+    },
+    text: `
+민지가 어제 플레이스테이션을 샀어요.
+오늘 게임을 하려고 숙제를 빨리 했어요.
+그리고 같이 ‘철권’을 하려고 토니를 집으로 불렀어요.
+토니는 철권을 잘 해요.
+그래서 (민지가) 토니한테 이기려고 연습을 많이 했어요.
+두 사람이 21번 게임을 했어요.
+민지가 21번 중에(서) 17번 이겼어요.
+
+민지하고 토니가 게임(이) 끝나고 케이크를 먹었어요.
+케이크를 먹으면서 ‘철권’에 대해서 이야기했어요.
+케이크를 다 먹고 토니가 일어났어요.
+“왜? 가려고?”
+“어. (집에) 가서 철권 연습하려고. 내일 보자~”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #19 (456–457) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 주중과 주말", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Weekdays and Weekends",
+    date: "2026-12-06",
+    images: ["g2b-19-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어야 돼요 / 안 -아/어도 돼요",
+      banmal: "-아/어야 돼 / 안 -아/어도 돼",
+      note: "-아/어야 돼요 means \"have to.\" 안 -아/어도 돼요 means \"don't have to.\"",
+      examples: [
+        ["그래서 주중에 일찍 일어나야 돼요.", "So she has to get up early on weekdays."],
+        ["주말에는 학교에 안 가도 돼요.", "On weekends, she doesn't have to go to school."],
+      ],
+    },
+    text: `
+민지가 주중에 학교에 가야 돼요.
+그래서 주중에 일찍 일어나야 돼요.
+주말에는 학교에 안 가도 돼요.
+그래서 주말에 맥도날드에서 일해요.
+맥도날드에서 오후 한 시부터 일해요.
+그래서 주말에 일찍 안 일어나도 돼요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #20 (464–465) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수의 발렌타인 선물", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu's Valentine's Day Gift",
+    date: "2026-12-06",
+    images: ["g2b-20-1.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/ofh9H4HdIzA"],
+    target: {
+      title: "-아/어야 돼요 / -(으)면 안 돼요",
+      banmal: "-아/어야 돼 / -(으)면 안 돼",
+      note: "-아/어야 돼요 means \"have to.\" -(으)면 안 돼요 means \"must not.\" (Also: 안 -아/어도 돼 = don't have to, -(으)면 돼 = it's enough if.)",
+      examples: [
+        ["그래서 민수가 오늘 저녁에 부산에 가야 돼요.", "So Minsu has to go to Busan this evening."],
+        ["(민수가) 비싼 선물을 사면 안 돼요.", "Minsu must not buy an expensive gift."],
+      ],
+    },
+    text: `
+내일(이) 발렌타인데이예요.
+근데 민수 여자 친구가 부산에 한 달 동안 출장 갔어요.
+그래서 민수가 오늘 저녁에 부산에 가야 돼요.
+근데 민수가 아직 발렌타인 선물을 안 사서 오늘 선물을 사야 돼요.
+백화점이 (집에서) 멀어서 버스를 타야 돼요.
+여자 친구가 민수한테 “선물 안 사도 돼. 그냥 저녁 같이 먹으면 돼”라고 했어요.
+그렇지만 민수는 선물을 주고 싶었어요.
+(민수가) 비싼 선물을 사면 안 돼요.
+여자친구가 비싼 선물을 싫어해요.
+그래서 (비싼 선물을 사면) (민수가) 여자친구한테 혼나요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------

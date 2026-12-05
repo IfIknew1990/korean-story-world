@@ -14516,5 +14516,1613 @@ var READING = {
 "r": 2
 }
 ]
+},
+"비 오는 날 학교 가는 길 1": {
+"s": [
+[
+"민지 여동생이 다섯 살이에요.",
+"Minji's little sister is five years old."
+],
+[
+"어려요.",
+"She's young."
+],
+[
+"그래서 민지가 (여동생을) 매일 학교에 데려다 줘요.",
+"So Minji takes her sister to school every day.",
+"So Minji takes (her younger sister) to school and drops her off every day."
+],
+[
+"오늘 아침에 비가 안 와서 민지가 우산을 안 가지고 (집에서) 나갔어요.",
+"It wasn't raining this morning, so Minji left home without an umbrella.",
+"This morning it didn't rain, so Minji went out (of the house) not taking an umbrella."
+],
+[
+"두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요.",
+"While the two of them were walking to school, it suddenly started to rain.",
+"The two people were going to school, and suddenly the rain started to come."
+],
+[
+"그래서 우산을 가지러 집에 돌아갔어요.",
+"So they went back home to get umbrellas.",
+"So, to get umbrellas, they went back home."
+],
+[
+"이번에는 (집에서) 우산을 두 개 가지고 나왔어요.",
+"This time they came out with two umbrellas.",
+"This time, they came out (of the house) having two umbrellas."
+],
+[
+"민지가 동생을 (동생) 학교에 데려다 주고 (자기) 학교에 갔어요.",
+"Minji dropped her sister off at her school and then went to her own school.",
+"Minji took her sister to (her sister's) school, dropped her off, and went to (her own) school."
+],
+[
+"오후 3시가 됐어요.",
+"It was 3 p.m.",
+"It became 3 p.m."
+],
+[
+"어머니가 매일 엘리스를 데리러 학교에 가요.",
+"Mom goes to school every day to pick up Alice."
+],
+[
+"밖에 아직(도) 비가 오고 있었어요.",
+"It was still raining outside."
+],
+[
+"그래서 어머니가 우산을 두 개 가지고 나갔어요.",
+"So Mom went out with two umbrellas."
+],
+[
+"3시 15분에 학교에 도착하니까 엘리스가 학교 현관에서 어머니를 기다리고 있었어요.",
+"When she got to school at 3:15, Alice was waiting for her at the school entrance.",
+"When she arrived at school at 3:15, (she found) Alice was waiting for Mom at the school entrance."
+],
+[
+"어머니가 (학교에서) 엘리스를 집에 데리고 왔어요.",
+"Mom brought Alice home (from school)."
+]
+],
+"w": [
+[
+"여동생",
+"younger sister"
+],
+[
+"다섯 살",
+"five years old"
+],
+[
+"어리다",
+"to be young"
+],
+[
+"매일",
+"every day"
+],
+[
+"데려다 주다",
+"to take someone somewhere and drop them off"
+],
+[
+"비가 오다",
+"to rain"
+],
+[
+"우산",
+"umbrella"
+],
+[
+"안 가지고",
+"without taking"
+],
+[
+"나가다",
+"to go out"
+],
+[
+"두 사람",
+"two people"
+],
+[
+"-고 있는데",
+"while ~ing"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"-기 시작하다",
+"to start ~ing"
+],
+[
+"가지러 가다",
+"to go to get (a thing)"
+],
+[
+"돌아가다",
+"to go back"
+],
+[
+"이번에는",
+"this time"
+],
+[
+"두 개",
+"two (things)"
+],
+[
+"가지고 나오다",
+"to come out with (a thing)"
+],
+[
+"자기",
+"one's own"
+],
+[
+"오후",
+"p.m., afternoon"
+],
+[
+"되다",
+"to become"
+],
+[
+"데리러 가다",
+"to go to pick someone up"
+],
+[
+"밖",
+"outside"
+],
+[
+"아직(도)",
+"still"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"현관",
+"entrance"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"데리고 오다",
+"to bring (a person)"
+]
+],
+"p": [
+{
+"e": "데려다 주다 (take someone and drop them off)",
+"s": "그래서 민지가 (여동생을) 매일 학교에 데려다 줘요.",
+"r": 1
+},
+{
+"e": "-기 시작했어요 (started to ~)",
+"s": "두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요.",
+"r": 1
+},
+{
+"e": "가지러 가다 (go to get a thing)",
+"s": "그래서 우산을 가지러 집에 돌아갔어요.",
+"r": 1
+},
+{
+"e": "데리고 오다 (bring a person)",
+"s": "어머니가 (학교에서) 엘리스를 집에 데리고 왔어요.",
+"r": 1
+}
+]
+},
+"엘리스의 캠핑과 버너 1": {
+"s": [
+[
+"엘리스가 오늘 친구들하고 캠핑을 했어요.",
+"Today Alice went camping with her friends.",
+"Alice did camping with her friends today."
+],
+[
+"민지가 엘리스를 캠핑장에 데려다 줬어요.",
+"Minji drove Alice to the campsite.",
+"Minji took Alice to the campsite and dropped her off."
+],
+[
+"두 사람이 오전 10시에 캠핑장에 도착했어요.",
+"The two of them arrived at the campsite at 10 a.m."
+],
+[
+"엘리스가 삼겹살을 좋아해요.",
+"Alice loves samgyeopsal (pork belly)."
+],
+[
+"그래서 (캠핑장에) 삼겹살을 가지고 왔어요.",
+"So she brought pork belly (to the campsite)."
+],
+[
+"그런데 버너를 (잊어버리고) 안 가지고 왔어요.",
+"But she forgot to bring a burner.",
+"But the burner, (forgetting it), she didn't bring."
+],
+[
+"그래서 버너를 가지러 다시 집에 돌아갔어요.",
+"So they went back home to get the burner.",
+"So, to get the burner, they went back home again."
+],
+[
+"민지가 집 앞에 주차를 하고 집 (안)에 들어갔어요.",
+"Minji parked in front of the house and went inside."
+],
+[
+"집에서 버너를 가지고 나왔어요.",
+"She came out of the house with the burner.",
+"From the house, she came out having the burner."
+],
+[
+"민지가 버너를 가지고 차에 탔어요.",
+"Minji got in the car with the burner."
+],
+[
+"민지가 엘리스를 (캠핑장에) 데려다 주고 집에 돌아갔어요.",
+"Minji dropped Alice off (at the campsite) and went back home."
+],
+[
+"그리고 다음 날 아침에 엘리스를 데리러 캠핑장에 다시 갔어요.",
+"The next morning, she went back to the campsite to pick Alice up.",
+"And the next day in the morning, to pick up Alice, she went to the campsite again."
+],
+[
+"엘리스가 캠핑장 입구에서 민지를 기다렸어요.",
+"Alice waited for Minji at the campsite entrance."
+],
+[
+"민지가 엘리스를 데리고 집에 왔어요.",
+"Minji brought Alice home.",
+"Minji came home taking Alice with her."
+]
+],
+"w": [
+[
+"캠핑(을) 하다",
+"to go camping"
+],
+[
+"캠핑장",
+"campsite"
+],
+[
+"데려다 주다",
+"to take someone somewhere and drop them off"
+],
+[
+"오전",
+"a.m., morning"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"삼겹살",
+"samgyeopsal (pork belly)"
+],
+[
+"가지고 오다",
+"to bring (a thing)"
+],
+[
+"버너",
+"portable gas burner"
+],
+[
+"잊어버리다",
+"to forget"
+],
+[
+"가지러 가다",
+"to go to get (a thing)"
+],
+[
+"다시",
+"again"
+],
+[
+"돌아가다",
+"to go back"
+],
+[
+"집 앞",
+"in front of the house"
+],
+[
+"주차(를) 하다",
+"to park"
+],
+[
+"들어가다",
+"to go in"
+],
+[
+"가지고 나오다",
+"to come out with (a thing)"
+],
+[
+"차에 타다",
+"to get in a car"
+],
+[
+"다음 날",
+"the next day"
+],
+[
+"데리러 가다",
+"to go to pick someone up"
+],
+[
+"입구",
+"entrance"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"데리고 오다",
+"to bring (a person)"
+]
+],
+"p": [
+{
+"e": "데려다 주다 (take someone and drop them off)",
+"s": "민지가 엘리스를 캠핑장에 데려다 줬어요.",
+"v": "nS9T5G3mznQ",
+"t": "태형이하고 민주가 강아지를 주인한테 데려다 줬어요.",
+"ev": "태형이가 미주를 학원에 데려다 줬어요."
+},
+{
+"e": "가지고 오다 (bring a thing)",
+"s": "그래서 (캠핑장에) 삼겹살을 가지고 왔어요.",
+"v": "M0q4pf8qH0E",
+"t": "귀신 (Ghost) 5",
+"ev": "여자가 말했어요. \"아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 가지고 올게요.\""
+},
+{
+"e": "가지러 가다 (go to get a thing)",
+"s": "그래서 버너를 가지러 다시 집에 돌아갔어요.",
+"v": "x2JCPYQIu1M",
+"t": "민지가 여동생을 매일 학교에 데려다 줘요.",
+"ev": "그래서 우산을 가지러 집에 돌아갔어요."
+},
+{
+"e": "데리러 가다 (go to pick someone up)",
+"s": "그리고 다음 날 아침에 엘리스를 데리러 캠핑장에 다시 갔어요.",
+"v": "x2JCPYQIu1M",
+"t": "민지가 여동생을 매일 학교에 데려다 줘요.",
+"ev": "오후 3시가 됐어요. 어머니가 매일 엘리스를 데리러 학교에 가요."
+}
+]
+},
+"엄마, 우산 좀 가져다 주세요 1": {
+"s": [
+[
+"민지가 오늘 8시 반에 학교에 도착했어요.",
+"Minji got to school at 8:30 today."
+],
+[
+"첫 번째 수업이 영어였어요.",
+"Her first class was English."
+],
+[
+"첫 번째 수업이 9시에 시작했어요.",
+"The first class started at 9."
+],
+[
+"그리고 9시 45분에 끝났어요.",
+"And it ended at 9:45."
+],
+[
+"그 때 갑자기 비가 오기 시작했어요.",
+"Just then, it suddenly started to rain.",
+"At that time, suddenly the rain started to come."
+],
+[
+"그런데 민지가 오늘 학교에 우산을 안 가지고 왔어요.",
+"But Minji hadn't brought an umbrella to school today."
+],
+[
+"그래서 엄마한테 전화했어요.",
+"So she called her mom."
+],
+[
+"“엄마, 저 오늘 우산 안 가지고 왔어요. 이따가 우산 좀 가져다 주세요.”",
+"Minji: \"Mom, I didn't bring an umbrella today. Could you bring me one later?\"",
+"Minji: \"Mom, I didn't bring an umbrella today. Later, please bring me an umbrella.\""
+],
+[
+"3시에 마지막 수업이 끝났어요.",
+"The last class ended at 3."
+],
+[
+"선생님이 민지한테 물으셨어요.",
+"The teacher asked Minji."
+],
+[
+"“너 우산 가지고 왔어?”",
+"Teacher: \"Did you bring an umbrella?\""
+],
+[
+"“아니요. 근데 엄마가 우산을 가지고 올 거예요”",
+"Minji: \"No. But my mom is going to bring one.\"",
+"Minji: \"No. But Mom will come with an umbrella.\""
+],
+[
+"민지가 학교 현관에서 엄마를 기다렸어요.",
+"Minji waited for her mom at the school entrance."
+],
+[
+"엄마가 우산을 가지고 왔어요.",
+"Her mom brought the umbrella.",
+"Mom came with the umbrella."
+]
+],
+"w": [
+[
+"도착하다",
+"to arrive"
+],
+[
+"8시 반",
+"8:30"
+],
+[
+"첫 번째",
+"first"
+],
+[
+"수업",
+"class"
+],
+[
+"시작하다",
+"to start"
+],
+[
+"끝나다",
+"to end"
+],
+[
+"그 때",
+"at that time"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"-기 시작하다",
+"to start ~ing"
+],
+[
+"우산",
+"umbrella"
+],
+[
+"가지고 오다",
+"to bring (a thing)"
+],
+[
+"전화하다",
+"to call"
+],
+[
+"이따가",
+"later (today)"
+],
+[
+"좀",
+"please (softens a request)"
+],
+[
+"가져다 주다",
+"to bring (something to someone)"
+],
+[
+"마지막",
+"last"
+],
+[
+"묻다",
+"to ask"
+],
+[
+"물으셨어요",
+"asked (polite, about a teacher)"
+],
+[
+"근데",
+"but (spoken form of 그런데)"
+],
+[
+"-(으)ㄹ 거예요",
+"will, is going to"
+],
+[
+"현관",
+"entrance"
+],
+[
+"기다리다",
+"to wait"
+]
+],
+"p": [
+{
+"e": "-기 시작했어요 (started to ~)",
+"s": "그 때 갑자기 비가 오기 시작했어요.",
+"v": "x2JCPYQIu1M",
+"t": "민지가 여동생을 매일 학교에 데려다 줘요.",
+"ev": "두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요."
+},
+{
+"e": "좀 가져다 주세요 (please bring it to me)",
+"s": "“엄마, 저 오늘 우산 안 가지고 왔어요. 이따가 우산 좀 가져다 주세요.”"
+},
+{
+"e": "가지고 오다 (bring a thing)",
+"s": "“아니요. 근데 엄마가 우산을 가지고 올 거예요”",
+"v": "M0q4pf8qH0E",
+"t": "귀신 (Ghost) 5",
+"ev": "여자가 말했어요. \"아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 가지고 올게요.\""
+}
+]
+},
+"또 못 한 데이트 1": {
+"s": [
+[
+"오늘은 일요일이에요.",
+"Today is Sunday."
+],
+[
+"민지가 오늘 종로에서 티나랑 뮤지컬을 보려고 했어요.",
+"Minji was going to see a musical with Tina in Jongno today.",
+"Today Minji intended to see a musical in Jongno with Tina."
+],
+[
+"그런데 아침에 티나한테(서) 전화가 왔어요.",
+"But in the morning, Tina called.",
+"But in the morning, a phone call came from Tina."
+],
+[
+"민지가 전화를 받았어요.",
+"Minji answered the phone.",
+"Minji received the call."
+],
+[
+"티나가 “미안, 나 오늘 바빠서 못 가”라고 했어요.",
+"Tina said, \"Sorry, I'm busy today, so I can't go.\""
+],
+[
+"그래서 (두 사람이) 일주일 뒤에 데이트 하기로 했어요.",
+"So they decided to go on a date a week later.",
+"So (the two of them) decided to do a date one week later."
+],
+[
+"일주일이 지났어요.",
+"A week went by.",
+"One week passed."
+],
+[
+"민지가 오늘 티나하고 등산을 하려고 했어요.",
+"Today Minji was going to go hiking with Tina."
+],
+[
+"그런데 갑자기 아침에 비가 왔어요.",
+"But suddenly it rained in the morning."
+],
+[
+"그래서 등산을 안 하기로 했어요.",
+"So they decided not to go hiking."
+],
+[
+"이틀 뒤에 데이트를 하기로 했어요.",
+"They decided to go on a date two days later."
+],
+[
+"이틀이 지났어요.",
+"Two days went by.",
+"Two days passed."
+],
+[
+"오늘은 공휴일이에요.",
+"Today is a public holiday."
+],
+[
+"민지는 오늘 티나하고 에버랜드에 가려고 했어요.",
+"Today Minji was going to go to Everland with Tina."
+],
+[
+"그런데 아침에 티나한테 전화가 왔어요.",
+"But in the morning, Tina called.",
+"But in the morning, a phone call came from Tina."
+],
+[
+"티나가 “미안, 나 오늘 아파서 못 가.”라고 했어요.",
+"Tina said, \"Sorry, I'm sick today, so I can't go.\""
+],
+[
+"그래서 다음 주에 데이트를 하기로 했어요.",
+"So they decided to go on a date next week."
+],
+[
+"민지가 불쌍해요.",
+"Poor Minji.",
+"Minji is pitiful."
+]
+],
+"w": [
+[
+"일요일",
+"Sunday"
+],
+[
+"종로",
+"Jongno (an area in Seoul)"
+],
+[
+"뮤지컬",
+"musical"
+],
+[
+"-(으)려고 했어요",
+"was going to ~"
+],
+[
+"전화가 오다",
+"to get a phone call"
+],
+[
+"전화를 받다",
+"to answer the phone"
+],
+[
+"미안",
+"sorry (casual)"
+],
+[
+"바쁘다",
+"to be busy"
+],
+[
+"못 가",
+"can't go"
+],
+[
+"-라고 했어요",
+"said \"...\""
+],
+[
+"일주일",
+"one week"
+],
+[
+"뒤에",
+"later, after"
+],
+[
+"데이트(를) 하다",
+"to go on a date"
+],
+[
+"-기로 하다",
+"to decide to ~"
+],
+[
+"지나다",
+"to pass (time)"
+],
+[
+"등산",
+"hiking"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"이틀",
+"two days"
+],
+[
+"공휴일",
+"public holiday"
+],
+[
+"에버랜드",
+"Everland (an amusement park)"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"다음 주",
+"next week"
+],
+[
+"불쌍하다",
+"to be pitiful, poor"
+]
+],
+"p": [
+{
+"e": "-(으)려고 했어요 (was going to ~)",
+"s": "민지가 오늘 티나하고 등산을 하려고 했어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요."
+},
+{
+"e": "-기로 했어요 (decided to ~)",
+"s": "그래서 등산을 안 하기로 했어요.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "그런데 기침을 많이 해서 담배를 끊기로 했어요."
+},
+{
+"e": "N한테 전화가 왔어요 (got a call from N)",
+"s": "그런데 아침에 티나한테 전화가 왔어요."
+},
+{
+"e": "\"...\"라고 했어요 (said \"...\")",
+"s": "티나가 “미안, 나 오늘 아파서 못 가.”라고 했어요.",
+"v": "59w1dyTxdqg",
+"t": "제리가  내일 롯데월드에 가자고 했어요",
+"ev": "티나가 \"나 내일 할머니 집에 가\"라고 했어요."
+}
+]
+},
+"민지의 바쁜 하루 1": {
+"s": [
+[
+"민지가 내일부터 아침에 조깅을 하기로 했어요.",
+"Minji decided to go jogging in the mornings starting tomorrow.",
+"Minji decided to do jogging in the morning from tomorrow."
+],
+[
+"그래서 (내일) 일찍 일어나려고 (오늘) 일찍 잤어요.",
+"So she went to bed early (tonight) so she could get up early (tomorrow).",
+"So, in order to get up early (tomorrow), she slept early (today)."
+],
+[
+"다음 날 아침에 일찍 일어나서 공원에서 조깅을 했어요.",
+"The next morning, she got up early and went jogging in the park."
+],
+[
+"집에 와서 샤워를 했어요.",
+"She came home and took a shower."
+],
+[
+"오믈렛을 만들려고 냉장고에서 계란을 네 개 꺼냈어요.",
+"She took four eggs out of the fridge to make omelets.",
+"In order to make omelets, she took out four eggs from the fridge."
+],
+[
+"동생하고 같이 먹으려고 오믈렛을 두 개 만들었어요.",
+"She made two omelets so she could eat with her little brother.",
+"In order to eat together with her younger brother, she made two omelets."
+],
+[
+"그리고 동생하고 같이 오믈렛을 먹었어요.",
+"Then she ate the omelets with her little brother."
+],
+[
+"민지가 햄버거 가게에서 알바를 해요.",
+"Minji has a part-time job at a burger place.",
+"Minji does a part-time job at a hamburger shop."
+],
+[
+"그래서 아침을 먹고 햄버거 가게에 알바 하러 갔어요.",
+"So after breakfast, she went to the burger place to work.",
+"So she ate breakfast and went to the hamburger shop to do her part-time job."
+],
+[
+"민지가 나이키 에어맥스를 사고 싶어해요.",
+"Minji wants to buy Nike Air Max sneakers."
+],
+[
+"그래서 그 신발을 사려고 요즘에 돈을 모아요.",
+"So these days she's saving money to buy those shoes.",
+"So, in order to buy those shoes, these days she saves money."
+],
+[
+"돈을 모으려고 알바를 해요.",
+"She works part-time to save money.",
+"In order to save money, she does a part-time job."
+]
+],
+"w": [
+[
+"조깅(을) 하다",
+"to jog"
+],
+[
+"-기로 하다",
+"to decide to ~"
+],
+[
+"-부터",
+"from, starting"
+],
+[
+"일찍",
+"early"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"-(으)려고",
+"in order to ~"
+],
+[
+"다음 날",
+"the next day"
+],
+[
+"공원",
+"park"
+],
+[
+"샤워(를) 하다",
+"to take a shower"
+],
+[
+"오믈렛",
+"omelet"
+],
+[
+"만들다",
+"to make"
+],
+[
+"냉장고",
+"refrigerator"
+],
+[
+"계란",
+"egg"
+],
+[
+"꺼내다",
+"to take out"
+],
+[
+"네 개",
+"four (things)"
+],
+[
+"동생",
+"younger sibling"
+],
+[
+"같이",
+"together"
+],
+[
+"햄버거 가게",
+"burger place"
+],
+[
+"알바",
+"part-time job (= 아르바이트)"
+],
+[
+"-(으)러 가다",
+"to go (in order) to ~"
+],
+[
+"신발",
+"shoes"
+],
+[
+"사고 싶어하다",
+"to want to buy"
+],
+[
+"요즘(에)",
+"these days"
+],
+[
+"돈을 모으다",
+"to save money"
+]
+],
+"p": [
+{
+"e": "-(으)려고 (in order to ~)",
+"s": "오믈렛을 만들려고 냉장고에서 계란을 네 개 꺼냈어요.",
+"v": "J7RrbkxQkuo",
+"t": "민수가 그 킬러를 죽이려고 킬러가 됐어요.",
+"ev": "들키지 않으려고 모자하고 선글라스를 썼어요."
+},
+{
+"e": "-기로 했어요 (decided to ~)",
+"s": "민지가 내일부터 아침에 조깅을 하기로 했어요.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "커피 대신에 과일을 먹기로 했어요."
+},
+{
+"e": "-(으)러 갔어요 (went to do ~)",
+"s": "그래서 아침을 먹고 햄버거 가게에 알바 하러 갔어요.",
+"v": "QnVll_ZWJwM",
+"t": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"ev": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요."
+},
+{
+"e": "돈을 모으다 (save money)",
+"s": "그래서 그 신발을 사려고 요즘에 돈을 모아요."
+}
+]
+},
+"민지의 태국 비행기표 1": {
+"s": [
+[
+"민지가 태국에 가고 싶어 했어요.",
+"Minji wanted to go to Thailand."
+],
+[
+"태국에 가는 비행기 티켓이 50만원이었어요.",
+"A plane ticket to Thailand was 500,000 won.",
+"The plane ticket going to Thailand was 500,000 won."
+],
+[
+"그래서 민지가 태국에 가려고 돈을 모았어요.",
+"So Minji saved money to go to Thailand.",
+"So, in order to go to Thailand, Minji saved money."
+],
+[
+"(민지가) 돈을 모으려고 두 달 동안 일(을) 했어요.",
+"She worked for two months to save money.",
+"In order to save money, (Minji) worked for two months."
+],
+[
+"마침내 50만원을 다 모았어요.",
+"Finally, she saved up the whole 500,000 won.",
+"Finally, she saved all 500,000 won."
+],
+[
+"그런데 비행기 티켓 가격이 70만원으로 올랐어요.",
+"But the ticket price went up to 700,000 won.",
+"But the plane ticket price rose to 700,000 won."
+]
+],
+"w": [
+[
+"태국",
+"Thailand"
+],
+[
+"가고 싶어 하다",
+"to want to go"
+],
+[
+"비행기 티켓",
+"plane ticket"
+],
+[
+"50만원",
+"500,000 won"
+],
+[
+"-(으)려고",
+"in order to ~"
+],
+[
+"돈을 모으다",
+"to save money"
+],
+[
+"모았어요",
+"saved (up)"
+],
+[
+"두 달",
+"two months"
+],
+[
+"동안",
+"for (a period of time)"
+],
+[
+"일(을) 하다",
+"to work"
+],
+[
+"마침내",
+"finally"
+],
+[
+"다",
+"all"
+],
+[
+"가격",
+"price"
+],
+[
+"오르다",
+"to go up"
+],
+[
+"70만원으로 올랐어요",
+"went up to 700,000 won"
+]
+],
+"p": [
+{
+"e": "-(으)려고 (in order to ~)",
+"s": "(민지가) 돈을 모으려고 두 달 동안 일(을) 했어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요."
+},
+{
+"e": "마침내 다 모았어요 (finally saved it all)",
+"s": "마침내 50만원을 다 모았어요."
+},
+{
+"e": "가격이 N(으)로 올랐어요 (the price went up to N)",
+"s": "그런데 비행기 티켓 가격이 70만원으로 올랐어요."
+}
+]
+},
+"민지의 에어 조던 1": {
+"s": [
+[
+"민지가 나이키 에어 조던을 사고 싶어 했어요.",
+"Minji wanted to buy Nike Air Jordans."
+],
+[
+"그런데 신발 가격이 100만원이었어요.",
+"But the shoes cost 1,000,000 won.",
+"But the shoe price was 1,000,000 won."
+],
+[
+"그래서 그 신발을 사려고 돈을 모았어요.",
+"So she saved money to buy those shoes.",
+"So, in order to buy those shoes, she saved money."
+],
+[
+"돈을 모으려고 네 달 동안 일을 했어요.",
+"She worked for four months to save money.",
+"In order to save money, she worked for four months."
+],
+[
+"마침내 100만원을 다 모았어요.",
+"Finally, she saved up the whole 1,000,000 won.",
+"Finally, she saved all 1,000,000 won."
+],
+[
+"그런데 신발 가격이 110만원으로 올랐어요.",
+"But the price of the shoes went up to 1,100,000 won."
+],
+[
+"돈이 10만원(이) 모자랐어요.",
+"She was 100,000 won short.",
+"The money was short by 100,000 won."
+]
+],
+"w": [
+[
+"나이키 에어 조던",
+"Nike Air Jordan (sneakers)"
+],
+[
+"사고 싶어 하다",
+"to want to buy"
+],
+[
+"신발",
+"shoes"
+],
+[
+"가격",
+"price"
+],
+[
+"100만원",
+"1,000,000 won"
+],
+[
+"-(으)려고",
+"in order to ~"
+],
+[
+"돈을 모으다",
+"to save money"
+],
+[
+"네 달",
+"four months"
+],
+[
+"동안",
+"for (a period of time)"
+],
+[
+"일을 하다",
+"to work"
+],
+[
+"마침내",
+"finally"
+],
+[
+"다",
+"all"
+],
+[
+"오르다",
+"to go up"
+],
+[
+"110만원으로 올랐어요",
+"went up to 1,100,000 won"
+],
+[
+"모자라다",
+"to be short, not enough"
+]
+],
+"p": [
+{
+"e": "-(으)려고 (in order to ~)",
+"s": "돈을 모으려고 네 달 동안 일을 했어요.",
+"v": "J7RrbkxQkuo",
+"t": "민수가 그 킬러를 죽이려고 킬러가 됐어요.",
+"ev": "민수가 그 킬러를 죽이려고 킬러가 됐어요."
+},
+{
+"e": "가격이 N(으)로 올랐어요 (the price went up to N)",
+"s": "그런데 신발 가격이 110만원으로 올랐어요."
+},
+{
+"e": "N이/가 모자라다 (to be short of N)",
+"s": "돈이 10만원(이) 모자랐어요."
+}
+]
+},
+"민지와 토니의 철권 1": {
+"s": [
+[
+"민지가 어제 플레이스테이션을 샀어요.",
+"Minji bought a PlayStation yesterday."
+],
+[
+"오늘 게임을 하려고 숙제를 빨리 했어요.",
+"Today she did her homework quickly so she could play games.",
+"Today, in order to play games, she did her homework fast."
+],
+[
+"그리고 같이 ‘철권’을 하려고 토니를 집으로 불렀어요.",
+"And she invited Tony over to play Tekken together.",
+"And, in order to play 'Tekken' together, she called Tony to her house."
+],
+[
+"토니는 철권을 잘 해요.",
+"Tony is good at Tekken.",
+"Tony does Tekken well."
+],
+[
+"그래서 (민지가) 토니한테 이기려고 연습을 많이 했어요.",
+"So Minji practiced a lot to beat Tony.",
+"So, in order to win against Tony, (Minji) practiced a lot."
+],
+[
+"두 사람이 21번 게임을 했어요.",
+"The two of them played 21 games."
+],
+[
+"민지가 21번 중에(서) 17번 이겼어요.",
+"Minji won 17 out of 21.",
+"Minji won 17 times out of the 21 times."
+],
+[
+"민지하고 토니가 게임(이) 끝나고 케이크를 먹었어요.",
+"When the games were over, Minji and Tony ate cake.",
+"Minji and Tony, after the game ended, ate cake."
+],
+[
+"케이크를 먹으면서 ‘철권’에 대해서 이야기했어요.",
+"While eating cake, they talked about Tekken."
+],
+[
+"케이크를 다 먹고 토니가 일어났어요.",
+"After they finished the cake, Tony stood up.",
+"They ate all the cake, and Tony got up."
+],
+[
+"“왜? 가려고?”",
+"Minji: \"Why? Are you leaving?\"",
+"Minji: \"Why? (You're getting up) to go?\""
+],
+[
+"“어. (집에) 가서 철권 연습하려고. 내일 보자~”",
+"Tony: \"Yeah. I'm going home to practice Tekken. See you tomorrow!\"",
+"Tony: \"Yeah. (I'm leaving) to go (home) and practice Tekken. Let's see each other tomorrow~\""
+]
+],
+"w": [
+[
+"플레이스테이션",
+"PlayStation"
+],
+[
+"게임(을) 하다",
+"to play games"
+],
+[
+"숙제",
+"homework"
+],
+[
+"빨리",
+"quickly"
+],
+[
+"-(으)려고",
+"in order to ~"
+],
+[
+"철권",
+"Tekken (a fighting video game)"
+],
+[
+"부르다",
+"to call (someone) over, to invite"
+],
+[
+"잘 하다",
+"to be good at"
+],
+[
+"이기다",
+"to win, to beat"
+],
+[
+"연습",
+"practice"
+],
+[
+"-번",
+"times"
+],
+[
+"21번 중에(서)",
+"out of 21 times"
+],
+[
+"끝나다",
+"to end"
+],
+[
+"케이크",
+"cake"
+],
+[
+"-(으)면서",
+"while ~ing"
+],
+[
+"N에 대해서",
+"about N"
+],
+[
+"이야기하다",
+"to talk"
+],
+[
+"다 먹다",
+"to eat it all"
+],
+[
+"일어나다",
+"to stand up"
+],
+[
+"가려고?",
+"Are you going to leave?"
+],
+[
+"내일 보자",
+"see you tomorrow"
+]
+],
+"p": [
+{
+"e": "-(으)려고 (in order to ~)",
+"s": "그리고 같이 ‘철권’을 하려고 토니를 집으로 불렀어요.",
+"v": "5QM8y4Kia7M",
+"t": "먹지 마  그거 상했어",
+"ev": "서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요."
+},
+{
+"e": "-(으)면서 (while ~ing)",
+"s": "케이크를 먹으면서 ‘철권’에 대해서 이야기했어요.",
+"v": "P40_ef-SEjo",
+"t": "제리가 울고 있어요. (Part 1/2)",
+"ev": "두 사람이 웃으면서 이야기를 하고 있어요."
+},
+{
+"e": "왜? 가려고? (Why? Are you leaving?)",
+"s": "“왜? 가려고?”",
+"v": "I-8nxp6h2kY",
+"t": "뭐 하려고?",
+"ev": "민수: 왜? 가려고?"
+}
+]
+},
+"민지의 주중과 주말 1": {
+"s": [
+[
+"민지가 주중에 학교에 가야 돼요.",
+"Minji has to go to school on weekdays."
+],
+[
+"그래서 주중에 일찍 일어나야 돼요.",
+"So she has to get up early on weekdays."
+],
+[
+"주말에는 학교에 안 가도 돼요.",
+"On weekends, she doesn't have to go to school."
+],
+[
+"그래서 주말에 맥도날드에서 일해요.",
+"So on weekends she works at McDonald's."
+],
+[
+"맥도날드에서 오후 한 시부터 일해요.",
+"She works at McDonald's from 1 p.m."
+],
+[
+"그래서 주말에 일찍 안 일어나도 돼요.",
+"So on weekends she doesn't have to get up early."
+]
+],
+"w": [
+[
+"주중",
+"weekdays"
+],
+[
+"주말",
+"weekend"
+],
+[
+"-아/어야 돼요",
+"have to"
+],
+[
+"안 -아/어도 돼요",
+"don't have to"
+],
+[
+"일찍",
+"early"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"맥도날드",
+"McDonald's"
+],
+[
+"일하다",
+"to work"
+],
+[
+"오후",
+"p.m., afternoon"
+],
+[
+"한 시",
+"one o'clock"
+],
+[
+"-부터",
+"from"
+]
+],
+"p": [
+{
+"e": "-아/어야 돼요 (have to)",
+"s": "그래서 주중에 일찍 일어나야 돼요.",
+"v": "7gy7KhXBPSw",
+"t": "S043   내일 일찍 일어나야 돼요",
+"ev": "내일 늦게 일어나도 돼요? 아니요. 내일 늦게 일어나면 안 돼요. 회사에 가야 돼요."
+},
+{
+"e": "안 -아/어도 돼요 (don't have to)",
+"s": "그래서 주말에 일찍 안 일어나도 돼요.",
+"v": "7gy7KhXBPSw",
+"t": "S043   내일 일찍 일어나야 돼요",
+"ev": "내일 일찍 일어나야 돼요? 아니요, 일찍 안 일어나도 돼요."
+},
+{
+"e": "N부터 (from N)",
+"s": "맥도날드에서 오후 한 시부터 일해요."
+}
+]
+},
+"민수의 발렌타인 선물 1": {
+"s": [
+[
+"내일(이) 발렌타인데이예요.",
+"Tomorrow is Valentine's Day."
+],
+[
+"근데 민수 여자 친구가 부산에 한 달 동안 출장 갔어요.",
+"But Minsu's girlfriend went to Busan on a business trip for a month."
+],
+[
+"그래서 민수가 오늘 저녁에 부산에 가야 돼요.",
+"So Minsu has to go to Busan this evening."
+],
+[
+"근데 민수가 아직 발렌타인 선물을 안 사서 오늘 선물을 사야 돼요.",
+"But Minsu hasn't bought a Valentine's gift yet, so he has to buy one today.",
+"But since Minsu didn't buy a Valentine's gift yet, he has to buy a gift today."
+],
+[
+"백화점이 (집에서) 멀어서 버스를 타야 돼요.",
+"The department store is far (from his house), so he has to take the bus."
+],
+[
+"여자 친구가 민수한테 “선물 안 사도 돼. 그냥 저녁 같이 먹으면 돼”라고 했어요.",
+"His girlfriend told him, \"You don't need to buy me a gift. Let's just have dinner together.\"",
+"His girlfriend said to Minsu, \"It's okay not to buy a gift. It's enough if we just eat dinner together.\""
+],
+[
+"그렇지만 민수는 선물을 주고 싶었어요.",
+"But Minsu wanted to give her a gift."
+],
+[
+"(민수가) 비싼 선물을 사면 안 돼요.",
+"But he can't buy an expensive gift.",
+"(Minsu) must not buy an expensive gift."
+],
+[
+"여자친구가 비싼 선물을 싫어해요.",
+"His girlfriend doesn't like expensive gifts.",
+"His girlfriend hates expensive gifts."
+],
+[
+"그래서 (비싼 선물을 사면) (민수가) 여자친구한테 혼나요.",
+"If he buys an expensive one, his girlfriend will scold him.",
+"So (if he buys an expensive gift), (Minsu) gets scolded by his girlfriend."
+]
+],
+"w": [
+[
+"발렌타인데이",
+"Valentine's Day"
+],
+[
+"근데",
+"but (spoken form of 그런데)"
+],
+[
+"여자 친구",
+"girlfriend"
+],
+[
+"부산",
+"Busan (a city)"
+],
+[
+"한 달 동안",
+"for a month"
+],
+[
+"출장(을) 가다",
+"to go on a business trip"
+],
+[
+"저녁",
+"evening; dinner"
+],
+[
+"-아/어야 돼요",
+"have to"
+],
+[
+"아직",
+"(not) yet"
+],
+[
+"선물",
+"gift"
+],
+[
+"백화점",
+"department store"
+],
+[
+"멀다",
+"to be far"
+],
+[
+"버스를 타다",
+"to take a bus"
+],
+[
+"안 -아/어도 돼",
+"don't have to"
+],
+[
+"그냥",
+"just"
+],
+[
+"-(으)면 돼",
+"it's enough if, you just need to"
+],
+[
+"주다",
+"to give"
+],
+[
+"비싸다",
+"to be expensive"
+],
+[
+"-(으)면 안 돼요",
+"must not"
+],
+[
+"싫어하다",
+"to dislike, to hate"
+],
+[
+"혼나다",
+"to get scolded"
+]
+],
+"p": [
+{
+"e": "-아/어야 돼요 (have to)",
+"s": "백화점이 (집에서) 멀어서 버스를 타야 돼요.",
+"r": 1
+},
+{
+"e": "안 -아/어도 돼 / -(으)면 돼 (don't have to / it's enough if)",
+"s": "여자 친구가 민수한테 “선물 안 사도 돼. 그냥 저녁 같이 먹으면 돼”라고 했어요.",
+"r": 1
+},
+{
+"e": "-(으)면 안 돼요 (must not)",
+"s": "(민수가) 비싼 선물을 사면 안 돼요.",
+"r": 1
+},
+{
+"e": "N한테 혼나다 (get scolded by N)",
+"s": "그래서 (비싼 선물을 사면) (민수가) 여자친구한테 혼나요.",
+"r": 1
+}
+]
 }
 };
