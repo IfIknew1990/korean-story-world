@@ -1850,6 +1850,299 @@ var EPISODES = [
 그리고 숙제를 하고 넷플릭스를 봤어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #11 (128–129) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "오늘은 조금 달라요", level: "Beginner 2", episode: 1, title: "",
+    en: "Today Is a Little Different",
+    date: "2026-12-06",
+    images: ["g2-11-1.jpg", "g2-11-2.jpg", "g2-11-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "A-고 B / 그런데 · 그래서",
+      banmal: "A-고 B / 근데 · 그래서",
+      note: "-고 joins two actions in order: do A, then do B. 그런데 means \"but,\" and 그래서 means \"so.\"",
+      examples: [
+        ["그래서 오늘 아침에는 아침을 먹고 학교에 갔어요.", "So this morning she ate breakfast and then went to school."],
+        ["그래서 10시까지 넷플릭스를 보고 잤어요.", "So she watched Netflix until 10 and then went to sleep."],
+      ],
+    },
+    text: `
+민지가 보통 아침을 안 먹어요.
+그런데 오늘 아침에는 너무 배(가) 고팠어요.
+그래서 오늘 아침에는 아침을 먹고 학교에 갔어요.
+
+[그림]
+
+민지가 6시에 집에 왔어요.
+드라마를 보고 싶어했어요.
+그런데 숙제가 많이 있었어요.
+그래서 숙제를 (다) 하고 드라마를 봤어요.
+
+[그림]
+
+민지가 주로 9시에 자요.
+그런데 오늘은 9시에 잠이 안 왔어요.
+그래서 10시까지 넷플릭스를 보고 잤어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #12 (130–141) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 토요일", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Saturday",
+    date: "2026-12-06",
+    images: ["g2-12-1.jpg", "g2-12-2.jpg", "g2-12-3.jpg", "g2-12-4.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어서 (two linked actions)",
+      banmal: "-아/어서",
+      note: "-아/어서 joins two actions that belong together: you make toast and then eat that toast, or go to the library and study there. If the two actions are not connected, use -고.",
+      examples: [
+        ["민지가 아침에 토스트를 만들어(서) 먹었어요.", "In the morning, Minji made toast and ate it."],
+        ["민지가 저녁에 도서관에 가서 공부했어요.", "In the evening, Minji went to the library and studied there."],
+      ],
+    },
+    text: `
+오늘 토요일이에요.
+민지가 아침에 토스트를 만들어(서) 먹었어요.
+
+[그림]
+
+민지가 오후에 민수를 만나서 영화를 봤어요.
+
+[그림]
+
+민지가 저녁에 도서관에 가서 공부했어요.
+
+[그림]
+
+그리고 밤에 집에 와서 숙제를 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #13 (143) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수의 하루", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu's Day",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-아/어(서) / -고",
+      banmal: "-아/어(서) / -고",
+      note: "-아/어(서) joins two linked actions (go to the library and study there; buy coffee and drink it). -고 simply lists actions in order (finish the homework, then sleep).",
+      examples: [
+        ["10시에 도서관에 가(서) 공부를 했어요.", "At 10, he went to the library and studied."],
+        ["숙제를 다 하고 잤어요.", "He finished all his homework and then went to sleep."],
+      ],
+    },
+    text: `
+민수가 아침에 토스트를 만들어 먹었어요.
+그리고 편의점에 가(서) 커피를 사 마셨어요.
+10시에 도서관에 가(서) 공부를 했어요.
+그리고 4시에 친구를 만나(서) 영화를 봤어요.
+저녁에 집에 와(서) 숙제를 했어요.
+숙제를 다 하고 잤어요.
+다음 날 아침에 일어나서 밥을 먹고 넷플릭스를 봤어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #14 (144–147) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "학교 가다가 사고가 났어요", level: "Beginner 2", episode: 1, title: "",
+    en: "An Accident on the Way to School",
+    date: "2026-12-06",
+    images: ["g2-14-1.jpg", "g2-14-2.jpg", "g2-14-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-다가 / -아/어서 (how)",
+      banmal: "-다가 / -아/어서",
+      note: "V-다가 means something happened while you were in the middle of V, for example on the way somewhere. 운전해서 and 걸어서 tell how you go: by driving, on foot.",
+      examples: [
+        ["그런데 오늘 아침에 학교에 가다가 사고가 났어요.", "But this morning, on his way to school, he had an accident."],
+        ["그리고 걸어서 학교에 갔어요.", "And he walked to school."],
+      ],
+    },
+    text: `
+토니가 보통 운전(을) 해서 학교에 가요.
+
+[그림]
+
+그런데 오늘 아침에 학교에 가다가 사고가 났어요.
+그래서 차에서 내렸어요.
+
+[그림]
+
+그리고 걸어서 학교에 갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #15 (152–155) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "요코의 시험 준비", level: "Beginner 2", episode: 1, title: "",
+    en: "Yoko Gets Ready for a Test",
+    date: "2026-12-06",
+    images: ["g2-15-1.jpg", "g2-15-2.jpg", "g2-15-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/QnVll_ZWJwM"],
+    target: {
+      title: "-아/어서 (because)",
+      banmal: "-아/어서",
+      note: "-아/어서 after a verb or adjective gives the reason for what comes next: \"It was cold, so …\"",
+      examples: [
+        ["날씨가 추워서 요코가 오늘 코트를 입었어요.", "It was cold, so Yoko wore a coat today."],
+        ["내일 시험이 있어서 늦게까지 공부했어요.", "She has a test tomorrow, so she studied until late."],
+      ],
+    },
+    text: `
+요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.
+날씨가 추워서 요코가 오늘 코트를 입었어요.
+
+[그림]
+
+어젯밤에 눈이 많이 와서 (오늘) 길이 많이 미끄러웠어요.
+
+[그림]
+
+배(가) 고파서 편의점에 들러서 샌드위치를 샀어요.
+목(이) 말라서 생수도 샀어요.
+어제 (신용) 카드를 잃어버려서 현금으로 (돈을) 냈어요.
+내일 시험이 있어서 늦게까지 공부했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #16 (156–157, 317–320) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "식빵도 원두도 없어요", level: "Beginner 2", episode: 1, title: "",
+    en: "No Bread, No Coffee Beans",
+    date: "2026-12-06",
+    images: ["g2-16-1.jpg", "g2-16-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어서 (because) / 못 V",
+      banmal: "-아/어서 / 못 V",
+      note: "-아/어서 gives a reason: \"She loves sandwiches, so …\" 못 before a verb means \"couldn't.\"",
+      examples: [
+        ["그런데 오늘은 식빵이 없어서 샌드위치를 못 만들었어요.", "But today she had no bread, so she couldn't make a sandwich."],
+        ["그런데 오늘 커피 원두가 없어서 커피를 못 내렸어요.", "But today she had no coffee beans, so she couldn't brew any coffee."],
+      ],
+    },
+    text: `
+민지가 샌드위치를 너무 좋아해서 매일 아침에 집에서 샌드위치를 만들어(서) 먹어요.
+그런데 오늘은 식빵이 없어서 샌드위치를 못 만들었어요.
+
+[그림]
+
+민지가 커피를 진짜 좋아해서 매일 아침에 집에서 커피를 내려(서) 마셔요.
+그런데 오늘 커피 원두가 없어서 커피를 못 내렸어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #18 (164–169) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "더운 날 제리의 옷차림", level: "Beginner 2", episode: 1, title: "",
+    en: "What Jerry Wore on a Hot Day",
+    date: "2026-12-06",
+    images: ["g2-18-1.jpg", "g2-18-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/t8JmTWejN3o"],
+    target: {
+      title: "입고 / 신고 / 쓰고",
+      banmal: "입고 / 신고 / 쓰고",
+      note: "Korean uses different verbs for wearing: 입다 for clothes, 신다 for shoes, 쓰다 for hats and glasses. -고 나갔어요 means \"went out wearing ~,\" and -고 있어요 means \"is wearing ~ now\" (지금 입었어요 means the same).",
+      examples: [
+        ["그래서 제리가 반팔 티셔츠하고 반바지를 입고 (밖에) 나갔어요.", "So Jerry went out in a short-sleeved T-shirt and shorts."],
+        ["토니가 지금 스니커즈를 신고 있어요.", "Tony is wearing sneakers now."],
+      ],
+    },
+    text: `
+오늘 날씨가 너무 더웠어요.
+그래서 제리가 반팔 티셔츠하고 반바지를 입고 (밖에) 나갔어요.
+제리가 슬리퍼를 신고 자전거를 탔어요.
+토니는 스니커즈를 신고 (밖에) 나갔어요.
+제리가 지금 반바지하고 반팔 티셔츠를 입고 있어요.
+토니가 지금 스니커즈를 신고 있어요.
+
+[그림]
+
+제리가 오늘 빨간(색) 모자를 쓰고 밖에 나갔어요.
+토니는 모자를 안 쓰고 나갔어요.
+제리는 지금 모자를 쓰고 있어요. 토니는 지금 모자를 안 쓰고 있어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #19 (170–173) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "비 오는 날 축구", level: "Beginner 2", episode: 1, title: "",
+    en: "Soccer on a Rainy Day",
+    date: "2026-12-06",
+    images: ["g2-19-1.jpg", "g2-19-2.jpg", "g2-19-3.jpg", "g2-19-4.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/kP6PqxpOmfA", "https://youtu.be/F9JEuWN_z9s"],
+    target: {
+      title: "-는데 (background)",
+      banmal: "-는데",
+      note: "-는데 sets the scene or gives background before the main point: \"It was raining, (and) Jerry played soccer outside.\" It often feels like \"but\" or \"and.\"",
+      examples: [
+        ["오늘 비가 오는데 제리가 밖에서 축구를 해서 옷이 다 젖었어요.", "It was raining today, but Jerry played soccer outside, so his clothes got soaked."],
+        ["감기에 걸렸는데 다음 날 학교에 갔어요.", "He had a cold, but he went to school the next day."],
+      ],
+    },
+    text: `
+오늘 비가 오는데 제리가 밖에서 축구를 해서 옷이 다 젖었어요.
+그런데 핸드폰은 조금밖에 안 젖었어요.
+
+[그림]
+
+모자가 다 젖어서 (모자를) 벗고 축구를 했어요.
+
+[그림]
+
+몸이 다 젖었는데 계속 축구를 했어요.
+그래서 감기에 걸렸어요.
+
+[그림]
+
+감기에 걸렸는데 다음 날 학교에 갔어요.
+그래서 감기가 훨씬 (더) 심해졌어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #20 (174–177, 250) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "제리의 소개팅", level: "Beginner 2", episode: 1, title: "",
+    en: "Jerry's Blind Date",
+    date: "2026-12-06",
+    images: ["g2-20-1.jpg", "g2-20-2.jpg", "g2-20-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/1EX2R9IzAjM"],
+    target: {
+      title: "끼고 / 매고 (wearing)",
+      banmal: "끼고 / 매고",
+      note: "끼다 is for glasses, contact lenses and rings; 매다 is for scarves and ties. -고 가요/갔어요 means \"goes/went wearing ~.\" The story also uses N인 것 같았어요: \"it seemed to be N.\"",
+      examples: [
+        ["제리가 보통 안경을 끼고 학교에 가요.", "Jerry usually wears glasses to school."],
+        ["날씨가 추워서 코트를 입고 목도리를 매고 갔어요.", "It was cold, so he went in a coat and a scarf."],
+      ],
+    },
+    text: `
+제리가 보통 안경을 끼고 학교에 가요.
+그런데 오늘은 수업 끝나고 소개팅이 있어서 (콘택트) 렌즈를 끼고 학교에 갔어요.
+날씨가 추워서 코트를 입고 목도리를 매고 갔어요.
+
+[그림]
+
+학교(가) 끝나고 제리가 학교 앞에 (있는) 커피숍에 갔어요.
+커피숍에 손님이 한 명밖에 없었어요.
+그 여자 손님이 소개팅녀인 것 같았어요.
+목에 스카프를 매고 있었어요.
+
+[그림]
+
+그리고 (그 여자가) 손가락에 반지를 많이 끼고 있었는데 조금 이상했어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------

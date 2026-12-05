@@ -7660,5 +7660,1369 @@ var READING = {
 "s": "오늘 날씨가 춥고 흐렸어요."
 }
 ]
+},
+"오늘은 조금 달라요 1": {
+"s": [
+[
+"민지가 보통 아침을 안 먹어요.",
+"Minji usually doesn't eat breakfast."
+],
+[
+"그런데 오늘 아침에는 너무 배(가) 고팠어요.",
+"But this morning she was really hungry.",
+"But as for this morning, her stomach was very hungry."
+],
+[
+"그래서 오늘 아침에는 아침을 먹고 학교에 갔어요.",
+"So this morning she ate breakfast and then went to school."
+],
+[
+"민지가 6시에 집에 왔어요.",
+"Minji came home at 6."
+],
+[
+"드라마를 보고 싶어했어요.",
+"She wanted to watch a drama."
+],
+[
+"그런데 숙제가 많이 있었어요.",
+"But she had a lot of homework.",
+"But there was a lot of homework."
+],
+[
+"그래서 숙제를 (다) 하고 드라마를 봤어요.",
+"So she finished her homework and then watched the drama.",
+"So she did (all) the homework and then watched the drama."
+],
+[
+"민지가 주로 9시에 자요.",
+"Minji usually goes to bed at 9.",
+"Minji mostly sleeps at 9."
+],
+[
+"그런데 오늘은 9시에 잠이 안 왔어요.",
+"But tonight she couldn't fall asleep at 9.",
+"But as for today, at 9, sleep didn't come."
+],
+[
+"그래서 10시까지 넷플릭스를 보고 잤어요.",
+"So she watched Netflix until 10 and then went to sleep."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"아침",
+"morning; breakfast"
+],
+[
+"안 먹어요",
+"doesn't eat"
+],
+[
+"그런데",
+"but"
+],
+[
+"너무",
+"very, so"
+],
+[
+"배",
+"stomach"
+],
+[
+"배(가) 고프다",
+"to be hungry"
+],
+[
+"배(가) 고팠어요",
+"was hungry"
+],
+[
+"그래서",
+"so"
+],
+[
+"-고",
+"and then (A, then B)"
+],
+[
+"먹고",
+"ate and then"
+],
+[
+"집에 오다",
+"to come home"
+],
+[
+"드라마",
+"TV drama"
+],
+[
+"보고 싶어하다",
+"to want to watch (about someone else)"
+],
+[
+"숙제",
+"homework"
+],
+[
+"숙제를 하다",
+"to do homework"
+],
+[
+"다",
+"all"
+],
+[
+"다 하다",
+"to finish"
+],
+[
+"주로",
+"usually, mostly"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"잠",
+"sleep (noun)"
+],
+[
+"잠이 안 오다",
+"can't fall asleep"
+],
+[
+"-까지",
+"until"
+],
+[
+"넷플릭스",
+"Netflix"
+]
+],
+"p": [
+{
+"e": "보통 … 그런데 오늘은 (usually … but today)",
+"s": "민지가 보통 아침을 안 먹어요.",
+"v": "8FCa-GB_Qc4",
+"t": "민수가 지금 서울에 살아요 전에는 부산에 살았어요",
+"ev": "제리가 보통 아침을 안 먹어요. 그런데 오늘은 먹었어요."
+},
+{
+"e": "배(가) 고팠어요 (was hungry)",
+"s": "그런데 오늘 아침에는 너무 배(가) 고팠어요.",
+"v": "2qX2iZCCe1M",
+"t": "민수가 오늘 아침을 조금밖에 안 먹었어요",
+"ev": "아침을 조금밖에 안 먹어서 점심 때 배가 고팠어요."
+},
+{
+"e": "A-고 잤어요 (did A, then went to sleep)",
+"s": "그래서 10시까지 넷플릭스를 보고 잤어요.",
+"v": "F9JEuWN_z9s",
+"t": "S031 제리는 오늘 비가 오는데 밖에서 축구를 해서 제리옷이 다 젖었어요",
+"ev": "제리는 약을 안 좋아하지만 그날 약을 먹고 잤어요."
+},
+{
+"e": "잠이 안 왔어요 (couldn't fall asleep)",
+"s": "그런데 오늘은 9시에 잠이 안 왔어요."
+}
+]
+},
+"민지의 토요일 1": {
+"s": [
+[
+"오늘 토요일이에요.",
+"Today is Saturday."
+],
+[
+"민지가 아침에 토스트를 만들어(서) 먹었어요.",
+"In the morning, Minji made toast and ate it."
+],
+[
+"민지가 오후에 민수를 만나서 영화를 봤어요.",
+"In the afternoon, Minji met Minsu and watched a movie with him."
+],
+[
+"민지가 저녁에 도서관에 가서 공부했어요.",
+"In the evening, Minji went to the library and studied there."
+],
+[
+"그리고 밤에 집에 와서 숙제를 했어요.",
+"Then at night she came home and did her homework."
+]
+],
+"w": [
+[
+"토요일",
+"Saturday"
+],
+[
+"아침에",
+"in the morning"
+],
+[
+"토스트",
+"toast"
+],
+[
+"만들다",
+"to make"
+],
+[
+"만들어(서)",
+"made and then"
+],
+[
+"만들어(서) 먹다",
+"to make and eat"
+],
+[
+"오후에",
+"in the afternoon"
+],
+[
+"만나다",
+"to meet"
+],
+[
+"만나서",
+"met and then"
+],
+[
+"영화",
+"movie"
+],
+[
+"영화를 보다",
+"to watch a movie"
+],
+[
+"저녁에",
+"in the evening"
+],
+[
+"도서관",
+"library"
+],
+[
+"가다",
+"to go"
+],
+[
+"가서",
+"went (there) and then"
+],
+[
+"공부하다",
+"to study"
+],
+[
+"그리고",
+"and, then"
+],
+[
+"밤",
+"night"
+],
+[
+"밤에",
+"at night"
+],
+[
+"오다",
+"to come"
+],
+[
+"와서",
+"came and then"
+],
+[
+"숙제를 하다",
+"to do homework"
+]
+],
+"p": [
+{
+"e": "만들어서 (made and then …)",
+"s": "민지가 아침에 토스트를 만들어(서) 먹었어요.",
+"v": "EL0FAHmog2s",
+"t": "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든",
+"ev": "엄마가 쿠키를 여섯 개 만들어서 아이들한테 똑같이 나눠줬어요."
+},
+{
+"e": "만나서 (met and then …)",
+"s": "민지가 오후에 민수를 만나서 영화를 봤어요.",
+"v": "IZda9ebomtQ",
+"t": "나 목요일에 민수랑 모모코랑 영화 보러 다녀왔거든",
+"ev": "어, 그렇더라구. 겨우 민수 만나서 영화관으로 올라갔어."
+},
+{
+"e": "가서 / 와서 (went / came and then …)",
+"s": "민지가 저녁에 도서관에 가서 공부했어요."
+}
+]
+},
+"민수의 하루 1": {
+"s": [
+[
+"민수가 아침에 토스트를 만들어 먹었어요.",
+"In the morning, Minsu made toast and ate it."
+],
+[
+"그리고 편의점에 가(서) 커피를 사 마셨어요.",
+"Then he went to a convenience store, bought a coffee, and drank it."
+],
+[
+"10시에 도서관에 가(서) 공부를 했어요.",
+"At 10, he went to the library and studied."
+],
+[
+"그리고 4시에 친구를 만나(서) 영화를 봤어요.",
+"And at 4, he met a friend and watched a movie."
+],
+[
+"저녁에 집에 와(서) 숙제를 했어요.",
+"In the evening, he came home and did his homework."
+],
+[
+"숙제를 다 하고 잤어요.",
+"He finished all his homework and then went to sleep.",
+"He did all the homework and then slept."
+],
+[
+"다음 날 아침에 일어나서 밥을 먹고 넷플릭스를 봤어요.",
+"The next morning, he got up, ate, and watched Netflix.",
+"The next day in the morning, he got up, ate a meal, and then watched Netflix."
+]
+],
+"w": [
+[
+"토스트",
+"toast"
+],
+[
+"만들어 먹다",
+"to make and eat"
+],
+[
+"편의점",
+"convenience store"
+],
+[
+"가(서)",
+"went (there) and then"
+],
+[
+"사 마시다",
+"to buy and drink"
+],
+[
+"도서관",
+"library"
+],
+[
+"공부를 하다",
+"to study"
+],
+[
+"친구",
+"friend"
+],
+[
+"만나(서)",
+"met and then"
+],
+[
+"영화",
+"movie"
+],
+[
+"저녁",
+"evening"
+],
+[
+"와(서)",
+"came and then"
+],
+[
+"숙제",
+"homework"
+],
+[
+"다",
+"all"
+],
+[
+"다 하다",
+"to finish"
+],
+[
+"-고",
+"and then"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"다음 날",
+"the next day"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"일어나서",
+"got up and then"
+],
+[
+"밥",
+"meal, rice"
+],
+[
+"넷플릭스",
+"Netflix"
+]
+],
+"p": [
+{
+"e": "가(서) (go somewhere and do something there)",
+"s": "10시에 도서관에 가(서) 공부를 했어요."
+},
+{
+"e": "-고 잤어요 (did …, then went to sleep)",
+"s": "숙제를 다 하고 잤어요.",
+"v": "F9JEuWN_z9s",
+"t": "S031 제리는 오늘 비가 오는데 밖에서 축구를 해서 제리옷이 다 젖었어요",
+"ev": "제리는 약을 안 좋아하지만 그날 약을 먹고 잤어요."
+},
+{
+"e": "일어나서 (got up and then …)",
+"s": "다음 날 아침에 일어나서 밥을 먹고 넷플릭스를 봤어요."
+}
+]
+},
+"학교 가다가 사고가 났어요 1": {
+"s": [
+[
+"토니가 보통 운전(을) 해서 학교에 가요.",
+"Tony usually drives to school.",
+"Tony usually goes to school by driving."
+],
+[
+"그런데 오늘 아침에 학교에 가다가 사고가 났어요.",
+"But this morning, on his way to school, he had an accident.",
+"But this morning, while going to school, an accident happened."
+],
+[
+"그래서 차에서 내렸어요.",
+"So he got out of the car."
+],
+[
+"그리고 걸어서 학교에 갔어요.",
+"And he walked to school.",
+"And he went to school by walking."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"운전",
+"driving"
+],
+[
+"운전(을) 하다",
+"to drive"
+],
+[
+"운전(을) 해서",
+"by driving"
+],
+[
+"학교",
+"school"
+],
+[
+"가다가",
+"on the way (while going)"
+],
+[
+"사고",
+"accident"
+],
+[
+"나다",
+"to happen, occur"
+],
+[
+"사고가 났어요",
+"an accident happened"
+],
+[
+"그래서",
+"so"
+],
+[
+"차",
+"car"
+],
+[
+"내리다",
+"to get off, get out"
+],
+[
+"차에서 내렸어요",
+"got out of the car"
+],
+[
+"걷다",
+"to walk"
+],
+[
+"걸어서",
+"on foot, by walking"
+],
+[
+"타다",
+"to ride, get on"
+]
+],
+"p": [
+{
+"e": "가다가 (on the way)",
+"s": "그런데 오늘 아침에 학교에 가다가 사고가 났어요.",
+"v": "6C2cyqF93mY",
+"t": "토니가 배고프다고 빵집에 가자는 거예요",
+"ev": "어찌저찌해서 아침 먹고 나서 학교에 가다가 토니를 만났어요."
+},
+{
+"e": "운전(을) 해서 (by driving)",
+"s": "토니가 보통 운전(을) 해서 학교에 가요."
+},
+{
+"e": "차에서 내렸어요 (got out of the car)",
+"s": "그래서 차에서 내렸어요."
+},
+{
+"e": "걸어서 (on foot)",
+"s": "그리고 걸어서 학교에 갔어요."
+}
+]
+},
+"요코의 시험 준비 1": {
+"s": [
+[
+"요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"This morning, Yoko went to a study café to get ready for a test.",
+"Yoko, this morning, went to a study café in order to prepare for a test."
+],
+[
+"날씨가 추워서 요코가 오늘 코트를 입었어요.",
+"It was cold, so Yoko wore a coat today.",
+"Because the weather was cold, Yoko wore a coat today."
+],
+[
+"어젯밤에 눈이 많이 와서 (오늘) 길이 많이 미끄러웠어요.",
+"It snowed a lot last night, so the roads were very slippery.",
+"Because a lot of snow came last night, the road was very slippery (today)."
+],
+[
+"배(가) 고파서 편의점에 들러서 샌드위치를 샀어요.",
+"She was hungry, so she stopped by a convenience store and bought a sandwich.",
+"Because her stomach was hungry, she dropped by a convenience store and bought a sandwich."
+],
+[
+"목(이) 말라서 생수도 샀어요.",
+"She was thirsty, so she bought a bottle of water too.",
+"Because her throat was dry, she bought water too."
+],
+[
+"어제 (신용) 카드를 잃어버려서 현금으로 (돈을) 냈어요.",
+"She lost her (credit) card yesterday, so she paid in cash.",
+"Because she lost her (credit) card yesterday, she paid (money) with cash."
+],
+[
+"내일 시험이 있어서 늦게까지 공부했어요.",
+"She has a test tomorrow, so she studied until late.",
+"Because there is a test tomorrow, she studied until late."
+]
+],
+"w": [
+[
+"스터디 카페",
+"study café"
+],
+[
+"시험",
+"test, exam"
+],
+[
+"준비하다",
+"to prepare"
+],
+[
+"-(으)러 가다",
+"to go (in order) to do"
+],
+[
+"날씨",
+"weather"
+],
+[
+"춥다",
+"to be cold"
+],
+[
+"추워서",
+"because it's cold"
+],
+[
+"코트",
+"coat"
+],
+[
+"입다",
+"to wear (clothes)"
+],
+[
+"어젯밤",
+"last night"
+],
+[
+"눈이 오다",
+"to snow"
+],
+[
+"길",
+"road, street"
+],
+[
+"미끄럽다",
+"to be slippery"
+],
+[
+"배(가) 고프다",
+"to be hungry"
+],
+[
+"편의점",
+"convenience store"
+],
+[
+"들르다",
+"to drop by"
+],
+[
+"들러서",
+"dropped by and"
+],
+[
+"샌드위치",
+"sandwich"
+],
+[
+"목(이) 마르다",
+"to be thirsty"
+],
+[
+"생수",
+"bottled water"
+],
+[
+"-도",
+"too, also"
+],
+[
+"(신용) 카드",
+"(credit) card"
+],
+[
+"잃어버리다",
+"to lose"
+],
+[
+"현금",
+"cash"
+],
+[
+"돈을 내다",
+"to pay"
+],
+[
+"내일",
+"tomorrow"
+],
+[
+"늦게",
+"late"
+],
+[
+"-까지",
+"until"
+]
+],
+"p": [
+{
+"e": "-아/어서 (because)",
+"s": "날씨가 추워서 요코가 오늘 코트를 입었어요.",
+"r": 1
+},
+{
+"e": "-(으)러 갔어요 (went to do)",
+"s": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"r": 1
+},
+{
+"e": "들러서 (stopped by and …)",
+"s": "배(가) 고파서 편의점에 들러서 샌드위치를 샀어요.",
+"r": 1
+},
+{
+"e": "잃어버려서 (because I lost …)",
+"s": "어제 (신용) 카드를 잃어버려서 현금으로 (돈을) 냈어요.",
+"r": 1
+}
+]
+},
+"식빵도 원두도 없어요 1": {
+"s": [
+[
+"민지가 샌드위치를 너무 좋아해서 매일 아침에 집에서 샌드위치를 만들어(서) 먹어요.",
+"Minji loves sandwiches, so every morning she makes one at home and eats it.",
+"Because Minji likes sandwiches so much, every morning at home she makes a sandwich and eats it."
+],
+[
+"그런데 오늘은 식빵이 없어서 샌드위치를 못 만들었어요.",
+"But today she had no bread, so she couldn't make a sandwich.",
+"But as for today, because there was no bread, she couldn't make a sandwich."
+],
+[
+"민지가 커피를 진짜 좋아해서 매일 아침에 집에서 커피를 내려(서) 마셔요.",
+"Minji really loves coffee, so every morning she brews coffee at home and drinks it.",
+"Because Minji really likes coffee, every morning at home she brews coffee and drinks it."
+],
+[
+"그런데 오늘 커피 원두가 없어서 커피를 못 내렸어요.",
+"But today she had no coffee beans, so she couldn't brew any coffee.",
+"But today, because there were no coffee beans, she couldn't brew coffee."
+]
+],
+"w": [
+[
+"샌드위치",
+"sandwich"
+],
+[
+"너무",
+"so much, really"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"좋아해서",
+"because (she) likes"
+],
+[
+"매일",
+"every day"
+],
+[
+"아침",
+"morning"
+],
+[
+"집에서",
+"at home"
+],
+[
+"만들다",
+"to make"
+],
+[
+"만들어(서) 먹다",
+"to make and eat"
+],
+[
+"그런데",
+"but"
+],
+[
+"식빵",
+"sliced bread"
+],
+[
+"빵",
+"bread"
+],
+[
+"없다",
+"to not have, there is no"
+],
+[
+"없어서",
+"because there is no"
+],
+[
+"못",
+"can't, couldn't"
+],
+[
+"못 만들었어요",
+"couldn't make"
+],
+[
+"진짜",
+"really"
+],
+[
+"커피를 내리다",
+"to brew coffee (drip)"
+],
+[
+"내려(서) 마시다",
+"to brew and drink"
+],
+[
+"커피 원두",
+"coffee beans"
+],
+[
+"못 내렸어요",
+"couldn't brew"
+]
+],
+"p": [
+{
+"e": "없어서 (because there's no …)",
+"s": "그런데 오늘은 식빵이 없어서 샌드위치를 못 만들었어요.",
+"v": "DDl_W_waUZc",
+"t": "어제 아침에 날씨가 좋아서 제리가 밖에서 요가를 했어요",
+"ev": "그런데 오늘 아침에는 떡볶이가 없어서 [업써서] 삼겹살을 먹었어요."
+},
+{
+"e": "못 V (couldn't)",
+"s": "그런데 오늘 커피 원두가 없어서 커피를 못 내렸어요.",
+"v": "0bjJatCxJWM",
+"t": "돈이 2천원 밖에 없었어요",
+"ev": "시간이 조금밖에 없어서 핫바를 조금밖에 못 먹었어요."
+},
+{
+"e": "좋아해서 (because she likes …)",
+"s": "민지가 샌드위치를 너무 좋아해서 매일 아침에 집에서 샌드위치를 만들어(서) 먹어요."
+},
+{
+"e": "커피를 내려(서) 마셔요 (brews coffee and drinks it)",
+"s": "민지가 커피를 진짜 좋아해서 매일 아침에 집에서 커피를 내려(서) 마셔요."
+}
+]
+},
+"더운 날 제리의 옷차림 1": {
+"s": [
+[
+"오늘 날씨가 너무 더웠어요.",
+"It was really hot today.",
+"Today the weather was too hot."
+],
+[
+"그래서 제리가 반팔 티셔츠하고 반바지를 입고 (밖에) 나갔어요.",
+"So Jerry went out in a short-sleeved T-shirt and shorts.",
+"So Jerry put on a short-sleeved T-shirt and shorts and went out."
+],
+[
+"제리가 슬리퍼를 신고 자전거를 탔어요.",
+"Jerry rode his bike in slippers.",
+"Jerry put on slippers and rode a bicycle."
+],
+[
+"토니는 스니커즈를 신고 (밖에) 나갔어요.",
+"Tony went out in sneakers.",
+"As for Tony, he put on sneakers and went out."
+],
+[
+"제리가 지금 반바지하고 반팔 티셔츠를 입고 있어요.",
+"Jerry is wearing shorts and a short-sleeved T-shirt now."
+],
+[
+"토니가 지금 스니커즈를 신고 있어요.",
+"Tony is wearing sneakers now."
+],
+[
+"제리가 오늘 빨간(색) 모자를 쓰고 밖에 나갔어요.",
+"Today Jerry went out wearing a red cap.",
+"Jerry today put on a red cap and went outside."
+],
+[
+"토니는 모자를 안 쓰고 나갔어요.",
+"Tony went out without a cap.",
+"As for Tony, he didn't put on a cap and went out."
+],
+[
+"제리는 지금 모자를 쓰고 있어요. 토니는 지금 모자를 안 쓰고 있어요.",
+"Jerry is wearing a cap now. Tony isn't wearing a cap now."
+]
+],
+"w": [
+[
+"날씨",
+"weather"
+],
+[
+"덥다",
+"to be hot"
+],
+[
+"더웠어요",
+"was hot"
+],
+[
+"반팔",
+"short sleeves"
+],
+[
+"긴팔",
+"long sleeves"
+],
+[
+"티셔츠",
+"T-shirt"
+],
+[
+"반바지",
+"shorts"
+],
+[
+"입다",
+"to wear (clothes)"
+],
+[
+"입고",
+"wearing (clothes)"
+],
+[
+"밖에",
+"outside"
+],
+[
+"나가다",
+"to go out"
+],
+[
+"슬리퍼",
+"slippers"
+],
+[
+"신다",
+"to wear (shoes, socks)"
+],
+[
+"신고",
+"wearing (shoes)"
+],
+[
+"자전거",
+"bicycle"
+],
+[
+"타다",
+"to ride"
+],
+[
+"스니커즈",
+"sneakers"
+],
+[
+"지금",
+"now"
+],
+[
+"입고 있어요",
+"is wearing"
+],
+[
+"빨간(색)",
+"red"
+],
+[
+"모자",
+"cap, hat"
+],
+[
+"쓰다",
+"to wear (on the head or face)"
+],
+[
+"쓰고",
+"wearing (a hat)"
+],
+[
+"안 쓰고",
+"without (a hat)"
+]
+],
+"p": [
+{
+"e": "입고 나갔어요 (went out wearing)",
+"s": "그래서 제리가 반팔 티셔츠하고 반바지를 입고 (밖에) 나갔어요.",
+"r": 1
+},
+{
+"e": "신고 (wearing shoes)",
+"s": "제리가 슬리퍼를 신고 자전거를 탔어요.",
+"r": 1
+},
+{
+"e": "쓰고 / 안 쓰고 (with / without a hat)",
+"s": "토니는 모자를 안 쓰고 나갔어요.",
+"r": 1
+},
+{
+"e": "-고 있어요 (is wearing now)",
+"s": "토니가 지금 스니커즈를 신고 있어요.",
+"r": 1
+}
+]
+},
+"비 오는 날 축구 1": {
+"s": [
+[
+"오늘 비가 오는데 제리가 밖에서 축구를 해서 옷이 다 젖었어요.",
+"It was raining today, but Jerry played soccer outside, so his clothes got soaked.",
+"Today it is raining, and Jerry played soccer outside, so his clothes all got wet."
+],
+[
+"그런데 핸드폰은 조금밖에 안 젖었어요.",
+"But his phone only got a little wet.",
+"But as for the phone, it got wet only a little."
+],
+[
+"모자가 다 젖어서 (모자를) 벗고 축구를 했어요.",
+"His cap got soaked, so he took it off and played soccer.",
+"Because the cap got all wet, he took off (the cap) and played soccer."
+],
+[
+"몸이 다 젖었는데 계속 축구를 했어요.",
+"He was wet all over, but he kept playing soccer.",
+"His body was all wet, but he continued to play soccer."
+],
+[
+"그래서 감기에 걸렸어요.",
+"So he caught a cold."
+],
+[
+"감기에 걸렸는데 다음 날 학교에 갔어요.",
+"He had a cold, but he went to school the next day.",
+"He caught a cold, and the next day he went to school."
+],
+[
+"그래서 감기가 훨씬 (더) 심해졌어요.",
+"So his cold got much worse.",
+"So the cold became much (more) severe."
+]
+],
+"w": [
+[
+"비",
+"rain"
+],
+[
+"비가 오다",
+"to rain"
+],
+[
+"밖에서",
+"outside"
+],
+[
+"축구",
+"soccer"
+],
+[
+"축구를 하다",
+"to play soccer"
+],
+[
+"옷",
+"clothes"
+],
+[
+"다",
+"all, completely"
+],
+[
+"젖다",
+"to get wet"
+],
+[
+"젖었어요",
+"got wet"
+],
+[
+"핸드폰",
+"cell phone"
+],
+[
+"조금",
+"a little"
+],
+[
+"밖에 안 + verb",
+"only"
+],
+[
+"모자",
+"cap, hat"
+],
+[
+"벗다",
+"to take off"
+],
+[
+"벗고",
+"took off and"
+],
+[
+"몸",
+"body"
+],
+[
+"계속",
+"keep (doing), continuously"
+],
+[
+"감기",
+"a cold"
+],
+[
+"감기에 걸리다",
+"to catch a cold"
+],
+[
+"다음 날",
+"the next day"
+],
+[
+"훨씬 (더)",
+"much (more)"
+],
+[
+"심하다",
+"to be severe, bad"
+],
+[
+"심해지다",
+"to get worse"
+]
+],
+"p": [
+{
+"e": "-는데 (background)",
+"s": "오늘 비가 오는데 제리가 밖에서 축구를 해서 옷이 다 젖었어요.",
+"r": 1
+},
+{
+"e": "N밖에 안 V (only)",
+"s": "그런데 핸드폰은 조금밖에 안 젖었어요.",
+"r": 1
+},
+{
+"e": "감기에 걸렸어요 (caught a cold)",
+"s": "그래서 감기에 걸렸어요.",
+"r": 1
+},
+{
+"e": "심해졌어요 (got worse)",
+"s": "그래서 감기가 훨씬 (더) 심해졌어요.",
+"r": 1
+}
+]
+},
+"제리의 소개팅 1": {
+"s": [
+[
+"제리가 보통 안경을 끼고 학교에 가요.",
+"Jerry usually wears glasses to school.",
+"Jerry usually puts on glasses and goes to school."
+],
+[
+"그런데 오늘은 수업 끝나고 소개팅이 있어서 (콘택트) 렌즈를 끼고 학교에 갔어요.",
+"But today he had a blind date after class, so he wore (contact) lenses to school.",
+"But as for today, because there was a blind date after class ended, he put in (contact) lenses and went to school."
+],
+[
+"날씨가 추워서 코트를 입고 목도리를 매고 갔어요.",
+"It was cold, so he went in a coat and a scarf.",
+"Because the weather was cold, he put on a coat, tied on a scarf, and went."
+],
+[
+"학교(가) 끝나고 제리가 학교 앞에 (있는) 커피숍에 갔어요.",
+"After school, Jerry went to the café in front of the school.",
+"School ended, and Jerry went to the café (that is) in front of the school."
+],
+[
+"커피숍에 손님이 한 명밖에 없었어요.",
+"There was only one customer in the café.",
+"At the café, there was no one but one customer."
+],
+[
+"그 여자 손님이 소개팅녀인 것 같았어요.",
+"That woman seemed to be his blind date.",
+"That woman customer seemed like (she was) the blind-date woman."
+],
+[
+"목에 스카프를 매고 있었어요.",
+"She was wearing a scarf around her neck.",
+"On her neck, she had a scarf tied."
+],
+[
+"그리고 (그 여자가) 손가락에 반지를 많이 끼고 있었는데 조금 이상했어요.",
+"And she had lots of rings on her fingers, which was a little strange.",
+"And (that woman) was wearing many rings on her fingers, and it was a little strange."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"안경",
+"glasses"
+],
+[
+"끼다",
+"to wear (glasses, lenses, rings)"
+],
+[
+"끼고",
+"wearing"
+],
+[
+"수업",
+"class"
+],
+[
+"끝나다",
+"to end, finish"
+],
+[
+"끝나고",
+"after (it) ends"
+],
+[
+"소개팅",
+"blind date"
+],
+[
+"(콘택트) 렌즈",
+"(contact) lenses"
+],
+[
+"날씨",
+"weather"
+],
+[
+"춥다",
+"to be cold"
+],
+[
+"코트",
+"coat"
+],
+[
+"목도리",
+"scarf, muffler"
+],
+[
+"매다",
+"to tie, wear (a scarf)"
+],
+[
+"앞",
+"front"
+],
+[
+"학교 앞에",
+"in front of the school"
+],
+[
+"커피숍",
+"café, coffee shop"
+],
+[
+"손님",
+"customer"
+],
+[
+"한 명",
+"one person"
+],
+[
+"N밖에 없다",
+"there is only N"
+],
+[
+"소개팅녀",
+"blind-date woman"
+],
+[
+"N인 것 같다",
+"to seem to be N"
+],
+[
+"목",
+"neck"
+],
+[
+"스카프",
+"scarf"
+],
+[
+"손가락",
+"finger"
+],
+[
+"반지",
+"ring"
+],
+[
+"이상하다",
+"to be strange"
+]
+],
+"p": [
+{
+"e": "끼고 (wearing glasses / lenses)",
+"s": "제리가 보통 안경을 끼고 학교에 가요.",
+"r": 1
+},
+{
+"e": "매고 (wearing a scarf)",
+"s": "날씨가 추워서 코트를 입고 목도리를 매고 갔어요.",
+"r": 1
+},
+{
+"e": "N밖에 없었어요 (there was only N)",
+"s": "커피숍에 손님이 한 명밖에 없었어요.",
+"r": 1
+},
+{
+"e": "N인 것 같았어요 (it seemed to be N)",
+"s": "그 여자 손님이 소개팅녀인 것 같았어요.",
+"r": 1
+}
+]
 }
 };
