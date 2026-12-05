@@ -2143,6 +2143,358 @@ var EPISODES = [
 그리고 (그 여자가) 손가락에 반지를 많이 끼고 있었는데 조금 이상했어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #21 (178–201) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "지은이의 빨간 팔찌", level: "Beginner 2", episode: 1, title: "",
+    en: "Jieun's Red Bracelet",
+    date: "2026-12-06",
+    images: ["g2-21-1.jpg", "g2-21-2.jpg", "g2-21-3.jpg", "g2-21-4.jpg", "g2-21-5.jpg", "g2-21-6.jpg", "g2-21-7.jpg", "g2-21-8.jpg"],
+    audioSoon: true,
+    target: {
+      title: "V-ㄴ/은 + N (past: the N someone did)",
+      note: "Put -ㄴ (no final consonant) or -은 (final consonant) on a verb stem to describe a noun with a finished action: 선물한 팔찌 = the bracelet (he) gave, 죽은 지은이 = Jieun, who died.",
+      examples: [
+        ["(그 팔찌는) 민수가 선물한 팔찌였어요.", "Minsu had given her that bracelet."],
+        ["그런데 얼굴도… 죽은 지은이하고 똑같았어요.", "And even her face... looked exactly like Jieun, who had died."],
+      ],
+    },
+    text: `
+민수 여자친구 지은이가 일 년 전에 죽었어요.
+지은이는 항상 빨간 팔찌를 차고 다녔어요.
+(그 팔찌는) 민수가 선물한 팔찌였어요.
+그리고 민수는 지금도 지은이가 선물한 시계를 차고 다녀요.
+커플 시계예요.
+민수는 지금도 슬퍼요.
+그리고 외로워요.
+그래서 매일 혼자 밥을 먹고, 혼자 커피를 마셔요.
+
+[그림]
+
+오늘도 민수가 커피숍에 갔어요.
+지은이하고 자주 간 커피숍이에요.
+그런데 창가에 어떤 여자가 혼자 앉아 있었는데, 빨간 팔찌를 차고 있었어요.
+민수가 선물한 팔찌하고 똑같았어요.
+그리고 목걸이도 하고 있었는데, 그것도 지은이 목걸이하고 똑같았어요.
+
+[그림]
+
+그런데 얼굴도… 죽은 지은이하고 똑같았어요.
+민수 심장이 빨리 뛰었어요.
+‘뭐지? 지은이인가? 귀신인가? 아니면… 도둑인가?’
+
+[그림]
+
+창가에 앉은 여자가 일어나서 밖에 나갔어요.
+민수도 따라 나갔어요.
+여자가 천천히 걸었어요.
+그래서 민수도 천천히 걸었어요.
+여자가 꽃 가게에 들어갔는데, 하얀 꽃을 샀어요.
+지은이가 제일 좋아한 꽃이었어요.
+
+[그림]
+
+여자가 꽃을 들고 버스를 탔어요.
+민수는 모자를 쓰고 마스크를 쓰고 그 버스를 탔어요.
+여자는 앞자리에 앉았고, 민수는 뒷자리에 앉았어요.
+그런데 여자가 운동화 끈을 다시 맸어요.
+그때 여자 발이 보였어요.
+
+[그림]
+
+여자가 발찌를 차고 있었어요.
+지은이 발찌하고 똑같은 발찌였어요.
+조금 뒤에 여자가 시간을 봤어요.
+그때 여자가 찬 시계가 보였어요.
+민수가 찬 시계하고 똑같았어요.
+커플 시계였어요.
+민수 손이 떨렸어요.
+
+[그림]
+
+여자가 망우리 공원 근처에서 내렸어요.
+민수도 내렸어요.
+여자가 어떤 무덤 앞에 앉았는데, 지은이 무덤이었어요.
+여자가 하얀 꽃을 놓았어요.
+그리고 오랫동안 아무 말도 안 했어요.
+
+[그림]
+
+그때 여자가 뒤를 돌아봤어요.
+그리고 웃었어요.
+“민수야, 오늘도 내가 선물한 시계 차고 왔네?”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #22 (207–208) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수와 도서관 여학생", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu and the Girl in the Library",
+    date: "2026-12-06",
+    images: ["g2-22-1.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/51PYqobRMB4"],
+    target: {
+      title: "그렇지만 / 그런데",
+      note: "그렇지만 = but (the next sentence goes against what you expect). 그런데 = but / and then, used when something new or unexpected happens in a story.",
+      examples: [
+        ["그렇지만 서울 대학교에 가고 싶어해요.", "But he wants to go to Seoul National University."],
+        ["그런데 그 자리에 어떤 여학생이 앉아 있었어요.", "But a girl was sitting in that seat."],
+      ],
+    },
+    text: `
+민수가 공부를 잘 못해요.
+그렇지만 서울 대학교에 가고 싶어해요.
+그래서 열심히 공부해요.
+주말에도 도서관에 가서 공부를 해요.
+오늘도 도서관에 갔어요.
+민수가 오늘도 항상 앉는 자리에 앉으려고 했어요.
+그런데 그 자리에 어떤 여학생이 앉아 있었어요.
+민수가 조금 짜증이 났어요.
+그렇지만 그냥 그 옆 자리에 앉아서 공부를 했어요.
+그런데 그 여학생이 갑자기 민수한테 말을 했어요.
+“저… 혹시 강남 고등학교 2학년 3반 학생(이) 아니에요?”
+그 여학생은 옆 반 학생이었어요.
+민수가 반가웠어요.
+그렇지만 수줍어서 반가운 내색을 하지 않았어요.
+그런데 그 여학생이 갑자기 내일 롯데월드에 같이 가자고 했어요.
+민수도 가고 싶었어요.
+그렇지만 다음 주에 시험이 있어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #23 (209) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "미나의 알바 첫날", level: "Beginner 2", episode: 1, title: "",
+    en: "Mina's First Day at Work",
+    date: "2026-12-06",
+    images: ["g2-23-1.jpg", "g2-23-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/qo-JE7awjIY"],
+    target: {
+      title: "그렇지만 / 그런데",
+      note: "그렇지만 = but (the next sentence goes against what you expect). 그런데 = but / and then, used when something new or unexpected happens.",
+      examples: [
+        ["그렇지만 새 핸드폰을 사고 싶어해요.", "But she wants to buy a new phone."],
+        ["그런데 실수로 커피를 손님 옷에 쏟았어요.", "But she accidentally spilled coffee on a customer's clothes."],
+      ],
+    },
+    text: `
+미나가 요즘에 돈이 별로 없어요.
+그렇지만 새 핸드폰을 사고 싶어해요.
+그래서 카페에서 알바를 시작했어요.
+첫날이었어요.
+미나가 열심히 일을 했어요.
+그런데 실수로 커피를 손님 옷에 쏟았어요.
+미나가 너무 당황했어요.
+그렇지만 재빨리 "죄송합니다"라고 했어요.
+손님이 처음에는 화가 났어요.
+그렇지만 미나가 너무 열심히 사과를 해서 그냥 웃으면서 괜찮다고 했어요.
+
+[그림]
+
+퇴근할 시간이 됐어요.
+그런데 사장님이 (미나한테) 오늘 야근을 해달라고 했어요.
+미나가 피곤했어요.
+그렇지만 돈이 필요해서 그러겠다고 했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #24 (210) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "비행기가 무서운 준호", level: "Beginner 2", episode: 1, title: "",
+    en: "Junho Is Afraid of Flying",
+    date: "2026-12-06",
+    images: ["g2-24-1.jpg", "g2-24-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "그렇지만 / 그런데",
+      note: "그렇지만 = but (the next sentence goes against what you expect). 그런데 = but / and then, used when something new or unexpected happens.",
+      examples: [
+        ["그렇지만 제주도에 가고 싶어했어요.", "But he wanted to go to Jeju Island."],
+        ["그런데 비행기가 두 시간 연착됐어요.", "But the flight was delayed two hours."],
+      ],
+    },
+    text: `
+준호가 비행기를 무서워해요.
+그렇지만 제주도에 가고 싶어했어요.
+용기를 내서 비행기 표를 샀어요.
+드디어 공항에 도착했어요.
+그런데 비행기가 두 시간 연착됐어요.
+준호가 심심했어요.
+그래서 공항 카페에서 책을 읽었어요.
+
+[그림]
+
+드디어 비행기를 탔어요.
+준호가 무서워서 눈을 꼭 감았어요.
+그런데 옆 자리 할아버지가 말을 걸었어요.
+"처음 타요?"
+준호가 부끄러웠어요.
+그렇지만 솔직하게 "네, 무서워요"라고 했어요.
+할아버지가 웃으면서 손을 잡아줬어요.
+준호가 감동 받았어요.
+그렇지만 아직도 무서웠어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #25 (211) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "소연이의 다이어트", level: "Beginner 2", episode: 1, title: "",
+    en: "Soyeon's Diet",
+    date: "2026-12-06",
+    images: ["g2-25-1.jpg", "g2-25-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "그렇지만 / 하지만 / 그런데",
+      note: "그렇지만 and 하지만 both mean \"but.\" 그런데 also means \"but,\" and is often used when something new or unexpected happens in a story.",
+      examples: [
+        ["그렇지만 다이어트를 시작했어요.", "But she started a diet."],
+        ["그런데 냉장고에 초콜릿이 있었어요.", "But there was chocolate in the fridge."],
+      ],
+    },
+    text: `
+소연이가 달콤한 걸 정말 좋아해요.
+그렇지만 다이어트를 시작했어요.
+오늘도 열심히 샐러드를 먹었어요.
+그런데 친구가 갑자기 케이크를 사왔어요.
+소연이가 먹고 싶었어요.
+그렇지만 다이어트 중이라서 거절했어요.
+친구가 "한 입만 먹어"라고 했어요.
+하지만 소연이가 고개를 저었어요.
+
+[그림]
+
+친구가 집에 돌아갔어요.
+소연이가 3시간 동안 공부했어요.
+목이 말라서 냉장고 문을 열었어요.
+그런데 냉장고에 초콜릿이 있었어요.
+소연이가 결국 초콜릿을 먹었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #26 (221–223) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "엄마는 몰라요", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom Doesn't Know",
+    date: "2026-12-06",
+    images: ["g2-26-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는 거 (the fact that ~)",
+      note: "Add -는 거 to a verb to turn a whole sentence into a noun: 민지가 학교에 안 가는 거 = (the fact) that Minji isn't going to school. 거 is the spoken form of 것.",
+      examples: [
+        ["그런데 민지 엄마는 민지가 학교에 안 가는 거 몰라요.", "But Minji's mom doesn't know that Minji isn't going to school."],
+        ["민지가 학교 가는 거 싫어해요.", "Minji hates going to school."],
+      ],
+    },
+    text: `
+민지가 5일 동안 학교에 안 갔어요.
+그런데 민지 엄마는 민지가 학교에 안 가는 거 몰라요.
+민지가 학교 가는 거 싫어해요.
+그런데 엄마는 민지가 학교를 싫어하는 거 몰라요.
+엄마가 민지한테 관심이 없어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #27 (224–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "티나의 짝사랑", level: "Beginner 2", episode: 1, title: "",
+    en: "Tina's Secret Crush",
+    date: "2026-12-06",
+    images: ["g2-27-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-는 거 몰라요 (doesn't know that ~)",
+      note: "-는 거 turns a sentence into a noun, so you can say what someone doesn't know: 티나가 자기를 좋아하는 거 몰라요 = doesn't know that Tina likes her.",
+      examples: [
+        ["그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.", "But Minji doesn't know that Tina likes her."],
+        ["그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.", "But Minji doesn't know that Tina is always looking at her."],
+      ],
+    },
+    text: `
+티나가 민지를 짝사랑해요.
+그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.
+티나가 학교에서 항상 민지를 바라봐요.
+그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #28 (231–232) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 티나의 모자 쇼핑", level: "Beginner 2", episode: 1, title: "",
+    en: "Hat Shopping with Minji and Tina",
+    date: "2026-12-06",
+    images: ["g2-28-1.jpg", "g2-28-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-ㄴ 거 / -ㄴ 게 (the ~ one)",
+      note: "거 means \"thing\" in speech. 흰 거 = the white one. When 이 comes after 거, it becomes 게: 흰 게 더 예뻐 = The white one is prettier.",
+      examples: [
+        ["“예뻐. 근데 흰 거도 써 봐”", "\"Pretty. But try the white one too.\""],
+        ["“흰 게 더 예뻐.”", "\"The white one is prettier.\""],
+      ],
+    },
+    text: `
+민지가 오늘 티나하고 쇼핑몰에 쇼핑을 갔어요.
+1층에는 화장품이 있고 2층에는 여자 옷이 있었어요.
+3층에는 남자 옷이 있고 4층에는 아이들 옷이 있었어요.
+그리고 5층에는 스포츠 브랜드가 있었어요.
+
+[그림]
+
+에스컬레이터를 타고 5층으로 올라갔어요.
+티나가 나이키에서 노란색 모자를 쓰고 민지한테 물었어요.
+“나 어때?”
+“예뻐. 근데 흰 거도 써 봐”
+티나가 흰 모자도 썼어요.
+“어때?”
+“흰 게 더 예뻐.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #29 (240–243) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "멤버들의 숙소 회의", level: "Beginner 2", episode: 1, title: "",
+    en: "The Members' Dorm Talk",
+    date: "2026-12-06",
+    images: ["g2-29-1.jpg", "g2-29-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)면 좋을 것 같아요 / -는 게 좋을 것 같아요",
+      banmal: "-(으)면 좋을 것 같아 / -는 게 좋을 것 같아",
+      note: "Polite ways to give your opinion. -(으)면 좋을 것 같아요 = I think it would be nice if ~. -는 게 좋을 것 같아요 = I think it's better to ~.",
+      examples: [
+        ["“나는 우리 멤버들이 다 같이 아침 먹으면 좋을 것 같아”", "\"I think it would be nice if all of us members ate breakfast together.\""],
+        ["저는 일주일에 한 번 청소를 하는 게 좋을 것 같아요.", "I think it's better to clean once a week."],
+      ],
+    },
+    text: `
+“나는 우리 멤버들이 다 같이 아침 먹으면 좋을 것 같아”
+티나가 말했어요.
+그런데 소현이는 티나하고 생각이 달라요.
+“저는 언니하고 조금 생각이 달라요.
+저는 아침을 따로 먹는 게 (더) 좋을 것 같아요.
+우리 멤버들 아침에 너무 바쁘잖아요.
+너는 어떻게 생각해?”
+소현이가 민주한테 물었어요.
+소현이는 민주하고 나이가 같아요.
+그래서 반말을 해요.
+
+[그림]
+
+“나는 한 달에 한 번만 숙소 청소를 하면 좋을 것 같아”
+티나가 소현이한테 말했어요.
+소현이는 티나하고 생각이 달라요.
+“저는 언니하고 조금 생각이 달라요.
+저는 일주일에 한 번 청소를 하는 게 좋을 것 같아요.
+너무 더러워요.
+너는 어떻게 생각해?”
+소현이가 민주한테 물었어요.
+소현이는 민주하고 나이가 같아요.
+그래서 반말을 해요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------

@@ -9024,5 +9024,1780 @@ var READING = {
 "r": 1
 }
 ]
+},
+"지은이의 빨간 팔찌 1": {
+"s": [
+[
+"민수 여자친구 지은이가 일 년 전에 죽었어요.",
+"Minsu's girlfriend Jieun died a year ago."
+],
+[
+"지은이는 항상 빨간 팔찌를 차고 다녔어요.",
+"Jieun always wore a red bracelet.",
+"Jieun always went around wearing a red bracelet."
+],
+[
+"(그 팔찌는) 민수가 선물한 팔찌였어요.",
+"Minsu had given her that bracelet.",
+"(That bracelet) was the bracelet Minsu gave as a gift."
+],
+[
+"그리고 민수는 지금도 지은이가 선물한 시계를 차고 다녀요.",
+"And even now, Minsu always wears the watch Jieun gave him.",
+"And Minsu, even now, goes around wearing the watch Jieun gave him."
+],
+[
+"커플 시계예요.",
+"It's a couple watch."
+],
+[
+"민수는 지금도 슬퍼요.",
+"Minsu is still sad."
+],
+[
+"그리고 외로워요.",
+"And he is lonely."
+],
+[
+"그래서 매일 혼자 밥을 먹고, 혼자 커피를 마셔요.",
+"So every day he eats alone and drinks coffee alone."
+],
+[
+"오늘도 민수가 커피숍에 갔어요.",
+"Today too, Minsu went to a coffee shop."
+],
+[
+"지은이하고 자주 간 커피숍이에요.",
+"It's the coffee shop he often went to with Jieun.",
+"It's a coffee shop (he) often went to with Jieun."
+],
+[
+"그런데 창가에 어떤 여자가 혼자 앉아 있었는데, 빨간 팔찌를 차고 있었어요.",
+"But a woman was sitting alone by the window, and she was wearing a red bracelet."
+],
+[
+"민수가 선물한 팔찌하고 똑같았어요.",
+"It was exactly the same as the bracelet Minsu had given Jieun.",
+"It was exactly the same as the bracelet Minsu gave."
+],
+[
+"그리고 목걸이도 하고 있었는데, 그것도 지은이 목걸이하고 똑같았어요.",
+"She was also wearing a necklace, and it was exactly the same as Jieun's necklace too.",
+"And she was also wearing a necklace, and that too was exactly the same as Jieun's necklace."
+],
+[
+"그런데 얼굴도… 죽은 지은이하고 똑같았어요.",
+"And even her face... looked exactly like Jieun, who had died.",
+"But even the face... was exactly the same as the dead Jieun."
+],
+[
+"민수 심장이 빨리 뛰었어요.",
+"Minsu's heart beat fast."
+],
+[
+"‘뭐지? 지은이인가? 귀신인가? 아니면… 도둑인가?’",
+"'What is this? Is it Jieun? Is it a ghost? Or... is it a thief?'"
+],
+[
+"창가에 앉은 여자가 일어나서 밖에 나갔어요.",
+"The woman by the window got up and went outside.",
+"The woman who sat by the window got up and went out."
+],
+[
+"민수도 따라 나갔어요.",
+"Minsu followed her out."
+],
+[
+"여자가 천천히 걸었어요.",
+"The woman walked slowly."
+],
+[
+"그래서 민수도 천천히 걸었어요.",
+"So Minsu walked slowly too."
+],
+[
+"여자가 꽃 가게에 들어갔는데, 하얀 꽃을 샀어요.",
+"The woman went into a flower shop and bought white flowers.",
+"The woman went into a flower shop, and she bought white flowers."
+],
+[
+"지은이가 제일 좋아한 꽃이었어요.",
+"They were Jieun's favorite flowers.",
+"They were the flowers Jieun liked the most."
+],
+[
+"여자가 꽃을 들고 버스를 탔어요.",
+"The woman got on a bus, holding the flowers.",
+"The woman held the flowers and got on a bus."
+],
+[
+"민수는 모자를 쓰고 마스크를 쓰고 그 버스를 탔어요.",
+"Minsu put on a hat and a mask and got on that bus.",
+"Minsu, wearing a hat and wearing a mask, got on that bus."
+],
+[
+"여자는 앞자리에 앉았고, 민수는 뒷자리에 앉았어요.",
+"The woman sat in a front seat, and Minsu sat in a back seat."
+],
+[
+"그런데 여자가 운동화 끈을 다시 맸어요.",
+"Then the woman tied her shoelaces again."
+],
+[
+"그때 여자 발이 보였어요.",
+"At that moment, Minsu could see her foot.",
+"At that moment, the woman's foot was seen."
+],
+[
+"여자가 발찌를 차고 있었어요.",
+"The woman was wearing an anklet."
+],
+[
+"지은이 발찌하고 똑같은 발찌였어요.",
+"It was the same anklet as Jieun's.",
+"It was an anklet exactly the same as Jieun's anklet."
+],
+[
+"조금 뒤에 여자가 시간을 봤어요.",
+"A little later, the woman checked the time.",
+"A little later, the woman looked at the time."
+],
+[
+"그때 여자가 찬 시계가 보였어요.",
+"At that moment, Minsu could see the watch she was wearing.",
+"At that moment, the watch the woman wore was seen."
+],
+[
+"민수가 찬 시계하고 똑같았어요.",
+"It was exactly the same as the watch Minsu was wearing."
+],
+[
+"커플 시계였어요.",
+"It was a couple watch."
+],
+[
+"민수 손이 떨렸어요.",
+"Minsu's hands shook."
+],
+[
+"여자가 망우리 공원 근처에서 내렸어요.",
+"The woman got off near Mangu-ri Park."
+],
+[
+"민수도 내렸어요.",
+"Minsu got off too."
+],
+[
+"여자가 어떤 무덤 앞에 앉았는데, 지은이 무덤이었어요.",
+"The woman sat down in front of a grave. It was Jieun's grave.",
+"The woman sat in front of a certain grave, and it was Jieun's grave."
+],
+[
+"여자가 하얀 꽃을 놓았어요.",
+"The woman put down the white flowers."
+],
+[
+"그리고 오랫동안 아무 말도 안 했어요.",
+"And for a long time, she didn't say a word.",
+"And for a long time, she didn't say any word."
+],
+[
+"그때 여자가 뒤를 돌아봤어요.",
+"Then the woman looked back.",
+"At that moment, the woman looked back behind her."
+],
+[
+"그리고 웃었어요.",
+"And she smiled."
+],
+[
+"“민수야, 오늘도 내가 선물한 시계 차고 왔네?”",
+"\"Minsu, you're wearing the watch I gave you again today?\"",
+"\"Minsu, today too, you came wearing the watch I gave you?\""
+]
+],
+"w": [
+[
+"여자친구",
+"girlfriend"
+],
+[
+"일 년 전",
+"a year ago"
+],
+[
+"죽다",
+"to die"
+],
+[
+"항상",
+"always"
+],
+[
+"팔찌",
+"bracelet"
+],
+[
+"차다",
+"to wear (a watch, bracelet, anklet)"
+],
+[
+"차고 다니다",
+"to always wear, to go around wearing"
+],
+[
+"선물하다",
+"to give (as a gift)"
+],
+[
+"시계",
+"watch"
+],
+[
+"커플 시계",
+"couple watch (matching watches)"
+],
+[
+"지금도",
+"even now, still"
+],
+[
+"슬프다",
+"to be sad"
+],
+[
+"외롭다",
+"to be lonely"
+],
+[
+"혼자",
+"alone"
+],
+[
+"자주",
+"often"
+],
+[
+"창가",
+"by the window"
+],
+[
+"어떤 여자",
+"a (certain) woman"
+],
+[
+"목걸이를 하다",
+"to wear a necklace"
+],
+[
+"똑같다",
+"to be exactly the same"
+],
+[
+"얼굴",
+"face"
+],
+[
+"심장",
+"heart"
+],
+[
+"뛰다",
+"to beat (heart), to run"
+],
+[
+"귀신",
+"ghost"
+],
+[
+"도둑",
+"thief"
+],
+[
+"따라 나가다",
+"to follow (someone) out"
+],
+[
+"천천히",
+"slowly"
+],
+[
+"꽃 가게",
+"flower shop"
+],
+[
+"제일 좋아하다",
+"to like the most"
+],
+[
+"들다",
+"to hold, to carry"
+],
+[
+"쓰다",
+"to put on (a hat, a mask)"
+],
+[
+"앞자리 / 뒷자리",
+"front seat / back seat"
+],
+[
+"운동화 끈",
+"shoelace"
+],
+[
+"매다",
+"to tie"
+],
+[
+"보이다",
+"to be seen, can see"
+],
+[
+"발찌",
+"anklet"
+],
+[
+"떨리다",
+"to shake, to tremble"
+],
+[
+"근처",
+"near, nearby"
+],
+[
+"내리다",
+"to get off"
+],
+[
+"무덤",
+"grave"
+],
+[
+"놓다",
+"to put down"
+],
+[
+"오랫동안",
+"for a long time"
+],
+[
+"아무 말도 안 하다",
+"to not say a word"
+],
+[
+"돌아보다",
+"to look back"
+],
+[
+"웃다",
+"to smile, to laugh"
+]
+],
+"p": [
+{
+"e": "-고 다녔어요 (always wore, went around wearing)",
+"s": "지은이는 항상 빨간 팔찌를 차고 다녔어요."
+},
+{
+"e": "V-ㄴ/은 + N (the N someone did: 선물한 팔찌 = the bracelet he gave)",
+"s": "(그 팔찌는) 민수가 선물한 팔찌였어요."
+},
+{
+"e": "심장이 빨리 뛰었어요 (my heart beat fast)",
+"s": "민수 심장이 빨리 뛰었어요.",
+"v": "wERstAnv2s0",
+"t": "귀신 (Ghost) 4",
+"ev": "민우 심장이 쿵쿵 빨리 뛰었어요."
+},
+{
+"e": "뒤를 돌아보다 (to look back)",
+"s": "그때 여자가 뒤를 돌아봤어요.",
+"v": "lFWq-q9x5TI",
+"t": "귀신 (Ghost) 6",
+"ev": "민우가 무서워서 뒤를 돌아보지 않고 \"네, 알겠어요.\"라고 했어요."
+}
+]
+},
+"민수와 도서관 여학생 1": {
+"s": [
+[
+"민수가 공부를 잘 못해요.",
+"Minsu isn't good at studying."
+],
+[
+"그렇지만 서울 대학교에 가고 싶어해요.",
+"But he wants to go to Seoul National University.",
+"But he wants to go to Seoul University."
+],
+[
+"그래서 열심히 공부해요.",
+"So he studies hard."
+],
+[
+"주말에도 도서관에 가서 공부를 해요.",
+"Even on weekends, he goes to the library and studies.",
+"Even on weekends, he goes to the library and does studying."
+],
+[
+"오늘도 도서관에 갔어요.",
+"Today too, he went to the library."
+],
+[
+"민수가 오늘도 항상 앉는 자리에 앉으려고 했어요.",
+"Minsu was going to sit in the seat he always sits in, like every day.",
+"Minsu, today too, tried to sit in the seat he always sits in."
+],
+[
+"그런데 그 자리에 어떤 여학생이 앉아 있었어요.",
+"But a girl was sitting in that seat.",
+"But in that seat, a certain girl student was sitting."
+],
+[
+"민수가 조금 짜증이 났어요.",
+"Minsu got a little annoyed."
+],
+[
+"그렇지만 그냥 그 옆 자리에 앉아서 공부를 했어요.",
+"But he just sat in the seat next to her and studied."
+],
+[
+"그런데 그 여학생이 갑자기 민수한테 말을 했어요.",
+"Then the girl suddenly spoke to Minsu.",
+"But that girl student suddenly said something to Minsu."
+],
+[
+"“저… 혹시 강남 고등학교 2학년 3반 학생(이) 아니에요?”",
+"\"Um... are you by any chance in Class 3, 2nd year, at Gangnam High School?\"",
+"\"Um... by any chance, aren't you a student of Gangnam High School, 2nd year, Class 3?\""
+],
+[
+"그 여학생은 옆 반 학생이었어요.",
+"She was a student from the class next door."
+],
+[
+"민수가 반가웠어요.",
+"Minsu was happy to meet her.",
+"Minsu was glad."
+],
+[
+"그렇지만 수줍어서 반가운 내색을 하지 않았어요.",
+"But he was shy, so he didn't show that he was happy.",
+"But because he was shy, he didn't show his glad feeling."
+],
+[
+"그런데 그 여학생이 갑자기 내일 롯데월드에 같이 가자고 했어요.",
+"Then the girl suddenly asked him to go to Lotte World with her tomorrow.",
+"But that girl suddenly said, \"Let's go to Lotte World together tomorrow.\""
+],
+[
+"민수도 가고 싶었어요.",
+"Minsu wanted to go too."
+],
+[
+"그렇지만 다음 주에 시험이 있어요.",
+"But he has an exam next week."
+]
+],
+"w": [
+[
+"공부를 잘 못하다",
+"to be bad at studying"
+],
+[
+"서울 대학교",
+"Seoul National University"
+],
+[
+"-고 싶어하다",
+"(someone) wants to"
+],
+[
+"열심히",
+"hard"
+],
+[
+"주말에도",
+"even on weekends"
+],
+[
+"도서관",
+"library"
+],
+[
+"자리",
+"seat"
+],
+[
+"앉다",
+"to sit"
+],
+[
+"-(으)려고 했어요",
+"was going to (but it didn't happen)"
+],
+[
+"여학생",
+"girl student"
+],
+[
+"앉아 있다",
+"to be sitting"
+],
+[
+"짜증이 나다",
+"to get annoyed"
+],
+[
+"그냥",
+"just"
+],
+[
+"옆 자리",
+"the seat next to"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"말을 하다",
+"to speak, to say something"
+],
+[
+"혹시",
+"by any chance"
+],
+[
+"고등학교",
+"high school"
+],
+[
+"2학년 3반",
+"2nd year, class 3"
+],
+[
+"옆 반",
+"the class next door"
+],
+[
+"반갑다",
+"to be glad (to see someone)"
+],
+[
+"수줍다",
+"to be shy"
+],
+[
+"내색(을) 하다",
+"to show (one's feelings)"
+],
+[
+"-자고 했어요",
+"said, \"Let's ~\""
+],
+[
+"시험",
+"exam"
+],
+[
+"그렇지만",
+"but"
+],
+[
+"그런데",
+"but, then (a turn in the story)"
+]
+],
+"p": [
+{
+"e": "그렇지만 / 그런데 (but / but then)",
+"s": "그런데 그 자리에 어떤 여학생이 앉아 있었어요.",
+"r": 1
+},
+{
+"e": "-(으)려고 했어요 (was going to, tried to)",
+"s": "민수가 오늘도 항상 앉는 자리에 앉으려고 했어요.",
+"r": 1
+},
+{
+"e": "짜증이 났어요 (got annoyed)",
+"s": "민수가 조금 짜증이 났어요.",
+"r": 1
+},
+{
+"e": "-자고 했어요 (asked to ~ together, said \"let's\")",
+"s": "그런데 그 여학생이 갑자기 내일 롯데월드에 같이 가자고 했어요.",
+"r": 1
+}
+]
+},
+"미나의 알바 첫날 1": {
+"s": [
+[
+"미나가 요즘에 돈이 별로 없어요.",
+"Mina doesn't have much money these days."
+],
+[
+"그렇지만 새 핸드폰을 사고 싶어해요.",
+"But she wants to buy a new phone."
+],
+[
+"그래서 카페에서 알바를 시작했어요.",
+"So she started a part-time job at a café."
+],
+[
+"첫날이었어요.",
+"It was her first day."
+],
+[
+"미나가 열심히 일을 했어요.",
+"Mina worked hard."
+],
+[
+"그런데 실수로 커피를 손님 옷에 쏟았어요.",
+"But she accidentally spilled coffee on a customer's clothes.",
+"But by mistake, she spilled coffee on a customer's clothes."
+],
+[
+"미나가 너무 당황했어요.",
+"Mina was really flustered."
+],
+[
+"그렇지만 재빨리 \"죄송합니다\"라고 했어요.",
+"But she quickly said, \"I'm so sorry.\""
+],
+[
+"손님이 처음에는 화가 났어요.",
+"At first, the customer was angry."
+],
+[
+"그렇지만 미나가 너무 열심히 사과를 해서 그냥 웃으면서 괜찮다고 했어요.",
+"But Mina apologized so hard that he just smiled and said it was okay.",
+"But because Mina apologized so hard, he just said, smiling, that it was okay."
+],
+[
+"퇴근할 시간이 됐어요.",
+"It was time to go home from work.",
+"The time to leave work came."
+],
+[
+"그런데 사장님이 (미나한테) 오늘 야근을 해달라고 했어요.",
+"But the boss asked Mina to work late tonight.",
+"But the boss told (Mina), \"Please work overtime today.\""
+],
+[
+"미나가 피곤했어요.",
+"Mina was tired."
+],
+[
+"그렇지만 돈이 필요해서 그러겠다고 했어요.",
+"But she needed the money, so she said she would.",
+"But because she needed money, she said she would do so."
+]
+],
+"w": [
+[
+"요즘에",
+"these days"
+],
+[
+"돈이 별로 없다",
+"to not have much money"
+],
+[
+"새 핸드폰",
+"new phone"
+],
+[
+"알바",
+"part-time job"
+],
+[
+"시작하다",
+"to start"
+],
+[
+"첫날",
+"first day"
+],
+[
+"열심히",
+"hard"
+],
+[
+"실수로",
+"by mistake"
+],
+[
+"손님",
+"customer"
+],
+[
+"옷",
+"clothes"
+],
+[
+"쏟다",
+"to spill"
+],
+[
+"당황하다",
+"to be flustered, to panic"
+],
+[
+"재빨리",
+"quickly"
+],
+[
+"죄송합니다",
+"I'm sorry (formal)"
+],
+[
+"처음에는",
+"at first"
+],
+[
+"화가 나다",
+"to get angry"
+],
+[
+"사과(를) 하다",
+"to apologize"
+],
+[
+"웃으면서",
+"while smiling"
+],
+[
+"괜찮다고 했어요",
+"said it was okay"
+],
+[
+"퇴근하다",
+"to leave work"
+],
+[
+"사장님",
+"boss, owner"
+],
+[
+"야근(을) 하다",
+"to work overtime"
+],
+[
+"-아/어 달라고 했어요",
+"asked (someone) to do (for them)"
+],
+[
+"피곤하다",
+"to be tired"
+],
+[
+"필요하다",
+"to need"
+],
+[
+"-겠다고 했어요",
+"said (she) would"
+],
+[
+"그렇지만",
+"but"
+],
+[
+"그런데",
+"but, then (a turn in the story)"
+]
+],
+"p": [
+{
+"e": "그렇지만 / 그런데 (but / but then)",
+"s": "그렇지만 재빨리 \"죄송합니다\"라고 했어요.",
+"r": 1
+},
+{
+"e": "실수로 (by mistake)",
+"s": "그런데 실수로 커피를 손님 옷에 쏟았어요.",
+"r": 1
+},
+{
+"e": "-아/어 달라고 했어요 (asked someone to do ~)",
+"s": "그런데 사장님이 (미나한테) 오늘 야근을 해달라고 했어요.",
+"r": 1
+},
+{
+"e": "-겠다고 했어요 (said she would)",
+"s": "그렇지만 돈이 필요해서 그러겠다고 했어요.",
+"r": 1
+}
+]
+},
+"비행기가 무서운 준호 1": {
+"s": [
+[
+"준호가 비행기를 무서워해요.",
+"Junho is afraid of flying.",
+"Junho is scared of airplanes."
+],
+[
+"그렇지만 제주도에 가고 싶어했어요.",
+"But he wanted to go to Jeju Island."
+],
+[
+"용기를 내서 비행기 표를 샀어요.",
+"He worked up his courage and bought a plane ticket.",
+"He mustered up courage and bought a plane ticket."
+],
+[
+"드디어 공항에 도착했어요.",
+"Finally, he arrived at the airport."
+],
+[
+"그런데 비행기가 두 시간 연착됐어요.",
+"But the flight was delayed two hours."
+],
+[
+"준호가 심심했어요.",
+"Junho was bored."
+],
+[
+"그래서 공항 카페에서 책을 읽었어요.",
+"So he read a book at a café in the airport."
+],
+[
+"드디어 비행기를 탔어요.",
+"Finally, he got on the plane."
+],
+[
+"준호가 무서워서 눈을 꼭 감았어요.",
+"Junho was scared, so he shut his eyes tight.",
+"Because Junho was scared, he closed his eyes tightly."
+],
+[
+"그런데 옆 자리 할아버지가 말을 걸었어요.",
+"Then the old man in the next seat started talking to him.",
+"But the grandpa in the next seat started a conversation."
+],
+[
+"\"처음 타요?\"",
+"\"Is this your first time flying?\"",
+"\"Do you ride for the first time?\""
+],
+[
+"준호가 부끄러웠어요.",
+"Junho was embarrassed."
+],
+[
+"그렇지만 솔직하게 \"네, 무서워요\"라고 했어요.",
+"But he honestly said, \"Yes, I'm scared.\""
+],
+[
+"할아버지가 웃으면서 손을 잡아줬어요.",
+"The old man smiled and held his hand.",
+"The grandpa, smiling, held his hand for him."
+],
+[
+"준호가 감동 받았어요.",
+"Junho was touched."
+],
+[
+"그렇지만 아직도 무서웠어요.",
+"But he was still scared."
+]
+],
+"w": [
+[
+"비행기",
+"airplane"
+],
+[
+"무서워하다",
+"to be afraid (of)"
+],
+[
+"무섭다",
+"to be scary, to be scared"
+],
+[
+"제주도",
+"Jeju Island"
+],
+[
+"-고 싶어했어요",
+"(someone) wanted to"
+],
+[
+"용기(를) 내다",
+"to work up courage"
+],
+[
+"표",
+"ticket"
+],
+[
+"드디어",
+"finally"
+],
+[
+"공항",
+"airport"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"연착되다",
+"to be delayed (flight, train)"
+],
+[
+"심심하다",
+"to be bored"
+],
+[
+"비행기를 타다",
+"to get on a plane, to fly"
+],
+[
+"눈을 감다",
+"to close one's eyes"
+],
+[
+"꼭",
+"tightly"
+],
+[
+"옆 자리",
+"the next seat"
+],
+[
+"할아버지",
+"grandpa, old man"
+],
+[
+"말(을) 걸다",
+"to start talking to (someone)"
+],
+[
+"처음",
+"the first time"
+],
+[
+"부끄럽다",
+"to be embarrassed"
+],
+[
+"솔직하게",
+"honestly"
+],
+[
+"웃으면서",
+"while smiling"
+],
+[
+"손을 잡다",
+"to hold (someone's) hand"
+],
+[
+"-아/어 주다",
+"to do (something) for someone"
+],
+[
+"감동(을) 받다",
+"to be moved, to be touched"
+],
+[
+"아직도",
+"still"
+],
+[
+"그렇지만",
+"but"
+],
+[
+"그런데",
+"but, then (a turn in the story)"
+]
+],
+"p": [
+{
+"e": "그렇지만 / 그런데 (but / but then)",
+"s": "그런데 비행기가 두 시간 연착됐어요."
+},
+{
+"e": "용기를 내서 (working up courage)",
+"s": "용기를 내서 비행기 표를 샀어요."
+},
+{
+"e": "말을 걸다 (to start talking to someone)",
+"s": "그런데 옆 자리 할아버지가 말을 걸었어요."
+},
+{
+"e": "눈을 감다 (to close one's eyes)",
+"s": "준호가 무서워서 눈을 꼭 감았어요.",
+"v": "xKY9tm_v1yg",
+"t": "S028 누나, 내가 마시던 우유 못 봤어",
+"ev": "제리는 눈이 너무 아파서 하던 일을 멈추고 눈을 감았어요."
+}
+]
+},
+"소연이의 다이어트 1": {
+"s": [
+[
+"소연이가 달콤한 걸 정말 좋아해요.",
+"Soyeon really loves sweet things."
+],
+[
+"그렇지만 다이어트를 시작했어요.",
+"But she started a diet."
+],
+[
+"오늘도 열심히 샐러드를 먹었어요.",
+"Today too, she ate salad like a good dieter.",
+"Today too, she diligently ate salad."
+],
+[
+"그런데 친구가 갑자기 케이크를 사왔어요.",
+"But then her friend suddenly brought over some cake.",
+"But her friend suddenly bought and brought a cake."
+],
+[
+"소연이가 먹고 싶었어요.",
+"Soyeon wanted to eat it."
+],
+[
+"그렇지만 다이어트 중이라서 거절했어요.",
+"But she was on a diet, so she said no.",
+"But because she was in the middle of a diet, she refused."
+],
+[
+"친구가 \"한 입만 먹어\"라고 했어요.",
+"Her friend said, \"Just have one bite.\""
+],
+[
+"하지만 소연이가 고개를 저었어요.",
+"But Soyeon shook her head."
+],
+[
+"친구가 집에 돌아갔어요.",
+"Her friend went back home."
+],
+[
+"소연이가 3시간 동안 공부했어요.",
+"Soyeon studied for three hours."
+],
+[
+"목이 말라서 냉장고 문을 열었어요.",
+"She got thirsty, so she opened the fridge.",
+"Because her throat was dry, she opened the fridge door."
+],
+[
+"그런데 냉장고에 초콜릿이 있었어요.",
+"But there was chocolate in the fridge."
+],
+[
+"소연이가 결국 초콜릿을 먹었어요.",
+"In the end, Soyeon ate the chocolate."
+]
+],
+"w": [
+[
+"달콤하다",
+"to be sweet"
+],
+[
+"달콤한 거",
+"sweet things"
+],
+[
+"정말",
+"really"
+],
+[
+"다이어트(를) 시작하다",
+"to start a diet"
+],
+[
+"열심히",
+"hard, diligently"
+],
+[
+"샐러드",
+"salad"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"케이크",
+"cake"
+],
+[
+"사오다",
+"to buy and bring"
+],
+[
+"다이어트 중",
+"on a diet"
+],
+[
+"-(이)라서",
+"because (it) is"
+],
+[
+"거절하다",
+"to refuse, to say no"
+],
+[
+"한 입",
+"one bite"
+],
+[
+"-만",
+"just, only"
+],
+[
+"고개를 젓다",
+"to shake one's head (no)"
+],
+[
+"돌아가다",
+"to go back"
+],
+[
+"동안",
+"for (a time)"
+],
+[
+"목이 마르다",
+"to be thirsty"
+],
+[
+"냉장고",
+"refrigerator"
+],
+[
+"문을 열다",
+"to open the door"
+],
+[
+"초콜릿",
+"chocolate"
+],
+[
+"결국",
+"in the end"
+],
+[
+"그렇지만 / 하지만",
+"but"
+],
+[
+"그런데",
+"but, then (a turn in the story)"
+]
+],
+"p": [
+{
+"e": "그렇지만 / 하지만 / 그런데 (but / but then)",
+"s": "그런데 냉장고에 초콜릿이 있었어요."
+},
+{
+"e": "N 중이라서 (because I'm in the middle of N)",
+"s": "그렇지만 다이어트 중이라서 거절했어요.",
+"v": "5z03JktHJT8",
+"t": "여기요 주문할게요 (Part 1/3)",
+"ev": "오늘은 토요일이라서 민수가 부모님하고 같이 아침을 먹고 있어요."
+},
+{
+"e": "목이 말라서 (because I was thirsty)",
+"s": "목이 말라서 냉장고 문을 열었어요.",
+"v": "QnVll_ZWJwM",
+"t": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"ev": "목(이) 말라서 생수도 샀어요."
+},
+{
+"e": "결국 (in the end)",
+"s": "소연이가 결국 초콜릿을 먹었어요."
+}
+]
+},
+"엄마는 몰라요 1": {
+"s": [
+[
+"민지가 5일 동안 학교에 안 갔어요.",
+"Minji hasn't gone to school for five days.",
+"Minji didn't go to school for five days."
+],
+[
+"그런데 민지 엄마는 민지가 학교에 안 가는 거 몰라요.",
+"But Minji's mom doesn't know that Minji isn't going to school.",
+"But Minji's mom doesn't know the fact that Minji doesn't go to school."
+],
+[
+"민지가 학교 가는 거 싫어해요.",
+"Minji hates going to school."
+],
+[
+"그런데 엄마는 민지가 학교를 싫어하는 거 몰라요.",
+"But her mom doesn't know that Minji hates school.",
+"But Mom doesn't know the fact that Minji hates school."
+],
+[
+"엄마가 민지한테 관심이 없어요.",
+"Her mom doesn't pay attention to Minji.",
+"Mom has no interest in Minji."
+]
+],
+"w": [
+[
+"동안",
+"for (a time)"
+],
+[
+"5일 동안",
+"for five days"
+],
+[
+"학교에 안 가다",
+"to not go to school"
+],
+[
+"-는 거",
+"(the fact) that ~ / doing ~"
+],
+[
+"모르다",
+"to not know"
+],
+[
+"몰라요",
+"doesn't know"
+],
+[
+"싫어하다",
+"to hate, to dislike"
+],
+[
+"학교 가는 거",
+"going to school"
+],
+[
+"학교 가기 싫어해요",
+"hates going to school"
+],
+[
+"관심",
+"interest"
+],
+[
+"N한테 관심이 없어요",
+"doesn't care about (a person)"
+],
+[
+"N에 관심이 없어요",
+"isn't interested in (a thing)"
+],
+[
+"그런데",
+"but"
+]
+],
+"p": [
+{
+"e": "-는 거 몰라요 (doesn't know that ~)",
+"s": "그런데 민지 엄마는 민지가 학교에 안 가는 거 몰라요."
+},
+{
+"e": "-는 거 싫어해요 (hates doing ~)",
+"s": "민지가 학교 가는 거 싫어해요."
+},
+{
+"e": "N한테 관심이 없어요 (doesn't care about someone)",
+"s": "엄마가 민지한테 관심이 없어요."
+}
+]
+},
+"티나의 짝사랑 1": {
+"s": [
+[
+"티나가 민지를 짝사랑해요.",
+"Tina has a secret crush on Minji.",
+"Tina loves Minji one-sidedly."
+],
+[
+"그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.",
+"But Minji doesn't know that Tina likes her.",
+"But Minji doesn't know the fact that Tina likes her."
+],
+[
+"티나가 학교에서 항상 민지를 바라봐요.",
+"At school, Tina is always looking at Minji.",
+"At school, Tina always gazes at Minji."
+],
+[
+"그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.",
+"But Minji doesn't know that Tina is always looking at her.",
+"But Minji doesn't know the fact that Tina always gazes at her."
+]
+],
+"w": [
+[
+"짝사랑",
+"one-sided love, a crush"
+],
+[
+"짝사랑하다",
+"to have a crush on (someone who doesn't know)"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"자기",
+"oneself, her (the same person)"
+],
+[
+"-는 거",
+"(the fact) that ~"
+],
+[
+"모르다",
+"to not know"
+],
+[
+"학교에서",
+"at school"
+],
+[
+"항상",
+"always"
+],
+[
+"바라보다",
+"to look at, to gaze at (quietly, for a while)"
+],
+[
+"쳐다보다",
+"to stare at (directly)"
+],
+[
+"서로",
+"each other"
+],
+[
+"그런데",
+"but"
+]
+],
+"p": [
+{
+"e": "-는 거 몰라요 (doesn't know that ~)",
+"s": "그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요."
+},
+{
+"e": "바라보다 (to look at, to gaze at)",
+"s": "티나가 학교에서 항상 민지를 바라봐요.",
+"v": "rjdRDbSmaL8",
+"t": "내가 이제 그만하자고 하니까 무슨 말이냐고 묻는 거야.",
+"ev": "갑자기 왜 그러냐고 물어서 내가 바로 대답을 못하고 창밖만 바라봤어."
+},
+{
+"e": "짝사랑하다 (to have a one-sided crush)",
+"s": "티나가 민지를 짝사랑해요."
+}
+]
+},
+"민지와 티나의 모자 쇼핑 1": {
+"s": [
+[
+"민지가 오늘 티나하고 쇼핑몰에 쇼핑을 갔어요.",
+"Today Minji went shopping at a mall with Tina.",
+"Minji went to the shopping mall to shop with Tina today."
+],
+[
+"1층에는 화장품이 있고 2층에는 여자 옷이 있었어요.",
+"There was makeup on the first floor and women's clothes on the second floor.",
+"On the 1st floor there was makeup, and on the 2nd floor there were women's clothes."
+],
+[
+"3층에는 남자 옷이 있고 4층에는 아이들 옷이 있었어요.",
+"There were men's clothes on the third floor and kids' clothes on the fourth floor.",
+"On the 3rd floor there were men's clothes, and on the 4th floor there were children's clothes."
+],
+[
+"그리고 5층에는 스포츠 브랜드가 있었어요.",
+"And on the fifth floor, there were sports brands."
+],
+[
+"에스컬레이터를 타고 5층으로 올라갔어요.",
+"They took the escalator up to the fifth floor.",
+"They rode the escalator and went up to the 5th floor."
+],
+[
+"티나가 나이키에서 노란색 모자를 쓰고 민지한테 물었어요.",
+"At Nike, Tina put on a yellow hat and asked Minji,",
+"At Nike, Tina put on a yellow hat and asked Minji."
+],
+[
+"“나 어때?”",
+"Tina: \"How do I look?\"",
+"Tina: \"How am I?\""
+],
+[
+"“예뻐. 근데 흰 거도 써 봐”",
+"Minji: \"Pretty. But try the white one too.\"",
+"Minji: \"(You're) pretty. But try putting on the white one too.\""
+],
+[
+"티나가 흰 모자도 썼어요.",
+"Tina put on the white hat too."
+],
+[
+"“어때?”",
+"Tina: \"How about this?\"",
+"Tina: \"How is it?\""
+],
+[
+"“흰 게 더 예뻐.”",
+"Minji: \"The white one is prettier.\"",
+"Minji: \"The white one is more pretty.\""
+]
+],
+"w": [
+[
+"쇼핑몰",
+"shopping mall"
+],
+[
+"쇼핑(을) 가다",
+"to go shopping"
+],
+[
+"층",
+"floor"
+],
+[
+"1층에는",
+"on the first floor"
+],
+[
+"화장품",
+"makeup, cosmetics"
+],
+[
+"여자 옷",
+"women's clothes"
+],
+[
+"남자 옷",
+"men's clothes"
+],
+[
+"아이들 옷",
+"kids' clothes"
+],
+[
+"스포츠 브랜드",
+"sports brand"
+],
+[
+"에스컬레이터를 타다",
+"to take the escalator"
+],
+[
+"올라가다",
+"to go up"
+],
+[
+"노란색",
+"yellow"
+],
+[
+"모자",
+"hat, cap"
+],
+[
+"쓰다",
+"to put on (a hat)"
+],
+[
+"묻다 / 물었어요",
+"to ask / asked"
+],
+[
+"어때?",
+"How is it? How do I look?"
+],
+[
+"근데",
+"but (spoken 그런데)"
+],
+[
+"흰 거",
+"the white one"
+],
+[
+"흰 게",
+"the white one (+ 이)"
+],
+[
+"써 봐",
+"try it on (a hat)"
+],
+[
+"-도",
+"too, also"
+],
+[
+"더",
+"more"
+],
+[
+"예쁘다",
+"to be pretty"
+]
+],
+"p": [
+{
+"e": "흰 거 / 흰 게 (the white one)",
+"s": "“흰 게 더 예뻐.”",
+"v": "pmNeZp0IpU8",
+"t": "S041  이거 니 거야?",
+"ev": "어느 게 더 마음에 들어? 왼쪽 게 더 마음에 들어."
+},
+{
+"e": "-아/어 봐 (try doing ~)",
+"s": "“예뻐. 근데 흰 거도 써 봐”"
+},
+{
+"e": "N을/를 쓰고 (with N on)",
+"s": "티나가 나이키에서 노란색 모자를 쓰고 민지한테 물었어요.",
+"v": "t8JmTWejN3o",
+"t": "제리가 반바지를 입고 나갔어요",
+"ev": "제리가 오늘 빨간(색) 모자를 쓰고 밖에 나갔어요."
+},
+{
+"e": "N에는 N이/가 있고 (on/in N, there is ~ and ...)",
+"s": "1층에는 화장품이 있고 2층에는 여자 옷이 있었어요.",
+"v": "jVHxXAHvwM4",
+"t": "S036 너 하루에 몇 시간 자?",
+"ev": "우리 집은 2층 집이에요. 1층에는 방이 한 개 있어요. 2층에는 방이 2개 있어요."
+}
+]
+},
+"멤버들의 숙소 회의 1": {
+"s": [
+[
+"“나는 우리 멤버들이 다 같이 아침 먹으면 좋을 것 같아”",
+"Tina: \"I think it would be nice if all of us members ate breakfast together.\"",
+"Tina: \"I think if our members all eat breakfast together, it would be good.\""
+],
+[
+"티나가 말했어요.",
+"Tina said."
+],
+[
+"그런데 소현이는 티나하고 생각이 달라요.",
+"But Sohyun doesn't think the same as Tina.",
+"But Sohyun's thought is different from Tina's."
+],
+[
+"“저는 언니하고 조금 생각이 달라요.",
+"Sohyun: \"I think a little differently from you, unni.\"",
+"Sohyun: \"My thought is a little different from unni's.\""
+],
+[
+"저는 아침을 따로 먹는 게 (더) 좋을 것 같아요.",
+"I think it's better to eat breakfast separately.",
+"As for me, eating breakfast separately seems (more) good."
+],
+[
+"우리 멤버들 아침에 너무 바쁘잖아요.",
+"Our members are way too busy in the morning, you know."
+],
+[
+"너는 어떻게 생각해?”",
+"What do you think?\""
+],
+[
+"소현이가 민주한테 물었어요.",
+"Sohyun asked Minju."
+],
+[
+"소현이는 민주하고 나이가 같아요.",
+"Sohyun and Minju are the same age.",
+"Sohyun is the same age as Minju."
+],
+[
+"그래서 반말을 해요.",
+"So they talk to each other in banmal (casual speech).",
+"So she uses banmal."
+],
+[
+"“나는 한 달에 한 번만 숙소 청소를 하면 좋을 것 같아”",
+"Tina: \"I think it would be good to clean the dorm just once a month.\"",
+"Tina: \"I think if we clean the dorm only once a month, it would be good.\""
+],
+[
+"티나가 소현이한테 말했어요.",
+"Tina said to Sohyun."
+],
+[
+"소현이는 티나하고 생각이 달라요.",
+"Sohyun doesn't think the same as Tina.",
+"Sohyun's thought is different from Tina's."
+],
+[
+"“저는 언니하고 조금 생각이 달라요.",
+"Sohyun: \"I think a little differently from you, unni.\"",
+"Sohyun: \"My thought is a little different from unni's.\""
+],
+[
+"저는 일주일에 한 번 청소를 하는 게 좋을 것 같아요.",
+"I think it's better to clean once a week.",
+"As for me, cleaning once a week seems good."
+],
+[
+"너무 더러워요.",
+"It's too dirty."
+],
+[
+"너는 어떻게 생각해?”",
+"What do you think?\""
+],
+[
+"소현이가 민주한테 물었어요.",
+"Sohyun asked Minju."
+],
+[
+"소현이는 민주하고 나이가 같아요.",
+"Sohyun and Minju are the same age.",
+"Sohyun is the same age as Minju."
+],
+[
+"그래서 반말을 해요.",
+"So they talk to each other in banmal (casual speech).",
+"So she uses banmal."
+]
+],
+"w": [
+[
+"멤버",
+"member (of a group)"
+],
+[
+"다 같이",
+"all together"
+],
+[
+"아침",
+"breakfast, morning"
+],
+[
+"-(으)면",
+"if"
+],
+[
+"-(으)면 좋을 것 같아요",
+"I think it would be nice if ~"
+],
+[
+"생각",
+"thought, opinion"
+],
+[
+"N하고 생각이 다르다",
+"to think differently from N"
+],
+[
+"언니",
+"older sister (what a woman calls an older woman)"
+],
+[
+"따로",
+"separately"
+],
+[
+"먹는 거 / 먹는 게",
+"eating (the act of eating)"
+],
+[
+"-는 게 좋을 것 같아요",
+"I think it's better to ~"
+],
+[
+"바쁘다",
+"to be busy"
+],
+[
+"-잖아요",
+"you know (something both people know)"
+],
+[
+"어떻게 생각해?",
+"What do you think? (casual)"
+],
+[
+"묻다 / 물었어요",
+"to ask / asked"
+],
+[
+"나이가 같다",
+"to be the same age"
+],
+[
+"반말",
+"casual speech"
+],
+[
+"존댓말",
+"polite speech"
+],
+[
+"한 달에 한 번",
+"once a month"
+],
+[
+"일주일에 한 번",
+"once a week"
+],
+[
+"숙소",
+"dorm, lodging"
+],
+[
+"청소(를) 하다",
+"to clean"
+],
+[
+"더럽다",
+"to be dirty"
+]
+],
+"p": [
+{
+"e": "-(으)면 좋을 것 같아 (I think it would be nice if ~)",
+"s": "“나는 우리 멤버들이 다 같이 아침 먹으면 좋을 것 같아”"
+},
+{
+"e": "-는 게 좋을 것 같아요 (I think it's better to ~)",
+"s": "저는 아침을 따로 먹는 게 (더) 좋을 것 같아요."
+},
+{
+"e": "N하고 생각이 달라요 (think differently from N)",
+"s": "그런데 소현이는 티나하고 생각이 달라요."
+},
+{
+"e": "어떻게 생각해? (What do you think? casual)",
+"s": "너는 어떻게 생각해?”",
+"v": "bVvi0XwCLHo",
+"t": "S042    맛있는 거 먹는 거 좋아해?",
+"ev": "한국 남자들이 여자친구 핸드백 들어주는 거 어떻게 생각해?"
+}
+]
 }
 };
