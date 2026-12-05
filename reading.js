@@ -19434,5 +19434,1536 @@ var READING = {
 "ev": "밥을 빨리 먹어서 그런지 속이 안 좋아요."
 }
 ]
+},
+"이만의 등산 1": {
+"s": [
+[
+"이만: 안녕하세요. 수고하십니다.",
+"Iman: Hello. Keep it up!",
+"Iman: Hello. You are working hard."
+],
+[
+"윤주: 네, 수고하십니다.",
+"Yunju: Hi, you too!",
+"Yunju: Yes, you are working hard."
+],
+[
+"이만: 정상까지 얼마나 걸려요?",
+"Iman: How long does it take to get to the top?",
+"Iman: Up to the top, how long does it take?"
+],
+[
+"윤주: 30분만 더 가면 돼요.",
+"Yunju: You just need to go 30 more minutes.",
+"Yunju: If you go only 30 more minutes, that's it."
+],
+[
+"이만: 약수터가 어디에 있어요?",
+"Iman: Where is the mineral spring?"
+],
+[
+"윤주: 10분 정도만 더 가면 있어요.",
+"Yunju: It's only about 10 more minutes from here.",
+"Yunju: If you go only about 10 more minutes, it's there."
+],
+[
+"한국말 잘 하시네요. 어디서 오셨어요?",
+"Yunju: Oh, you speak Korean well! Where are you from?",
+"Yunju: You do Korean well! Where did you come from?"
+],
+[
+"이만: 아랍에미리트에서 왔어요.",
+"Iman: I'm from the UAE.",
+"Iman: I came from the United Arab Emirates."
+]
+],
+"w": [
+[
+"등산",
+"hiking"
+],
+[
+"수고하다",
+"to work hard"
+],
+[
+"수고하십니다",
+"a greeting to people who are working or hiking"
+],
+[
+"정상",
+"top, summit"
+],
+[
+"-까지",
+"to, up to"
+],
+[
+"얼마나",
+"how long, how much"
+],
+[
+"걸리다",
+"to take (time)"
+],
+[
+"30분",
+"30 minutes"
+],
+[
+"-만",
+"only, just"
+],
+[
+"더",
+"more"
+],
+[
+"가면 돼요",
+"you just need to go"
+],
+[
+"약수터",
+"mineral spring"
+],
+[
+"어디에",
+"where"
+],
+[
+"정도",
+"about"
+],
+[
+"한국말",
+"Korean (language)"
+],
+[
+"잘 하다",
+"to do well, be good at"
+],
+[
+"-시네요",
+"oh, you ~! (polite)"
+],
+[
+"어디서",
+"from where"
+],
+[
+"오셨어요",
+"came (polite)"
+],
+[
+"아랍에미리트",
+"the UAE"
+],
+[
+"-에서 왔어요",
+"came from ~, is from ~"
+]
+],
+"p": [
+{
+"e": "수고하십니다 (a friendly greeting to people working or hiking)",
+"s": "이만: 안녕하세요. 수고하십니다."
+},
+{
+"e": "N까지 얼마나 걸려요? (How long does it take to get to N?)",
+"s": "이만: 정상까지 얼마나 걸려요?"
+},
+{
+"e": "-(으)면 돼요 (you just need to ~)",
+"s": "윤주: 30분만 더 가면 돼요.",
+"v": "c2iIca8ocYs",
+"t": "식당 한국어",
+"ev": "이거 누르시면 돼요."
+},
+{
+"e": "N에서 왔어요 (I'm from N)",
+"s": "이만: 아랍에미리트에서 왔어요."
+}
+]
+},
+"이만의 시장 쇼핑 1": {
+"s": [
+[
+"이만: 안녕하세요. 이거 어떻게 팔아요?",
+"Iman: Hello. How much are these?",
+"Iman: Hello. How do you sell this?"
+],
+[
+"상인: 2개 5천원이에요.",
+"Vendor: Two for 5,000 won.",
+"Vendor: 2 pieces are 5,000 won."
+],
+[
+"이만: 혹시 여기 돼지고기 들어가요?",
+"Iman: By any chance, is there any pork in these?",
+"Iman: By any chance, does pork go in here?"
+],
+[
+"상인: 아니요. 안 들어가요.",
+"Vendor: No, there isn't.",
+"Vendor: No. It doesn't go in."
+],
+[
+"이만: 그럼 4개 주세요. 2개는 포장 주시고요. 2개는 여기서 먹을게요.",
+"Iman: Then I'll have four, please. Two to go, and I'll eat two here.",
+"Iman: Then please give me 4. Two, please give as takeout. Two, I'll eat here."
+],
+[
+"상인: 네, 여기 있습니다.",
+"Vendor: Sure, here you go.",
+"Vendor: Yes, here they are."
+],
+[
+"이만: 여기 카드 돼요?",
+"Iman: Do you take cards here?",
+"Iman: Here, does a card work?"
+],
+[
+"상인: 카드는 안 되고, 현금만 돼요. 계좌 이체도 돼요.",
+"Vendor: No cards, only cash. A bank transfer is fine too.",
+"Vendor: Card doesn't work, and only cash works. Bank transfer works too."
+],
+[
+"이만: 현금 드릴게요.",
+"Iman: I'll pay in cash.",
+"Iman: I'll give you cash."
+]
+],
+"w": [
+[
+"시장",
+"market"
+],
+[
+"이거",
+"this"
+],
+[
+"어떻게",
+"how"
+],
+[
+"팔다",
+"to sell"
+],
+[
+"상인",
+"vendor, seller"
+],
+[
+"-개",
+"(counter for things)"
+],
+[
+"5천원",
+"5,000 won"
+],
+[
+"혹시",
+"by any chance"
+],
+[
+"돼지고기",
+"pork"
+],
+[
+"들어가다",
+"to go in, be in (food)"
+],
+[
+"그럼",
+"then"
+],
+[
+"주세요",
+"please give me"
+],
+[
+"포장",
+"takeout, packing to go"
+],
+[
+"여기서",
+"here"
+],
+[
+"먹을게요",
+"I'll eat"
+],
+[
+"여기 있습니다",
+"here you are"
+],
+[
+"카드",
+"(credit) card"
+],
+[
+"되다",
+"to work, be accepted"
+],
+[
+"현금",
+"cash"
+],
+[
+"-만",
+"only"
+],
+[
+"계좌 이체",
+"bank transfer"
+],
+[
+"드릴게요",
+"I'll give (polite)"
+]
+],
+"p": [
+{
+"e": "이거 어떻게 팔아요? (How much is this? / How do you sell this?)",
+"s": "이만: 안녕하세요. 이거 어떻게 팔아요?"
+},
+{
+"e": "혹시 (by any chance)",
+"s": "이만: 혹시 여기 돼지고기 들어가요?",
+"v": "BO1kS1nceV0",
+"t": "귀신 (Ghost) 8",
+"ev": "아주머니: \"혹시 그 여자 빨간 목도리 하고 있었어요?\" 민우: \"네, 맞아요.\""
+},
+{
+"e": "카드 돼요? (Do you take cards?)",
+"s": "이만: 여기 카드 돼요?"
+},
+{
+"e": "-(으)ㄹ게요 (I'll ~)",
+"s": "이만: 현금 드릴게요.",
+"v": "c2iIca8ocYs",
+"t": "식당 한국어",
+"ev": "계산할게요."
+}
+]
+},
+"하늘이가 울어요 1": {
+"s": [
+[
+"하늘이가 울어요.",
+"Haneul is crying."
+],
+[
+"수진이가 하늘이한테 분유를 먹여요.",
+"Sujin feeds Haneul formula.",
+"Sujin gives formula to Haneul to eat."
+],
+[
+"하늘이가 분유를 먹어요.",
+"Haneul drinks his formula.",
+"Haneul eats the formula."
+],
+[
+"저녁에 제이크가 집에 와요.",
+"In the evening, Jake comes home."
+],
+[
+"제이크: “하늘이 분유 먹였어?”",
+"Jake: \"Did you feed Haneul?\"",
+"Jake: \"Did you give Haneul his formula to eat?\""
+],
+[
+"수진: “응, 먹였어.”",
+"Sujin: \"Yeah, I did.\"",
+"Sujin: \"Yeah, I fed him.\""
+],
+[
+"제이크: “기저귀는 갈았어?”",
+"Jake: \"And did you change his diaper?\""
+],
+[
+"수진: “아니, 아직.”",
+"Sujin: \"No, not yet.\""
+],
+[
+"제이크가 기저귀를 갈아요.",
+"Jake changes the diaper."
+],
+[
+"하늘이가 분유를 먹었어요.",
+"Haneul had his formula.",
+"Haneul ate the formula."
+],
+[
+"기저귀도 갈았어요.",
+"His diaper was changed too.",
+"The diaper, too, they changed."
+],
+[
+"그런데 하늘이가 또 울어요!",
+"But Haneul is crying again!"
+],
+[
+"새벽 세 시예요.",
+"It's three in the morning."
+],
+[
+"하늘이가 울어요.",
+"Haneul is crying."
+],
+[
+"제이크: “왜 울어?”",
+"Jake: \"Why is he crying?\""
+],
+[
+"수진: “배고픈 것 같아.”",
+"Sujin: \"I think he's hungry.\"",
+"Sujin: \"It seems he's hungry.\""
+],
+[
+"제이크가 분유를 먹여요.",
+"Jake feeds him formula."
+],
+[
+"수진: “하늘이가 똥 싼 것 같아.”",
+"Sujin: \"I think Haneul pooped.\"",
+"Sujin: \"It seems Haneul did a poop.\""
+],
+[
+"제이크가 기저귀를 갈아요.",
+"Jake changes the diaper."
+],
+[
+"그런데 하늘이가 또 울어요!",
+"But Haneul cries again!"
+],
+[
+"제이크: “졸린 것 같아.”",
+"Jake: \"I think he's sleepy.\"",
+"Jake: \"It seems he's sleepy.\""
+],
+[
+"제이크가 하늘이를 안아요.",
+"Jake holds Haneul in his arms."
+],
+[
+"하늘이가 자요.",
+"Haneul falls asleep.",
+"Haneul sleeps."
+],
+[
+"제이크가 하늘이를 재웠어요.",
+"Jake put Haneul to sleep."
+],
+[
+"아침 여섯 시예요.",
+"It's six in the morning."
+],
+[
+"하늘이가 일어나요.",
+"Haneul wakes up."
+],
+[
+"제이크가 울어요.",
+"Jake cries."
+],
+[
+"제이크: “나도 졸려요…”",
+"Jake: \"I'm sleepy too...\""
+],
+[
+"장모님: “제이크 씨, 하늘이 잘 먹어요?”",
+"Mother-in-law: \"Jake, is Haneul eating well?\""
+],
+[
+"제이크: “네, 잘 먹어요.”",
+"Jake: \"Yes, he eats well.\""
+],
+[
+"장모님: “하루에 몇 번 먹어요?”",
+"Mother-in-law: \"How many times a day does he eat?\""
+],
+[
+"제이크: “여덟 번 먹어요.”",
+"Jake: \"Eight times.\"",
+"Jake: \"He eats eight times.\""
+],
+[
+"장모님: “밤에 잘 자요?”",
+"Mother-in-law: \"Does he sleep well at night?\""
+],
+[
+"제이크: “아니요, 잘 못 자요.”",
+"Jake: \"No, he doesn't sleep well.\"",
+"Jake: \"No, he can't sleep well.\""
+],
+[
+"“밤에 많이 울어요.”",
+"Jake: \"He cries a lot at night.\""
+],
+[
+"장모님: “제이크 씨는요? 잤어요?”",
+"Mother-in-law: \"And you, Jake? Did you get any sleep?\"",
+"Mother-in-law: \"What about Jake? Did you sleep?\""
+],
+[
+"제이크: “아니요… 못 잤어요.”",
+"Jake: \"No... I couldn't sleep.\""
+],
+[
+"장모님: “내일 내가 갈게요.”",
+"Mother-in-law: \"I'll come over tomorrow.\"",
+"Mother-in-law: \"Tomorrow, I will go.\""
+],
+[
+"“제이크 씨는 자요.”",
+"Mother-in-law: \"You get some sleep, Jake.\"",
+"Mother-in-law: \"As for Jake, sleep.\""
+],
+[
+"제이크: “감사합니다!”",
+"Jake: \"Thank you!\""
+],
+[
+"제이크랑 수진이가 병원에 갔어요.",
+"Jake and Sujin went to the hospital."
+],
+[
+"하늘이가 주사를 맞으러 갔어요.",
+"Haneul went to get a shot."
+],
+[
+"의사: “하늘이 몸무게가 4킬로예요.”",
+"Doctor: \"Haneul weighs 4 kilos.\"",
+"Doctor: \"Haneul's weight is 4 kilos.\""
+],
+[
+"“잘 크고 있어요.”",
+"Doctor: \"He's growing well.\""
+],
+[
+"의사: “분유 하루에 몇 번 먹여요?”",
+"Doctor: \"How many times a day do you feed him formula?\""
+],
+[
+"제이크: “여덟 번 먹여요.”",
+"Jake: \"I feed him eight times.\""
+],
+[
+"하늘이가 주사를 맞았어요.",
+"Haneul got a shot."
+],
+[
+"하늘이가 울어요.",
+"Haneul cries."
+],
+[
+"수진이도 제이크도 울어요.",
+"Sujin cries, and Jake cries too.",
+"Sujin too, Jake too, they cry."
+]
+],
+"w": [
+[
+"울다",
+"to cry"
+],
+[
+"분유",
+"baby formula"
+],
+[
+"먹이다",
+"to feed"
+],
+[
+"저녁",
+"evening"
+],
+[
+"기저귀",
+"diaper"
+],
+[
+"(기저귀를) 갈다",
+"to change (a diaper)"
+],
+[
+"아직",
+"not yet"
+],
+[
+"-도",
+"also, too"
+],
+[
+"또",
+"again"
+],
+[
+"새벽",
+"very early morning"
+],
+[
+"배고프다",
+"to be hungry"
+],
+[
+"똥(을) 싸다",
+"to poop"
+],
+[
+"졸리다",
+"to be sleepy"
+],
+[
+"안다",
+"to hold, hug"
+],
+[
+"재우다",
+"to put to sleep"
+],
+[
+"일어나다",
+"to wake up"
+],
+[
+"장모님",
+"mother-in-law (wife's mother)"
+],
+[
+"하루에",
+"per day, a day"
+],
+[
+"몇 번",
+"how many times"
+],
+[
+"여덟 번",
+"eight times"
+],
+[
+"잘 못 자요",
+"can't sleep well"
+],
+[
+"-는요?",
+"what about ~?"
+],
+[
+"갈게요",
+"I'll go / I'll come"
+],
+[
+"병원",
+"hospital"
+],
+[
+"주사를 맞다",
+"to get a shot"
+],
+[
+"의사",
+"doctor"
+],
+[
+"몸무게",
+"weight"
+],
+[
+"크다",
+"to grow"
+],
+[
+"-랑",
+"and, with"
+]
+],
+"p": [
+{
+"e": "먹여요 (feeds)",
+"s": "수진이가 하늘이한테 분유를 먹여요."
+},
+{
+"e": "-(으)ㄴ 것 같아(요) (I think ~ / it seems ~)",
+"s": "수진: “배고픈 것 같아.”",
+"v": "NefAkDv8NCk",
+"t": "아기가 배가 고픈 것 같아요 (Part 1/2)",
+"ev": "아기가 배가 고픈 것 같아요."
+},
+{
+"e": "N는요? (What about N?)",
+"s": "장모님: “제이크 씨는요? 잤어요?”"
+},
+{
+"e": "-(으)러 갔어요 (went to do ~)",
+"s": "하늘이가 주사를 맞으러 갔어요.",
+"v": "APyeZiKEfaM",
+"t": "민수가 수영을 할 수 있어요",
+"ev": "그래서 민지가 영어 선생님한테 수영을 배우러 갔어요."
+}
+]
+},
+"아기가 배가 고픈 것 같아요 1": {
+"s": [
+[
+"아기가 울어요.",
+"The baby is crying."
+],
+[
+"아기가 배가 고픈 것 같아요.",
+"The baby seems hungry.",
+"It seems the baby's stomach is hungry."
+],
+[
+"그래서 엄마가 아기한테 분유를 먹였어요.",
+"So Mom fed the baby formula.",
+"So Mom gave formula to the baby to eat."
+],
+[
+"이제 아기가 안 울어요.",
+"Now the baby isn't crying."
+],
+[
+"그런데 아기가 다시 울어요.",
+"But the baby is crying again."
+],
+[
+"이번에는 아기가 똥(을) 싼 것 같아요.",
+"This time, it seems the baby pooped."
+],
+[
+"그래서 엄마가 아기 기저귀를 갈았어요.",
+"So Mom changed the baby's diaper."
+],
+[
+"이제 아기가 기분이 좋은 것 같아요.",
+"Now the baby seems happy.",
+"Now it seems the baby's mood is good."
+]
+],
+"w": [
+[
+"아기",
+"baby"
+],
+[
+"울다",
+"to cry"
+],
+[
+"배가 고프다",
+"to be hungry"
+],
+[
+"-(으)ㄴ 것 같아요",
+"it seems, I think"
+],
+[
+"엄마",
+"mom"
+],
+[
+"분유",
+"baby formula"
+],
+[
+"먹이다",
+"to feed"
+],
+[
+"이제",
+"now"
+],
+[
+"다시",
+"again"
+],
+[
+"이번에는",
+"this time"
+],
+[
+"똥",
+"poop"
+],
+[
+"싸다",
+"to poop, pee"
+],
+[
+"기저귀",
+"diaper"
+],
+[
+"갈다",
+"to change"
+],
+[
+"기분이 좋다",
+"to feel good, be happy"
+]
+],
+"p": [
+{
+"e": "배가 고픈 것 같아요 (seems hungry)",
+"s": "아기가 배가 고픈 것 같아요.",
+"r": 1
+},
+{
+"e": "N한테 분유를 먹였어요 (fed N formula)",
+"s": "그래서 엄마가 아기한테 분유를 먹였어요.",
+"r": 1
+},
+{
+"e": "기저귀를 갈다 (to change a diaper)",
+"s": "그래서 엄마가 아기 기저귀를 갈았어요.",
+"r": 1
+},
+{
+"e": "기분이 좋은 것 같아요 (seems happy)",
+"s": "이제 아기가 기분이 좋은 것 같아요.",
+"r": 2
+}
+]
+},
+"귀신 1": {
+"s": [
+[
+"작년 여름에 비 오는 날이었어요.",
+"It was a rainy day last summer.",
+"Last summer, it was a day when it rained."
+],
+[
+"민우가 택시 기사인데, 그날은 손님이 너무 없었어요.",
+"Minwoo is a taxi driver, and that day he had hardly any passengers.",
+"Minwoo is a taxi driver, and that day, there were too few customers."
+],
+[
+"그런데 새벽 한 시쯤에 망우리 공원 근처에서 어떤 여자가 손을 흔들었어요.",
+"Then, around 1 a.m., near Mangu-ri Park, a woman waved her hand."
+],
+[
+"비가 오는데 그 여자가 우산을 안 들고 있었어요.",
+"It was raining, but the woman wasn't holding an umbrella.",
+"It was raining, and that woman was not holding an umbrella."
+],
+[
+"그 여자가 택시에 탔어요.",
+"The woman got into the taxi."
+],
+[
+"그리고 뒷좌석에 앉았어요.",
+"And she sat in the back seat."
+],
+[
+"민우가 백미러로 여자를 봤어요.",
+"Minwoo looked at her in the rear-view mirror.",
+"Minwoo saw the woman through the rear-view mirror."
+],
+[
+"여름인데 여자가 빨간 목도리를 하고 있었어요.",
+"It was summer, but she was wearing a red scarf.",
+"It's summer, and the woman was wearing a red scarf."
+],
+[
+"화장을 하지 않았는데 얼굴이 아주 하얬어요.",
+"She wasn't wearing makeup, but her face was very white.",
+"She didn't do makeup, but her face was very white."
+],
+[
+"립스틱을 바르지 않았는데 입술이 빨갰어요.",
+"She wasn't wearing lipstick, but her lips were red.",
+"She didn't put on lipstick, but her lips were red."
+],
+[
+"우산을 들고 있지 않았는데 머리카락이 젖지 않았어요.",
+"She wasn't holding an umbrella, but her hair wasn't wet.",
+"She was not holding an umbrella, but her hair didn't get wet."
+],
+[
+"“어디로 갈까요?”",
+"Minwoo: \"Where to?\"",
+"Minwoo: \"Where shall I go?\""
+],
+[
+"여자가 대답하지 않았어요.",
+"The woman didn't answer."
+]
+],
+"w": [
+[
+"귀신",
+"ghost"
+],
+[
+"작년",
+"last year"
+],
+[
+"여름",
+"summer"
+],
+[
+"비가 오다",
+"to rain"
+],
+[
+"택시 기사",
+"taxi driver"
+],
+[
+"손님",
+"customer, passenger"
+],
+[
+"새벽",
+"very early morning"
+],
+[
+"-쯤",
+"around, about"
+],
+[
+"공원",
+"park"
+],
+[
+"근처",
+"near"
+],
+[
+"어떤",
+"a certain, some"
+],
+[
+"손을 흔들다",
+"to wave"
+],
+[
+"우산",
+"umbrella"
+],
+[
+"들다",
+"to hold"
+],
+[
+"타다",
+"to get in"
+],
+[
+"뒷좌석",
+"back seat"
+],
+[
+"앉다",
+"to sit"
+],
+[
+"백미러",
+"rear-view mirror"
+],
+[
+"목도리",
+"scarf"
+],
+[
+"화장",
+"makeup"
+],
+[
+"하얗다",
+"to be white"
+],
+[
+"립스틱을 바르다",
+"to put on lipstick"
+],
+[
+"입술",
+"lips"
+],
+[
+"빨갛다",
+"to be red"
+],
+[
+"머리카락",
+"hair"
+],
+[
+"젖다",
+"to get wet"
+],
+[
+"-(으)ㄹ까요?",
+"shall I ~?"
+],
+[
+"대답하다",
+"to answer"
+]
+],
+"p": [
+{
+"e": "N인데 (is N, and ~)",
+"s": "민우가 택시 기사인데, 그날은 손님이 너무 없었어요.",
+"r": 1
+},
+{
+"e": "N(으)로 (through, by means of)",
+"s": "민우가 백미러로 여자를 봤어요.",
+"r": 1
+},
+{
+"e": "-고 있었어요 (was wearing / was ~ing)",
+"s": "여름인데 여자가 빨간 목도리를 하고 있었어요.",
+"r": 2
+},
+{
+"e": "-지 않았는데 (didn't ~, but)",
+"s": "화장을 하지 않았는데 얼굴이 아주 하얬어요.",
+"r": 2
+}
+]
+},
+"귀신 2": {
+"s": [
+[
+"여자가 눈도 깜빡이지 않았어요.",
+"The woman didn't even blink.",
+"The woman didn't blink even her eyes."
+],
+[
+"이상했어요.",
+"It was strange."
+],
+[
+"“손님? 어디로 갈까요?”",
+"Minwoo: \"Ma'am? Where would you like to go?\"",
+"Minwoo: \"Customer? Where shall I go?\""
+],
+[
+"민우가 다시 물었어요.",
+"Minwoo asked again."
+],
+[
+"여자가 아주 작은 목소리로 주소를 말했어요.",
+"The woman said an address in a very small voice.",
+"The woman, with a very small voice, said the address."
+],
+[
+"목소리가 잘 들리지 않았어요.",
+"Her voice was hard to hear.",
+"The voice wasn't heard well."
+],
+[
+"민우가 또 물었어요.",
+"Minwoo asked once more."
+],
+[
+"“손님, 다시 한 번 말해 주세요.”",
+"Minwoo: \"Ma'am, could you say it one more time?\"",
+"Minwoo: \"Customer, please say it again one time.\""
+],
+[
+"여자가 말했어요.",
+"The woman said,"
+],
+[
+"“성수동 행복 아파트로 가 주세요.”",
+"\"Please go to Haengbok Apartments in Seongsu-dong.\""
+],
+[
+"그런데 갑자기 백미러에 여자가 보이지 않았어요.",
+"But suddenly, he couldn't see the woman in the rear-view mirror.",
+"But suddenly, in the rear-view mirror, the woman wasn't seen."
+],
+[
+"민우가 뒤를 돌아보니까 그 여자가 있었어요.",
+"When Minwoo turned around, the woman was there.",
+"Minwoo looked back, and that woman was there."
+],
+[
+"심장이 쿵쿵 빨리 뛰었어요.",
+"His heart pounded fast.",
+"His heart beat fast, thump-thump."
+],
+[
+"손이 떨렸어요.",
+"His hands shook."
+],
+[
+"소름이 돋았어요.",
+"He got goosebumps."
+],
+[
+"민우가 더 이상 (뒤를) 돌아보지 않았어요.",
+"Minwoo didn't look back anymore."
+],
+[
+"‘뭐지? 귀신인가?’ 하고 속으로 생각했어요.",
+"\"What is this? Is she a ghost?\" he thought to himself.",
+"\"What is it? Is it a ghost?\" he thought inside."
+],
+[
+"민우가 더 이상 아무 말도 하지 않고 성수동까지 달렸어요.",
+"Without saying another word, Minwoo drove all the way to Seongsu-dong.",
+"Minwoo, not saying any word anymore, ran to Seongsu-dong."
+]
+],
+"w": [
+[
+"눈",
+"eye"
+],
+[
+"깜빡이다",
+"to blink"
+],
+[
+"이상하다",
+"to be strange"
+],
+[
+"다시",
+"again"
+],
+[
+"묻다",
+"to ask"
+],
+[
+"작은 목소리",
+"a small voice"
+],
+[
+"주소",
+"address"
+],
+[
+"들리다",
+"to be heard"
+],
+[
+"또",
+"again"
+],
+[
+"다시 한 번",
+"one more time"
+],
+[
+"-아/어 주세요",
+"please ~"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"보이다",
+"to be seen"
+],
+[
+"뒤를 돌아보다",
+"to look back"
+],
+[
+"심장",
+"heart"
+],
+[
+"쿵쿵",
+"thump-thump"
+],
+[
+"뛰다",
+"to beat, run"
+],
+[
+"떨리다",
+"to shake, tremble"
+],
+[
+"소름이 돋다",
+"to get goosebumps"
+],
+[
+"더 이상",
+"anymore"
+],
+[
+"귀신",
+"ghost"
+],
+[
+"-인가?",
+"is it ~? (wondering)"
+],
+[
+"속으로",
+"to oneself"
+],
+[
+"생각하다",
+"to think"
+],
+[
+"아무 말도",
+"(not) a word"
+],
+[
+"달리다",
+"to drive, run"
+]
+],
+"p": [
+{
+"e": "-아/어 주세요 (please ~)",
+"s": "“손님, 다시 한 번 말해 주세요.”",
+"r": 1
+},
+{
+"e": "N(으)로 가 주세요 (please go to N)",
+"s": "“성수동 행복 아파트로 가 주세요.”",
+"r": 1
+},
+{
+"e": "-(으)니까 (when I did ~, I found ...)",
+"s": "민우가 뒤를 돌아보니까 그 여자가 있었어요.",
+"r": 2
+},
+{
+"e": "뭐지? / N인가? (What is it? / Is it N?)",
+"s": "‘뭐지? 귀신인가?’ 하고 속으로 생각했어요.",
+"r": 2
+}
+]
+},
+"귀신 3": {
+"s": [
+[
+"그리고 아파트 앞에 도착했어요.",
+"Then they arrived in front of the apartment building."
+],
+[
+"여자가 말했어요.",
+"The woman said,"
+],
+[
+"“아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 (돈을) 가지고 올게요.”",
+"\"Sir, I don't have any money right now. I live in Unit 101, so I'll go and get some.\"",
+"\"Mister, I don't have money now. I live in 101, so I'll go and bring (money).\""
+],
+[
+"여자가 자기가 101호에 사는데 지금 돈이 없으니까 집에 가서 가지고 오겠다고 했어요.",
+"The woman said she lived in Unit 101 and had no money right now, so she would go home and get it.",
+"The woman said that she herself lives in 101, and because she has no money now, she will go home and bring it."
+],
+[
+"민우가 무서워서 뒤를 돌아보지 않고 “네, 알겠어요.”라고 했어요.",
+"Minwoo was scared, so without looking back, he said, \"Okay, sure.\"",
+"Minwoo was scared, so not looking back, he said, \"Yes, I understand.\""
+],
+[
+"민우가 무서워서 뒤를 돌아보지 않고 알겠다고 했어요.",
+"Minwoo was scared, so without looking back, he said okay.",
+"Minwoo was scared, so not looking back, he said that he understood."
+],
+[
+"10분이나 기다렸는데 여자가 돌아오지 않아서 민우가 101호로 갔어요.",
+"He waited a whole ten minutes, but the woman didn't come back, so Minwoo went to Unit 101.",
+"He waited as long as 10 minutes, but the woman didn't come back, so Minwoo went to 101."
+],
+[
+"문을 두드리니까 어떤 아주머니가 나왔어요.",
+"When he knocked on the door, a middle-aged woman came out."
+]
+],
+"w": [
+[
+"아파트",
+"apartment building"
+],
+[
+"앞",
+"front"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"아저씨",
+"sir, mister"
+],
+[
+"돈",
+"money"
+],
+[
+"101호",
+"Unit 101"
+],
+[
+"살다",
+"to live"
+],
+[
+"가지고 오다",
+"to bring"
+],
+[
+"-(으)ㄹ게요",
+"I'll ~"
+],
+[
+"자기",
+"oneself (here: she)"
+],
+[
+"-(으)니까",
+"because"
+],
+[
+"-겠다고 하다",
+"to say one will ~"
+],
+[
+"무섭다",
+"to be scared"
+],
+[
+"알겠어요",
+"okay, I understand"
+],
+[
+"-다고 하다",
+"to say that ~"
+],
+[
+"-(이)나",
+"as much as, a whole"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"돌아오다",
+"to come back"
+],
+[
+"문",
+"door"
+],
+[
+"두드리다",
+"to knock"
+],
+[
+"아주머니",
+"middle-aged woman, ma'am"
+],
+[
+"나오다",
+"to come out"
+]
+],
+"p": [
+{
+"e": "-는데 (background: ~, so)",
+"s": "“아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 (돈을) 가지고 올게요.”",
+"r": 1
+},
+{
+"e": "-겠다고 했어요 (said (s)he would ~)",
+"s": "여자가 자기가 101호에 사는데 지금 돈이 없으니까 집에 가서 가지고 오겠다고 했어요.",
+"r": 1
+},
+{
+"e": "“…”라고 했어요 (said, \"…\")",
+"s": "민우가 무서워서 뒤를 돌아보지 않고 “네, 알겠어요.”라고 했어요.",
+"r": 2
+},
+{
+"e": "N이나 (as much as N, a whole N)",
+"s": "10분이나 기다렸는데 여자가 돌아오지 않아서 민우가 101호로 갔어요.",
+"r": 2
+}
+]
+},
+"귀신 4": {
+"s": [
+[
+"“제 택시를 탄 손님이 여기가 자기 집이라고 했어요. 근데 돈을 가지러 들어갔는데 안 나와서요…”",
+"Minwoo: \"A passenger who rode in my taxi said this was her home. But she went in to get money, and she hasn't come out...\"",
+"Minwoo: \"The customer who rode my taxi said here is her home. But she went in to get money, and she doesn't come out, so...\""
+],
+[
+"“네? 여기는 저 혼자 살아요.”",
+"The woman: \"What? I live here alone.\"",
+"The woman: \"Pardon? Here, I live alone.\""
+],
+[
+"“네?” 민우가 좀 혼란스러웠어요.",
+"\"What?\" Minwoo was a little confused."
+],
+[
+"‘여기가 아닌가?’ 하고 돌아가려고 했어요.",
+"Thinking, \"Maybe this isn't the place,\" he was about to leave.",
+"\"Is it not here?\" he thought, and tried to go back."
+],
+[
+"그때 그 아주머니가 물었어요.",
+"Just then, the woman asked,"
+],
+[
+"“혹시 그 여자가 빨간 목도리를 하고 있었어요?”",
+"\"By any chance, was that girl wearing a red scarf?\""
+],
+[
+"“네, 맞아요.”",
+"Minwoo: \"Yes, that's right.\""
+],
+[
+"그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요.",
+"Then suddenly, the woman started crying and said,",
+"Then suddenly, shedding tears, the woman said,"
+],
+[
+"“제 딸이에요.”",
+"\"She's my daughter.\""
+],
+[
+"“그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.”",
+"\"I made that scarf for her. My daughter died last winter.\""
+]
+],
+"w": [
+[
+"제",
+"my (polite)"
+],
+[
+"탄 손님",
+"the passenger who rode"
+],
+[
+"자기 집",
+"her own home"
+],
+[
+"-(이)라고 하다",
+"to say (it is) ~"
+],
+[
+"근데",
+"but"
+],
+[
+"가지러",
+"to get"
+],
+[
+"들어가다",
+"to go in"
+],
+[
+"혼자",
+"alone"
+],
+[
+"혼란스럽다",
+"to be confused"
+],
+[
+"돌아가다",
+"to go back"
+],
+[
+"-(으)려고 하다",
+"to be about to"
+],
+[
+"그때",
+"at that moment"
+],
+[
+"묻다",
+"to ask"
+],
+[
+"혹시",
+"by any chance"
+],
+[
+"맞아요",
+"that's right"
+],
+[
+"그러니까",
+"then, at that"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"눈물을 흘리다",
+"to shed tears"
+],
+[
+"-(으)면서",
+"while"
+],
+[
+"딸",
+"daughter"
+],
+[
+"딸아이",
+"daughter"
+],
+[
+"만들어 주다",
+"to make for someone"
+],
+[
+"겨울",
+"winter"
+],
+[
+"죽다",
+"to die"
+]
+],
+"p": [
+{
+"e": "-(으)러 들어가다 (to go in to do ~)",
+"s": "“제 택시를 탄 손님이 여기가 자기 집이라고 했어요. 근데 돈을 가지러 들어갔는데 안 나와서요…”",
+"r": 1
+},
+{
+"e": "-(으)려고 했어요 (was about to ~)",
+"s": "‘여기가 아닌가?’ 하고 돌아가려고 했어요.",
+"r": 1
+},
+{
+"e": "혹시 (by any chance)",
+"s": "“혹시 그 여자가 빨간 목도리를 하고 있었어요?”",
+"r": 2
+},
+{
+"e": "-아/어 줬어요 (did ~ for someone)",
+"s": "“그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.”",
+"r": 2
+}
+]
 }
 };

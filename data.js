@@ -4358,6 +4358,349 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 아까 마신 소주를 다 토했어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #44 (635–636) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "이만의 등산", level: "Beginner 2", episode: 1, title: "",
+    en: "Iman Goes Hiking",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-(으)면 돼요",
+      banmal: "-(으)면 돼",
+      note: "Use -(으)면 돼요 to say \"you just need to ~\" or \"all you have to do is ~\". -(으)면 alone means \"if you ~\".",
+      examples: [
+        ["윤주: 30분만 더 가면 돼요.", "Yunju: You just need to go 30 more minutes."],
+        ["윤주: 10분 정도만 더 가면 있어요.", "Yunju: It's only about 10 more minutes from here."],
+      ],
+    },
+    text: `
+이만: 안녕하세요. 수고하십니다.
+윤주: 네, 수고하십니다.
+이만: 정상까지 얼마나 걸려요?
+윤주: 30분만 더 가면 돼요.
+이만: 약수터가 어디에 있어요?
+윤주: 10분 정도만 더 가면 있어요.
+한국말 잘 하시네요. 어디서 오셨어요?
+이만: 아랍에미리트에서 왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #45 (637–638) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "이만의 시장 쇼핑", level: "Beginner 2", episode: 1, title: "",
+    en: "Iman at the Market",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-(으)ㄹ게요",
+      banmal: "-(으)ㄹ게",
+      note: "-(으)ㄹ게요 means \"I'll ~\". Use it when you decide or promise to do something, often as a reply to the other person.",
+      examples: [
+        ["2개는 여기서 먹을게요.", "I'll eat two here."],
+        ["이만: 현금 드릴게요.", "Iman: I'll pay in cash."],
+      ],
+    },
+    text: `
+이만: 안녕하세요. 이거 어떻게 팔아요?
+상인: 2개 5천원이에요.
+이만: 혹시 여기 돼지고기 들어가요?
+상인: 아니요. 안 들어가요.
+이만: 그럼 4개 주세요. 2개는 포장 주시고요. 2개는 여기서 먹을게요.
+상인: 네, 여기 있습니다.
+이만: 여기 카드 돼요?
+상인: 카드는 안 되고, 현금만 돼요. 계좌 이체도 돼요.
+이만: 현금 드릴게요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #47 (642–666) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "하늘이가 울어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Haneul Is Crying",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "먹어요 → 먹여요 / 자요 → 재워요",
+      banmal: "먹여 / 재워",
+      note: "먹어요 = eats, 먹여요 = feeds (makes someone eat). 자요 = sleeps, 재워요 = puts someone to sleep.",
+      examples: [
+        ["수진이가 하늘이한테 분유를 먹여요.", "Sujin feeds Haneul formula."],
+        ["제이크가 하늘이를 재웠어요.", "Jake put Haneul to sleep."],
+      ],
+    },
+    text: `
+하늘이가 울어요.
+수진이가 하늘이한테 분유를 먹여요.
+하늘이가 분유를 먹어요.
+
+저녁에 제이크가 집에 와요.
+제이크: “하늘이 분유 먹였어?”
+수진: “응, 먹였어.”
+제이크: “기저귀는 갈았어?”
+수진: “아니, 아직.”
+제이크가 기저귀를 갈아요.
+하늘이가 분유를 먹었어요.
+기저귀도 갈았어요.
+그런데 하늘이가 또 울어요!
+
+새벽 세 시예요.
+하늘이가 울어요.
+제이크: “왜 울어?”
+수진: “배고픈 것 같아.”
+제이크가 분유를 먹여요.
+수진: “하늘이가 똥 싼 것 같아.”
+제이크가 기저귀를 갈아요.
+그런데 하늘이가 또 울어요!
+제이크: “졸린 것 같아.”
+제이크가 하늘이를 안아요.
+하늘이가 자요.
+제이크가 하늘이를 재웠어요.
+아침 여섯 시예요.
+하늘이가 일어나요.
+제이크가 울어요.
+제이크: “나도 졸려요…”
+
+장모님: “제이크 씨, 하늘이 잘 먹어요?”
+제이크: “네, 잘 먹어요.”
+장모님: “하루에 몇 번 먹어요?”
+제이크: “여덟 번 먹어요.”
+장모님: “밤에 잘 자요?”
+제이크: “아니요, 잘 못 자요.”
+“밤에 많이 울어요.”
+장모님: “제이크 씨는요? 잤어요?”
+제이크: “아니요… 못 잤어요.”
+장모님: “내일 내가 갈게요.”
+“제이크 씨는 자요.”
+제이크: “감사합니다!”
+
+제이크랑 수진이가 병원에 갔어요.
+하늘이가 주사를 맞으러 갔어요.
+의사: “하늘이 몸무게가 4킬로예요.”
+“잘 크고 있어요.”
+의사: “분유 하루에 몇 번 먹여요?”
+제이크: “여덟 번 먹여요.”
+하늘이가 주사를 맞았어요.
+하늘이가 울어요.
+수진이도 제이크도 울어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #47 안 (643–644) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "아기가 배가 고픈 것 같아요", level: "Beginner 2", episode: 1, title: "",
+    en: "The Baby Seems Hungry",
+    date: "2026-12-06",
+    images: ["g2b-47b-1.jpg", "g2b-47b-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/NefAkDv8NCk", "https://youtu.be/xQyJdUVTqDw"],
+    target: {
+      title: "-(으)ㄴ 것 같아요",
+      banmal: "-(으)ㄴ 것 같아",
+      note: "Put -(으)ㄴ 것 같아요 after a describing word to say \"it seems ~\" or \"I think ~\". No final consonant: -ㄴ (고픈). Final consonant: -은 (좋은).",
+      examples: [
+        ["아기가 배가 고픈 것 같아요.", "The baby seems hungry."],
+        ["이제 아기가 기분이 좋은 것 같아요.", "Now the baby seems happy."],
+      ],
+    },
+    text: `
+아기가 울어요.
+아기가 배가 고픈 것 같아요.
+그래서 엄마가 아기한테 분유를 먹였어요.
+이제 아기가 안 울어요.
+
+[그림]
+
+그런데 아기가 다시 울어요.
+이번에는 아기가 똥(을) 싼 것 같아요.
+그래서 엄마가 아기 기저귀를 갈았어요.
+이제 아기가 기분이 좋은 것 같아요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (679–687) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "귀신", level: "Beginner 2", episode: 1, title: "비 오는 밤의 손님",
+    en: "The Ghost",
+    date: "2026-12-06",
+    images: ["g2b-49-1-1.jpg", "g2b-49-1-2.jpg", "g2b-49-1-3.jpg", "g2b-49-1-4.jpg", "g2b-49-1-5.jpg", "g2b-49-1-6.jpg", "g2b-49-1-7.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/3XLFfgzyYEM", "https://youtu.be/Af8cE64LRh8"],
+    target: {
+      title: "-지 않았는데",
+      banmal: "-지 않았는데",
+      note: "-지 않았는데 means \"didn't ~, but ...\". Here it sets up something strange: she didn't do A, but B happened anyway.",
+      examples: [
+        ["화장을 하지 않았는데 얼굴이 아주 하얬어요.", "She wasn't wearing makeup, but her face was very white."],
+        ["립스틱을 바르지 않았는데 입술이 빨갰어요.", "She wasn't wearing lipstick, but her lips were red."],
+      ],
+    },
+    text: `
+작년 여름에 비 오는 날이었어요.
+민우가 택시 기사인데, 그날은 손님이 너무 없었어요.
+
+[그림]
+
+그런데 새벽 한 시쯤에 망우리 공원 근처에서 어떤 여자가 손을 흔들었어요.
+
+[그림]
+
+비가 오는데 그 여자가 우산을 안 들고 있었어요.
+
+[그림]
+
+그 여자가 택시에 탔어요.
+그리고 뒷좌석에 앉았어요.
+민우가 백미러로 여자를 봤어요.
+여름인데 여자가 빨간 목도리를 하고 있었어요.
+
+[그림]
+
+화장을 하지 않았는데 얼굴이 아주 하얬어요.
+
+[그림]
+
+립스틱을 바르지 않았는데 입술이 빨갰어요.
+우산을 들고 있지 않았는데 머리카락이 젖지 않았어요.
+
+[그림]
+
+“어디로 갈까요?”
+여자가 대답하지 않았어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (687–695) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "귀신", level: "Beginner 2", episode: 2, title: "성수동 행복 아파트로",
+    en: "The Ghost",
+    date: "2026-12-06",
+    images: ["g2b-49-2-1.jpg", "g2b-49-2-2.jpg", "g2b-49-2-3.jpg", "g2b-49-2-4.jpg", "g2b-49-2-5.jpg", "g2b-49-2-6.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/seQingsuKKc", "https://youtu.be/wERstAnv2s0"],
+    target: {
+      title: "-지 않았어요 / -지 않고",
+      banmal: "-지 않았어 / -지 않고",
+      note: "-지 않았어요 = didn't ~ (like 안 -았/었어요). -지 않고 = without ~ing.",
+      examples: [
+        ["여자가 눈도 깜빡이지 않았어요.", "The woman didn't even blink."],
+        ["민우가 더 이상 아무 말도 하지 않고 성수동까지 달렸어요.", "Without saying another word, Minwoo drove all the way to Seongsu-dong."],
+      ],
+    },
+    text: `
+여자가 눈도 깜빡이지 않았어요.
+이상했어요.
+“손님? 어디로 갈까요?”
+민우가 다시 물었어요.
+
+[그림]
+
+여자가 아주 작은 목소리로 주소를 말했어요.
+목소리가 잘 들리지 않았어요.
+
+[그림]
+
+민우가 또 물었어요.
+“손님, 다시 한 번 말해 주세요.”
+
+[그림]
+
+여자가 말했어요.
+“성수동 행복 아파트로 가 주세요.”
+
+[그림]
+
+그런데 갑자기 백미러에 여자가 보이지 않았어요.
+민우가 뒤를 돌아보니까 그 여자가 있었어요.
+
+[그림]
+
+심장이 쿵쿵 빨리 뛰었어요.
+손이 떨렸어요.
+소름이 돋았어요.
+민우가 더 이상 (뒤를) 돌아보지 않았어요.
+‘뭐지? 귀신인가?’ 하고 속으로 생각했어요.
+민우가 더 이상 아무 말도 하지 않고 성수동까지 달렸어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (695–700) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "귀신", level: "Beginner 2", episode: 3, title: "101호",
+    en: "The Ghost",
+    date: "2026-12-06",
+    images: ["g2b-49-3-1.jpg", "g2b-49-3-2.jpg", "g2b-49-3-3.jpg", "g2b-49-3-4.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/M0q4pf8qH0E", "https://youtu.be/lFWq-q9x5TI"],
+    target: {
+      title: "-다고 하다 / -겠다고 하다",
+      banmal: "-다고 했어 / -겠다고 했어",
+      note: "Use -다고 하다 to report what someone said, and -겠다고 하다 when they said they would do something.",
+      examples: [
+        ["여자가 자기가 101호에 사는데 지금 돈이 없으니까 집에 가서 가지고 오겠다고 했어요.", "The woman said she lived in Unit 101 and had no money right now, so she would go home and get it."],
+        ["민우가 무서워서 뒤를 돌아보지 않고 알겠다고 했어요.", "Minwoo was scared, so without looking back, he said okay."],
+      ],
+    },
+    text: `
+그리고 아파트 앞에 도착했어요.
+
+[그림]
+
+여자가 말했어요.
+“아저씨, 제가 지금 돈이 없어요. 101호에 사는데 가서 (돈을) 가지고 올게요.”
+여자가 자기가 101호에 사는데 지금 돈이 없으니까 집에 가서 가지고 오겠다고 했어요.
+
+[그림]
+
+민우가 무서워서 뒤를 돌아보지 않고 “네, 알겠어요.”라고 했어요.
+민우가 무서워서 뒤를 돌아보지 않고 알겠다고 했어요.
+10분이나 기다렸는데 여자가 돌아오지 않아서 민우가 101호로 갔어요.
+
+[그림]
+
+문을 두드리니까 어떤 아주머니가 나왔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (701–705) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "귀신", level: "Beginner 2", episode: 4, title: "빨간 목도리",
+    en: "The Ghost",
+    date: "2026-12-06",
+    images: ["g2b-49-4-1.jpg", "g2b-49-4-2.jpg", "g2b-49-4-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/_1hrLq5mygk", "https://youtu.be/BO1kS1nceV0"],
+    target: {
+      title: "-(이)라고 하다 / -(으)면서",
+      banmal: "-(이)라고 했어 / -(으)면서",
+      note: "N(이)라고 했어요 = said (that it is) N. -(으)면서 = while ~ing: two things happen at the same time.",
+      examples: [
+        ["여기가 자기 집이라고 했어요.", "She said this was her home."],
+        ["그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요.", "Then suddenly, the woman spoke with tears running down her face."],
+      ],
+    },
+    text: `
+“제 택시를 탄 손님이 여기가 자기 집이라고 했어요. 근데 돈을 가지러 들어갔는데 안 나와서요…”
+
+[그림]
+
+“네? 여기는 저 혼자 살아요.”
+“네?” 민우가 좀 혼란스러웠어요.
+‘여기가 아닌가?’ 하고 돌아가려고 했어요.
+그때 그 아주머니가 물었어요.
+“혹시 그 여자가 빨간 목도리를 하고 있었어요?”
+“네, 맞아요.”
+
+[그림]
+
+그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요.
+“제 딸이에요.”
+“그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.”
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
