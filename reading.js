@@ -10799,5 +10799,1823 @@ var READING = {
 "ev": "한국 남자들이 여자친구 핸드백 들어주는 거 어떻게 생각해?"
 }
 ]
+},
+"민지 어디 있어? 1": {
+"s": [
+[
+"민수가 거실에서 플레이스테이션을 하고 있는데, 엄마가 일을 마치고 집에 돌아왔어요.",
+"Minsu was playing PlayStation in the living room when his mom came home from work.",
+"Minsu was playing PlayStation in the living room, and Mom finished work and came back home."
+],
+[
+"“민지 어디 있어?”",
+"Mom: Where's Minji?"
+],
+[
+"“자기 방에서 자고 있을 거예요 = 방에서 잘 거예요”",
+"Minsu: She's probably sleeping in her room. (= She'll be sleeping in her room.)"
+],
+[
+"“민지(가) 숙제 했어?”",
+"Mom: Did Minji do her homework?"
+],
+[
+"“안 했을 거예요. 근데 내일 (아마) 학교 안 갈 거예요. 그래서 안 했을 거예요.”",
+"Minsu: She probably didn't. She (probably) has no school tomorrow, so she probably didn't do it.",
+"Minsu: She probably didn't do it. But tomorrow she (probably) won't go to school. So she probably didn't do it."
+],
+[
+"“내가 한 시간 전에 전화 했는데 민지가 전화를 안 받았어”",
+"Mom: I called her an hour ago, but Minji didn't answer."
+],
+[
+"“아마 자고 있었을 거예요”",
+"Minsu: She was probably sleeping."
+]
+],
+"w": [
+[
+"거실",
+"living room"
+],
+[
+"플레이스테이션",
+"PlayStation"
+],
+[
+"-고 있다",
+"to be ~ing"
+],
+[
+"엄마",
+"mom"
+],
+[
+"일을 마치다",
+"to finish work"
+],
+[
+"돌아오다",
+"to come back"
+],
+[
+"자기 방",
+"one's own room"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"-(으)ㄹ 거예요",
+"will / probably"
+],
+[
+"-고 있을 거예요",
+"is probably ~ing"
+],
+[
+"-았/었을 거예요",
+"probably did"
+],
+[
+"숙제(를) 하다",
+"to do homework"
+],
+[
+"근데",
+"but (casual)"
+],
+[
+"아마",
+"probably"
+],
+[
+"학교",
+"school"
+],
+[
+"한 시간 전에",
+"an hour ago"
+],
+[
+"전화(를) 하다",
+"to call"
+],
+[
+"전화를 받다",
+"to answer the phone"
+]
+],
+"p": [
+{
+"e": "-고 있을 거예요 (is probably ~ing)",
+"s": "“자기 방에서 자고 있을 거예요 = 방에서 잘 거예요”"
+},
+{
+"e": "-았/었을 거예요 (probably did)",
+"s": "“안 했을 거예요. 근데 내일 (아마) 학교 안 갈 거예요. 그래서 안 했을 거예요.”"
+},
+{
+"e": "-고 있었을 거예요 (was probably ~ing)",
+"s": "“아마 자고 있었을 거예요”"
+}
+]
+},
+"민지의 일기 1": {
+"s": [
+[
+"-4월 5일-",
+"April 5"
+],
+[
+"7시에 알람이 울렸다.",
+"My alarm went off at 7.",
+"At 7, the alarm rang."
+],
+[
+"일어나서 창문을 열었다.",
+"I got up and opened the window."
+],
+[
+"조깅하기 좋은 날씨였지만 귀찮아서 오늘은 안 하기로 했다.",
+"It was great weather for jogging, but I didn't feel like it, so I decided not to jog today.",
+"It was weather good for jogging, but because it was bothersome, I decided not to do it today."
+],
+[
+"요리하기 귀찮아(서) 그냥 토스트를 먹었다.",
+"I didn't feel like cooking, so I just had toast.",
+"Cooking was bothersome, so I just ate toast."
+],
+[
+"민수한테 전화가 왔다.",
+"Minsu called me.",
+"A call came from Minsu."
+],
+[
+"어제 싸운 것/거 때문에 (민수가) 전화한 것 같았다.",
+"It seemed like he was calling because of our fight yesterday.",
+"It seemed (Minsu) called because of the thing we fought about yesterday."
+],
+[
+"전화(를) 받기 싫었다.",
+"I didn't want to answer.",
+"Answering the phone was unwanted."
+],
+[
+"그래서 안 받았다.",
+"So I didn't answer."
+],
+[
+"또 전화가 왔다.",
+"He called again.",
+"A call came again."
+],
+[
+"받기 싫었지만 받았다.",
+"I didn't want to answer, but I did."
+],
+[
+"“어, 왜?”",
+"Minji: Yeah, what is it?"
+],
+[
+"“우리 동네에 냉면 집(이) 새로 생겼는데 저녁에 냉면 먹으러 갈래?”",
+"Minsu: A new naengmyeon place opened in our neighborhood. Do you want to go eat naengmyeon tonight?",
+"Minsu: In our neighborhood a naengmyeon place newly opened, so do you want to go to eat naengmyeon in the evening?"
+],
+[
+"“….. 그래”",
+"Minji: ... Okay."
+],
+[
+"그냥 화해하기로 했다.",
+"I decided to just make up with him."
+],
+[
+"냉면집에 가기로 했다.",
+"We decided to go to the naengmyeon place."
+],
+[
+"7시에 지하철 역 앞에서 만나기로 했다.",
+"We agreed to meet in front of the subway station at 7."
+],
+[
+"저녁 약속(시간)까지 시간이 많이 있어서 시간을 죽이러 ‘컴포즈 커피’에 갔다.",
+"I had a lot of time before my dinner plans, so I went to Compose Coffee to kill time.",
+"Until the evening appointment (time) there was a lot of time, so I went to 'Compose Coffee' to kill time."
+],
+[
+"‘민수 동네 컴포즈 커피’는 사람이 많이 없어서 책(을) 읽기(에) 좋다.",
+"The Compose Coffee in Minsu's neighborhood isn't crowded, so it's a good place to read.",
+"'Minsu's neighborhood Compose Coffee' doesn't have many people, so it is good for reading books."
+],
+[
+"‘라떼 붕어빵 콤보’를 주문했다.",
+"I ordered the 'latte and bungeoppang combo.'"
+],
+[
+"(붕어빵 콤보가) 붕어빵이 작아서 먹기(에) 좋았다.",
+"The bungeoppang (in the combo) were small, so they were easy to eat.",
+"(As for the combo,) the bungeoppang were small, so it was good for eating."
+]
+],
+"w": [
+[
+"일기",
+"diary"
+],
+[
+"알람",
+"alarm"
+],
+[
+"울리다",
+"to ring, to go off"
+],
+[
+"창문",
+"window"
+],
+[
+"조깅하다",
+"to jog"
+],
+[
+"날씨",
+"weather"
+],
+[
+"-기(에) 좋다",
+"to be good for ~ing"
+],
+[
+"귀찮다",
+"to be a bother, to not feel like it"
+],
+[
+"-기로 하다",
+"to decide to"
+],
+[
+"요리하다",
+"to cook"
+],
+[
+"그냥",
+"just"
+],
+[
+"전화가 오다",
+"to get a call"
+],
+[
+"싸우다",
+"to fight"
+],
+[
+"때문에",
+"because of"
+],
+[
+"-(으)ㄴ 것 같다",
+"to seem like (it did)"
+],
+[
+"전화(를) 받다",
+"to answer the phone"
+],
+[
+"-기 싫다",
+"to not want to"
+],
+[
+"동네",
+"neighborhood"
+],
+[
+"새로 생기다",
+"to newly open"
+],
+[
+"냉면",
+"cold noodles"
+],
+[
+"갈래?",
+"Do you want to go?"
+],
+[
+"화해하다",
+"to make up"
+],
+[
+"지하철 역",
+"subway station"
+],
+[
+"약속",
+"plans, appointment"
+],
+[
+"시간을 죽이다",
+"to kill time"
+],
+[
+"주문하다",
+"to order"
+],
+[
+"붕어빵",
+"fish-shaped bread with sweet filling"
+]
+],
+"p": [
+{
+"e": "-기로 했다 (decided to ~)",
+"s": "그냥 화해하기로 했다.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "그런데 기침을 많이 해서 담배를 끊기로 했어요."
+},
+{
+"e": "-기(에) 좋다 (good for ~ing)",
+"s": "‘민수 동네 컴포즈 커피’는 사람이 많이 없어서 책(을) 읽기(에) 좋다."
+},
+{
+"e": "-기 싫다 (don't want to ~)",
+"s": "전화(를) 받기 싫었다.",
+"v": "4LTAjZrG6aE",
+"t": "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 1/2)",
+"ev": "양이 아무리 넉넉해도 거기서는 먹기 싫은데. 너무 더러울 것 같아."
+},
+{
+"e": "-(으)러 갈래? (do you want to go ~?)",
+"s": "“우리 동네에 냉면 집(이) 새로 생겼는데 저녁에 냉면 먹으러 갈래?”",
+"v": "U3QPfe8c-So",
+"t": "F001 먹을래?",
+"ev": "내일 영화 보러 갈래? 그래. 가자."
+}
+]
+},
+"민지와 할머니 1": {
+"s": [
+[
+"민지가 보통 하루에 한 번 할머니한테 전화 해요.",
+"Minji usually calls her grandma once a day."
+],
+[
+"그런데 오늘 너무 바빴어요.",
+"But today she was too busy."
+],
+[
+"진짜 바빴어요.",
+"Really busy."
+],
+[
+"그래서 오늘은 할머니한테 전화를 못 했어요.",
+"So today she couldn't call her grandma."
+],
+[
+"민지가 보통 일주일에 한 번 할머니 집에 가요.",
+"Minji usually goes to her grandma's house once a week."
+],
+[
+"그런데 이번 주에 수학 여행을 갔어요.",
+"But this week she went on a school trip."
+],
+[
+"그래서 이번 주에는 할머니 집에 못 갔어요.",
+"So this week she couldn't go to her grandma's house."
+],
+[
+"할머니가 보통 한 달에 한 번 민지네 집에 와요/오세요.",
+"Grandma usually comes to Minji's house once a month."
+],
+[
+"그런데 할머니가 최근에 많이 아팠어요/아프셨어요.",
+"But Grandma was very sick recently."
+],
+[
+"그래서 이번 달에는 민지네 집에 못 왔어요/ 오셨어요.",
+"So this month she couldn't come to Minji's house."
+],
+[
+"민지네 가족이 할머니하고 일년에 한 번 여행을 가요.",
+"Minji's family goes on a trip with Grandma once a year."
+],
+[
+"그런데 올해 아버지가 너무 바빴어요/바쁘셨어요.",
+"But this year her father was too busy."
+],
+[
+"엄청 바쁘셨어요.",
+"Extremely busy."
+],
+[
+"진짜 바쁘셨어요.",
+"Really busy."
+],
+[
+"그래서 올해는 여행을 못 갔어요.",
+"So this year they couldn't go on a trip."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"하루에",
+"per day"
+],
+[
+"한 번",
+"once"
+],
+[
+"일주일에",
+"per week"
+],
+[
+"한 달에",
+"per month"
+],
+[
+"일년에",
+"per year"
+],
+[
+"할머니",
+"grandma"
+],
+[
+"전화(를) 하다",
+"to call"
+],
+[
+"바쁘다",
+"to be busy"
+],
+[
+"진짜",
+"really"
+],
+[
+"엄청",
+"extremely"
+],
+[
+"못",
+"can't, couldn't"
+],
+[
+"수학 여행",
+"school trip"
+],
+[
+"이번 주",
+"this week"
+],
+[
+"이번 달",
+"this month"
+],
+[
+"올해",
+"this year"
+],
+[
+"최근에",
+"recently"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"민지네 집",
+"Minji's house"
+],
+[
+"가족",
+"family"
+],
+[
+"여행(을) 가다",
+"to go on a trip"
+],
+[
+"아버지",
+"father"
+],
+[
+"오세요 / 오셨어요",
+"comes / came (polite, for elders)"
+],
+[
+"아프셨어요 / 바쁘셨어요",
+"was sick / was busy (polite, for elders)"
+]
+],
+"p": [
+{
+"e": "하루에 한 번 (once a day)",
+"s": "민지가 보통 하루에 한 번 할머니한테 전화 해요."
+},
+{
+"e": "못 -았/었어요 (couldn't)",
+"s": "그래서 이번 주에는 할머니 집에 못 갔어요."
+},
+{
+"e": "-(으)셨어요 (polite past, for elders)",
+"s": "그런데 할머니가 최근에 많이 아팠어요/아프셨어요."
+}
+]
+},
+"지훈이의 소개팅 1": {
+"s": [
+[
+"지훈이가 옷을 못 입어요.",
+"Jihun has no sense of style.",
+"Jihun can't dress (well)."
+],
+[
+"그런데 (지훈이가) 자기가 옷을 잘 입는 줄 알아요.",
+"But he thinks he dresses well.",
+"But (Jihun) wrongly thinks that he himself dresses well."
+],
+[
+"지훈이는 얼굴이 평범해요.",
+"Jihun has an ordinary face.",
+"As for Jihun, his face is ordinary."
+],
+[
+"오늘 소개팅에 노란색 티셔츠하고 오렌지색 반바지를 입고 갔어요.",
+"Today he wore a yellow T-shirt and orange shorts to a blind date.",
+"Today he wore a yellow T-shirt and orange shorts and went to the blind date."
+],
+[
+"흰색 양말하고 검은색 운동화를 신었는데 양말이 너무 길었어요.",
+"He wore white socks and black sneakers, but the socks were too long."
+],
+[
+"빨간색 모자도 썼는데 너무 빨갰어요.",
+"He also wore a red hat, but it was way too red."
+]
+],
+"w": [
+[
+"옷",
+"clothes"
+],
+[
+"옷을 잘 입다",
+"to dress well"
+],
+[
+"옷을 못 입다",
+"to dress badly"
+],
+[
+"자기",
+"oneself"
+],
+[
+"-는 줄 알다",
+"to wrongly think that"
+],
+[
+"얼굴",
+"face"
+],
+[
+"평범하다",
+"to be ordinary"
+],
+[
+"소개팅",
+"blind date"
+],
+[
+"노란색",
+"yellow"
+],
+[
+"티셔츠",
+"T-shirt"
+],
+[
+"오렌지색",
+"orange"
+],
+[
+"반바지",
+"shorts"
+],
+[
+"입고 가다",
+"to wear (and go)"
+],
+[
+"흰색",
+"white"
+],
+[
+"양말",
+"socks"
+],
+[
+"검은색",
+"black"
+],
+[
+"운동화",
+"sneakers"
+],
+[
+"신다",
+"to wear (shoes, socks)"
+],
+[
+"길다",
+"to be long"
+],
+[
+"빨간색",
+"red"
+],
+[
+"모자",
+"hat"
+],
+[
+"쓰다",
+"to wear (a hat)"
+],
+[
+"빨갛다",
+"to be red"
+],
+[
+"너무",
+"too"
+]
+],
+"p": [
+{
+"e": "-는 줄 알아요 (wrongly thinks that ~)",
+"s": "그런데 (지훈이가) 자기가 옷을 잘 입는 줄 알아요.",
+"v": "momhd8AzhW0",
+"t": "너 요즘에 소개팅녀랑 잘 되가냐?",
+"ev": "아니, 나는 (걔가) 맥주만 마시는 줄 알았지. 알고보니까 완전 소주광이더라구."
+},
+{
+"e": "옷을 잘 입다 / 못 입다 (dress well / badly)",
+"s": "지훈이가 옷을 못 입어요."
+},
+{
+"e": "입다 / 신다 / 쓰다 (wear clothes / shoes / a hat)",
+"s": "빨간색 모자도 썼는데 너무 빨갰어요.",
+"v": "t8JmTWejN3o",
+"t": "제리가 반바지를 입고 나갔어요",
+"ev": "제리가 오늘 빨간(색) 모자를 쓰고 밖에 나갔어요."
+}
+]
+},
+"민지의 일요일 1": {
+"s": [
+[
+"오늘은 일요일이에요.",
+"Today is Sunday."
+],
+[
+"민지가 오늘 오전에 방에서 레고로 자동차를 만들었어요.",
+"This morning Minji built a car out of Lego in her room.",
+"Minji made a car with Lego in her room this morning."
+],
+[
+"오전에는 방에서 혼자 자동차를 만들고 오후에는 부모님하고 같이 밖에서 눈사람을 만들었어요.",
+"She built the car alone in her room in the morning, and in the afternoon she made a snowman outside with her parents.",
+"In the morning she made a car alone in her room, and in the afternoon she made a snowman outside together with her parents."
+],
+[
+"저녁에는 어머니하고 같이 김밥을 만들었어요.",
+"In the evening she made gimbap with her mom."
+],
+[
+"민지가 전에 김밥을 안 만들어 봤어요.",
+"Minji had never made gimbap before.",
+"Minji hadn't tried making gimbap before."
+],
+[
+"오늘 처음 만들어 봤어요.",
+"Today she made it for the first time.",
+"Today she tried making it for the first time."
+]
+],
+"w": [
+[
+"일요일",
+"Sunday"
+],
+[
+"오전",
+"morning (a.m.)"
+],
+[
+"오후",
+"afternoon"
+],
+[
+"저녁",
+"evening"
+],
+[
+"방",
+"room"
+],
+[
+"레고",
+"Lego"
+],
+[
+"-(으)로",
+"with, out of"
+],
+[
+"자동차",
+"car"
+],
+[
+"만들다",
+"to make"
+],
+[
+"혼자",
+"alone"
+],
+[
+"부모님",
+"parents"
+],
+[
+"같이",
+"together"
+],
+[
+"밖에서",
+"outside"
+],
+[
+"눈사람",
+"snowman"
+],
+[
+"어머니",
+"mother"
+],
+[
+"김밥",
+"gimbap (seaweed rice roll)"
+],
+[
+"전에",
+"before"
+],
+[
+"처음",
+"for the first time"
+],
+[
+"-아/어 보다",
+"to try doing"
+]
+],
+"p": [
+{
+"e": "-아/어 봤어요 (tried / have done)",
+"s": "오늘 처음 만들어 봤어요.",
+"v": "4LTAjZrG6aE",
+"t": "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 1/2)",
+"ev": "수진이가 회사 앞 골목에 있는 작은 국밥집에 처음 가 봤어요."
+},
+{
+"e": "N(으)로 만들다 (make out of N)",
+"s": "민지가 오늘 오전에 방에서 레고로 자동차를 만들었어요."
+},
+{
+"e": "-고 (and then)",
+"s": "오전에는 방에서 혼자 자동차를 만들고 오후에는 부모님하고 같이 밖에서 눈사람을 만들었어요."
+}
+]
+},
+"민지가 아픈 날 1": {
+"s": [
+[
+"민지가 오늘 아침에 몸이 좋지 않았어요.",
+"Minji wasn't feeling well this morning.",
+"This morning Minji's body was not good."
+],
+[
+"그래서 학교에 가지 않았어요.",
+"So she didn't go to school."
+],
+[
+"(오늘) 아침에 밥을 먹고 싶지 않았어요.",
+"She didn't feel like eating (this) morning.",
+"(This) morning she didn't want to eat rice."
+],
+[
+"그래서 밥 대신에 닭죽을 먹었어요.",
+"So she had chicken porridge instead of rice."
+],
+[
+"민지가 요즘에 매일 조깅을 해요.",
+"These days Minji jogs every day."
+],
+[
+"그런데 오늘은 조깅을 하지 않았어요.",
+"But today she didn't jog."
+],
+[
+"민지가 오후에는 아프지 않았어요.",
+"In the afternoon Minji wasn't sick anymore.",
+"In the afternoon, Minji was not sick."
+],
+[
+"몸이 괜찮았어요.",
+"She felt fine.",
+"Her body was okay."
+],
+[
+"그래서 마트에 갔어요.",
+"So she went to the supermarket."
+],
+[
+"마트에서 딸기를 세일하고 있었어요.",
+"The supermarket was having a sale on strawberries.",
+"At the supermarket, they were putting strawberries on sale."
+],
+[
+"딸기가 아주 쌌어요.",
+"The strawberries were very cheap."
+],
+[
+"그렇지만 민지는 딸기를 좋아하지 않아요.",
+"But Minji doesn't like strawberries."
+],
+[
+"그래서 (민지는) 딸기를 사지 않았어요.",
+"So she didn't buy any strawberries."
+]
+],
+"w": [
+[
+"몸",
+"body"
+],
+[
+"몸이 좋지 않다",
+"to not feel well"
+],
+[
+"-지 않다",
+"not (do)"
+],
+[
+"학교",
+"school"
+],
+[
+"밥",
+"rice, meal"
+],
+[
+"-고 싶다",
+"to want to"
+],
+[
+"대신에",
+"instead of"
+],
+[
+"닭죽",
+"chicken porridge"
+],
+[
+"요즘에",
+"these days"
+],
+[
+"매일",
+"every day"
+],
+[
+"조깅(을) 하다",
+"to jog"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"괜찮다",
+"to be okay"
+],
+[
+"마트",
+"supermarket"
+],
+[
+"딸기",
+"strawberry"
+],
+[
+"세일하다",
+"to put on sale"
+],
+[
+"싸다",
+"to be cheap"
+],
+[
+"아주",
+"very"
+],
+[
+"그렇지만",
+"but"
+],
+[
+"사다",
+"to buy"
+]
+],
+"p": [
+{
+"e": "-지 않았어요 (didn't)",
+"s": "그래서 학교에 가지 않았어요.",
+"r": 1
+},
+{
+"e": "-고 싶지 않았어요 (didn't want to)",
+"s": "(오늘) 아침에 밥을 먹고 싶지 않았어요.",
+"r": 1
+},
+{
+"e": "N 대신에 (instead of N)",
+"s": "그래서 밥 대신에 닭죽을 먹었어요.",
+"r": 1
+},
+{
+"e": "N을/를 세일하다 (N is on sale)",
+"s": "마트에서 딸기를 세일하고 있었어요."
+}
+]
+},
+"티나의 생일 선물 1": {
+"s": [
+[
+"민수하고 서준이가 백화점에 갔어요.",
+"Minsu and Seojun went to a department store."
+],
+[
+"민수가 티나 생일 선물로 흰색 티셔츠를 샀어요.",
+"Minsu bought a white T-shirt as a birthday present for Tina.",
+"Minsu bought a white T-shirt as Tina's birthday present."
+],
+[
+"티나는 민수 여자 친구예요.",
+"Tina is Minsu's girlfriend."
+],
+[
+"서준이가 “야, 티나(가) 블라우스만 입지 않아?”라고 물었어요.",
+"Seojun asked, \"Hey, doesn't Tina only wear blouses?\""
+],
+[
+"민수가 “아니야, 티셔츠도 입어”라고 했어요.",
+"Minsu said, \"No, she wears T-shirts too.\""
+],
+[
+"서준이가 다시 “근데 티나(가) 흰색 싫어하지 않아?”",
+"Seojun asked again, \"But doesn't Tina hate white?\""
+],
+[
+"민수가 “아니야, 좋아해” 라고 했어요.",
+"Minsu said, \"No, she likes it.\""
+],
+[
+"서준이가 다시 “근데 이거 좀 비싸지 않아?”",
+"Seojun asked again, \"But isn't this a bit expensive?\""
+],
+[
+"민수가 “괜찮아. 어제 알바비 받았어”",
+"Minsu said, \"It's fine. I got paid for my part-time job yesterday.\"",
+"Minsu: \"It's okay. Yesterday I received my part-time job pay.\""
+]
+],
+"w": [
+[
+"백화점",
+"department store"
+],
+[
+"생일",
+"birthday"
+],
+[
+"선물",
+"present, gift"
+],
+[
+"-(으)로",
+"as"
+],
+[
+"흰색",
+"white"
+],
+[
+"티셔츠",
+"T-shirt"
+],
+[
+"사다",
+"to buy"
+],
+[
+"여자 친구",
+"girlfriend"
+],
+[
+"야",
+"hey (casual)"
+],
+[
+"블라우스",
+"blouse"
+],
+[
+"-만",
+"only"
+],
+[
+"입다",
+"to wear"
+],
+[
+"-지 않아?",
+"isn't it ~? / doesn't ~?"
+],
+[
+"-라고 물었어요",
+"asked, \"~\""
+],
+[
+"-라고 했어요",
+"said, \"~\""
+],
+[
+"다시",
+"again"
+],
+[
+"근데",
+"but (casual)"
+],
+[
+"싫어하다",
+"to dislike"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"좀",
+"a little"
+],
+[
+"비싸다",
+"to be expensive"
+],
+[
+"괜찮아",
+"it's okay"
+],
+[
+"알바비",
+"part-time job pay"
+],
+[
+"받다",
+"to receive"
+]
+],
+"p": [
+{
+"e": "-지 않아? (isn't it ~?)",
+"s": "서준이가 다시 “근데 이거 좀 비싸지 않아?”",
+"r": 1
+},
+{
+"e": "N만 (only N)",
+"s": "서준이가 “야, 티나(가) 블라우스만 입지 않아?”라고 물었어요.",
+"r": 1
+},
+{
+"e": "N(으)로 (as N)",
+"s": "민수가 티나 생일 선물로 흰색 티셔츠를 샀어요."
+},
+{
+"e": "“…”라고 했어요 (said \"…\")",
+"s": "민수가 “아니야, 티셔츠도 입어”라고 했어요.",
+"v": "59w1dyTxdqg",
+"t": "제리가  내일 롯데월드에 가자고 했어요",
+"ev": "티나가 \"나 내일 할머니 집에 가\"라고 했어요."
+}
+]
+},
+"민지와 티나의 에버랜드 1": {
+"s": [
+[
+"민지가 오늘 아침에 티나하고 에버랜드에 갔어요.",
+"This morning Minji went to Everland with Tina."
+],
+[
+"민지가 롤러코스터를 타고 싶어했어요.",
+"Minji wanted to ride the roller coaster."
+],
+[
+"그런데 티나가 롤러코스터를 타지 못해요.",
+"But Tina can't ride roller coasters."
+],
+[
+"그래서 (두 사람이) 롤러코스터를 타지 않았어요.",
+"So (the two of them) didn't ride the roller coaster."
+],
+[
+"그런데 티나가 롤러코스터를 타지 못해서 (두 사람이) 타지 않았어요.",
+"Because Tina can't ride roller coasters, they didn't ride it.",
+"But because Tina can't ride roller coasters, (the two of them) didn't ride."
+],
+[
+"그냥 동물원만 구경했어요.",
+"They just looked around the zoo.",
+"They just only looked around the zoo."
+],
+[
+"민지가 떡볶이를 먹고 싶어했어요.",
+"Minji wanted to eat tteokbokki."
+],
+[
+"그런데 티나가 매운 음식을 먹지 못해요.",
+"But Tina can't eat spicy food."
+],
+[
+"그래서 먹지 않았어요.",
+"So they didn't eat it."
+],
+[
+"티나가 매운 음식을 먹지 못해서 (두 사람은 떡볶이를) 먹지 않았어요.",
+"Because Tina can't eat spicy food, (the two of them) didn't eat (tteokbokki)."
+],
+[
+"그냥 핫도그만 먹었어요.",
+"They just had corn dogs.",
+"They just only ate corn dogs."
+],
+[
+"저녁에 두 사람이 홍대에 갔어요.",
+"In the evening the two of them went to Hongdae."
+],
+[
+"민지가 맥주를 마시고 싶어했어요.",
+"Minji wanted to drink beer."
+],
+[
+"그런데 티나가 술을 마시지 못해서 호프집 대신에 커피숍에 갔어요.",
+"But Tina can't drink, so they went to a coffee shop instead of a pub.",
+"But because Tina can't drink alcohol, instead of a beer pub they went to a coffee shop."
+]
+],
+"w": [
+[
+"에버랜드",
+"Everland (a theme park)"
+],
+[
+"롤러코스터",
+"roller coaster"
+],
+[
+"타다",
+"to ride"
+],
+[
+"-고 싶어하다",
+"(he/she) wants to"
+],
+[
+"-지 못하다",
+"can't"
+],
+[
+"두 사람",
+"the two of them"
+],
+[
+"그냥",
+"just"
+],
+[
+"동물원",
+"zoo"
+],
+[
+"구경하다",
+"to look around"
+],
+[
+"떡볶이",
+"tteokbokki (spicy rice cakes)"
+],
+[
+"맵다",
+"to be spicy"
+],
+[
+"음식",
+"food"
+],
+[
+"핫도그",
+"corn dog, hot dog"
+],
+[
+"-만",
+"only"
+],
+[
+"홍대",
+"Hongdae (an area in Seoul)"
+],
+[
+"맥주",
+"beer"
+],
+[
+"술",
+"alcohol"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"호프집",
+"beer pub"
+],
+[
+"대신에",
+"instead of"
+],
+[
+"커피숍",
+"coffee shop"
+]
+],
+"p": [
+{
+"e": "-지 못해요 (can't)",
+"s": "그런데 티나가 매운 음식을 먹지 못해요."
+},
+{
+"e": "-지 못해서 (because ~ can't)",
+"s": "티나가 매운 음식을 먹지 못해서 (두 사람은 떡볶이를) 먹지 않았어요."
+},
+{
+"e": "N 대신에 (instead of N)",
+"s": "그런데 티나가 술을 마시지 못해서 호프집 대신에 커피숍에 갔어요.",
+"v": "X8bAik9LpnE",
+"t": "제리 할아버지가 담배를 끊기로 했어요",
+"ev": "담배 대신에 커피를 마시기 시작했어요."
+},
+{
+"e": "-고 싶어했어요 (he/she wanted to)",
+"s": "민지가 롤러코스터를 타고 싶어했어요.",
+"v": "j8owXkzlmZw",
+"t": "제리가 강아지를 사고 싶어해요",
+"ev": "제리가 검은색 강아지를 사고 싶어해요."
+}
+]
+},
+"호프집에 간 민지와 민수 1": {
+"s": [
+[
+"민지가 일요일에 친구들이랑 술을 마시러 호프집에 갔어요.",
+"On Sunday Minji went to a pub with her friends to drink."
+],
+[
+"민지는 술을 많이 마시면 다음 날 머리가 아파요.",
+"If Minji drinks a lot, she gets a headache the next day.",
+"As for Minji, if she drinks a lot of alcohol, her head hurts the next day."
+],
+[
+"“나는 술 많이 마시면 내일 머리 아파. 조금만 마실래”",
+"Minji: \"If I drink a lot, I'll have a headache tomorrow. I'll just have a little.\"",
+"Minji: \"If I drink a lot, tomorrow my head hurts. I'll drink only a little.\""
+],
+[
+"다음 날 시험이 있어서 민지가 (술을) 많이 안 마셨어요.",
+"Minji had a test the next day, so she didn't drink much."
+],
+[
+"민수는 술을 많이 마셔도 다음 날 머리가 안 아파요.",
+"Even if Minsu drinks a lot, he doesn't get a headache the next day.",
+"As for Minsu, even if he drinks a lot of alcohol, his head doesn't hurt the next day."
+],
+[
+"“나는 술 많이 마셔도 괜찮아”",
+"Minsu: \"I'm fine even if I drink a lot.\""
+],
+[
+"그래서 술을 많이 마셨어요.",
+"So he drank a lot."
+]
+],
+"w": [
+[
+"일요일",
+"Sunday"
+],
+[
+"친구들",
+"friends"
+],
+[
+"-(이)랑",
+"with"
+],
+[
+"술",
+"alcohol"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"-(으)러 가다",
+"to go (in order) to"
+],
+[
+"호프집",
+"beer pub"
+],
+[
+"많이",
+"a lot"
+],
+[
+"-(으)면",
+"if"
+],
+[
+"다음 날",
+"the next day"
+],
+[
+"머리가 아프다",
+"to have a headache"
+],
+[
+"내일",
+"tomorrow"
+],
+[
+"조금만",
+"just a little"
+],
+[
+"마실래",
+"I'll drink (casual)"
+],
+[
+"시험",
+"test, exam"
+],
+[
+"-아/어서",
+"because, so"
+],
+[
+"-아/어도",
+"even if"
+],
+[
+"괜찮다",
+"to be okay"
+]
+],
+"p": [
+{
+"e": "-(으)면 (if)",
+"s": "민지는 술을 많이 마시면 다음 날 머리가 아파요.",
+"v": "EfVOH1XqaKM",
+"t": "요코는 술을 많이 마셔도 다음 날 머리가 안 아파요",
+"ev": "제리는 술을 많이 마시면 다음 날 머리가 아파요."
+},
+{
+"e": "-아/어도 (even if)",
+"s": "“나는 술 많이 마셔도 괜찮아”",
+"v": "EfVOH1XqaKM",
+"t": "요코는 술을 많이 마셔도 다음 날 머리가 안 아파요",
+"ev": "나는 술을 많이 마셔도 괜찮아."
+},
+{
+"e": "-(으)러 갔어요 (went to do)",
+"s": "민지가 일요일에 친구들이랑 술을 마시러 호프집에 갔어요.",
+"v": "Xbw441soIzU",
+"t": "S023 new 제리가 강아지를 사러 갔어요",
+"ev": "제리가 BTS 콘서트(장)에 강아지를 사러 갔어요."
+},
+{
+"e": "-아/어서 (because)",
+"s": "다음 날 시험이 있어서 민지가 (술을) 많이 안 마셨어요."
+}
+]
+},
+"민지의 한식 뷔페 가는 날 1": {
+"s": [
+[
+"민지가 오늘 친구들하고 한식 뷔페에 점심을 먹으러 가기로 했어요.",
+"Today Minji made plans to go to a Korean buffet for lunch with her friends.",
+"Minji decided to go with her friends today to a Korean buffet to eat lunch."
+],
+[
+"그래서 아침을 안 먹고 공원에 조깅을 하러 갔어요.",
+"So she skipped breakfast and went jogging in the park.",
+"So she didn't eat breakfast and went to the park to jog."
+],
+[
+"그런데 밥을 안 먹어서 조깅할 때 힘이 없었어요.",
+"But because she hadn't eaten, she had no energy while jogging."
+],
+[
+"힘이 없어서 (민지의) 달리는 속도가 느려졌어요.",
+"Because she had no energy, she started running slower.",
+"Because she had no energy, (Minji's) running speed became slow."
+],
+[
+"결국 조깅을 5분밖에 못 했어요.",
+"In the end she could only jog for five minutes.",
+"In the end, she couldn't jog more than only 5 minutes."
+],
+[
+"민지가 집에 와서 샤워를 했어요.",
+"Minji came home and took a shower."
+],
+[
+"그리고 친구들하고 (같이) 한식 뷔페에 갔어요.",
+"Then she went to the Korean buffet with her friends."
+],
+[
+"식당에 음식이 엄청 많았어요.",
+"There was a ton of food at the restaurant.",
+"At the restaurant, the food was extremely plentiful."
+],
+[
+"민지가 아침을 안 먹어서 배가 고팠어요.",
+"Minji was hungry because she hadn't eaten breakfast."
+],
+[
+"그래서 음식을 엄청 많이 먹어서 배가 많이 불렀어요.",
+"So she ate a huge amount of food and got really full.",
+"So she ate the food extremely much, so her stomach became very full."
+],
+[
+"민지의 먹는 속도가 느려졌어요.",
+"Minji started eating slower.",
+"Minji's eating speed became slow."
+],
+[
+"더 이상 (음식을) 먹을 수 없었어요.",
+"She couldn't eat any more (food)."
+],
+[
+"그리고 민지하고 친구들이 술 마시러 갔어요.",
+"Then Minji and her friends went out for drinks.",
+"And Minji and her friends went to drink alcohol."
+],
+[
+"민지가 맥주를 많이 마셨어요.",
+"Minji drank a lot of beer."
+],
+[
+"맥주를 열 잔 마셨어요.",
+"She drank ten glasses of beer."
+],
+[
+"민지의 마시는 속도가 느려졌어요.",
+"Minji started drinking slower.",
+"Minji's drinking speed became slow."
+],
+[
+"배가 불러서 더 이상 맥주를 마실 수 없었어요.",
+"She was so full that she couldn't drink any more beer.",
+"Because her stomach was full, she couldn't drink beer any more."
+]
+],
+"w": [
+[
+"한식",
+"Korean food"
+],
+[
+"뷔페",
+"buffet"
+],
+[
+"점심",
+"lunch"
+],
+[
+"-기로 하다",
+"to decide to, to make plans to"
+],
+[
+"아침",
+"breakfast; morning"
+],
+[
+"공원",
+"park"
+],
+[
+"조깅",
+"jogging"
+],
+[
+"-(으)ㄹ 때",
+"when, while"
+],
+[
+"힘",
+"energy, strength"
+],
+[
+"힘이 없다",
+"to have no energy"
+],
+[
+"달리다",
+"to run"
+],
+[
+"속도",
+"speed"
+],
+[
+"느려지다",
+"to get slower"
+],
+[
+"결국",
+"in the end"
+],
+[
+"-밖에 + negative",
+"only"
+],
+[
+"샤워(를) 하다",
+"to take a shower"
+],
+[
+"식당",
+"restaurant"
+],
+[
+"엄청",
+"extremely, a lot"
+],
+[
+"배가 고프다",
+"to be hungry"
+],
+[
+"배가 부르다",
+"to be full"
+],
+[
+"더 이상 + negative",
+"not any more"
+],
+[
+"-(으)ㄹ 수 없다",
+"can't"
+],
+[
+"맥주",
+"beer"
+],
+[
+"잔",
+"glass (counter)"
+]
+],
+"p": [
+{
+"e": "-(으)러 가기로 했어요 (made plans to go to do ~)",
+"s": "민지가 오늘 친구들하고 한식 뷔페에 점심을 먹으러 가기로 했어요.",
+"v": "x4dKLKf7Is0",
+"t": "S033 제리가 캠핑을 가기로 했어요",
+"ev": "오늘 민주하고 영화관에 영화를 보러 가기로 했어요."
+},
+{
+"e": "-아/어졌어요 (became ~)",
+"s": "힘이 없어서 (민지의) 달리는 속도가 느려졌어요.",
+"v": "CmU6RSyK35A",
+"t": "S026 제가 제일 좋아하는 한국 음식은 떡볶이예요",
+"ev": "요즘에 한국에 가는 비행기 티켓이 많이 비싸졌어요."
+},
+{
+"e": "N밖에 + negative (only N)",
+"s": "결국 조깅을 5분밖에 못 했어요.",
+"v": "0bjJatCxJWM",
+"t": "돈이 2천원 밖에 없었어요",
+"ev": "시간이 조금밖에 없어서 핫바를 조금밖에 못 먹었어요."
+},
+{
+"e": "더 이상 + negative (not any more)",
+"s": "더 이상 (음식을) 먹을 수 없었어요.",
+"v": "wERstAnv2s0",
+"t": "귀신 (Ghost) 4",
+"ev": "민우가 더 이상 뒤를 돌아보지 않았어요."
+}
+]
+},
+"민수의 머리 1": {
+"s": [
+[
+"민수는 머리가 갈색이에요.",
+"Minsu has brown hair.",
+"As for Minsu, his hair is brown."
+],
+[
+"그래서 사람들이 항상 민수한테 물어요.",
+"So people always ask Minsu,"
+],
+[
+"“너 머리(를) 염색했어?”",
+"\"Did you dye your hair?\""
+],
+[
+"오늘 선생님이 민수한테 물었어요.",
+"Today the teacher asked Minsu,"
+],
+[
+"“민수야, 너 염색했어?”",
+"Teacher: \"Minsu, did you dye your hair?\""
+],
+[
+"“아니요, 저 염색 안 했어요. 저는 머리가 원래 갈색이에요”.",
+"Minsu: \"No, I didn't dye it. My hair is naturally brown.\"",
+"Minsu: \"No, I didn't dye it. As for me, my hair is originally brown.\""
+],
+[
+"“진짜야?” 선생님이 물었어요.",
+"\"Really?\" the teacher asked."
+],
+[
+"“네, 진짜예요”. 민수가 대답했어요.",
+"\"Yes, really,\" Minsu answered."
+],
+[
+"민수는 머리가 길어요.",
+"Minsu has long hair.",
+"As for Minsu, his hair is long."
+],
+[
+"오늘 선생님이 민수한테 “너 왜 이렇게 머리가 길어? 내일까지 머리 잘라.” 라고 말했어요.",
+"Today the teacher said to Minsu, \"Why is your hair so long? Get it cut by tomorrow.\"",
+"Today the teacher said to Minsu, \"Why is your hair this long? Cut your hair by tomorrow.\""
+],
+[
+"민수는 긴 머리가 좋아요.",
+"Minsu likes long hair.",
+"For Minsu, long hair is good."
+],
+[
+"그래서 머리를 안 자르고 싶어해요.",
+"So he doesn't want to cut it.",
+"So he wants to not cut his hair."
+]
+],
+"w": [
+[
+"머리",
+"hair; head"
+],
+[
+"갈색",
+"brown"
+],
+[
+"사람들",
+"people"
+],
+[
+"항상",
+"always"
+],
+[
+"묻다",
+"to ask (물어요, 물었어요)"
+],
+[
+"염색하다",
+"to dye (hair)"
+],
+[
+"선생님",
+"teacher"
+],
+[
+"-야",
+"(added to a name when calling a friend)"
+],
+[
+"원래",
+"originally, naturally"
+],
+[
+"진짜",
+"really"
+],
+[
+"대답하다",
+"to answer"
+],
+[
+"길다",
+"to be long"
+],
+[
+"왜 이렇게",
+"why so ~"
+],
+[
+"내일까지",
+"by tomorrow"
+],
+[
+"자르다",
+"to cut"
+],
+[
+"말하다",
+"to say"
+],
+[
+"긴 머리",
+"long hair"
+],
+[
+"짧은 머리",
+"short hair"
+],
+[
+"-고 싶어하다",
+"(he/she) wants to"
+]
+],
+"p": [
+{
+"e": "-았/었어? (casual: did you ~?)",
+"s": "“너 머리(를) 염색했어?”"
+},
+{
+"e": "“…”라고 말했어요 (said \"…\")",
+"s": "오늘 선생님이 민수한테 “너 왜 이렇게 머리가 길어? 내일까지 머리 잘라.” 라고 말했어요.",
+"v": "59w1dyTxdqg",
+"t": "제리가  내일 롯데월드에 가자고 했어요",
+"ev": "제리가 \"내일 롯데월드(에) 가자\"라고 (말)했어요."
+},
+{
+"e": "-고 싶어해요 (he/she wants to)",
+"s": "그래서 머리를 안 자르고 싶어해요.",
+"v": "j8owXkzlmZw",
+"t": "제리가 강아지를 사고 싶어해요",
+"ev": "제리가 검은색 강아지를 사고 싶어해요."
+},
+{
+"e": "원래 (originally, naturally)",
+"s": "“아니요, 저 염색 안 했어요. 저는 머리가 원래 갈색이에요”."
+}
+]
 }
 };

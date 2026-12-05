@@ -2495,6 +2495,389 @@ var EPISODES = [
 그래서 반말을 해요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #31 (255–259) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지 어디 있어?", level: "Beginner 2", episode: 1, title: "",
+    en: "Where's Minji?",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-고 있을 거예요 / -았/었을 거예요",
+      banmal: "-고 있을 거야 / -았/었을 거야",
+      note: "-(으)ㄹ 거예요 can be a guess: 'probably'. -고 있을 거예요 = 'is probably doing', -았/었을 거예요 = 'probably did'.",
+      examples: [
+        ["“자기 방에서 자고 있을 거예요 = 방에서 잘 거예요”", "Minsu: She's probably sleeping in her room."],
+        ["“아마 자고 있었을 거예요”", "Minsu: She was probably sleeping."],
+      ],
+    },
+    text: `
+민수가 거실에서 플레이스테이션을 하고 있는데, 엄마가 일을 마치고 집에 돌아왔어요.
+“민지 어디 있어?”
+“자기 방에서 자고 있을 거예요 = 방에서 잘 거예요”
+“민지(가) 숙제 했어?”
+“안 했을 거예요. 근데 내일 (아마) 학교 안 갈 거예요. 그래서 안 했을 거예요.”
+“내가 한 시간 전에 전화 했는데 민지가 전화를 안 받았어”
+“아마 자고 있었을 거예요”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #32 (260–265) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 일기", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Diary",
+    date: "2026-12-06",
+    images: ["g2-32-1.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-기로 했다",
+      banmal: "-기로 했어",
+      note: "-기로 하다 means 'to decide (or agree) to do'. A diary is written in the -다 style, so it becomes -기로 했다.",
+      examples: [
+        ["그냥 화해하기로 했다.", "I decided to just make up with him."],
+        ["7시에 지하철 역 앞에서 만나기로 했다.", "We agreed to meet in front of the subway station at 7."],
+      ],
+    },
+    text: `
+-4월 5일-
+7시에 알람이 울렸다.
+일어나서 창문을 열었다.
+조깅하기 좋은 날씨였지만 귀찮아서 오늘은 안 하기로 했다.
+요리하기 귀찮아(서) 그냥 토스트를 먹었다.
+
+민수한테 전화가 왔다.
+어제 싸운 것/거 때문에 (민수가) 전화한 것 같았다.
+전화(를) 받기 싫었다.
+그래서 안 받았다.
+또 전화가 왔다.
+받기 싫었지만 받았다.
+
+“어, 왜?”
+“우리 동네에 냉면 집(이) 새로 생겼는데 저녁에 냉면 먹으러 갈래?”
+“….. 그래”
+
+그냥 화해하기로 했다.
+냉면집에 가기로 했다.
+7시에 지하철 역 앞에서 만나기로 했다.
+
+저녁 약속(시간)까지 시간이 많이 있어서 시간을 죽이러 ‘컴포즈 커피’에 갔다.
+‘민수 동네 컴포즈 커피’는 사람이 많이 없어서 책(을) 읽기(에) 좋다.
+‘라떼 붕어빵 콤보’를 주문했다.
+(붕어빵 콤보가) 붕어빵이 작아서 먹기(에) 좋았다.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #33 (268–272) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 할머니", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and Grandma",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "하루에/일주일에/한 달에/일년에 한 번 + 못 -았/었어요",
+      banmal: "못 -았/었어",
+      note: "하루에 한 번 = once a day, 일주일에 한 번 = once a week. 못 + verb in the past means 'couldn't (do it)'.",
+      examples: [
+        ["민지가 보통 하루에 한 번 할머니한테 전화 해요.", "Minji usually calls her grandma once a day."],
+        ["그래서 이번 주에는 할머니 집에 못 갔어요.", "So this week she couldn't go to her grandma's house."],
+      ],
+    },
+    text: `
+민지가 보통 하루에 한 번 할머니한테 전화 해요.
+그런데 오늘 너무 바빴어요.
+진짜 바빴어요.
+그래서 오늘은 할머니한테 전화를 못 했어요.
+
+민지가 보통 일주일에 한 번 할머니 집에 가요.
+그런데 이번 주에 수학 여행을 갔어요.
+그래서 이번 주에는 할머니 집에 못 갔어요.
+
+할머니가 보통 한 달에 한 번 민지네 집에 와요/오세요.
+그런데 할머니가 최근에 많이 아팠어요/아프셨어요.
+그래서 이번 달에는 민지네 집에 못 왔어요/ 오셨어요.
+
+민지네 가족이 할머니하고 일년에 한 번 여행을 가요.
+그런데 올해 아버지가 너무 바빴어요/바쁘셨어요.
+엄청 바쁘셨어요.
+진짜 바쁘셨어요.
+그래서 올해는 여행을 못 갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #34 (274) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "지훈이의 소개팅", level: "Beginner 2", episode: 1, title: "",
+    en: "Jihun's Blind Date",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-는 줄 알아요",
+      banmal: "-는 줄 알아",
+      note: "-는 줄 알다 means someone believes something that isn't true: 'thinks (wrongly) that ~'.",
+      examples: [
+        ["그런데 (지훈이가) 자기가 옷을 잘 입는 줄 알아요.", "But he thinks he dresses well."],
+        ["지훈이가 옷을 못 입어요.", "Jihun has no sense of style."],
+      ],
+    },
+    text: `
+지훈이가 옷을 못 입어요.
+그런데 (지훈이가) 자기가 옷을 잘 입는 줄 알아요.
+지훈이는 얼굴이 평범해요.
+
+오늘 소개팅에 노란색 티셔츠하고 오렌지색 반바지를 입고 갔어요.
+흰색 양말하고 검은색 운동화를 신었는데 양말이 너무 길었어요.
+빨간색 모자도 썼는데 너무 빨갰어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #35 (278–279) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 일요일", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Sunday",
+    date: "2026-12-06",
+    images: ["g2-35-1.jpg", "g2-35-2.jpg", "g2-35-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어 봤어요",
+      banmal: "-아/어 봤어",
+      note: "-아/어 보다 means 'to try doing'. 안 -아/어 봤어요 means 'have never done (it)'.",
+      examples: [
+        ["민지가 전에 김밥을 안 만들어 봤어요.", "Minji had never made gimbap before."],
+        ["오늘 처음 만들어 봤어요.", "Today she tried making it for the first time."],
+      ],
+    },
+    text: `
+오늘은 일요일이에요.
+민지가 오늘 오전에 방에서 레고로 자동차를 만들었어요.
+
+[그림]
+
+오전에는 방에서 혼자 자동차를 만들고 오후에는 부모님하고 같이 밖에서 눈사람을 만들었어요.
+
+[그림]
+
+저녁에는 어머니하고 같이 김밥을 만들었어요.
+민지가 전에 김밥을 안 만들어 봤어요.
+오늘 처음 만들어 봤어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #36 (286–287) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지가 아픈 날", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Sick Day",
+    date: "2026-12-06",
+    images: ["g2-36-1.jpg", "g2-36-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/sU3VBiHysr4"],
+    target: {
+      title: "-지 않아요 / -지 않았어요",
+      banmal: "-지 않아 / -지 않았어",
+      note: "-지 않다 is another way to say 안 + verb: 'don't / didn't'. 가지 않았어요 = 안 갔어요.",
+      examples: [
+        ["그래서 학교에 가지 않았어요.", "So she didn't go to school."],
+        ["그렇지만 민지는 딸기를 좋아하지 않아요.", "But Minji doesn't like strawberries."],
+      ],
+    },
+    text: `
+민지가 오늘 아침에 몸이 좋지 않았어요.
+그래서 학교에 가지 않았어요.
+(오늘) 아침에 밥을 먹고 싶지 않았어요.
+그래서 밥 대신에 닭죽을 먹었어요.
+민지가 요즘에 매일 조깅을 해요.
+그런데 오늘은 조깅을 하지 않았어요.
+
+[그림]
+
+민지가 오후에는 아프지 않았어요.
+몸이 괜찮았어요.
+그래서 마트에 갔어요.
+마트에서 딸기를 세일하고 있었어요.
+딸기가 아주 쌌어요.
+그렇지만 민지는 딸기를 좋아하지 않아요.
+그래서 (민지는) 딸기를 사지 않았어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #37 (288–289) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "티나의 생일 선물", level: "Beginner 2", episode: 1, title: "",
+    en: "A Birthday Present for Tina",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/8vBV5JDf2aQ"],
+    target: {
+      title: "-지 않아?",
+      banmal: "-지 않아? (polite: -지 않아요?)",
+      note: "-지 않아? with rising intonation asks the other person to agree: 'Isn't it ~?' / 'Doesn't she ~?'",
+      examples: [
+        ["근데 이거 좀 비싸지 않아?", "But isn't this a bit expensive?"],
+        ["근데 티나(가) 흰색 싫어하지 않아?", "But doesn't Tina hate white?"],
+      ],
+    },
+    text: `
+민수하고 서준이가 백화점에 갔어요.
+민수가 티나 생일 선물로 흰색 티셔츠를 샀어요.
+티나는 민수 여자 친구예요.
+서준이가 “야, 티나(가) 블라우스만 입지 않아?”라고 물었어요.
+민수가 “아니야, 티셔츠도 입어”라고 했어요.
+서준이가 다시 “근데 티나(가) 흰색 싫어하지 않아?”
+민수가 “아니야, 좋아해” 라고 했어요.
+서준이가 다시 “근데 이거 좀 비싸지 않아?”
+민수가 “괜찮아. 어제 알바비 받았어”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #38 (290–291) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지와 티나의 에버랜드", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and Tina at Everland",
+    date: "2026-12-06",
+    images: ["g2-38-1.jpg", "g2-38-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-지 못해요 / -지 못해서",
+      banmal: "-지 못해 / -지 못해서",
+      note: "-지 못하다 means the same as 못 + verb: 'can't'. With -아/어서 it gives the reason: 'because (she) can't ~'.",
+      examples: [
+        ["그런데 티나가 롤러코스터를 타지 못해요.", "But Tina can't ride roller coasters."],
+        ["그런데 티나가 술을 마시지 못해서 호프집 대신에 커피숍에 갔어요.", "But Tina can't drink, so they went to a coffee shop instead of a pub."],
+      ],
+    },
+    text: `
+민지가 오늘 아침에 티나하고 에버랜드에 갔어요.
+민지가 롤러코스터를 타고 싶어했어요.
+그런데 티나가 롤러코스터를 타지 못해요.
+그래서 (두 사람이) 롤러코스터를 타지 않았어요.
+그런데 티나가 롤러코스터를 타지 못해서 (두 사람이) 타지 않았어요.
+그냥 동물원만 구경했어요.
+
+[그림]
+
+민지가 떡볶이를 먹고 싶어했어요.
+그런데 티나가 매운 음식을 먹지 못해요.
+그래서 먹지 않았어요.
+티나가 매운 음식을 먹지 못해서 (두 사람은 떡볶이를) 먹지 않았어요.
+그냥 핫도그만 먹었어요.
+
+저녁에 두 사람이 홍대에 갔어요.
+민지가 맥주를 마시고 싶어했어요.
+그런데 티나가 술을 마시지 못해서 호프집 대신에 커피숍에 갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #39 (330–331) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "호프집에 간 민지와 민수", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji and Minsu at the Pub",
+    date: "2026-12-06",
+    images: ["g2-39-1.jpg", "g2-39-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)면 / -아/어도",
+      banmal: "-(으)면 / -아/어도",
+      note: "-(으)면 means 'if'. -아/어도 means 'even if'.",
+      examples: [
+        ["민지는 술을 많이 마시면 다음 날 머리가 아파요.", "If Minji drinks a lot, she gets a headache the next day."],
+        ["민수는 술을 많이 마셔도 다음 날 머리가 안 아파요.", "Even if Minsu drinks a lot, he doesn't get a headache the next day."],
+      ],
+    },
+    text: `
+민지가 일요일에 친구들이랑 술을 마시러 호프집에 갔어요.
+
+[그림]
+
+민지는 술을 많이 마시면 다음 날 머리가 아파요.
+“나는 술 많이 마시면 내일 머리 아파. 조금만 마실래”
+다음 날 시험이 있어서 민지가 (술을) 많이 안 마셨어요.
+민수는 술을 많이 마셔도 다음 날 머리가 안 아파요.
+“나는 술 많이 마셔도 괜찮아”
+그래서 술을 많이 마셨어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #40 (332–343) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민지의 한식 뷔페 가는 날", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Korean Buffet Day",
+    date: "2026-12-06",
+    images: ["g2-40-1.jpg", "g2-40-2.jpg", "g2-40-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-(으)러 가기로 했어요 / 더 이상 -(으)ㄹ 수 없었어요",
+      banmal: "-(으)러 가기로 했어 / 더 이상 -(으)ㄹ 수 없었어",
+      note: "-(으)러 가기로 했어요 = 'decided (made plans) to go to do ~'. 더 이상 + a negative = 'not any more'.",
+      examples: [
+        ["민지가 오늘 친구들하고 한식 뷔페에 점심을 먹으러 가기로 했어요.", "Today Minji made plans to go to a Korean buffet for lunch with her friends."],
+        ["더 이상 (음식을) 먹을 수 없었어요.", "She couldn't eat any more (food)."],
+      ],
+    },
+    text: `
+민지가 오늘 친구들하고 한식 뷔페에 점심을 먹으러 가기로 했어요.
+그래서 아침을 안 먹고 공원에 조깅을 하러 갔어요.
+그런데 밥을 안 먹어서 조깅할 때 힘이 없었어요.
+힘이 없어서 (민지의) 달리는 속도가 느려졌어요.
+결국 조깅을 5분밖에 못 했어요.
+
+[그림]
+
+민지가 집에 와서 샤워를 했어요.
+그리고 친구들하고 (같이) 한식 뷔페에 갔어요.
+식당에 음식이 엄청 많았어요.
+민지가 아침을 안 먹어서 배가 고팠어요.
+그래서 음식을 엄청 많이 먹어서 배가 많이 불렀어요.
+민지의 먹는 속도가 느려졌어요.
+더 이상 (음식을) 먹을 수 없었어요.
+
+[그림]
+
+그리고 민지하고 친구들이 술 마시러 갔어요.
+민지가 맥주를 많이 마셨어요.
+맥주를 열 잔 마셨어요.
+민지의 마시는 속도가 느려졌어요.
+배가 불러서 더 이상 맥주를 마실 수 없었어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 #41 (346–347) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "민수의 머리", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu's Hair",
+    date: "2026-12-06",
+    images: ["g2-41-1.jpg", "g2-41-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-았/었어? / “…”라고 말했어요",
+      banmal: "-았/었어? / “…”라고 말했어",
+      note: "-았/었어? is a casual past question: 'Did you ~?'. Put someone's words in quotes before 라고 말했어요 to tell what they said.",
+      examples: [
+        ["“민수야, 너 염색했어?”", "Teacher: \"Minsu, did you dye your hair?\""],
+        ["오늘 선생님이 민수한테 “너 왜 이렇게 머리가 길어? 내일까지 머리 잘라.” 라고 말했어요.", "Today the teacher said to Minsu, \"Why is your hair so long? Get it cut by tomorrow.\""],
+      ],
+    },
+    text: `
+민수는 머리가 갈색이에요.
+그래서 사람들이 항상 민수한테 물어요.
+“너 머리(를) 염색했어?”
+
+[그림]
+
+오늘 선생님이 민수한테 물었어요.
+“민수야, 너 염색했어?”
+“아니요, 저 염색 안 했어요. 저는 머리가 원래 갈색이에요”.
+“진짜야?” 선생님이 물었어요.
+“네, 진짜예요”. 민수가 대답했어요.
+
+민수는 머리가 길어요.
+오늘 선생님이 민수한테 “너 왜 이렇게 머리가 길어? 내일까지 머리 잘라.” 라고 말했어요.
+민수는 긴 머리가 좋아요.
+그래서 머리를 안 자르고 싶어해요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
