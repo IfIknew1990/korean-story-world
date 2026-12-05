@@ -152,7 +152,6 @@ var VIDEOS = [
     { title: "뭐 / 어디 / 누구 / 언제 – what? or something?", youtube: "https://youtu.be/Kk2i3eljgzU", date: "2026-12-01" },
     { title: "이거 좀 비싸지 않아?", youtube: "https://youtu.be/8vBV5JDf2aQ", date: "2026-12-04" },
     { title: "수지는 햄버거를 좋아하는데, 민수는 좋아하지 않아요.", youtube: "https://youtu.be/sU3VBiHysr4", date: "2026-12-04" },
-    { title: "귀신 (Ghost)", youtube: "https://youtu.be/gOATjVCwjSw", date: "2026-12-05" },
     { title: "귀신 (Ghost) 1", youtube: "https://youtu.be/3XLFfgzyYEM", date: "2026-12-05" },
     { title: "귀신 (Ghost) 2", youtube: "https://youtu.be/Af8cE64LRh8", date: "2026-12-05" },
     { title: "귀신 (Ghost) 3", youtube: "https://youtu.be/seQingsuKKc", date: "2026-12-05" },
