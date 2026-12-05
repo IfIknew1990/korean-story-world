@@ -3956,5 +3956,2336 @@ var READING = {
 "s": "그래서 오늘 민지가 수영 선생님한테(서) 수영을 배웠어요."
 }
 ]
+},
+"맥도날드에서 만난 요코 1": {
+"s": [
+[
+"제리가 미국 사람이에요.",
+"Jerry is American."
+],
+[
+"제리가 한국 사람 아니에요.",
+"Jerry is not Korean."
+],
+[
+"요코가 일본 사람이에요.",
+"Yoko is Japanese."
+],
+[
+"요코가 한국 사람 아니에요.",
+"Yoko is not Korean."
+],
+[
+"요코가 비건이에요.",
+"Yoko is vegan."
+],
+[
+"(요코가) 햄버거를 안 좋아해요.",
+"Yoko doesn't like hamburgers."
+],
+[
+"(요코가) 햄버거를 싫어해요.",
+"Yoko hates hamburgers."
+],
+[
+"(요코가) 김밥을 좋아해요.",
+"Yoko likes gimbap."
+],
+[
+"제리는 비건(이) 아니에요.",
+"Jerry is not vegan."
+],
+[
+"햄버거를 좋아해요.",
+"He likes hamburgers."
+],
+[
+"많이 좋아해요.",
+"He likes them a lot."
+],
+[
+"진짜 좋아해요.",
+"He really likes them."
+],
+[
+"그래서 (제리가) 매일 햄버거를 먹어요.",
+"So Jerry eats hamburgers every day."
+],
+[
+"(제리가) 매일 맥도날드에서 햄버거를 먹어요.",
+"Jerry eats hamburgers at McDonald's every day."
+],
+[
+"토요일에 치즈 버거를 먹어요.",
+"On Saturdays, he eats a cheeseburger."
+],
+[
+"일요일에 불고기 버거를 먹어요.",
+"On Sundays, he eats a bulgogi burger."
+],
+[
+"제리가 매일 맥도날드에 가요.",
+"Jerry goes to McDonald's every day."
+],
+[
+"(제리가) 오늘도 맥도날드에 갔어요.",
+"Jerry went to McDonald's today, too.",
+"Today too, Jerry went to McDonald's."
+],
+[
+"그런데 (오늘) 맥도날드에 요코가 있었어요.",
+"But today, Yoko was at McDonald's.",
+"But (today) at McDonald's, there was Yoko."
+],
+[
+"요코가 레이디 가가랑 일요일에 맥도날드에서 일해요.",
+"Yoko works at McDonald's on Sundays with Lady Gaga.",
+"Yoko, with Lady Gaga, on Sundays, works at McDonald's."
+],
+[
+"“어? 너 여기서 뭐 해?”",
+"Jerry: \"Huh? What are you doing here?\"",
+"Jerry: \"Huh? You, here, are doing what?\""
+],
+[
+"“나 여기서 일해”",
+"Yoko: \"I work here.\""
+],
+[
+"맥도날드에 요코 언니도 있었어요.",
+"Yoko's older sister was at McDonald's, too.",
+"At McDonald's, Yoko's older sister was there too."
+],
+[
+"“누나, 안녕하세요~”",
+"Jerry: \"Hello~\" (to Yoko's older sister)",
+"Jerry: \"Older sister, hello~\""
+],
+[
+"제리가 요코 언니한테 인사했어요.",
+"Jerry said hello to Yoko's older sister."
+],
+[
+"“어, 안녕~”",
+"Yoko's sister: \"Oh, hi~\""
+],
+[
+"요코 언니도 제리한테 인사했어요.",
+"Yoko's older sister said hi to Jerry, too."
+]
+],
+"w": [
+[
+"미국 사람",
+"American"
+],
+[
+"일본 사람",
+"Japanese"
+],
+[
+"한국 사람",
+"Korean"
+],
+[
+"비건",
+"vegan"
+],
+[
+"아니에요",
+"is not"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"싫어하다",
+"to dislike, to hate"
+],
+[
+"안",
+"not"
+],
+[
+"김밥",
+"gimbap (Korean rice roll)"
+],
+[
+"많이",
+"a lot"
+],
+[
+"진짜",
+"really"
+],
+[
+"그래서",
+"so"
+],
+[
+"매일",
+"every day"
+],
+[
+"먹다",
+"to eat"
+],
+[
+"-에서",
+"at (a place)"
+],
+[
+"토요일에",
+"on Saturday"
+],
+[
+"일요일에",
+"on Sunday"
+],
+[
+"불고기",
+"bulgogi (marinated beef)"
+],
+[
+"가다",
+"to go"
+],
+[
+"갔어요",
+"went"
+],
+[
+"오늘도",
+"today too"
+],
+[
+"그런데",
+"but"
+],
+[
+"있었어요",
+"was (there)"
+],
+[
+"일하다",
+"to work"
+],
+[
+"-랑",
+"with"
+],
+[
+"너",
+"you (casual)"
+],
+[
+"나",
+"I (casual)"
+],
+[
+"여기서",
+"here, at this place"
+],
+[
+"언니",
+"older sister (of a woman)"
+],
+[
+"누나",
+"older sister (of a man)"
+],
+[
+"인사하다",
+"to greet, to say hello"
+],
+[
+"-한테",
+"to (a person)"
+],
+[
+"-도",
+"too, also"
+]
+],
+"p": [
+{
+"e": "N을/를 좋아해요 / 싫어해요 (like / hate)",
+"s": "(요코가) 햄버거를 싫어해요.",
+"r": 1
+},
+{
+"e": "N에 갔어요 (went to N)",
+"s": "(제리가) 오늘도 맥도날드에 갔어요.",
+"r": 2
+},
+{
+"e": "N에 N이/가 있었어요 (N was at a place)",
+"s": "그런데 (오늘) 맥도날드에 요코가 있었어요.",
+"r": 2
+},
+{
+"e": "N(이)랑 (with N)",
+"s": "요코가 레이디 가가랑 일요일에 맥도날드에서 일해요.",
+"r": 3
+}
+]
+},
+"너 이 버스 타? 1": {
+"s": [
+[
+"제리가 보통 동생이랑 버스로 학교에 가요.",
+"Jerry usually goes to school by bus with his younger sibling.",
+"Jerry usually, with his younger sibling, goes to school by bus."
+],
+[
+"(제리가) 보통 버스에서 음악을 들어요.",
+"He usually listens to music on the bus."
+],
+[
+"“어? 너 이 버스(를) 타?”",
+"Jerry: \"Oh? Do you take this bus?\"",
+"Jerry: \"Huh? You take this bus?\""
+],
+[
+"“어. 나 이 버스 타. 너도 이 버스 타?”",
+"Yoko: \"Yeah, I take this bus. Do you take it too?\"",
+"Yoko: \"Yeah. I take this bus. You take this bus too?\""
+],
+[
+"“어. 나도 이 버스 타”",
+"Jerry: \"Yeah. I take this bus too.\""
+],
+[
+"오늘 버스에 요코가 있었어요.",
+"Yoko was on the bus today.",
+"Today, on the bus, there was Yoko."
+],
+[
+"제리가 오늘은 버스에서 음악을 안 들었어요.",
+"Today, Jerry didn't listen to music on the bus."
+],
+[
+"(제리가) 요코랑 이야기했어요.",
+"He talked with Yoko."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"동생",
+"younger sibling"
+],
+[
+"-이랑",
+"with"
+],
+[
+"버스로",
+"by bus"
+],
+[
+"학교",
+"school"
+],
+[
+"버스에서",
+"on the bus"
+],
+[
+"음악",
+"music"
+],
+[
+"듣다",
+"to listen"
+],
+[
+"들어요",
+"listens"
+],
+[
+"안 들었어요",
+"didn't listen"
+],
+[
+"어?",
+"huh? oh?"
+],
+[
+"너",
+"you (casual)"
+],
+[
+"나",
+"I (casual)"
+],
+[
+"이 버스",
+"this bus"
+],
+[
+"타다",
+"to take (a bus), to ride"
+],
+[
+"타?",
+"do you take? (casual)"
+],
+[
+"어",
+"yeah (casual)"
+],
+[
+"-도",
+"too, also"
+],
+[
+"오늘은",
+"today (at least)"
+],
+[
+"있었어요",
+"was (there)"
+],
+[
+"이야기하다",
+"to talk"
+]
+],
+"p": [
+{
+"e": "N(으)로 (by ~)",
+"s": "제리가 보통 동생이랑 버스로 학교에 가요.",
+"r": 1
+},
+{
+"e": "반말: 타? / 어, 타 (casual: Do you take…? / Yeah, I take…)",
+"s": "어. 나도 이 버스 타",
+"r": 1
+},
+{
+"e": "안 + verb (didn't ~)",
+"s": "제리가 오늘은 버스에서 음악을 안 들었어요.",
+"r": 1
+},
+{
+"e": "N(이)랑 이야기했어요 (talked with N)",
+"s": "(제리가) 요코랑 이야기했어요.",
+"v": "F0UEYuF6ngw",
+"t": "S003-1 내가 매일 아침에 버스에서 음악을 듣잖아",
+"ev": "그냥 요코랑 이야기했어요."
+}
+]
+},
+"제리의 강아지와 고양이 1": {
+"s": [
+[
+"제리가 강아지가 있어요.",
+"Jerry has a dog.",
+"For Jerry, there is a dog."
+],
+[
+"그 강아지가 진짜 커요.",
+"That dog is really big."
+],
+[
+"제리가 고양이가 있어요.",
+"Jerry has a cat.",
+"For Jerry, there is a cat."
+],
+[
+"그 고양이가 진짜 작아요.",
+"That cat is really small."
+],
+[
+"‘강아지하고 고양이’가 항상 싸워요.",
+"The dog and the cat always fight."
+],
+[
+"오늘도 싸웠어요.",
+"They fought today, too.",
+"Today too, they fought."
+],
+[
+"제리가 동생이 있어요.",
+"Jerry has a younger sibling."
+],
+[
+"제리가 남동생이 있어요.",
+"Jerry has a younger brother."
+],
+[
+"제리가 여동생도 있어요.",
+"Jerry has a younger sister, too."
+],
+[
+"제리 남동생은 커요.",
+"Jerry's younger brother is big."
+],
+[
+"제리 여동생은 작아요.",
+"Jerry's younger sister is small."
+],
+[
+"남동생하고 여동생이 항상 싸워요.",
+"His younger brother and sister always fight."
+],
+[
+"오늘도 싸웠어요.",
+"They fought today, too.",
+"Today too, they fought."
+]
+],
+"w": [
+[
+"강아지",
+"dog, puppy"
+],
+[
+"고양이",
+"cat"
+],
+[
+"있어요",
+"has, there is"
+],
+[
+"그",
+"that, the"
+],
+[
+"진짜",
+"really"
+],
+[
+"크다 / 커요",
+"to be big / is big"
+],
+[
+"작다 / 작아요",
+"to be small / is small"
+],
+[
+"-하고",
+"and"
+],
+[
+"항상",
+"always"
+],
+[
+"싸우다",
+"to fight"
+],
+[
+"싸웠어요",
+"fought"
+],
+[
+"오늘도",
+"today too"
+],
+[
+"동생",
+"younger sibling"
+],
+[
+"남동생",
+"younger brother"
+],
+[
+"여동생",
+"younger sister"
+],
+[
+"-도",
+"too, also"
+],
+[
+"제리 남동생",
+"Jerry's younger brother"
+]
+],
+"p": [
+{
+"e": "N이/가 N이/가 있어요 (someone has N)",
+"s": "제리가 강아지가 있어요.",
+"r": 1
+},
+{
+"e": "그 N (that N, the N)",
+"s": "그 강아지가 진짜 커요.",
+"r": 1
+},
+{
+"e": "A하고 B (A and B)",
+"s": "남동생하고 여동생이 항상 싸워요.",
+"r": 1
+},
+{
+"e": "오늘도 (today too)",
+"s": "오늘도 싸웠어요.",
+"r": 1
+}
+]
+},
+"강아지 한 마리, 고양이 한 마리 1": {
+"s": [
+[
+"제리가 강아지가 한 마리 있어요.",
+"Jerry has one dog.",
+"For Jerry, there is one dog."
+],
+[
+"그 강아지가 진짜 무거워요.",
+"That dog is really heavy."
+],
+[
+"제리가 고양이도 한 마리 있어요.",
+"Jerry has one cat, too.",
+"For Jerry, there is one cat too."
+],
+[
+"그 고양이가 진짜 가벼워요.",
+"That cat is really light."
+],
+[
+"강아지하고 고양이가 항상 같이 놀아요.",
+"The dog and the cat always play together."
+],
+[
+"오늘도 같이 놀았어요.",
+"They played together today, too.",
+"Today too, they played together."
+],
+[
+"제리가 동생이 두 명 있어요.",
+"Jerry has two younger siblings.",
+"For Jerry, there are two younger siblings."
+],
+[
+"제리가 남동생이 한 명 있어요.",
+"Jerry has one younger brother."
+],
+[
+"제리가 여동생도 한 명 있어요.",
+"Jerry has one younger sister, too."
+],
+[
+"남동생하고 여동생이 같이 안 놀아요.",
+"His younger brother and sister don't play together."
+],
+[
+"오늘도 같이 안 놀았어요.",
+"They didn't play together today, either.",
+"Today too, they didn't play together."
+]
+],
+"w": [
+[
+"마리",
+"counter for animals"
+],
+[
+"명",
+"counter for people"
+],
+[
+"한",
+"one"
+],
+[
+"두",
+"two"
+],
+[
+"무겁다 / 무거워요",
+"to be heavy / is heavy"
+],
+[
+"가볍다 / 가벼워요",
+"to be light / is light"
+],
+[
+"그",
+"that, the"
+],
+[
+"진짜",
+"really"
+],
+[
+"-도",
+"too, also"
+],
+[
+"-하고",
+"and"
+],
+[
+"항상",
+"always"
+],
+[
+"같이",
+"together"
+],
+[
+"놀다",
+"to play, to hang out"
+],
+[
+"놀았어요",
+"played"
+],
+[
+"안 놀아요",
+"don't play"
+],
+[
+"오늘도",
+"today too"
+],
+[
+"동생",
+"younger sibling"
+],
+[
+"남동생",
+"younger brother"
+],
+[
+"여동생",
+"younger sister"
+]
+],
+"p": [
+{
+"e": "[숫자] 마리 (counting animals)",
+"s": "제리가 강아지가 한 마리 있어요.",
+"r": 1
+},
+{
+"e": "[숫자] 명 (counting people)",
+"s": "제리가 동생이 두 명 있어요.",
+"r": 1
+},
+{
+"e": "같이 놀아요 (play together)",
+"s": "강아지하고 고양이가 항상 같이 놀아요.",
+"r": 1
+},
+{
+"e": "같이 안 놀았어요 (didn't play together)",
+"s": "오늘도 같이 안 놀았어요.",
+"r": 1
+}
+]
+},
+"제리가 배가 아팠어요 1": {
+"s": [
+[
+"제리가 학교에서 물을 많이 마셨어요.",
+"Jerry drank a lot of water at school."
+],
+[
+"(제리가) 물을 두 잔 마셨어요.",
+"He drank two glasses of water."
+],
+[
+"(제리가) 빵도 먹었어요.",
+"He ate bread, too."
+],
+[
+"(제리가) 빵을 네 개 먹었어요.",
+"He ate four pieces of bread.",
+"Bread, he ate four of them."
+],
+[
+"그런데 (제리가) 배가 아팠어요.",
+"But then he had a stomachache.",
+"But (Jerry's) stomach hurt."
+],
+[
+"그래서 (제리가) 학교에서도 화장실에 갔어요.",
+"So he went to the bathroom even at school.",
+"So (Jerry) at school too went to the bathroom."
+],
+[
+"(제리가) 화장실에 세 번 갔어요.",
+"He went to the bathroom three times."
+]
+],
+"w": [
+[
+"학교에서",
+"at school"
+],
+[
+"물",
+"water"
+],
+[
+"많이",
+"a lot"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"마셨어요",
+"drank"
+],
+[
+"잔",
+"counter for cups, glasses"
+],
+[
+"두",
+"two"
+],
+[
+"빵",
+"bread"
+],
+[
+"-도",
+"too, also"
+],
+[
+"먹었어요",
+"ate"
+],
+[
+"개",
+"counter for things"
+],
+[
+"네",
+"four"
+],
+[
+"그런데",
+"but"
+],
+[
+"배",
+"stomach, belly"
+],
+[
+"배가 아프다",
+"to have a stomachache"
+],
+[
+"아팠어요",
+"hurt"
+],
+[
+"그래서",
+"so"
+],
+[
+"-에서도",
+"also at, even at"
+],
+[
+"화장실",
+"bathroom"
+],
+[
+"갔어요",
+"went"
+],
+[
+"번",
+"times"
+],
+[
+"세",
+"three"
+]
+],
+"p": [
+{
+"e": "[숫자] 잔 마셨어요 (drank ~ cups/glasses)",
+"s": "(제리가) 물을 두 잔 마셨어요.",
+"v": "t4aILpXaFOU",
+"t": "S035 제리가 매일 15번 버스를 타고 학교에 가요",
+"ev": "제가 시험 때문에 3일 동안 커피를 매일 5잔 마셨어요."
+},
+{
+"e": "[숫자] 개 먹었어요 (ate ~ pieces)",
+"s": "(제리가) 빵을 네 개 먹었어요.",
+"v": "2XZJMZI9C2M",
+"t": "티나가 몇 시에 일어났어요",
+"ev": "티나가 토스트를 다섯 개 먹었어요."
+},
+{
+"e": "배가 아팠어요 (had a stomachache)",
+"s": "그런데 (제리가) 배가 아팠어요.",
+"v": "rztKRwsQdZw",
+"t": "제리가 주로 8시에 학교에 가요",
+"ev": "그런데 오늘 아침에 배가 아팠어요."
+},
+{
+"e": "화장실에 [숫자] 번 갔어요 (went to the bathroom ~ times)",
+"s": "(제리가) 화장실에 세 번 갔어요.",
+"v": "jede514O3Yg",
+"t": "아, 배 아파",
+"ev": "티나가 오늘 아침에 화장실에 세 번 갔어요."
+}
+]
+},
+"날씨가 좋으면 1": {
+"s": [
+[
+"제리가 보통 여섯(6)시에 일어나요.",
+"Jerry usually gets up at six."
+],
+[
+"날씨가 좋으면 밖에서 요가를 해요.",
+"If the weather is nice, he does yoga outside."
+],
+[
+"그런데 날씨가 안 좋으면 집에서 요가를 해요.",
+"But if the weather is bad, he does yoga at home.",
+"But if the weather is not good, he does yoga at home."
+],
+[
+"그리고 일곱(7)시에 아침(을) 먹어요.",
+"And he eats breakfast at seven."
+],
+[
+"보통 아침에 떡볶이를 먹어요.",
+"He usually eats tteokbokki for breakfast.",
+"Usually in the morning, he eats tteokbokki."
+],
+[
+"그런데 떡볶이가 없으면 (제리가) 삼겹살을 먹어요.",
+"But if there's no tteokbokki, he eats pork belly.",
+"But if tteokbokki doesn't exist, (Jerry) eats pork belly."
+],
+[
+"제리가 주로 8시에 학교에 가요.",
+"Jerry usually goes to school at eight."
+],
+[
+"비가 오면 아빠 차로 학교에 가요.",
+"If it rains, he goes to school in his dad's car.",
+"If rain comes, he goes to school by dad's car."
+],
+[
+"비가 안 오면 탱크로 학교에 가요.",
+"If it doesn't rain, he goes to school in a tank.",
+"If rain doesn't come, he goes to school by tank."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"주로",
+"mostly, usually"
+],
+[
+"여섯 시",
+"six o'clock"
+],
+[
+"일어나다",
+"to get up"
+],
+[
+"날씨",
+"weather"
+],
+[
+"좋다",
+"to be good, nice"
+],
+[
+"좋으면",
+"if it's good"
+],
+[
+"안 좋으면",
+"if it's not good"
+],
+[
+"밖에서",
+"outside"
+],
+[
+"집에서",
+"at home"
+],
+[
+"요가(를) 하다",
+"to do yoga"
+],
+[
+"그리고",
+"and"
+],
+[
+"일곱 시",
+"seven o'clock"
+],
+[
+"아침",
+"breakfast; morning"
+],
+[
+"떡볶이",
+"tteokbokki (spicy rice cakes)"
+],
+[
+"없다",
+"to not exist, to not have"
+],
+[
+"없으면",
+"if there isn't"
+],
+[
+"삼겹살",
+"pork belly"
+],
+[
+"학교",
+"school"
+],
+[
+"비",
+"rain"
+],
+[
+"비가 오다",
+"to rain"
+],
+[
+"오면",
+"if (it) comes"
+],
+[
+"아빠 차",
+"dad's car"
+],
+[
+"-(으)로",
+"by (means)"
+],
+[
+"탱크",
+"tank"
+]
+],
+"p": [
+{
+"e": "날씨가 좋으면 (if the weather is nice)",
+"s": "날씨가 좋으면 밖에서 요가를 해요.",
+"r": 1
+},
+{
+"e": "N이/가 없으면 (if there's no N)",
+"s": "그런데 떡볶이가 없으면 (제리가) 삼겹살을 먹어요.",
+"r": 1
+},
+{
+"e": "비가 오면 (if it rains)",
+"s": "비가 오면 아빠 차로 학교에 가요.",
+"r": 1
+},
+{
+"e": "N(으)로 (by ~)",
+"s": "비가 안 오면 탱크로 학교에 가요.",
+"r": 1
+}
+]
+},
+"어제는 밖에서, 오늘은 집에서 1": {
+"s": [
+[
+"제리가 어제 여섯(6)시에 일어났어요.",
+"Jerry got up at six yesterday."
+],
+[
+"어제 날씨가 좋아서 제리가 밖에서 요가를 했어요.",
+"The weather was nice yesterday, so Jerry did yoga outside.",
+"Yesterday, because the weather was nice, Jerry did yoga outside."
+],
+[
+"그런데 오늘은 날씨가 안 좋아서 집에서 요가를 했어요.",
+"But today the weather wasn't nice, so he did yoga at home.",
+"But today, because the weather is not good, he did yoga at home."
+],
+[
+"제리가 어제 아침에 떡볶이를 먹었어요.",
+"Jerry ate tteokbokki yesterday morning."
+],
+[
+"그런데 오늘 아침에는 떡볶이가 없어서 삼겹살을 먹었어요.",
+"But this morning there was no tteokbokki, so he ate pork belly.",
+"But this morning, because tteokbokki didn't exist, he ate pork belly."
+],
+[
+"오늘 비가 와서 제리가 아빠 차로 학교에 갔어요.",
+"It rained today, so Jerry went to school in his dad's car.",
+"Today, because rain came, Jerry went to school by dad's car."
+],
+[
+"어제는 비가 안 와서 탱크로 학교에 갔어요.",
+"Yesterday it didn't rain, so he went to school in a tank.",
+"Yesterday, because rain didn't come, he went to school by tank."
+]
+],
+"w": [
+[
+"어제",
+"yesterday"
+],
+[
+"오늘",
+"today"
+],
+[
+"일어났어요",
+"got up"
+],
+[
+"날씨",
+"weather"
+],
+[
+"좋아서",
+"because it was nice"
+],
+[
+"안 좋아서",
+"because it wasn't nice"
+],
+[
+"밖에서",
+"outside"
+],
+[
+"집에서",
+"at home"
+],
+[
+"요가를 했어요",
+"did yoga"
+],
+[
+"아침에",
+"in the morning"
+],
+[
+"떡볶이",
+"tteokbokki (spicy rice cakes)"
+],
+[
+"먹었어요",
+"ate"
+],
+[
+"없어서",
+"because there wasn't"
+],
+[
+"삼겹살",
+"pork belly"
+],
+[
+"비가 와서",
+"because it rained"
+],
+[
+"비가 안 와서",
+"because it didn't rain"
+],
+[
+"아빠 차로",
+"by dad's car"
+],
+[
+"탱크로",
+"by tank"
+],
+[
+"학교에 갔어요",
+"went to school"
+],
+[
+"그런데",
+"but"
+],
+[
+"-은/는",
+"as for (contrast)"
+]
+],
+"p": [
+{
+"e": "날씨가 좋아서 (because the weather was nice)",
+"s": "어제 날씨가 좋아서 제리가 밖에서 요가를 했어요.",
+"r": 1
+},
+{
+"e": "N이/가 없어서 (because there was no N)",
+"s": "그런데 오늘 아침에는 떡볶이가 없어서 삼겹살을 먹었어요.",
+"r": 1
+},
+{
+"e": "비가 와서 / 안 와서 (because it rained / didn't rain)",
+"s": "오늘 비가 와서 제리가 아빠 차로 학교에 갔어요.",
+"r": 1
+}
+]
+},
+"제리의 지각 1": {
+"s": [
+[
+"제리가 주로 여덟(8)시에 학교에 가요.",
+"Jerry usually goes to school at eight."
+],
+[
+"주로 버스(를) 타고 학교에 가요.",
+"He usually goes to school by bus.",
+"He usually rides the bus and goes to school."
+],
+[
+"그리고 보통 8시 반에 학교에 도착해요.",
+"And he usually gets to school at 8:30."
+],
+[
+"그런데 오늘 아침에 배가 많이 아팠어요.",
+"But this morning he had a bad stomachache.",
+"But this morning, his stomach hurt a lot."
+],
+[
+"그래서 (제리가) 화장실에 네 번 갔어요.",
+"So he went to the bathroom four times."
+],
+[
+"그래서 시간이 없었어요.",
+"So he didn't have enough time.",
+"So there was no time."
+],
+[
+"그래서 택시를 탔어요.",
+"So he took a taxi."
+],
+[
+"8시50분에 택시를 탔어요.",
+"He took a taxi at 8:50."
+],
+[
+"9시 5분에 학교에 도착했어요.",
+"He arrived at school at 9:05."
+]
+],
+"w": [
+[
+"주로",
+"mostly, usually"
+],
+[
+"보통",
+"usually"
+],
+[
+"여덟 시",
+"eight o'clock"
+],
+[
+"학교",
+"school"
+],
+[
+"버스(를) 타고",
+"by bus"
+],
+[
+"타다",
+"to ride, to take (a bus, taxi)"
+],
+[
+"탔어요",
+"took, rode"
+],
+[
+"반",
+"half (8시 반 = 8:30)"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"도착했어요",
+"arrived"
+],
+[
+"그런데",
+"but"
+],
+[
+"아침",
+"morning"
+],
+[
+"배가 아프다",
+"to have a stomachache"
+],
+[
+"많이",
+"a lot"
+],
+[
+"그래서",
+"so"
+],
+[
+"화장실",
+"bathroom, restroom"
+],
+[
+"네 번",
+"four times"
+],
+[
+"시간이 없다",
+"to have no time"
+],
+[
+"택시",
+"taxi"
+],
+[
+"분",
+"minute(s)"
+]
+],
+"p": [
+{
+"e": "N(을/를) 타고 (by bus, by taxi …)",
+"s": "주로 버스(를) 타고 학교에 가요.",
+"r": 1
+},
+{
+"e": "배가 아팠어요 (had a stomachache)",
+"s": "그런데 오늘 아침에 배가 많이 아팠어요.",
+"r": 1
+},
+{
+"e": "시간이 없다 (to have no time)",
+"s": "그래서 시간이 없었어요.",
+"r": 1
+},
+{
+"e": "N시 N분에 도착했어요 (arrived at ~:~)",
+"s": "9시 5분에 학교에 도착했어요.",
+"r": 1
+}
+]
+},
+"제리의 피곤한 하루 1": {
+"s": [
+[
+"보통 제리가 4시에 학교가 끝나요.",
+"Jerry's school usually ends at four.",
+"Usually, for Jerry, school ends at four."
+],
+[
+"오늘도 4시에 학교가 끝났어요.",
+"Today, too, school ended at four."
+],
+[
+"보통 제리가 4시 반에 집에 도착해요.",
+"Jerry usually gets home at 4:30."
+],
+[
+"그런데 오늘은 친구들하고 축구를 했어요.",
+"But today he played soccer with his friends."
+],
+[
+"그래서 집에 6시에 왔어요.",
+"So he came home at six."
+],
+[
+"제리가 보통 9시부터 10시까지 넷플릭스를 봐요.",
+"Jerry usually watches Netflix from nine to ten."
+],
+[
+"그런데 오늘은 피곤했어요.",
+"But today he was tired."
+],
+[
+"그래서 넷플릭스를 안 봤어요.",
+"So he didn't watch Netflix."
+],
+[
+"그냥 8시에 잤어요.",
+"He just went to bed at eight.",
+"He just slept at eight."
+]
+],
+"w": [
+[
+"보통",
+"usually"
+],
+[
+"학교가 끝나다",
+"school ends"
+],
+[
+"끝나다",
+"to end, to finish"
+],
+[
+"끝났어요",
+"ended"
+],
+[
+"오늘도",
+"today, too"
+],
+[
+"반",
+"half (4시 반 = 4:30)"
+],
+[
+"집에 도착하다",
+"to get home"
+],
+[
+"그런데",
+"but"
+],
+[
+"오늘은",
+"today (unlike usual)"
+],
+[
+"친구들",
+"friends"
+],
+[
+"-하고",
+"with"
+],
+[
+"축구(를) 하다",
+"to play soccer"
+],
+[
+"그래서",
+"so"
+],
+[
+"집에 오다",
+"to come home"
+],
+[
+"-부터 -까지",
+"from ~ to ~"
+],
+[
+"넷플릭스",
+"Netflix"
+],
+[
+"보다",
+"to watch"
+],
+[
+"피곤하다",
+"to be tired"
+],
+[
+"안 봤어요",
+"didn't watch"
+],
+[
+"그냥",
+"just"
+],
+[
+"자다",
+"to sleep, to go to bed"
+]
+],
+"p": [
+{
+"e": "보통 ~ / 그런데 오늘은 ~ (usually ~ / but today ~)",
+"s": "그런데 오늘은 친구들하고 축구를 했어요.",
+"v": "8FCa-GB_Qc4",
+"t": "민수가 지금 서울에 살아요 전에는 부산에 살았어요",
+"ev": "제리가 보통 아침을 안 먹어요. 그런데 오늘은 먹었어요."
+},
+{
+"e": "N부터 N까지 (from ~ to ~)",
+"s": "제리가 보통 9시부터 10시까지 넷플릭스를 봐요.",
+"v": "8FCa-GB_Qc4",
+"t": "민수가 지금 서울에 살아요 전에는 부산에 살았어요",
+"ev": "제리가 월요일부터 금요일까지 학교에 가요."
+},
+{
+"e": "축구(를) 하다 (to play soccer)",
+"s": "그런데 오늘은 친구들하고 축구를 했어요.",
+"v": "kP6PqxpOmfA",
+"t": "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요.",
+"ev": "옷이 다 젖어서 옷을 벗고 축구를 했어요."
+},
+{
+"e": "피곤하다 (to be tired)",
+"s": "그런데 오늘은 피곤했어요.",
+"v": "zsbY6KNjdhg",
+"t": "F004  거든요  잖아요 존댓말",
+"ev": "제가 보통 7시에 일어나거든요. 근데 오늘은 피곤해서 8시에 일어났어요."
+}
+]
+},
+"사냥개들 시즌 2 1": {
+"s": [
+[
+"오늘(은) 수요일이에요.",
+"Today is Wednesday."
+],
+[
+"월요일에 넷플릭스에 사냥개들 시즌 2가 나왔어요.",
+"Season 2 of Bloodhounds came out on Netflix on Monday.",
+"On Monday, on Netflix, Bloodhounds Season 2 came out."
+],
+[
+"그런데 제리가 월요일에 바빴어요.",
+"But Jerry was busy on Monday."
+],
+[
+"그래서 화요일에 봤어요.",
+"So he watched it on Tuesday."
+],
+[
+"너무 재미있어서 4화까지 봤어요.",
+"It was so good that he watched up to episode 4.",
+"It was so fun, so he watched until episode 4."
+],
+[
+"너무 재미있어서 새벽 2시까지 봤어요.",
+"It was so good that he watched until 2 a.m.",
+"It was so fun, so he watched until 2 in the early morning."
+],
+[
+"그래서 늦게 잤어요.",
+"So he went to bed late."
+],
+[
+"제리가 보통 오전에만 커피를 마셔요.",
+"Jerry usually drinks coffee only in the morning.",
+"Jerry usually, only in the morning, drinks coffee."
+],
+[
+"오후에는 커피를 안 마셔요.",
+"He doesn't drink coffee in the afternoon."
+],
+[
+"그런데 어젯밤에 늦게까지 넷플릭스를 봐서 오늘 오후에 너무 졸렸어요.",
+"But he watched Netflix late last night, so he was really sleepy this afternoon.",
+"But because he watched Netflix until late last night, this afternoon he was so sleepy."
+],
+[
+"그래서 오후에도 커피를 마셨어요.",
+"So he drank coffee in the afternoon, too."
+]
+],
+"w": [
+[
+"수요일",
+"Wednesday"
+],
+[
+"월요일",
+"Monday"
+],
+[
+"화요일",
+"Tuesday"
+],
+[
+"넷플릭스에 나오다",
+"to come out on Netflix"
+],
+[
+"사냥개들",
+"Bloodhounds (lit. hunting dogs)"
+],
+[
+"시즌",
+"season"
+],
+[
+"바쁘다",
+"to be busy"
+],
+[
+"바빴어요",
+"was busy"
+],
+[
+"너무",
+"so, too"
+],
+[
+"재미있다",
+"to be fun, interesting"
+],
+[
+"-아/어서",
+"so, because"
+],
+[
+"N화",
+"episode N"
+],
+[
+"-까지",
+"until, up to"
+],
+[
+"새벽",
+"early morning (after midnight)"
+],
+[
+"늦게",
+"late"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"오전",
+"morning (a.m.)"
+],
+[
+"-만",
+"only"
+],
+[
+"커피",
+"coffee"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"오후",
+"afternoon (p.m.)"
+],
+[
+"어젯밤",
+"last night"
+],
+[
+"늦게까지",
+"until late"
+],
+[
+"졸리다",
+"to be sleepy"
+],
+[
+"졸렸어요",
+"was sleepy"
+],
+[
+"-도",
+"too, also"
+]
+],
+"p": [
+{
+"e": "넷플릭스에 나오다 (to come out on Netflix)",
+"s": "월요일에 넷플릭스에 사냥개들 시즌 2가 나왔어요.",
+"v": "WZqrpOq2pn4",
+"t": "여기요 주문할게요 (Part 2/3)",
+"ev": "민수: 넷플릭스에 새로 나온 드라마인데, 진짜 재미있어. 너 액션 좋아하잖아. 한번 봐 봐. 제리: 그래? 어. 볼게."
+},
+{
+"e": "-아/어서 (so, because)",
+"s": "너무 재미있어서 4화까지 봤어요.",
+"v": "zsbY6KNjdhg",
+"t": "F004  거든요  잖아요 존댓말",
+"ev": "제가 보통 7시에 일어나거든요. 근데 오늘은 피곤해서 8시에 일어났어요."
+},
+{
+"e": "새벽 N시까지 (until N a.m.)",
+"s": "너무 재미있어서 새벽 2시까지 봤어요.",
+"v": "6C2cyqF93mY",
+"t": "토니가 배고프다고 빵집에 가자는 거예요",
+"ev": "제가 어제 새벽 3시까지 공부 하다(가) 잤거든요."
+},
+{
+"e": "늦게까지 (until late)",
+"s": "그런데 어젯밤에 늦게까지 넷플릭스를 봐서 오늘 오후에 너무 졸렸어요.",
+"v": "QnVll_ZWJwM",
+"t": "요코가 오늘 아침에 스터디 카페에 시험을 준비하러 갔어요.",
+"ev": "내일 시험이 있어서 늦게까지 공부했어요."
+}
+]
+},
+"거꾸로 가는 밤 1": {
+"s": [
+[
+"지금 오후 11시예요.",
+"It's 11 p.m. now."
+],
+[
+"민수가 침대에서 자고 있어요.",
+"Minsu is sleeping in the bed."
+],
+[
+"제리는 바닥에서 자고 있어요.",
+"Jerry is sleeping on the floor."
+],
+[
+"지금 오후 10시예요.",
+"It's 10 p.m. now."
+],
+[
+"두 사람이 민수 집에서 맥주를 마시고 있어요.",
+"The two of them are drinking beer at Minsu's place.",
+"The two people are drinking beer at Minsu's house."
+],
+[
+"민수가 테라(를) 마시고 있어요.",
+"Minsu is drinking Terra."
+],
+[
+"제리는 카스(를) 마시고 있어요.",
+"Jerry is drinking Cass."
+],
+[
+"지금 오후 9시예요.",
+"It's 9 p.m. now."
+],
+[
+"두 사람이 길에서 싸우고 있어요.",
+"The two of them are fighting in the street."
+],
+[
+"두 사람이 여자 때문에 싸우고 있어요.",
+"They're fighting over a woman.",
+"The two people are fighting because of a woman."
+],
+[
+"지금 오후 8시 반이에요.",
+"It's 8:30 p.m. now."
+],
+[
+"두 사람이 회를 먹고 있어요.",
+"They're eating hoe (raw fish).",
+"The two people are eating raw fish."
+],
+[
+"두 사람이 소주를 마시고 있어요.",
+"They're drinking soju."
+],
+[
+"두 사람이 싸우고 있어요.",
+"They're fighting."
+],
+[
+"지금 오후 8시예요.",
+"It's 8 p.m. now."
+],
+[
+"두 사람이 회를 먹고 있어요.",
+"They're eating hoe (raw fish).",
+"The two people are eating raw fish."
+],
+[
+"두 사람이 소주를 마시고 있어요.",
+"They're drinking soju."
+],
+[
+"두 사람이 웃고 있어요.",
+"They're laughing."
+],
+[
+"지금 오후 7시 반이에요.",
+"It's 7:30 p.m. now."
+],
+[
+"두 사람이 이야기(를) 하고 있어요.",
+"They're talking."
+],
+[
+"두 사람이 웃으면서 이야기(를) 하고 있어요.",
+"They're talking and laughing.",
+"The two people, while laughing, are talking."
+],
+[
+"두 사람이 이야기(를) 하면서 웃고 있어요.",
+"They're laughing as they talk.",
+"The two people, while talking, are laughing."
+],
+[
+"지금 오후 7시 10분이에요.",
+"It's 7:10 p.m. now."
+],
+[
+"민수가 말하고 있어요.",
+"Minsu is talking."
+],
+[
+"제리가 (민수 말을) 듣고 있어요.",
+"Jerry is listening to Minsu.",
+"Jerry is listening to Minsu's words."
+],
+[
+"지금 오후 7시예요.",
+"It's 7 p.m. now."
+],
+[
+"제리가 울고 있어요.",
+"Jerry is crying."
+],
+[
+"그래서 민수가 제리를 달래고 있어요.",
+"So Minsu is comforting Jerry."
+],
+[
+"“울지 마.”",
+"Minsu: \"Don't cry.\""
+],
+[
+"지금 오후 6시 반이에요.",
+"It's 6:30 p.m. now."
+],
+[
+"민수가 버스에 타고 있어요.",
+"Minsu is getting on the bus."
+],
+[
+"제리가 지하철에 타고 있어요.",
+"Jerry is getting on the subway."
+]
+],
+"w": [
+[
+"지금",
+"now"
+],
+[
+"오후",
+"p.m., afternoon"
+],
+[
+"침대",
+"bed"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"바닥",
+"floor"
+],
+[
+"-고 있어요",
+"is ~ing"
+],
+[
+"두 사람",
+"the two (people)"
+],
+[
+"민수 집",
+"Minsu's house"
+],
+[
+"맥주",
+"beer"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"테라 / 카스",
+"Terra / Cass (Korean beer brands)"
+],
+[
+"길",
+"street"
+],
+[
+"싸우다",
+"to fight"
+],
+[
+"N 때문에",
+"because of N, over N"
+],
+[
+"여자",
+"woman"
+],
+[
+"회",
+"hoe, raw fish"
+],
+[
+"먹다",
+"to eat"
+],
+[
+"소주",
+"soju"
+],
+[
+"웃다",
+"to laugh, to smile"
+],
+[
+"이야기(를) 하다",
+"to talk"
+],
+[
+"-(으)면서",
+"while ~ing"
+],
+[
+"말하다",
+"to talk, to speak"
+],
+[
+"듣다",
+"to listen"
+],
+[
+"말",
+"words, what someone says"
+],
+[
+"울다",
+"to cry"
+],
+[
+"달래다",
+"to comfort"
+],
+[
+"-지 마",
+"don't ~ (casual)"
+],
+[
+"버스에 타다",
+"to get on a bus"
+],
+[
+"지하철",
+"subway"
+]
+],
+"p": [
+{
+"e": "-고 있어요 (is ~ing)",
+"s": "민수가 침대에서 자고 있어요.",
+"r": 1
+},
+{
+"e": "N 때문에 (because of N)",
+"s": "두 사람이 여자 때문에 싸우고 있어요.",
+"r": 2
+},
+{
+"e": "-(으)면서 (while ~ing)",
+"s": "두 사람이 웃으면서 이야기(를) 하고 있어요.",
+"r": 3
+},
+{
+"e": "-지 마 (don't ~)",
+"s": "“울지 마.”",
+"r": 4
+}
+]
+},
+"너 오늘도 게임할 거야? 1": {
+"s": [
+[
+"오늘 토요일이에요.",
+"Today is Saturday."
+],
+[
+"제리가 보통 아침을 7시에 먹어요.",
+"Jerry usually eats breakfast at seven."
+],
+[
+"그런데 오늘은 학교에 안 가서 7시 반에 먹었어요.",
+"But today he doesn't have school, so he ate at 7:30.",
+"But today, because he doesn't go to school, he ate at 7:30."
+],
+[
+"“너 오늘도 게임할 거야?” 엄마가 물었어요.",
+"\"Are you going to play games again today?\" Mom asked."
+],
+[
+"“아니요. 오늘은 게임 안 할 거예요.” 제리가 말했어요.",
+"\"No. I'm not going to play games today,\" Jerry said."
+],
+[
+"“오늘 뭐 할 거야?” 엄마가 물었어요.",
+"\"What are you going to do today?\" Mom asked."
+],
+[
+"“이따가 10시에 민수 집에 갈 거예요.” 제리가 말했어요.",
+"\"Later, at ten, I'm going to Minsu's house,\" Jerry said."
+],
+[
+"“민수 집에서 뭐 할 거야?” 아빠가 물었어요.",
+"\"What are you going to do at Minsu's?\" Dad asked."
+],
+[
+"“공부할 거예요.” 제리가 말했어요.",
+"\"We're going to study,\" Jerry said.",
+"\"I will study,\" Jerry said."
+],
+[
+"“몇 시에 집에 올 거야?” 엄마가 물었어요.",
+"\"What time will you come home?\" Mom asked."
+],
+[
+"“4시에 집에 올 거예요.” 제리가 말했어요.",
+"\"I'll come home at four,\" Jerry said."
+],
+[
+"“그래? 우리는 오늘 등산 갈 거야.” 아빠가 말했어요.",
+"\"Really? We're going hiking today,\" Dad said.",
+"\"Is that so? We, today, will go hiking,\" Dad said."
+],
+[
+"“진짜요? 오늘 진짜 등산 갈 거예요?” 제리가 물었어요.",
+"\"Really? You're really going hiking today?\" Jerry asked."
+],
+[
+"“어. 갈 거야.” 아빠가 말했어요.",
+"\"Yeah. We're going,\" Dad said."
+],
+[
+"“오늘 진짜 추워요.” 제리가 말했어요.",
+"\"It's really cold today,\" Jerry said."
+],
+[
+"“괜찮아. 내복 입을 거야.” 엄마가 말했어요.",
+"\"It's okay. We'll wear thermal underwear,\" Mom said."
+]
+],
+"w": [
+[
+"토요일",
+"Saturday"
+],
+[
+"보통",
+"usually"
+],
+[
+"아침",
+"breakfast, morning"
+],
+[
+"안 가서",
+"because (he) doesn't go"
+],
+[
+"게임하다",
+"to play (video) games"
+],
+[
+"-(으)ㄹ 거예요",
+"will, going to (polite)"
+],
+[
+"-(으)ㄹ 거야",
+"will, going to (casual)"
+],
+[
+"묻다",
+"to ask"
+],
+[
+"물었어요",
+"asked"
+],
+[
+"말하다",
+"to say, to tell"
+],
+[
+"말했어요",
+"said"
+],
+[
+"뭐",
+"what"
+],
+[
+"이따가",
+"later (today)"
+],
+[
+"민수 집",
+"Minsu's house"
+],
+[
+"공부하다",
+"to study"
+],
+[
+"몇 시에",
+"at what time"
+],
+[
+"집에 오다",
+"to come home"
+],
+[
+"그래?",
+"Really? / Is that so?"
+],
+[
+"우리",
+"we"
+],
+[
+"등산(을) 가다",
+"to go hiking"
+],
+[
+"진짜",
+"really"
+],
+[
+"어",
+"yeah (casual)"
+],
+[
+"춥다",
+"to be cold"
+],
+[
+"괜찮아",
+"it's okay"
+],
+[
+"내복",
+"thermal underwear"
+],
+[
+"입다",
+"to wear"
+]
+],
+"p": [
+{
+"e": "-(으)ㄹ 거예요 (will, polite)",
+"s": "“이따가 10시에 민수 집에 갈 거예요.” 제리가 말했어요.",
+"r": 1
+},
+{
+"e": "-(으)ㄹ 거야 (will, casual)",
+"s": "“그래? 우리는 오늘 등산 갈 거야.” 아빠가 말했어요.",
+"r": 2
+},
+{
+"e": "“…” 물었어요 (… asked)",
+"s": "“너 오늘도 게임할 거야?” 엄마가 물었어요.",
+"v": "59w1dyTxdqg",
+"t": "제리가  내일 롯데월드에 가자고 했어요",
+"ev": "제리가 \"언제 돌아와?\"라고 물었어요."
+},
+{
+"e": "보통 ~ / 그런데 오늘은 ~ (usually ~ / but today ~)",
+"s": "그런데 오늘은 학교에 안 가서 7시 반에 먹었어요.",
+"v": "8FCa-GB_Qc4",
+"t": "민수가 지금 서울에 살아요 전에는 부산에 살았어요",
+"ev": "제리가 보통 아침을 안 먹어요. 그런데 오늘은 먹었어요."
+}
+]
+},
+"티나의 로봇 청소기 1": {
+"s": [
+[
+"청소를 하려고 하는데 슬리퍼가 안 보였어요.",
+"She was about to clean, but she couldn't find her slippers.",
+"She was going to clean, but the slippers couldn't be seen."
+],
+[
+"그래서 그냥 맨발로 했어요.",
+"So she just did it barefoot.",
+"So she just did it with bare feet."
+],
+[
+"(진공)청소기로 구석구석 청소를 했어요.",
+"She vacuumed every corner.",
+"With the vacuum cleaner, she cleaned every nook and corner."
+],
+[
+"40분 정도 걸렸어요.",
+"It took about 40 minutes."
+],
+[
+"허리가 아팠어요.",
+"Her back hurt."
+],
+[
+"티나가 로봇 청소기를 사야겠다고 생각했어요.",
+"Tina thought she should buy a robot vacuum.",
+"Tina thought, \"I should buy a robot vacuum.\""
+],
+[
+"친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.",
+"A friend bought a robot vacuum and said it was really convenient.",
+"A friend bought a robot vacuum, and said that it's so convenient."
+]
+],
+"w": [
+[
+"청소(를) 하다",
+"to clean"
+],
+[
+"-(으)려고 하다",
+"to be about to, to plan to"
+],
+[
+"-(으)려고 하는데",
+"was about to ~, but"
+],
+[
+"슬리퍼",
+"slippers"
+],
+[
+"보이다",
+"to be seen"
+],
+[
+"안 보였어요",
+"couldn't see (couldn't find)"
+],
+[
+"그래서",
+"so"
+],
+[
+"그냥",
+"just"
+],
+[
+"맨발",
+"bare feet"
+],
+[
+"-(으)로",
+"with, by"
+],
+[
+"(진공)청소기",
+"vacuum cleaner"
+],
+[
+"구석구석",
+"every corner, every nook"
+],
+[
+"분",
+"minute(s)"
+],
+[
+"정도",
+"about"
+],
+[
+"걸리다",
+"to take (time)"
+],
+[
+"허리",
+"lower back"
+],
+[
+"아프다",
+"to hurt"
+],
+[
+"로봇 청소기",
+"robot vacuum"
+],
+[
+"사다",
+"to buy"
+],
+[
+"-아/어야겠다",
+"should, had better"
+],
+[
+"생각하다",
+"to think"
+],
+[
+"친구",
+"friend"
+],
+[
+"편하다",
+"to be convenient, comfortable"
+],
+[
+"-다고 하다",
+"to say that ~"
+]
+],
+"p": [
+{
+"e": "-(으)려고 하는데 (was about to ~, but)",
+"s": "청소를 하려고 하는데 슬리퍼가 안 보였어요.",
+"v": "rsnrmAJMlP0",
+"t": "키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구",
+"ev": "어쨌든 키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구."
+},
+{
+"e": "-아/어야겠다 (I should ~)",
+"s": "티나가 로봇 청소기를 사야겠다고 생각했어요.",
+"v": "FlwgbeQA-Eg",
+"t": "맞아, 그래도 여기가 맛있긴 해",
+"ev": "편의점이든지 카페든지 빨리 알바 시작해야겠다.”"
+},
+{
+"e": "A-다고 했어요 (said that ~)",
+"s": "친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.",
+"v": "qo-JE7awjIY",
+"t": "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요",
+"ev": "손님이 처음에는 화를 냈어요. 그렇지만 미나가 너무 열심히 사과를 해서 그냥 웃으면서 괜찮다고 했어요."
+},
+{
+"e": "N 정도 걸렸어요 (took about N)",
+"s": "40분 정도 걸렸어요."
+}
+]
 }
 };

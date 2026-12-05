@@ -1013,6 +1013,532 @@ var EPISODES = [
 그래서 민지가 기분이 좋았어요.
 `,
   },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #2 (11–27) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "맥도날드에서 만난 요코", level: "Beginner 1", episode: 1, title: "",
+    en: "Meeting Yoko at McDonald's",
+    date: "2026-12-06",
+    images: ["g1-02-1.jpg", "g1-02-2.jpg", "g1-02-3.jpg", "g1-02-4.jpg", "g1-02-5.jpg", "g1-02-6.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/vaacbII9KK4", "https://youtu.be/KOGGMMWlXdo", "https://youtu.be/DfhUcsQuL-E"],
+    target: {
+      title: "N-이에요/예요 / N-이/가 아니에요",
+      banmal: "N-이야/야 / N-이/가 아니야",
+      note: "-이에요/예요 means \"am / is / are\" after a noun (-이에요 after a consonant, -예요 after a vowel). N-이/가 아니에요 means \"is not N.\"",
+      examples: [
+        ["요코가 비건이에요.", "Yoko is vegan."],
+        ["제리는 비건(이) 아니에요.", "Jerry is not vegan."],
+      ],
+    },
+    text: `
+제리가 미국 사람이에요.
+제리가 한국 사람 아니에요.
+요코가 일본 사람이에요.
+요코가 한국 사람 아니에요.
+
+[그림]
+
+요코가 비건이에요.
+(요코가) 햄버거를 안 좋아해요.
+(요코가) 햄버거를 싫어해요.
+(요코가) 김밥을 좋아해요.
+
+[그림]
+
+제리는 비건(이) 아니에요.
+햄버거를 좋아해요.
+많이 좋아해요.
+진짜 좋아해요.
+그래서 (제리가) 매일 햄버거를 먹어요.
+
+[그림]
+
+(제리가) 매일 맥도날드에서 햄버거를 먹어요.
+토요일에 치즈 버거를 먹어요.
+일요일에 불고기 버거를 먹어요.
+
+[그림]
+
+제리가 매일 맥도날드에 가요.
+(제리가) 오늘도 맥도날드에 갔어요.
+
+[그림]
+
+그런데 (오늘) 맥도날드에 요코가 있었어요.
+요코가 레이디 가가랑 일요일에 맥도날드에서 일해요.
+“어? 너 여기서 뭐 해?”
+“나 여기서 일해”
+맥도날드에 요코 언니도 있었어요.
+“누나, 안녕하세요~”
+제리가 요코 언니한테 인사했어요.
+“어, 안녕~”
+요코 언니도 제리한테 인사했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #3 (28–34) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "너 이 버스 타?", level: "Beginner 1", episode: 1, title: "",
+    en: "Do You Take This Bus?",
+    date: "2026-12-06",
+    images: ["g1-03-1.jpg", "g1-03-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/QvcqGIyoKEw"],
+    target: {
+      title: "N(으)로 / N(이)랑",
+      note: "N(으)로 tells how you go: 버스로 = by bus. N(이)랑 means \"with N.\"",
+      examples: [
+        ["제리가 보통 동생이랑 버스로 학교에 가요.", "Jerry usually goes to school by bus with his younger sibling."],
+        ["(제리가) 요코랑 이야기했어요.", "Jerry talked with Yoko."],
+      ],
+    },
+    text: `
+제리가 보통 동생이랑 버스로 학교에 가요.
+(제리가) 보통 버스에서 음악을 들어요.
+
+[그림]
+
+“어? 너 이 버스(를) 타?”
+“어. 나 이 버스 타. 너도 이 버스 타?”
+“어. 나도 이 버스 타”
+오늘 버스에 요코가 있었어요.
+제리가 오늘은 버스에서 음악을 안 들었어요.
+(제리가) 요코랑 이야기했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #4 (35–40) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "제리의 강아지와 고양이", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry's Dog and Cat",
+    date: "2026-12-06",
+    images: ["g1-04-1.jpg", "g1-04-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/c1vUxwRw3m4"],
+    target: {
+      title: "N이/가 N이/가 있어요",
+      banmal: "N이/가 N이/가 있어",
+      note: "제리가 강아지가 있어요 means \"Jerry has a dog.\" The owner comes first, then the thing + 이/가 있어요.",
+      examples: [
+        ["제리가 강아지가 있어요.", "Jerry has a dog."],
+        ["제리가 여동생도 있어요.", "Jerry has a younger sister, too."],
+      ],
+    },
+    text: `
+제리가 강아지가 있어요.
+그 강아지가 진짜 커요.
+제리가 고양이가 있어요.
+그 고양이가 진짜 작아요.
+‘강아지하고 고양이’가 항상 싸워요.
+오늘도 싸웠어요.
+
+[그림]
+
+제리가 동생이 있어요.
+제리가 남동생이 있어요.
+제리가 여동생도 있어요.
+제리 남동생은 커요.
+제리 여동생은 작아요.
+남동생하고 여동생이 항상 싸워요.
+오늘도 싸웠어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #5 (41–45) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "강아지 한 마리, 고양이 한 마리", level: "Beginner 1", episode: 1, title: "",
+    en: "One Dog, One Cat",
+    date: "2026-12-06",
+    images: ["g1-05-1.jpg", "g1-05-2.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/tCrsDPc_iFE"],
+    target: {
+      title: "N이/가 [숫자] 마리/명 있어요",
+      banmal: "N이/가 [숫자] 마리/명 있어",
+      note: "마리 counts animals and 명 counts people. The number (한, 두) comes before the counter: 한 마리 = one (animal), 두 명 = two (people).",
+      examples: [
+        ["제리가 강아지가 한 마리 있어요.", "Jerry has one dog."],
+        ["제리가 동생이 두 명 있어요.", "Jerry has two younger siblings."],
+      ],
+    },
+    text: `
+제리가 강아지가 한 마리 있어요.
+그 강아지가 진짜 무거워요.
+제리가 고양이도 한 마리 있어요.
+그 고양이가 진짜 가벼워요.
+강아지하고 고양이가 항상 같이 놀아요.
+오늘도 같이 놀았어요.
+
+[그림]
+
+제리가 동생이 두 명 있어요.
+제리가 남동생이 한 명 있어요.
+제리가 여동생도 한 명 있어요.
+남동생하고 여동생이 같이 안 놀아요.
+오늘도 같이 안 놀았어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #7 (65–68) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "제리가 배가 아팠어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Has a Stomachache",
+    date: "2026-12-06",
+    images: ["g1-07-1.jpg", "g1-07-2.jpg", "g1-07-3.jpg"],
+    audioSoon: true,
+    target: {
+      title: "[숫자] + 잔 / 개 / 번",
+      note: "Korean uses counter words after numbers: 잔 for cups or glasses, 개 for things, 번 for times. The pattern is N을/를 + number + counter + verb.",
+      examples: [
+        ["(제리가) 물을 두 잔 마셨어요.", "Jerry drank two glasses of water."],
+        ["(제리가) 화장실에 세 번 갔어요.", "Jerry went to the bathroom three times."],
+      ],
+    },
+    text: `
+제리가 학교에서 물을 많이 마셨어요.
+(제리가) 물을 두 잔 마셨어요.
+
+[그림]
+
+(제리가) 빵도 먹었어요.
+(제리가) 빵을 네 개 먹었어요.
+
+[그림]
+
+그런데 (제리가) 배가 아팠어요.
+그래서 (제리가) 학교에서도 화장실에 갔어요.
+(제리가) 화장실에 세 번 갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #8 (85–89) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "날씨가 좋으면", level: "Beginner 1", episode: 1, title: "",
+    en: "If the Weather Is Nice",
+    date: "2026-12-06",
+    images: ["g1-08-1.jpg", "g1-08-2.jpg", "g1-08-3.jpg", "g1-08-4.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/gKX3FDtpTXM"],
+    target: {
+      title: "-(으)면",
+      note: "-(으)면 means \"if\" or \"when.\" Use -으면 after a consonant (좋으면, 없으면) and -면 after a vowel (오면).",
+      examples: [
+        ["날씨가 좋으면 밖에서 요가를 해요.", "If the weather is nice, he does yoga outside."],
+        ["비가 오면 아빠 차로 학교에 가요.", "If it rains, he goes to school in his dad's car."],
+      ],
+    },
+    text: `
+제리가 보통 여섯(6)시에 일어나요.
+
+[그림]
+
+날씨가 좋으면 밖에서 요가를 해요.
+그런데 날씨가 안 좋으면 집에서 요가를 해요.
+
+[그림]
+
+그리고 일곱(7)시에 아침(을) 먹어요.
+보통 아침에 떡볶이를 먹어요.
+그런데 떡볶이가 없으면 (제리가) 삼겹살을 먹어요.
+
+[그림]
+
+제리가 주로 8시에 학교에 가요.
+비가 오면 아빠 차로 학교에 가요.
+비가 안 오면 탱크로 학교에 가요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #9 (90–95) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "어제는 밖에서, 오늘은 집에서", level: "Beginner 1", episode: 1, title: "",
+    en: "Yesterday Outside, Today at Home",
+    date: "2026-12-06",
+    images: ["g1-09-1.jpg", "g1-09-2.jpg", "g1-09-3.jpg", "g1-09-4.jpg", "g1-09-5.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/DDl_W_waUZc"],
+    target: {
+      title: "-아서/어서 (so, because)",
+      note: "-아서/어서 links a reason to a result: \"A, so B.\" The past tense goes only at the end of the sentence (좋아서 … 했어요).",
+      examples: [
+        ["어제 날씨가 좋아서 제리가 밖에서 요가를 했어요.", "The weather was nice yesterday, so Jerry did yoga outside."],
+        ["오늘 비가 와서 제리가 아빠 차로 학교에 갔어요.", "It rained today, so Jerry went to school in his dad's car."],
+      ],
+    },
+    text: `
+제리가 어제 여섯(6)시에 일어났어요.
+어제 날씨가 좋아서 제리가 밖에서 요가를 했어요.
+
+[그림]
+
+그런데 오늘은 날씨가 안 좋아서 집에서 요가를 했어요.
+
+[그림]
+
+제리가 어제 아침에 떡볶이를 먹었어요.
+그런데 오늘 아침에는 떡볶이가 없어서 삼겹살을 먹었어요.
+
+[그림]
+
+오늘 비가 와서 제리가 아빠 차로 학교에 갔어요.
+
+[그림]
+
+어제는 비가 안 와서 탱크로 학교에 갔어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #10 (96–103) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "제리의 지각", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Is Late for School",
+    date: "2026-12-06",
+    images: ["g1-10-1.jpg", "g1-10-2.jpg", "g1-10-3.jpg", "g1-10-4.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/rztKRwsQdZw"],
+    target: {
+      title: "N(을/를) 타고 가요 / N을/를 탔어요",
+      banmal: "N(을/를) 타고 가 / N을/를 탔어",
+      note: "N(을/를) 타고 means \"by (taking) N\": 버스(를) 타고 학교에 가요 = \"goes to school by bus.\" 타다 means \"to ride / to take\" a bus, a taxi, or the subway.",
+      examples: [
+        ["주로 버스(를) 타고 학교에 가요.", "He usually goes to school by bus."],
+        ["그래서 택시를 탔어요.", "So he took a taxi."],
+      ],
+    },
+    text: `
+제리가 주로 여덟(8)시에 학교에 가요.
+주로 버스(를) 타고 학교에 가요.
+그리고 보통 8시 반에 학교에 도착해요.
+
+[그림]
+
+그런데 오늘 아침에 배가 많이 아팠어요.
+그래서 (제리가) 화장실에 네 번 갔어요.
+
+[그림]
+
+그래서 시간이 없었어요.
+그래서 택시를 탔어요.
+8시50분에 택시를 탔어요.
+
+[그림]
+
+9시 5분에 학교에 도착했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #11 (104–115) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "제리의 피곤한 하루", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry's Tiring Day",
+    date: "2026-12-06",
+    images: ["g1-11-1.jpg", "g1-11-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "N시에 끝나요 / N부터 N까지",
+      banmal: "N시에 끝나 / N부터 N까지",
+      note: "N시에 means \"at N o'clock.\" N부터 N까지 means \"from N to N.\" The story also contrasts 보통 (usually) with 오늘은 (today).",
+      examples: [
+        ["보통 제리가 4시에 학교가 끝나요.", "Jerry's school usually ends at four."],
+        ["제리가 보통 9시부터 10시까지 넷플릭스를 봐요.", "Jerry usually watches Netflix from nine to ten."],
+      ],
+    },
+    text: `
+보통 제리가 4시에 학교가 끝나요.
+오늘도 4시에 학교가 끝났어요.
+보통 제리가 4시 반에 집에 도착해요.
+그런데 오늘은 친구들하고 축구를 했어요.
+그래서 집에 6시에 왔어요.
+제리가 보통 9시부터 10시까지 넷플릭스를 봐요.
+
+[그림]
+
+그런데 오늘은 피곤했어요.
+그래서 넷플릭스를 안 봤어요.
+그냥 8시에 잤어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #12 (116–128) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "사냥개들 시즌 2", level: "Beginner 1", episode: 1, title: "",
+    en: "Bloodhounds Season 2",
+    date: "2026-12-06",
+    images: ["g1-12-1.jpg", "g1-12-2.jpg"],
+    audioSoon: true,
+    target: {
+      title: "-아/어서 -았/었어요",
+      banmal: "-아/어서 -았/었어",
+      note: "-아/어서 links a reason to its result: 너무 재미있어서 4화까지 봤어요 = \"It was so fun that he watched up to episode 4.\" The story also uses -까지 (until) and -만 (only).",
+      examples: [
+        ["너무 재미있어서 4화까지 봤어요.", "It was so good that he watched up to episode 4."],
+        ["그런데 어젯밤에 늦게까지 넷플릭스를 봐서 오늘 오후에 너무 졸렸어요.", "But he watched Netflix late last night, so he was really sleepy this afternoon."],
+      ],
+    },
+    text: `
+오늘(은) 수요일이에요.
+월요일에 넷플릭스에 사냥개들 시즌 2가 나왔어요.
+그런데 제리가 월요일에 바빴어요.
+그래서 화요일에 봤어요.
+너무 재미있어서 4화까지 봤어요.
+너무 재미있어서 새벽 2시까지 봤어요.
+그래서 늦게 잤어요.
+
+[그림]
+
+제리가 보통 오전에만 커피를 마셔요.
+오후에는 커피를 안 마셔요.
+그런데 어젯밤에 늦게까지 넷플릭스를 봐서 오늘 오후에 너무 졸렸어요.
+그래서 오후에도 커피를 마셨어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #13 (129–146) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "거꾸로 가는 밤", level: "Beginner 1", episode: 1, title: "",
+    en: "The Night in Reverse",
+    date: "2026-12-06",
+    images: ["g1-13-1.jpg", "g1-13-2.jpg", "g1-13-3.jpg", "g1-13-4.jpg", "g1-13-5.jpg", "g1-13-6.jpg", "g1-13-7.jpg", "g1-13-8.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/p9KFjY8Mj2g", "https://youtu.be/W3AriiGB8hU", "https://youtu.be/P40_ef-SEjo", "https://youtu.be/LMqbZBAwR30"],
+    target: {
+      title: "-고 있어요 / -(으)면서",
+      banmal: "-고 있어 / -(으)면서",
+      note: "-고 있어요 means \"is ~ing\" (happening right now). -(으)면서 means \"while ~ing\": doing two things at the same time.",
+      examples: [
+        ["민수가 침대에서 자고 있어요.", "Minsu is sleeping in the bed."],
+        ["두 사람이 웃으면서 이야기(를) 하고 있어요.", "They're talking and laughing."],
+      ],
+    },
+    text: `
+지금 오후 11시예요.
+민수가 침대에서 자고 있어요.
+제리는 바닥에서 자고 있어요.
+
+[그림]
+
+지금 오후 10시예요.
+두 사람이 민수 집에서 맥주를 마시고 있어요.
+민수가 테라(를) 마시고 있어요.
+제리는 카스(를) 마시고 있어요.
+
+[그림]
+
+지금 오후 9시예요.
+두 사람이 길에서 싸우고 있어요.
+두 사람이 여자 때문에 싸우고 있어요.
+
+[그림]
+
+지금 오후 8시 반이에요.
+두 사람이 회를 먹고 있어요.
+두 사람이 소주를 마시고 있어요.
+두 사람이 싸우고 있어요.
+
+[그림]
+
+지금 오후 8시예요.
+두 사람이 회를 먹고 있어요.
+두 사람이 소주를 마시고 있어요.
+두 사람이 웃고 있어요.
+
+[그림]
+
+지금 오후 7시 반이에요.
+두 사람이 이야기(를) 하고 있어요.
+두 사람이 웃으면서 이야기(를) 하고 있어요.
+두 사람이 이야기(를) 하면서 웃고 있어요.
+
+지금 오후 7시 10분이에요.
+민수가 말하고 있어요.
+제리가 (민수 말을) 듣고 있어요.
+
+[그림]
+
+지금 오후 7시예요.
+제리가 울고 있어요.
+그래서 민수가 제리를 달래고 있어요.
+“울지 마.”
+
+[그림]
+
+지금 오후 6시 반이에요.
+민수가 버스에 타고 있어요.
+제리가 지하철에 타고 있어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #14 (147–150, 152–153) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "너 오늘도 게임할 거야?", level: "Beginner 1", episode: 1, title: "",
+    en: "Are You Gaming Again Today?",
+    date: "2026-12-06",
+    images: ["g1-14-1.jpg", "g1-14-2.jpg", "g1-14-3.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/GCyvap6uT_E", "https://youtu.be/A-NJNrQ8S1U"],
+    target: {
+      title: "-(으)ㄹ 거예요",
+      banmal: "-(으)ㄹ 거야",
+      note: "-(으)ㄹ 거예요 talks about plans: \"will / going to.\" Jerry uses polite 거예요 with his parents, and his parents use casual 거야 with him.",
+      examples: [
+        ["“이따가 10시에 민수 집에 갈 거예요.”", "\"Later, at ten, I'm going to Minsu's house.\""],
+        ["“너 오늘도 게임할 거야?”", "\"Are you going to play games again today?\""],
+      ],
+    },
+    text: `
+오늘 토요일이에요.
+제리가 보통 아침을 7시에 먹어요.
+그런데 오늘은 학교에 안 가서 7시 반에 먹었어요.
+
+“너 오늘도 게임할 거야?” 엄마가 물었어요.
+“아니요. 오늘은 게임 안 할 거예요.” 제리가 말했어요.
+“오늘 뭐 할 거야?” 엄마가 물었어요.
+“이따가 10시에 민수 집에 갈 거예요.” 제리가 말했어요.
+
+[그림]
+
+“민수 집에서 뭐 할 거야?” 아빠가 물었어요.
+“공부할 거예요.” 제리가 말했어요.
+“몇 시에 집에 올 거야?” 엄마가 물었어요.
+“4시에 집에 올 거예요.” 제리가 말했어요.
+
+[그림]
+
+“그래? 우리는 오늘 등산 갈 거야.” 아빠가 말했어요.
+“진짜요? 오늘 진짜 등산 갈 거예요?” 제리가 물었어요.
+“어. 갈 거야.” 아빠가 말했어요.
+“오늘 진짜 추워요.” 제리가 말했어요.
+“괜찮아. 내복 입을 거야.” 엄마가 말했어요.
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #17 (166–172) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
+    book: "티나의 로봇 청소기", level: "Beginner 1", episode: 1, title: "",
+    en: "Tina's Robot Vacuum",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고 하는데 / -아/어야겠다",
+      banmal: "-(으)려고 하는데 / -아/어야겠어",
+      note: "-(으)려고 하는데 means \"was about to ~, but …\" (something got in the way). -아/어야겠다 means \"I should ~ / I'd better ~\": a decision made on the spot.",
+      examples: [
+        ["청소를 하려고 하는데 슬리퍼가 안 보였어요.", "She was about to clean, but she couldn't find her slippers."],
+        ["티나가 로봇 청소기를 사야겠다고 생각했어요.", "Tina thought she should buy a robot vacuum."],
+      ],
+    },
+    text: `
+청소를 하려고 하는데 슬리퍼가 안 보였어요.
+그래서 그냥 맨발로 했어요.
+(진공)청소기로 구석구석 청소를 했어요.
+40분 정도 걸렸어요.
+허리가 아팠어요.
+티나가 로봇 청소기를 사야겠다고 생각했어요.
+친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
