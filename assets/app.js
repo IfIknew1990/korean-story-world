@@ -455,7 +455,7 @@
       var b = books[n];
       items.push({ t: bookDate(b), i: allVideos.length + k, html: function () {
         var cover = b.episodes[0].images[0];
-        return '<a class="rail-item lift" href="' + bookHref(b) + '">' +
+        return '<a class="rail-item lift" href="' + bookLink(b) + '">' +
           '<div class="tile-media video">' + (cover ? '<img loading="lazy" src="' + imgSrc(cover) + '" alt="">' : '') + '</div>' +
           '<div class="tile-body"><span class="rail-kind">Books + Audio</span>' +
           '<p class="tile-title book-font" lang="ko">' + esc(b.name) + '</p></div></a>';
@@ -559,6 +559,8 @@
   }
 
   function bookHref(b) { return '#/books/' + slug(b.level) + '/' + encodeURIComponent(b.name); }
+  // a book with one episode opens that episode straight away (no "choose an episode" page)
+  function bookLink(b) { return b.episodes.length === 1 ? bookHref(b) + '/' + b.episodes[0].num : bookHref(b); }
   function epLabel(ep) { return 'Episode ' + ep.num; }
 
   function howToRead() {
@@ -578,7 +580,7 @@
       '<div class="grid">' + list.map(function (b) {
         var cover = b.episodes[0].images[0];
         var n = b.episodes.length;
-        return '<a class="tile lift" href="' + bookHref(b) + '">' +
+        return '<a class="tile lift" href="' + bookLink(b) + '">' +
           '<div class="tile-media book">' + (cover ? '<img loading="lazy" src="' + imgSrc(cover) + '" alt="">' : '') + '</div>' +
           (bookIsNew(b) ? '<span class="badge-new">New</span>' : '') +
           '<div class="tile-body"><p class="tile-title book-font" lang="ko">' + esc(b.name) + '</p>' +
@@ -693,7 +695,7 @@
       (next ? '<a class="next" href="' + bookHref(b) + '/' + next.num + '">' + epLabel(next) + icon('chevron') + '</a>' : '') +
       '</nav>' : '';
 
-    return backLink(bookHref(b)) +
+    return backLink(b.episodes.length === 1 ? '#/books/' + slug(b.level) : bookHref(b)) +
       '<h1 class="page-title book-font" lang="ko">' + esc(b.name) + '</h1>' +
       '<p class="page-lead">' + epLabel(ep) + (ep.title ? ' · <span class="book-font" lang="ko">' + esc(ep.title) + '</span>' : '') + '</p>' +
       (ep.en ? '<p class="page-en">' + esc(ep.en) + '</p>' : '') +
@@ -802,7 +804,10 @@
     else if (parts[0] === 'story' || parts[0] === 'shadowing' || parts[0] === 'hangul') html = viewVideos(parts[0], parts[1], parts[2], parts[3]);
     else if (parts[0] === 'books') {
       if (parts[3]) html = viewEpisode(parts[2], parts[3]);
-      else if (parts[2]) html = viewBook(parts[2]);
+      else if (parts[2]) {
+        if (books[parts[2]] && books[parts[2]].episodes.length === 1) { location.replace(bookLink(books[parts[2]])); return; }
+        html = viewBook(parts[2]);
+      }
       else html = viewBooks(parts[1]);
     }
     if (html == null) { location.replace('#/'); return; }
