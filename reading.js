@@ -17736,13 +17736,13 @@ var READING = {
 "s": [
 [
 "“야, 햄버거(가) 당기는데, 롯데리아 갈래?”",
-"Minji: Hey, I'm craving a burger. Want to go to Lotteria?",
-"Minji: Hey, a burger is pulling at me, so do you want to go to Lotteria?"
+"Jerry: Hey, I'm craving a burger. Want to go to Lotteria?",
+"Jerry: Hey, a burger is pulling at me, so do you want to go to Lotteria?"
 ],
 [
-"민지가 토니한테 롯데리아에 가자고 했어요.",
-"Minji asked Tony to go to Lotteria with her.",
-"Minji said to Tony, \"Let's go to Lotteria.\""
+"제리가 토니한테 롯데리아에 가자고 했어요.",
+"Jerry asked Tony to go to Lotteria with him.",
+"Jerry said to Tony, \"Let's go to Lotteria.\""
 ],
 [
 "“콜”",
@@ -17756,7 +17756,7 @@ var READING = {
 ],
 [
 "“아~ 오늘따라 왜 이렇게 사람이 많아? 자리가 없네”",
-"Minji: Ugh, why is it so crowded today of all days? There are no seats."
+"Jerry: Ugh, why is it so crowded today of all days? There are no seats."
 ],
 [
 "10분 정도 기다리니까 자리가 났어요.",
@@ -17769,12 +17769,12 @@ var READING = {
 ],
 [
 "“난 불고기 버거 먹을 건데 넌 뭐 먹을래?”",
-"Minji: I'm going to have a bulgogi burger. What do you want?",
-"Minji: I'm going to eat a bulgogi burger, and you, what do you want to eat?"
+"Jerry: I'm going to have a bulgogi burger. What do you want?",
+"Jerry: I'm going to eat a bulgogi burger, and you, what do you want to eat?"
 ],
 [
-"민지가 토니한테 물었어요.",
-"Minji asked Tony."
+"제리가 토니한테 물었어요.",
+"Jerry asked Tony."
 ],
 [
 "“난 빅맥 (먹을래/먹을게)”",
@@ -17783,8 +17783,8 @@ var READING = {
 ],
 [
 "“너겟 하나 시켜서 나눠 먹을까?”",
-"Minji: Shall we order some nuggets and share them?",
-"Minji: Shall we order one nugget and divide it and eat?"
+"Jerry: Shall we order some nuggets and share them?",
+"Jerry: Shall we order one nugget and divide it and eat?"
 ],
 [
 "“좋지”",
@@ -17793,21 +17793,21 @@ var READING = {
 ],
 [
 "“내가 주문할 테니까 너는 자리 지켜”",
-"Minji: I'll order, so you save our seats.",
-"Minji: Since I will order, you guard the seats."
+"Jerry: I'll order, so you save our seats.",
+"Jerry: Since I will order, you guard the seats."
 ],
 [
-"민지가 자기가 주문할 테니까 토니한테 (토니는) 자리를 지키라고 했어요.",
-"Minji said she would order and told Tony to save the seats.",
-"Since she herself would order, Minji told Tony to guard the seats."
+"제리가 자기가 주문할 테니까 토니한테 (토니는) 자리를 지키라고 했어요.",
+"Jerry said he would order and told Tony to save the seats.",
+"Since he himself would order, Jerry told Tony to guard the seats."
 ],
 [
 "“그래. 알았어”",
 "Tony: Okay. Got it."
 ],
 [
-"민지가 가서 주문하고 토니가 자리를 지키기로 했어요.",
-"They decided that Minji would go and order and Tony would save the seats."
+"제리가 가서 주문하고 토니가 자리를 지키기로 했어요.",
+"They decided that Jerry would go and order and Tony would save the seats."
 ],
 [
 "1분 뒤에 음식이 나왔어요.",
@@ -17833,30 +17833,30 @@ var READING = {
 "So they shared a lot of conversation."
 ],
 [
-"민지가 배가 불러서 불고기 버거를 반밖에 못 먹었어요.",
-"Minji was full, so she could only eat half of her bulgogi burger.",
-"Minji's stomach was full, so she couldn't eat more than half of the bulgogi burger."
+"제리가 배가 불러서 불고기 버거를 반밖에 못 먹었어요.",
+"Jerry was full, so he could only eat half of his bulgogi burger.",
+"Jerry's stomach was full, so he couldn't eat more than half of the bulgogi burger."
 ],
 [
 "“아, 배불러. 내 거 좀 먹어 줘.”",
-"Minji: Ah, I'm full. Eat some of mine for me."
+"Jerry: Ah, I'm full. Eat some of mine for me."
 ],
 [
-"민지가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.",
-"Saying she was full, Minji asked Tony to eat some of hers.",
-"While saying that she was full, Minji asked him to eat some of her own for her."
+"제리가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.",
+"Saying he was full, Jerry asked Tony to eat some of his.",
+"While saying that he was full, Jerry asked him to eat some of his own for him."
 ],
 [
-"그래서 토니가 민지 버거를 먹어줬어요.",
-"So Tony ate Minji's burger for her."
+"그래서 토니가 제리 버거를 먹어줬어요.",
+"So Tony ate Jerry's burger for him."
 ],
 [
 "“너 미술 숙제 다 했어?”",
-"Minji: Did you finish your art homework?"
+"Jerry: Did you finish your art homework?"
 ],
 [
-"민지가 토니한테 물었어요.",
-"Minji asked Tony."
+"제리가 토니한테 물었어요.",
+"Jerry asked Tony."
 ],
 [
 "“어, 다 했어. 너는 (다 했어)?”",
@@ -17865,7 +17865,7 @@ var READING = {
 ],
 [
 "“아니, 아직. 너무 어렵더라구. 니가 좀 도와줄래?”",
-"Minji: No, not yet. It was really hard. Can you help me?"
+"Jerry: No, not yet. It was really hard. Can you help me?"
 ],
 [
 "“공짜로는 안 되고 빙수 사주면 도와주지”",
@@ -17874,7 +17874,7 @@ var READING = {
 ],
 [
 "“좋아. 사줄게”",
-"Minji: Okay. I'll buy it for you."
+"Jerry: Okay. I'll buy it for you."
 ],
 [
 "“진짜지? 약속했다”",
@@ -17883,11 +17883,11 @@ var READING = {
 ],
 [
 "“아, 알았어”",
-"Minji: Okay, okay."
+"Jerry: Okay, okay."
 ],
 [
-"민지가 토니하고 한 시간 정도 더 대화/이야기를 나누었어요.",
-"Minji talked with Tony for about another hour."
+"제리가 토니하고 한 시간 정도 더 대화/이야기를 나누었어요.",
+"Jerry talked with Tony for about another hour."
 ],
 [
 "내일 숙제하러 다시 만나기로 하고 4시에 헤어졌어요.",
@@ -17896,7 +17896,7 @@ var READING = {
 ],
 [
 "“안녕, 내일 보자”",
-"Minji: Bye, see you tomorrow."
+"Jerry: Bye, see you tomorrow."
 ],
 [
 "“어, 가라~”",
@@ -17905,15 +17905,15 @@ var READING = {
 ],
 [
 "4시 반에 집에 도착했어요.",
-"Minji got home at four thirty."
+"Jerry got home at four thirty."
 ],
 [
 "집에 가족들이 다 있었어요.",
-"Her whole family was at home."
+"His whole family was at home."
 ],
 [
 "아버지가 케이크를 사(서)왔어요/사오셨어요.",
-"Her father had bought a cake and brought it home."
+"His father had bought a cake and brought it home."
 ],
 [
 "“얘들아! 케이크 먹자~”",
@@ -17938,12 +17938,12 @@ var READING = {
 "Father divided the work and gave it to the kids."
 ],
 [
-"“민지 너는 거실 청소해. 대니는 부엌 (청소)하고. 엘리스는… 어디 보자… 너는 화장실 청소해라”",
-"Father: Minji, you clean the living room. Danny, the kitchen. Alice... let's see... you clean the bathroom."
+"“제리 너는 거실 청소해. 대니는 부엌 (청소)하고. 엘리스는… 어디 보자… 너는 화장실 청소해라”",
+"Father: Jerry, you clean the living room. Danny, the kitchen. Alice... let's see... you clean the bathroom."
 ],
 [
-"민지한테는 거실을 청소하라고 했어요.",
-"He told Minji to clean the living room."
+"제리한테는 거실을 청소하라고 했어요.",
+"He told Jerry to clean the living room."
 ],
 [
 "대니는 부엌을 청소하라고 했어요.",
@@ -18081,7 +18081,7 @@ var READING = {
 "p": [
 {
 "e": "-자고 했어요 (asked someone to do something together)",
-"s": "민지가 토니한테 롯데리아에 가자고 했어요.",
+"s": "제리가 토니한테 롯데리아에 가자고 했어요.",
 "r": 1
 },
 {
@@ -18095,7 +18095,7 @@ var READING = {
 },
 {
 "e": "-아/어 달라고 했어요 (asked someone to do something for them)",
-"s": "민지가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.",
+"s": "제리가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.",
 "v": "EL0FAHmog2s",
 "t": "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든",
 "ev": "그래서 엄마한테 더 만들어 달라고 하니까 오늘은 안 된다고 했어."
