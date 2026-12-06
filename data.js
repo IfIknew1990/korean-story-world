@@ -2944,7 +2944,7 @@ var EPISODES = [
       note: "Add -아/어지다 to an adjective to say something changes: 따뜻하다 (warm) → 따뜻해지다 (to get warm). 점점 means 'little by little'.",
       examples: [
         ["낮에는 날씨가 따뜻해졌어요.", "In the afternoon, it got warmer."],
-        ["얼굴이 점점 빨개졌어요.", "His face got redder and redder."],
+        ["얼굴이 점점 빨개졌어요.", "Her face got redder and redder."],
       ],
     },
     text: `
@@ -2994,9 +2994,9 @@ var EPISODES = [
     target: {
       title: "V-기로 하다",
       banmal: "V-기로 했어",
-      note: "Use -기로 하다 to say someone decided, planned, or promised to do something: 택시를 타기로 했어요 = (he) decided to take a taxi.",
+      note: "Use -기로 하다 to say someone decided, planned, or promised to do something: 택시를 타기로 했어요 = (she) decided to take a taxi.",
       examples: [
-        ["그래서 택시를 타기로 했어요.", "So he decided to take a taxi."],
+        ["그래서 택시를 타기로 했어요.", "So she decided to take a taxi."],
         ["(민지가) 오늘 티나하고 데이트를 하기로 했어요.", "Minji had planned a date with Tina today."],
       ],
     },
@@ -3067,7 +3067,7 @@ var EPISODES = [
       note: "-기로 하다 can mean 'to make up your mind (to do something)'. Use it for plans and resolutions.",
       examples: [
         ["민지가 오늘부터 매일 아침에 조깅을 하기로 했어요.", "Minji decided to go jogging every morning starting today."],
-        ["한 달에 두 번(씩) 등산도 가기로 했어요.", "He also decided to go hiking twice a month."],
+        ["한 달에 두 번(씩) 등산도 가기로 했어요.", "She also decided to go hiking twice a month."],
       ],
     },
     text: `
@@ -3093,8 +3093,8 @@ var EPISODES = [
       banmal: "V-아/어 줘",
       note: "Use -아/어 주다 when you do something for someone. For parents or older people, use the polite 드리다: 커피를 타 드렸어요 = made coffee for her.",
       examples: [
-        ["그리고 (민지가) 어머니한테 커피를 타 드렸어요.", "Then Minji made coffee for his mother."],
-        ["그래서 민지가 어머니 것도/어머니 거도 끓여 드렸어요.", "So Minji made some for his mother too."],
+        ["그리고 (민지가) 어머니한테 커피를 타 드렸어요.", "Then Minji made coffee for her mother."],
+        ["그래서 민지가 어머니 것도/어머니 거도 끓여 드렸어요.", "So Minji made some for her mother too."],
       ],
     },
     text: `
@@ -3122,20 +3122,20 @@ var EPISODES = [
       banmal: "절대 안 V / N을/를 남겨",
       note: "남기다 means to leave something (like food) instead of finishing it. 절대 + a negative means 'never'.",
       examples: [
-        ["민지는 절대 음식을 안 남겨요.", "Minji never leaves food on his plate."],
+        ["제리는 절대 음식을 안 남겨요.", "Jerry never leaves food on his plate."],
         ["그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.", "But today, too, Alice didn't finish her hamburger and left some."],
       ],
     },
     text: `
-민지는 절대 음식을 안 남겨요.
+제리는 절대 음식을 안 남겨요.
 근데 엘리스는 항상 음식을 남겨요.
-오늘 민지가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.
+오늘 제리가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.
 그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.
 “야, 너 왜 다 안 먹고 남겨?”
 엄마가 짜증난 목소리로 엘리스를 혼냈어요.
 “배불러요. 오빠, 내 거 먹을래?”
 “콜!“
-민지가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요.
+제리가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요.
 `,
   },
 
@@ -3664,7 +3664,7 @@ var EPISODES = [
       banmal: "-지? / -네",
       note: "-죠? (short for -지요?) asks the listener to agree: \"..., right?\" -네요 shows you have just noticed something or agree: \"Oh, it really is ...!\"",
       examples: [
-        ["토니: 노래 좋죠?", "Toni: The song is good, right?"],
+        ["토니: 노래 좋죠?", "Tony: The song is good, right?"],
         ["미정: 네 좋네요.", "Mijeong: Yes, it really is good!"],
       ],
     },
@@ -3691,7 +3691,7 @@ var EPISODES = [
   {
     // 뉴스타일 기초 2.pptx 기초 2b #23 (500–512) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
     book: "민지와 토니의 추억", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Toni's Memories",
+    en: "Minji and Tony's Memories",
     date: "2026-12-06",
     images: ["g2b-23-1.jpg", "g2b-23-2.jpg", "g2b-23-3.jpg", "g2b-23-4.jpg", "g2b-23-5.jpg", "g2b-23-6.jpg"],
     audioSoon: true,
@@ -3919,28 +3919,28 @@ var EPISODES = [
       note: "-(으)려고 means \"in order to\". -(으)ㄹ 때까지 means \"until\". Also see 때리다 (to hit): 한 대 (one hit), 살살 (softly), 세게 (hard).",
       examples: [
         ["그래서 (티나가) 복수하려고 자기가 이길 때까지 기다렸어요.", "So, to get revenge, Tina waited until she won."],
-        ["그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.", "So, as the penalty, Tina hit Minji's wrist once."],
+        ["그래서 티나가 벌칙으로 제리(의) 손목을 한 대 때렸어요.", "So, as the penalty, Tina hit Jerry's wrist once."],
       ],
     },
     text: `
-티나가 민지하고 게임을 했어요.
+티나가 제리하고 게임을 했어요.
 처음에 티나가 이겼어요.
-그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.
+그래서 티나가 벌칙으로 제리(의) 손목을 한 대 때렸어요.
 살살 때렸어요.
 
 [그림]
 
-그 다음에는 민지가 이겼어요.
-민지가 티나(의) 이마를 한 대 때렸어요.
+그 다음에는 제리가 이겼어요.
+제리가 티나(의) 이마를 한 대 때렸어요.
 근데 세게 때렸어요.
 
 [그림]
 
 티나가 화가 났어요.
 그래서 (티나가) 복수하려고 자기가 이길 때까지 기다렸어요.
-마침내 이겨서 티나가 민지의 뺨을 때렸어요.
+마침내 이겨서 티나가 제리의 뺨을 때렸어요.
 진짜 세게 때렸어요.
-민지가 많이 아파했어요.
+제리가 많이 아파했어요.
 `,
   },
 
@@ -4220,7 +4220,7 @@ var EPISODES = [
       banmal: "-다가 / -는구나",
       note: "-다가 means you were doing one thing when something else happened. -는구나 shows that you just noticed or realized something (\"Oh, I see...\").",
       examples: [
-        ["고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요.", "He was walking with his head down, and when he looked up, he saw the sunset in front of him."],
+        ["고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요.", "She was walking with her head down, and when she looked up, she saw the sunset in front of her."],
         ["“아… 해도 지고, 사랑도 지는구나”", "Ah... the sun is setting, and so is my love."],
       ],
     },
@@ -4254,8 +4254,8 @@ var EPISODES = [
       banmal: "N밖에 없어 / 안 사",
       note: "밖에 means \"only,\" but it always goes with a negative word like 없어요, 안, or 못.",
       examples: [
-        ["돈이 없어서 싼 모자밖에 안 사요.", "He doesn't have money, so he only buys cheap hats."],
-        ["그런데 파란 모자는 한 개밖에 없어요.", "But he only has one blue hat."],
+        ["돈이 없어서 싼 모자밖에 안 사요.", "She doesn't have money, so she only buys cheap hats."],
+        ["그런데 파란 모자는 한 개밖에 없어요.", "But she only has one blue hat."],
       ],
     },
     text: `
@@ -4282,8 +4282,8 @@ var EPISODES = [
       banmal: "A-(으)ㄴ + N",
       note: "To put a describing word in front of a noun, add -ㄴ or -은: 낮다 → 낮은 산 (a low mountain), 크다 → 큰 가방 (a big bag).",
       examples: [
-        ["보통 낮은 산에 가요.", "He usually goes to low mountains."],
-        ["큰 가방을 멨어요.", "He carried a big backpack."],
+        ["보통 낮은 산에 가요.", "She usually goes to low mountains."],
+        ["큰 가방을 멨어요.", "She carried a big backpack."],
       ],
     },
     text: `
@@ -4312,10 +4312,10 @@ var EPISODES = [
     target: {
       title: "V-(으)ㄴ + N",
       banmal: "V-(으)ㄴ + N",
-      note: "Add -(으)ㄴ to an action verb to describe a noun with something that already happened: 사다 → 산 소주 (the soju he bought), 먹다 → 먹은 삼겹살 (the pork belly he ate).",
+      note: "Add -(으)ㄴ to an action verb to describe a noun with something that already happened: 사다 → 산 소주 (the soju she bought), 먹다 → 먹은 삼겹살 (the pork belly she ate).",
       examples: [
-        ["편의점에서 산 소주를 한 잔 마셨어요.", "He drank a glass of the soju he had bought at the convenience store."],
-        ["아까 먹은 삼겹살을 다 토했어요.", "He threw up all the pork belly he had eaten earlier."],
+        ["편의점에서 산 소주를 한 잔 마셨어요.", "She drank a glass of the soju she had bought at the convenience store."],
+        ["아까 먹은 삼겹살을 다 토했어요.", "She threw up all the pork belly she had eaten earlier."],
       ],
     },
     text: `
@@ -4890,7 +4890,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
   {
     // 뉴스타일 기초 3.pptx 기초 3 #6 (44–64) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "롯데월드에 가자", level: "Beginner 3", episode: 1, title: "",
+    book: "롯데월드", level: "Beginner 3", episode: 1, title: "롯데월드에 가자",
     en: "Let's Go to Lotte World!",
     date: "2026-12-06",
     images: ["g3-06-1.jpg", "g3-06-2.jpg", "g3-06-3.jpg", "g3-06-4.jpg", "g3-06-5.jpg", "g3-06-6.jpg"],
@@ -4943,7 +4943,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
   {
     // 뉴스타일 기초 3.pptx 기초 3 #7 (65–78) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "롯데월드에 못 가", level: "Beginner 3", episode: 1, title: "",
+    book: "롯데월드", level: "Beginner 3", episode: 2, title: "롯데월드에 못 가",
     en: "Tina Can't Go to Lotte World",
     date: "2026-12-06",
     images: ["g3-07-1.jpg"],
@@ -6572,7 +6572,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       note: "-(으)ㄹ 텐데 = (I expect) ~ will probably be the case, so... It is often used for worry or advice. -는 반면에 = while, on the other hand (to compare two things).",
       examples: [
         ["“기숙사에 살 텐데 뭐가 걱정이야?”", "Dad: \"He'll live in a dorm, so what are you worried about?\""],
-        ["대니는 말을 많이 하는 반면에 엘리스는 말을 별로 안 해요.", "Danny talks a lot, while Elice doesn't talk much."],
+        ["대니는 말을 많이 하는 반면에 엘리스는 말을 별로 안 해요.", "Danny talks a lot, while Alice doesn't talk much."],
       ],
     },
     text: `
@@ -7234,7 +7234,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       note: "N처럼 means \"like N\" (예전처럼 = like before). V-(ㄴ/은/는) 듯이 means \"as if ~\" (죽은 듯이 = as if dead), and -(ㄴ)다는 듯이 means \"as if to say ~\".",
       examples: [
         ["대니는 예전처럼 여자친구랑 같이 놀이공원에 가고 싶었어요.", "Danny wanted to go to an amusement park with a girlfriend, like before."],
-        ["방문을 여니까 엘리스가 방바닥에 죽은 듯이 누워 있었어요.", "When they opened the door, Elise was lying on the floor as if she were dead."],
+        ["방문을 여니까 엘리스가 방바닥에 죽은 듯이 누워 있었어요.", "When they opened the door, Alice was lying on the floor as if she were dead."],
       ],
     },
     text: `

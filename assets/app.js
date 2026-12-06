@@ -698,7 +698,7 @@
       '<p class="page-lead">' + epLabel(ep) + (ep.title ? ' · <span class="book-font" lang="ko">' + esc(ep.title) + '</span>' : '') + '</p>' +
       (ep.en ? '<p class="page-en">' + esc(ep.en) + '</p>' : '') +
       reps + modes + player +
-      '<article class="story" id="story">' +
+      '<article class="story' + (/^beginner/i.test(b.level) ? ' story-beginner' : '') + '" id="story">' +
       '<div class="hidden-note" role="status">' + icon('headphones') + '<span>Text is hidden.</span>' +
       '<button type="button" class="show-text">' + icon('text') + ' Show text</button></div>' +
       fig(0, 'top') + targetBox(ep.target) +

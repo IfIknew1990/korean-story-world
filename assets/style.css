@@ -370,8 +370,9 @@ button { font: inherit; color: inherit; }
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2), 0 14px 36px rgba(0, 0, 0, 0.45);
 }
 @media (min-width: 640px) { .story { padding: 32px 40px; } }
-.story-figure { margin: 0 0 20px; }
-.story-figure img { width: 100%; border-radius: 4px; }
+.story-figure { margin: 0 auto 20px; text-align: center; }
+/* pictures stay smaller than the text column (about 2/3 of the width) so the story text leads */
+.story-figure img { display: inline-block; width: auto; max-width: 68%; max-height: 420px; border-radius: 4px; vertical-align: top; }
 .story-figure.mid { margin: 24px 0; }
 .story-text p {
   margin: 0 0 1em;
@@ -381,6 +382,8 @@ button { font: inherit; color: inherit; }
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+/* Beginner books are short: bigger story text */
+.story-beginner .story-text p { font-size: 1.3rem; line-height: 1.85; }
 .story.text-hidden .story-text { display: none; }
 .target {
   margin: 0 0 20px; padding: 10px 12px;

@@ -12892,12 +12892,12 @@ var READING = {
 ],
 [
 "처음에는 천천히 달렸어요.",
-"At first, he ran slowly."
+"At first, she ran slowly."
 ],
 [
 "천천히 숨을 쉬면서 달렸어요.",
-"He ran, breathing slowly.",
-"He ran while breathing slowly."
+"She ran, breathing slowly.",
+"She ran while breathing slowly."
 ],
 [
 "그런데 갑자기 어떤 큰 개가 민지를 따라왔어요.",
@@ -12911,29 +12911,29 @@ var READING = {
 ],
 [
 "그래서 빨리 달렸어요.",
-"So he ran fast."
+"So she ran fast."
 ],
 [
 "점점 숨이 빨라졌어요.",
-"He breathed faster and faster.",
-"Little by little, his breath became fast."
+"She breathed faster and faster.",
+"Little by little, her breath became fast."
 ],
 [
 "얼굴이 점점 빨개졌어요.",
-"His face got redder and redder.",
-"His face gradually became red."
+"Her face got redder and redder.",
+"Her face gradually became red."
 ],
 [
 "그 개가 계속 따라왔어요.",
-"The dog kept following him."
+"The dog kept following her."
 ],
 [
 "5분 동안 계속 따라왔어요.",
-"It kept following him for five minutes."
+"It kept following her for five minutes."
 ],
 [
 "개가 으르렁대면서 따라왔어요.",
-"The dog growled as it followed him.",
+"The dog growled as it followed her.",
 "The dog followed while growling."
 ],
 [
@@ -12942,8 +12942,8 @@ var READING = {
 ],
 [
 "다리가 점점 무거워졌어요.",
-"His legs got heavier and heavier.",
-"His legs gradually became heavy."
+"Her legs got heavier and heavier.",
+"Her legs gradually became heavy."
 ],
 [
 "‘민지의 달리는 속도’가 점점 느려졌어요.",
@@ -12957,12 +12957,12 @@ var READING = {
 ],
 [
 "그렇지만 (민지는) 힘(이) 들어서 더 이상 달릴 수 없었어요.",
-"But he was so tired that he couldn't run anymore.",
+"But she was so tired that she couldn't run anymore.",
 "But because it was hard, (Minji) could not run any more."
 ],
 [
 "그 때 갑자기 어떤 여자 목소리가 들렸어요.",
-"Just then, he suddenly heard a woman's voice.",
+"Just then, she suddenly heard a woman's voice.",
 "At that time, suddenly some woman's voice was heard."
 ],
 [
@@ -12981,11 +12981,11 @@ var READING = {
 ],
 [
 "민지가 무서웠지만 (뒤를) 돌아봤어요.",
-"Minji was scared, but he looked back."
+"Minji was scared, but she looked back."
 ],
 [
 "그 개가 어느새 그 여자한테 달려가고 있었어요.",
-"Before he knew it, the dog was running to the woman."
+"Before she knew it, the dog was running to the woman."
 ],
 [
 "개의 모습이 점점 작아졌어요.",
@@ -13171,11 +13171,11 @@ var READING = {
 ],
 [
 "그래서 오늘 도서관에서 공부(를) 하기로 했어요.",
-"So he decided to study at the library today."
+"So she decided to study at the library today."
 ],
 [
 "아침에 도서관에 공부하러 갔어요.",
-"In the morning, he went to the library to study."
+"In the morning, she went to the library to study."
 ],
 [
 "민지 집에서 도서관이 멀어요.",
@@ -13191,7 +13191,7 @@ var READING = {
 ],
 [
 "그래서 택시를 타기로 했어요.",
-"So he decided to take a taxi."
+"So she decided to take a taxi."
 ],
 [
 "민지가 8시 50분에 도서관에 도착했어요.",
@@ -13199,7 +13199,7 @@ var READING = {
 ],
 [
 "9시에 공부를 시작했어요.",
-"He started studying at 9."
+"She started studying at 9."
 ],
 [
 "“아, 맞다!”",
@@ -13207,7 +13207,7 @@ var READING = {
 ],
 [
 "갑자기 데이트 약속이 생각났어요.",
-"He suddenly remembered his date.",
+"She suddenly remembered her date.",
 "Suddenly the date plan came to mind."
 ],
 [
@@ -13217,7 +13217,7 @@ var READING = {
 ],
 [
 "(민지가) 오전 10시에 강남에서 티나하고 (같이) 영화를 보기로 했어요.",
-"He had promised to see a movie with Tina in Gangnam at 10 a.m."
+"She had promised to see a movie with Tina in Gangnam at 10 a.m."
 ],
 [
 "그런데 지금은 9시 반이에요.",
@@ -13246,8 +13246,8 @@ var READING = {
 ],
 [
 "그래서 택시를 타고 가기로 했어요.",
-"So he decided to go by taxi.",
-"So he decided to take a taxi and go."
+"So she decided to go by taxi.",
+"So she decided to take a taxi and go."
 ],
 [
 "민지는 비싸지만 택시를 탔어요.",
@@ -13328,7 +13328,7 @@ var READING = {
 ],
 [
 "혼자 헬스장에 운동하러 갔어요.",
-"He went to the gym alone to work out."
+"She went to the gym alone to work out."
 ],
 [
 "민지는 이상해요.",
@@ -13497,17 +13497,17 @@ var READING = {
 ],
 [
 "그리고 하루에 50분(씩) 일본어를 공부하기로 했어요.",
-"He also decided to study Japanese for 50 minutes a day.",
-"And he decided to study Japanese 50 minutes (each) per day."
+"She also decided to study Japanese for 50 minutes a day.",
+"And she decided to study Japanese 50 minutes (each) per day."
 ],
 [
 "일주일에 세 번(씩) 수영도 배우기로 했어요.",
-"He decided to take swimming lessons three times a week, too.",
-"He also decided to learn swimming three times (each) per week."
+"She decided to take swimming lessons three times a week, too.",
+"She also decided to learn swimming three times (each) per week."
 ],
 [
 "한 달에 두 번(씩) 등산도 가기로 했어요.",
-"He also decided to go hiking twice a month."
+"She also decided to go hiking twice a month."
 ],
 [
 "한 달이 지났어요.",
@@ -13623,7 +13623,7 @@ var READING = {
 ],
 [
 "어머니가 커피를 마시고 싶다고 (말)하셨어요.",
-"His mother said she wanted to drink coffee."
+"Her mother said she wanted to drink coffee."
 ],
 [
 "그래서 민지가 물을 끓였어요.",
@@ -13631,12 +13631,12 @@ var READING = {
 ],
 [
 "그리고 (민지가) 어머니한테 커피를 타 드렸어요.",
-"Then Minji made coffee for his mother.",
-"And (Minji) mixed coffee and gave it to his mother."
+"Then Minji made coffee for her mother.",
+"And (Minji) mixed coffee and gave it to her mother."
 ],
 [
 "민지가 자주 라면을 끓여(서) 먹어요.",
-"Minji often makes ramyeon (instant noodles) for himself.",
+"Minji often makes ramyeon (instant noodles) for herself.",
 "Minji often boils ramyeon and eats it."
 ],
 [
@@ -13645,12 +13645,12 @@ var READING = {
 ],
 [
 "그런데 어머니도 라면을 먹고 싶다고 하셨어요.",
-"Then his mother said she wanted ramyeon too."
+"Then her mother said she wanted ramyeon too."
 ],
 [
 "그래서 민지가 어머니 것도/어머니 거도 끓여 드렸어요.",
-"So Minji made some for his mother too.",
-"So Minji boiled his mother's (portion) too and gave it to her."
+"So Minji made some for her mother too.",
+"So Minji boiled her mother's (portion) too and gave it to her."
 ]
 ],
 "w": [
@@ -13736,18 +13736,18 @@ var READING = {
 "엘리스는 음식을 남겨요 1": {
 "s": [
 [
-"민지는 절대 음식을 안 남겨요.",
-"Minji never leaves food on his plate.",
-"Minji absolutely doesn't leave food."
+"제리는 절대 음식을 안 남겨요.",
+"Jerry never leaves food on his plate.",
+"Jerry absolutely doesn't leave food."
 ],
 [
 "근데 엘리스는 항상 음식을 남겨요.",
 "But Alice always leaves food."
 ],
 [
-"오늘 민지가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.",
-"Today Minji's family ordered hamburgers and ate together.",
-"Today Minji ordered hamburgers with his family (all together) and ate."
+"오늘 제리가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.",
+"Today Jerry's family ordered hamburgers and ate together.",
+"Today Jerry ordered hamburgers with his family (all together) and ate."
 ],
 [
 "그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.",
@@ -13770,12 +13770,12 @@ var READING = {
 ],
 [
 "“콜!“",
-"Minji: \"Deal!\""
+"Jerry: \"Deal!\""
 ],
 [
-"민지가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요.",
-"Minji ate all of his and also ate what Alice left.",
-"Minji ate all of his own and also ate the thing Alice left."
+"제리가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요.",
+"Jerry ate all of his and also ate what Alice left.",
+"Jerry ate all of his own and also ate the thing Alice left."
 ]
 ],
 "w": [
@@ -13867,12 +13867,12 @@ var READING = {
 "p": [
 {
 "e": "절대 안 V (never)",
-"s": "민지는 절대 음식을 안 남겨요.",
+"s": "제리는 절대 음식을 안 남겨요.",
 "r": 1
 },
 {
 "e": "N을/를 시켜(서) 먹다 (to order N and eat)",
-"s": "오늘 민지가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.",
+"s": "오늘 제리가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.",
 "r": 1
 },
 {
@@ -13896,7 +13896,7 @@ var READING = {
 ],
 [
 "민지가 아버지하고 거실에서 영화를 보고 있었어요.",
-"Minji was watching a movie with his father in the living room."
+"Minji was watching a movie with her father in the living room."
 ],
 [
 "“우와… 너무 덥다. 아버지 창문 좀 열까요?”",
@@ -13950,8 +13950,8 @@ var READING = {
 ],
 [
 "“어, 한 잔 만들어 줄래?” 아버지가 대답했어요.",
-"\"Yeah, could you make me a cup?\" his father answered.",
-"\"Yeah, will you make one cup for me?\" his father answered."
+"\"Yeah, could you make me a cup?\" her father answered.",
+"\"Yeah, will you make one cup for me?\" her father answered."
 ],
 [
 "“설탕 넣을까요?”",
@@ -16244,7 +16244,7 @@ var READING = {
 "s": [
 [
 "토니: BTS 알아요?",
-"Toni: Do you know BTS?"
+"Tony: Do you know BTS?"
 ],
 [
 "미정: 아니요. 몰라요.",
@@ -16252,17 +16252,17 @@ var READING = {
 ],
 [
 "토니: 그래요? 제가 사진(을) 보여 줄게요. 잠깐만요.",
-"Toni: Really? I'll show you a picture. Just a moment.",
-"Toni: Is that so? I will show you a photo. Just a moment, please."
+"Tony: Really? I'll show you a picture. Just a moment.",
+"Tony: Is that so? I will show you a photo. Just a moment, please."
 ],
 [
 "토니가 미정한테 BTS 사진을 보여 줬어요.",
-"Toni showed Mijeong a picture of BTS.",
-"Toni showed a BTS photo to Mijeong."
+"Tony showed Mijeong a picture of BTS.",
+"Tony showed a BTS photo to Mijeong."
 ],
 [
 "토니: 잘 생겼죠?",
-"Toni: They're handsome, right?"
+"Tony: They're handsome, right?"
 ],
 [
 "미정: 네 잘 생겼네요.",
@@ -16271,7 +16271,7 @@ var READING = {
 ],
 [
 "토니: 블랙핑크 알아요?",
-"Toni: Do you know BLACKPINK?"
+"Tony: Do you know BLACKPINK?"
 ],
 [
 "미정: 아니요. 몰라요.",
@@ -16279,17 +16279,17 @@ var READING = {
 ],
 [
 "토니: 그래요? 제가 노래(를) 들려 줄게요. 잠깐만요.",
-"Toni: Really? I'll play you a song. Just a moment.",
-"Toni: Is that so? I will let you hear a song. Just a moment, please."
+"Tony: Really? I'll play you a song. Just a moment.",
+"Tony: Is that so? I will let you hear a song. Just a moment, please."
 ],
 [
 "토니가 미정한테 블랙핑크 노래를 들려 줬어요.",
-"Toni played a BLACKPINK song for Mijeong.",
-"Toni let Mijeong hear a BLACKPINK song."
+"Tony played a BLACKPINK song for Mijeong.",
+"Tony let Mijeong hear a BLACKPINK song."
 ],
 [
 "토니: 노래 좋죠?",
-"Toni: The song is good, right?"
+"Tony: The song is good, right?"
 ],
 [
 "미정: 네 좋네요.",
@@ -16298,7 +16298,7 @@ var READING = {
 ],
 [
 "토니: BTS 콘서트 갈 거죠?",
-"Toni: You're going to the BTS concert, right?"
+"Tony: You're going to the BTS concert, right?"
 ],
 [
 "미정: 네 갈 거예요.",
@@ -16404,7 +16404,7 @@ var READING = {
 ],
 [
 "민지는 보통 집 근처에 있는 도서관에서 공부하지만 오늘은 토니 집 근처에 있는 도서관에서 토니하고 같이 공부하기로 했어요.",
-"Minji usually studies at the library near her house, but today she decided to study with Toni at the library near Toni's house."
+"Minji usually studies at the library near her house, but today she decided to study with Tony at the library near Tony's house."
 ],
 [
 "(집에서) 그 도서관까지 버스를 타면 50분 걸리고 지하철을 타면 40분 걸려요.",
@@ -16520,13 +16520,13 @@ var READING = {
 ],
 [
 "“어? 너 왜 그래?”",
-"Toni: Huh? What's wrong with you?",
-"Toni: Huh? Why are you like that?"
+"Tony: Huh? What's wrong with you?",
+"Tony: Huh? Why are you like that?"
 ],
 [
 "민지가 이상하게 걸어서 토니가 민지를 보고 놀라서 물었어요.",
-"Minji was walking strangely, so Toni was surprised and asked.",
-"Minji walked strangely, so Toni saw Minji, was surprised, and asked."
+"Minji was walking strangely, so Tony was surprised and asked.",
+"Minji walked strangely, so Tony saw Minji, was surprised, and asked."
 ],
 [
 "“버스에서 내릴 때 발목을 접질렸어.”",
@@ -16534,8 +16534,8 @@ var READING = {
 ],
 [
 "“너 병원(에) 안 가도 돼?”",
-"Toni: Don't you need to go to the doctor?",
-"Toni: Is it okay even if you don't go to the hospital?"
+"Tony: Don't you need to go to the doctor?",
+"Tony: Is it okay even if you don't go to the hospital?"
 ],
 [
 "“괜찮아. 오늘은 그냥 공부하고 내일 시험 끝나고 병원에 갈 거야.”",
@@ -16544,8 +16544,8 @@ var READING = {
 ],
 [
 "“집에 갈 때는 어떻게 할 거야?”",
-"Toni: How are you going to get home?",
-"Toni: When you go home, what are you going to do?"
+"Tony: How are you going to get home?",
+"Tony: When you go home, what are you going to do?"
 ],
 [
 "“엄마한테 전화했어. 이따가 엄마가 나(를) 데리러 올 거야”",
@@ -16559,7 +16559,7 @@ var READING = {
 ],
 [
 "12시에 민지하고 토니가 식당에 밥을 먹으러 갔어요.",
-"At 12, Minji and Toni went to a restaurant to eat."
+"At 12, Minji and Tony went to a restaurant to eat."
 ],
 [
 "‘민지 발목’ 때문에 두 사람이 천천히 걸어서 식당에 갔어요.",
@@ -16571,8 +16571,8 @@ var READING = {
 ],
 [
 "“너 기억 나? 너 초등학교 6학년 때도 발목 다쳤잖아”",
-"Toni: Do you remember? You hurt your ankle in 6th grade too, remember?",
-"Toni: Do you remember? You also hurt your ankle when you were in 6th grade of elementary school, you know."
+"Tony: Do you remember? You hurt your ankle in 6th grade too, remember?",
+"Tony: Do you remember? You also hurt your ankle when you were in 6th grade of elementary school, you know."
 ],
 [
 "“어, 기억나. 그 때 니가 학교에서 우리 집까지 데려다 줬잖아”",
@@ -16581,12 +16581,12 @@ var READING = {
 ],
 [
 "민지하고 토니가 어렸을 때부터/어릴 때부터 친구예요/였어요.",
-"Minji and Toni have been friends since they were little."
+"Minji and Tony have been friends since they were little."
 ],
 [
 "민지가 초등학교 6학년 때 토니네 학교로 전학왔어요.",
-"Minji transferred to Toni's school in 6th grade.",
-"When Minji was in 6th grade of elementary school, she transferred to Toni's school."
+"Minji transferred to Tony's school in 6th grade.",
+"When Minji was in 6th grade of elementary school, she transferred to Tony's school."
 ],
 [
 "두 사람이 어렸을 때/어릴 때 키가 아주 컸어요.",
@@ -16595,15 +16595,15 @@ var READING = {
 ],
 [
 "민지가 전학왔을 때 토니가 제일 뒤에 앉아 있었어요.",
-"When Minji transferred, Toni was sitting in the very back."
+"When Minji transferred, Tony was sitting in the very back."
 ],
 [
 "그리고 그 때 토니가 짝이 없었어요.",
-"And at that time, Toni didn't have a desk partner."
+"And at that time, Tony didn't have a desk partner."
 ],
 [
 "그래서 민지가 토니하고 같이 앉았어요/앉기 시작했어요.",
-"So Minji sat (started sitting) with Toni."
+"So Minji sat (started sitting) with Tony."
 ],
 [
 "민지가 한국으로 이사올 때 미국에서 플레이밍 핫 치토스를 많이 가지고 왔어요.",
@@ -16616,12 +16616,12 @@ var READING = {
 ],
 [
 "민지가 그날 토니한테 치토스를 좀 줬어요.",
-"That day, Minji gave Toni some Cheetos."
+"That day, Minji gave Tony some Cheetos."
 ],
 [
 "토니가 너무 좋아했어요.",
-"Toni loved them.",
-"Toni liked them very much."
+"Tony loved them.",
+"Tony liked them very much."
 ],
 [
 "그 날 민지가 체육 시간에 발목을 다쳤어요.",
@@ -16629,12 +16629,12 @@ var READING = {
 ],
 [
 "그래서 토니가 민지를 집에/집까지 데려다 줬어요.",
-"So Toni took Minji home.",
-"So Toni took Minji (all the way) to her house."
+"So Tony took Minji home.",
+"So Tony took Minji (all the way) to her house."
 ],
 [
 "그날부터 민지하고 토니가 친구가 됐어요.",
-"From that day on, Minji and Toni became friends."
+"From that day on, Minji and Tony became friends."
 ],
 [
 "“너 중학교 1학년 때 우리 둘이 댄스 대회에서 3등 할 때/ 했을 때(가) 기억 나?”",
@@ -16647,7 +16647,7 @@ var READING = {
 ],
 [
 "“어 기억 나. 갑자기 왜 (물어/ 물어봐?)”",
-"Toni: Yeah, I remember. Why are you asking all of a sudden?"
+"Tony: Yeah, I remember. Why are you asking all of a sudden?"
 ],
 [
 "“그 때 진짜 재미있었어. 그치 (그렇지?)?”",
@@ -16655,7 +16655,7 @@ var READING = {
 ],
 [
 "“그치. 재미있었지”",
-"Toni: Right. It sure was fun."
+"Tony: Right. It sure was fun."
 ],
 [
 "“중학교 2학년 때 한강에서 캠핑할 때/했을 때(가) 기억 나?”",
@@ -16664,7 +16664,7 @@ var READING = {
 ],
 [
 "“어 기억 나지. 너 근데 오늘 조금 이상하다. 왜 자꾸 옛날 이야기 해?”",
-"Toni: Of course I remember. But you're a little strange today. Why do you keep talking about the old days?"
+"Tony: Of course I remember. But you're a little strange today. Why do you keep talking about the old days?"
 ],
 [
 "민지가 조금 슬퍼 보였어요.",
@@ -16972,11 +16972,11 @@ var READING = {
 ],
 [
 "그래서 민수가 토니한테 전화했어요.",
-"So Minsu called Toni."
+"So Minsu called Tony."
 ],
 [
 "토니는 한 달 전부터 축구 연습을 시작했어요.",
-"Toni started soccer practice a month ago."
+"Tony started soccer practice a month ago."
 ],
 [
 "2주 (일) 뒤에 다른 학교하고 시합이 있었어요.",
@@ -17109,13 +17109,13 @@ var READING = {
 ],
 [
 "그 때 토니가 집에 놀러 왔어요.",
-"Just then, Toni came over.",
-"At that time, Toni came to her house to hang out."
+"Just then, Tony came over.",
+"At that time, Tony came to her house to hang out."
 ],
 [
 "“아, 배고파. 야, 먹을 거 (좀) 있냐?”",
-"Toni: Ugh, I'm hungry. Hey, got anything to eat?",
-"Toni: Ah, hungry. Hey, is there (some) stuff to eat?"
+"Tony: Ugh, I'm hungry. Hey, got anything to eat?",
+"Tony: Ah, hungry. Hey, is there (some) stuff to eat?"
 ],
 [
 "“아, 나 오늘 피자 먹었는데, 네 조각 남았어. 니가 먹어.”",
@@ -17337,33 +17337,33 @@ var READING = {
 "게임 벌칙 1": {
 "s": [
 [
-"티나가 민지하고 게임을 했어요.",
-"Tina played a game with Minji."
+"티나가 제리하고 게임을 했어요.",
+"Tina played a game with Jerry."
 ],
 [
 "처음에 티나가 이겼어요.",
 "At first, Tina won."
 ],
 [
-"그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.",
-"So, as the penalty, Tina hit Minji's wrist once.",
-"So Tina, as the penalty, hit Minji's wrist one hit."
+"그래서 티나가 벌칙으로 제리(의) 손목을 한 대 때렸어요.",
+"So, as the penalty, Tina hit Jerry's wrist once.",
+"So Tina, as the penalty, hit Jerry's wrist one hit."
 ],
 [
 "살살 때렸어요.",
 "She hit softly."
 ],
 [
-"그 다음에는 민지가 이겼어요.",
-"The next time, Minji won."
+"그 다음에는 제리가 이겼어요.",
+"The next time, Jerry won."
 ],
 [
-"민지가 티나(의) 이마를 한 대 때렸어요.",
-"Minji hit Tina's forehead once."
+"제리가 티나(의) 이마를 한 대 때렸어요.",
+"Jerry hit Tina's forehead once."
 ],
 [
 "근데 세게 때렸어요.",
-"But Minji hit hard."
+"But Jerry hit hard."
 ],
 [
 "티나가 화가 났어요.",
@@ -17375,18 +17375,18 @@ var READING = {
 "So (Tina), in order to take revenge, waited until she herself won."
 ],
 [
-"마침내 이겨서 티나가 민지의 뺨을 때렸어요.",
-"Finally she won, and Tina slapped Minji's cheek.",
-"Finally winning, Tina hit Minji's cheek."
+"마침내 이겨서 티나가 제리의 뺨을 때렸어요.",
+"Finally she won, and Tina slapped Jerry's cheek.",
+"Finally winning, Tina hit Jerry's cheek."
 ],
 [
 "진짜 세게 때렸어요.",
 "She hit really hard."
 ],
 [
-"민지가 많이 아파했어요.",
-"Minji was in a lot of pain.",
-"Minji hurt a lot."
+"제리가 많이 아파했어요.",
+"Jerry was in a lot of pain.",
+"Jerry hurt a lot."
 ]
 ],
 "w": [
@@ -17482,7 +17482,7 @@ var READING = {
 "p": [
 {
 "e": "벌칙으로 (as a penalty)",
-"s": "그래서 티나가 벌칙으로 민지(의) 손목을 한 대 때렸어요.",
+"s": "그래서 티나가 벌칙으로 제리(의) 손목을 한 대 때렸어요.",
 "r": 1
 },
 {
@@ -17497,7 +17497,7 @@ var READING = {
 },
 {
 "e": "마침내 (finally)",
-"s": "마침내 이겨서 티나가 민지의 뺨을 때렸어요.",
+"s": "마침내 이겨서 티나가 제리의 뺨을 때렸어요.",
 "r": 1
 }
 ]
@@ -17741,7 +17741,7 @@ var READING = {
 ],
 [
 "민지가 토니한테 롯데리아에 가자고 했어요.",
-"Minji asked Tony to go to Lotteria with him.",
+"Minji asked Tony to go to Lotteria with her.",
 "Minji said to Tony, \"Let's go to Lotteria.\""
 ],
 [
@@ -17798,8 +17798,8 @@ var READING = {
 ],
 [
 "민지가 자기가 주문할 테니까 토니한테 (토니는) 자리를 지키라고 했어요.",
-"Minji said he would order and told Tony to save the seats.",
-"Since he himself would order, Minji told Tony to guard the seats."
+"Minji said she would order and told Tony to save the seats.",
+"Since she herself would order, Minji told Tony to guard the seats."
 ],
 [
 "“그래. 알았어”",
@@ -17834,8 +17834,8 @@ var READING = {
 ],
 [
 "민지가 배가 불러서 불고기 버거를 반밖에 못 먹었어요.",
-"Minji was full, so he could only eat half of his bulgogi burger.",
-"Minji's stomach was full, so he couldn't eat more than half of the bulgogi burger."
+"Minji was full, so she could only eat half of her bulgogi burger.",
+"Minji's stomach was full, so she couldn't eat more than half of the bulgogi burger."
 ],
 [
 "“아, 배불러. 내 거 좀 먹어 줘.”",
@@ -17843,12 +17843,12 @@ var READING = {
 ],
 [
 "민지가 배가 부르다고 하면서 자기 거 좀 먹어 달라고 했어요.",
-"Saying he was full, Minji asked Tony to eat some of his.",
-"While saying that he was full, Minji asked him to eat some of his own for him."
+"Saying she was full, Minji asked Tony to eat some of hers.",
+"While saying that she was full, Minji asked him to eat some of her own for her."
 ],
 [
 "그래서 토니가 민지 버거를 먹어줬어요.",
-"So Tony ate Minji's burger for him."
+"So Tony ate Minji's burger for her."
 ],
 [
 "“너 미술 숙제 다 했어?”",
@@ -17909,11 +17909,11 @@ var READING = {
 ],
 [
 "집에 가족들이 다 있었어요.",
-"His whole family was at home."
+"Her whole family was at home."
 ],
 [
 "아버지가 케이크를 사(서)왔어요/사오셨어요.",
-"His father had bought a cake and brought it home."
+"Her father had bought a cake and brought it home."
 ],
 [
 "“얘들아! 케이크 먹자~”",
@@ -18245,7 +18245,7 @@ var READING = {
 ],
 [
 "그래서 집에 오자마자 숙제를 하기 시작했어요.",
-"So as soon as he got home, he started doing his homework."
+"So as soon as she got home, she started doing her homework."
 ],
 [
 "그런데 문제가 너무 어려웠어요.",
@@ -18272,7 +18272,7 @@ var READING = {
 ],
 [
 "아버지하고 민지가 3시간 만에 숙제를 끝냈어요.",
-"It took Minji and his dad three hours to finish the homework.",
+"It took Minji and her dad three hours to finish the homework.",
 "Dad and Minji finished the homework after three hours."
 ],
 [
@@ -18705,8 +18705,8 @@ var READING = {
 ],
 [
 "고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요.",
-"He was walking with his head down, and when he looked up, he saw the sunset in front of him.",
-"While walking with his head bowed, when he raised his head, the sunset was seen ahead."
+"She was walking with her head down, and when she looked up, she saw the sunset in front of her.",
+"While walking with her head bowed, when she raised her head, the sunset was seen ahead."
 ],
 [
 "해가 지고 있었어요.",
@@ -18719,17 +18719,17 @@ var READING = {
 ],
 [
 "티나와의 지난 추억들이 생각났어요.",
-"He remembered his past memories with Tina.",
+"She remembered her past memories with Tina.",
 "The past memories with Tina came to mind."
 ],
 [
 "특히 작년 새해 첫날에 바다에 해돋이를 보러 간 날이 생각났어요.",
-"He especially remembered the day they went to the sea to see the sunrise on New Year's Day last year.",
+"She especially remembered the day they went to the sea to see the sunrise on New Year's Day last year.",
 "Especially, the day they went to the sea to see the sunrise on the first day of the new year last year came to mind."
 ],
 [
 "그때 해가 뜨는 모습을 보면서 영원히 헤어지지 말자고 맹세했던 기억도 났어요.",
-"He also remembered how, while watching the sun rise, they promised never to break up.",
+"She also remembered how, while watching the sun rise, they promised never to break up.",
 "The memory of vowing, while watching the sun rising at that time, \"Let's never break up, forever\" also came back."
 ]
 ],
@@ -18872,16 +18872,16 @@ var READING = {
 ],
 [
 "그래서 모자를 많이 사요.",
-"So he buys a lot of hats."
+"So she buys a lot of hats."
 ],
 [
 "그렇지만 비싼 모자는 안 사요.",
-"But he doesn't buy expensive hats."
+"But she doesn't buy expensive hats."
 ],
 [
 "돈이 없어서 싼 모자밖에 안 사요.",
-"He doesn't have money, so he only buys cheap hats.",
-"Because he has no money, he buys nothing but cheap hats."
+"She doesn't have money, so she only buys cheap hats.",
+"Because she has no money, she buys nothing but cheap hats."
 ],
 [
 "민지가 빨간 모자가 10개 있어요.",
@@ -18890,16 +18890,16 @@ var READING = {
 ],
 [
 "검은 모자도 10개 있어요.",
-"He also has ten black hats."
+"She also has ten black hats."
 ],
 [
 "그런데 파란 모자는 한 개밖에 없어요.",
-"But he only has one blue hat.",
+"But she only has one blue hat.",
 "But blue hats, there is nothing but one."
 ],
 [
 "노란 모자도 한 개밖에 없어요.",
-"He only has one yellow hat, too.",
+"She only has one yellow hat, too.",
 "Yellow hats too, there is nothing but one."
 ]
 ],
@@ -18994,16 +18994,16 @@ var READING = {
 ],
 [
 "그래서 매주 토요일에 등산을 가요.",
-"So he goes hiking every Saturday."
+"So she goes hiking every Saturday."
 ],
 [
 "보통 낮은 산에 가요.",
-"He usually goes to low mountains."
+"She usually goes to low mountains."
 ],
 [
 "높은 산에는 힘들어서 안 가요.",
-"He doesn't go to high mountains because they're too hard.",
-"To high mountains, because it's hard, he doesn't go."
+"She doesn't go to high mountains because they're too hard.",
+"To high mountains, because it's hard, she doesn't go."
 ],
 [
 "남산은 낮은 산이에요.",
@@ -19019,7 +19019,7 @@ var READING = {
 ],
 [
 "흐린 날에는 등산 안 가요.",
-"He doesn't go hiking on cloudy days."
+"She doesn't go hiking on cloudy days."
 ],
 [
 "오늘 날씨가 맑았어요.",
@@ -19027,17 +19027,17 @@ var READING = {
 ],
 [
 "그래서 등산을 갔어요.",
-"So he went hiking."
+"So she went hiking."
 ],
 [
 "큰 가방을 멨어요.",
-"He carried a big backpack.",
-"He wore a big bag on his back."
+"She carried a big backpack.",
+"She wore a big bag on her back."
 ],
 [
 "그리고 편의점에서 작은 생수를 세 병 샀어요.",
-"And he bought three small bottles of water at a convenience store.",
-"And at a convenience store, he bought small bottled water, three bottles."
+"And she bought three small bottles of water at a convenience store.",
+"And at a convenience store, she bought small bottled water, three bottles."
 ]
 ],
 "w": [
@@ -19156,13 +19156,13 @@ var READING = {
 "s": [
 [
 "민지가 친구들하고 경포대에 놀러 갔어요.",
-"Minji went to Gyeongpodae Beach with his friends.",
-"Minji went to Gyeongpodae with his friends to have fun."
+"Minji went to Gyeongpodae Beach with her friends.",
+"Minji went to Gyeongpodae with her friends to have fun."
 ],
 [
 "민지가 수영을 못 해서 얕은 물에서 놀았어요.",
-"Minji can't swim, so he played in the shallow water.",
-"Because Minji couldn't swim, he played in shallow water."
+"Minji can't swim, so she played in the shallow water.",
+"Because Minji couldn't swim, she played in shallow water."
 ],
 [
 "티나하고 토니는 수영을 잘 해서 깊은 물에서 수영을 했어요.",
@@ -19171,12 +19171,12 @@ var READING = {
 ],
 [
 "민지가 친구들하고 따로 놀았어요.",
-"Minji played apart from his friends.",
-"Minji played separately from his friends."
+"Minji played apart from her friends.",
+"Minji played separately from her friends."
 ],
 [
 "친구들이 민지한테 “야, 거기 너무 얕아. 여기로 와” 라고 했어요.",
-"His friends said to Minji, \"Hey, it's too shallow there. Come over here.\""
+"Her friends said to Minji, \"Hey, it's too shallow there. Come over here.\""
 ],
 [
 "민지가 “안 돼, 거기 너무 깊어. 나 수영 잘 못해” 라고 했어요.",
@@ -19210,8 +19210,8 @@ var READING = {
 ],
 [
 "편의점에서 산 소주를 한 잔 마셨어요.",
-"He drank a glass of the soju he had bought at the convenience store.",
-"He drank one glass of the soju bought at the convenience store."
+"She drank a glass of the soju she had bought at the convenience store.",
+"She drank one glass of the soju bought at the convenience store."
 ],
 [
 "“아~ 시원하다”",
@@ -19220,8 +19220,8 @@ var READING = {
 ],
 [
 "소주 때문에 기분이 좋았어요.",
-"The soju put him in a good mood.",
-"Because of the soju, his mood was good."
+"The soju put her in a good mood.",
+"Because of the soju, her mood was good."
 ],
 [
 "저녁을 다 먹고 민지가 기타를 치면서 노래를 불렀어요.",
@@ -19230,7 +19230,7 @@ var READING = {
 ],
 [
 "December의 “깊은 밤 슬픈 노래”를 불렀어요.",
-"He sang \"Deep Night, Sad Song\" by December."
+"She sang \"Deep Night, Sad Song\" by December."
 ],
 [
 "노래가 끝났어요.",
@@ -19238,7 +19238,7 @@ var READING = {
 ],
 [
 "그런데 민지 앞에 어떤 여자들이 두 명 있었어요.",
-"Then he noticed two women standing in front of him.",
+"Then she noticed two women standing in front of her.",
 "But in front of Minji, there were some women, two of them."
 ],
 [
@@ -19261,7 +19261,7 @@ var READING = {
 ],
 [
 "긴 머리 여자가 민지한테 민지가 부른 노래 이름을 물었어요.",
-"The long-haired woman asked Minji the name of the song he had sung.",
+"The long-haired woman asked Minji the name of the song she had sung.",
 "The long-haired woman asked Minji the name of the song Minji sang."
 ],
 [
@@ -19274,26 +19274,26 @@ var READING = {
 ],
 [
 "그런데 갑자기 속이 안 좋았어요.",
-"But suddenly he felt sick to his stomach.",
-"But suddenly his stomach was not good."
+"But suddenly she felt sick to her stomach.",
+"But suddenly her stomach was not good."
 ],
 [
 "그래서 화장실에 갔어요.",
-"So he went to the bathroom."
+"So she went to the bathroom."
 ],
 [
 "그리고 토했어요.",
-"And he threw up."
+"And she threw up."
 ],
 [
 "아까 먹은 삼겹살을 다 토했어요.",
-"He threw up all the pork belly he had eaten earlier.",
-"He threw up all of the pork belly eaten earlier."
+"She threw up all the pork belly she had eaten earlier.",
+"She threw up all of the pork belly eaten earlier."
 ],
 [
 "아까 마신 소주를 다 토했어요.",
-"He threw up all the soju he had drunk earlier.",
-"He threw up all of the soju drunk earlier."
+"She threw up all the soju she had drunk earlier.",
+"She threw up all of the soju drunk earlier."
 ]
 ],
 "w": [
@@ -21852,7 +21852,7 @@ var READING = {
 }
 ]
 },
-"롯데월드에 가자 1": {
+"롯데월드 1": {
 "s": [
 [
 "제리가 티나한테 전화(를) 했어요.",
@@ -22041,7 +22041,7 @@ var READING = {
 }
 ]
 },
-"롯데월드에 못 가 1": {
+"롯데월드 2": {
 "s": [
 [
 "제리하고 티나가 오늘 롯데월드에 가기로 했어요.",
@@ -28680,7 +28680,7 @@ var READING = {
 ],
 [
 "이번에 엘리스 방에 갔어요.",
-"This time he went to Elice's room."
+"This time he went to Alice's room."
 ],
 [
 "“너 내일 같이 축구할래?”",
@@ -28688,8 +28688,8 @@ var READING = {
 ],
 [
 "“나 축구 못 하는데...”",
-"Elice: \"I can't play soccer, though...\"",
-"Elice: \"I can't play soccer, but...\""
+"Alice: \"I can't play soccer, though...\"",
+"Alice: \"I can't play soccer, but...\""
 ],
 [
 "“괜찮아. 괜찮아. 할 줄 몰라도 괜찮아.”",
@@ -28697,7 +28697,7 @@ var READING = {
 ],
 [
 "“나 내일 숙제 해야 되는데....”",
-"Elice: \"I have to do homework tomorrow, though...\""
+"Alice: \"I have to do homework tomorrow, though...\""
 ],
 [
 "“숙제? 걱정하지마. 오빠가 도와 줄게”",
@@ -28706,8 +28706,8 @@ var READING = {
 ],
 [
 "“그림 그리는 숙제인데...”",
-"Elice: \"It's a drawing assignment, though...\"",
-"Elice: \"It's homework that draws a picture, but...\""
+"Alice: \"It's a drawing assignment, though...\"",
+"Alice: \"It's homework that draws a picture, but...\""
 ],
 [
 "“괜찮아, 괜찮아, 오빠가 해줄게“",
@@ -28721,7 +28721,7 @@ var READING = {
 ],
 [
 "“내일 날씨 너무 더울지도 모르는데…”",
-"Elice: \"It might be really hot tomorrow, though...\""
+"Alice: \"It might be really hot tomorrow, though...\""
 ],
 [
 "“내일 아이스크림 사 줄게. 빙수도 먹을래? 설빙 갈래?”",
@@ -28734,7 +28734,7 @@ var READING = {
 ],
 [
 "“나 내일 아침에 팬케이크 먹고 싶은데…”",
-"Elice: \"I want pancakes for breakfast tomorrow, though...\""
+"Alice: \"I want pancakes for breakfast tomorrow, though...\""
 ],
 [
 "“팬케이크? 걱정하지 마. 오빠가 만들어 줄게“",
@@ -28742,8 +28742,8 @@ var READING = {
 ],
 [
 "“오빠(가) 팬케이크 만들 줄 알아?”",
-"Elice: \"Do you know how to make pancakes?\"",
-"Elice: \"Does big brother know how to make pancakes?\""
+"Alice: \"Do you know how to make pancakes?\"",
+"Alice: \"Does big brother know how to make pancakes?\""
 ],
 [
 "“알아, 알아“",
@@ -28755,7 +28755,7 @@ var READING = {
 ],
 [
 "“그래, 그럼 생각해 볼게”",
-"Elice: \"Okay, then I'll think about it.\""
+"Alice: \"Okay, then I'll think about it.\""
 ],
 [
 "“오케이, 내일 9시 출발이야“",
@@ -28764,12 +28764,12 @@ var READING = {
 ],
 [
 "“아니~ 생각해 본다고~”",
-"Elice: \"No~ I said I'll think about it~\""
+"Alice: \"No~ I said I'll think about it~\""
 ],
 [
 "제리가 엘리스의 마지막 말을 무시하고 자기 방으로 왔어요.",
-"Jerry ignored Elice's last words and went back to his room.",
-"Jerry ignored Elice's last words and came to his own room."
+"Jerry ignored Alice's last words and went back to his room.",
+"Jerry ignored Alice's last words and came to his own room."
 ],
 [
 "내일 축구를 할 수 있다는 생각에 기분이 좋아서 금방 잠에 들었어요.",
@@ -29022,11 +29022,11 @@ var READING = {
 ],
 [
 "“난 짜장면에 탕수육 먹고 싶은데…”",
-"Elice: \"I want jjajangmyeon and sweet and sour pork, though...\""
+"Alice: \"I want jjajangmyeon and sweet and sour pork, though...\""
 ],
 [
 "엘리스는 중국 음식을 먹고 싶다고 했어요.",
-"Elice said she wanted Chinese food."
+"Alice said she wanted Chinese food."
 ],
 [
 "“하나로 통일해. 따로 시키면 배달비(를) 두 배로 줘야 돼”",
@@ -29035,7 +29035,7 @@ var READING = {
 ],
 [
 "“그럼, 저도 치킨 먹을게요”",
-"Elice: \"Then I'll have chicken too.\""
+"Alice: \"Then I'll have chicken too.\""
 ],
 [
 "“‘배달의 민족’으로 시켜요? ‘쿠팡잇츠’로 시켜요?”",
@@ -29053,8 +29053,8 @@ var READING = {
 ],
 [
 "엘리스가 양념 치킨을 좋아하기 때문에 프라이드/후라이드 (치킨)하고 양념(치킨)을 한 마리씩 시켰어요.",
-"Because Elice likes seasoned chicken, he ordered one fried and one seasoned.",
-"Because Elice likes yangnyeom chicken, he ordered one each of fried (chicken) and yangnyeom (chicken)."
+"Because Alice likes seasoned chicken, he ordered one fried and one seasoned.",
+"Because Alice likes yangnyeom chicken, he ordered one each of fried (chicken) and yangnyeom (chicken)."
 ],
 [
 "주문을 한 지 5분도 되기 전에 배달(음식)이 왔어요.",
@@ -29114,8 +29114,8 @@ var READING = {
 ],
 [
 "“오빠는 벌써 닭다리 한 개 먹었잖아. 이거 엄마 거야.”",
-"Elice: \"You already ate one drumstick, remember? This one is Mom's.\"",
-"Elice: \"Big brother already ate one drumstick, you know. This is Mom's.\""
+"Alice: \"You already ate one drumstick, remember? This one is Mom's.\"",
+"Alice: \"Big brother already ate one drumstick, you know. This is Mom's.\""
 ],
 [
 "“엄마는 괜찮아. 니네 먹어“",
@@ -29147,17 +29147,17 @@ var READING = {
 ],
 [
 "대니가 엘리스한테 목뼈를 가리키면서 말했어요.",
-"Danny said this to Elice, pointing at the neck pieces.",
-"Danny said to Elice while pointing at the neck bone."
+"Danny said this to Alice, pointing at the neck pieces.",
+"Danny said to Alice while pointing at the neck bone."
 ],
 [
 "“살이 하나도 없잖아.“",
-"Elice: \"There's no meat on it at all!\"",
-"Elice: \"There's no meat at all, you see.\""
+"Alice: \"There's no meat on it at all!\"",
+"Alice: \"There's no meat at all, you see.\""
 ],
 [
 "엘리스가 먹기 싫다고 했어요.",
-"Elice said she didn't want to eat it."
+"Alice said she didn't want to eat it."
 ],
 [
 "목뼈에는 살이 조금밖에 없어서 아이들이 별로 안 좋아해요.",
@@ -29612,23 +29612,23 @@ var READING = {
 ],
 [
 "“엘리스, 너는 어때?”",
-"Dad: \"Elice, how about you?\""
+"Dad: \"Alice, how about you?\""
 ],
 [
 "아버지는 조용히 치킨을 먹고 있는 엘리스한테 물었어요.",
-"Dad asked Elice, who was quietly eating chicken."
+"Dad asked Alice, who was quietly eating chicken."
 ],
 [
 "“저도 괜찮아요“.",
-"Elice: \"I'm fine too.\""
+"Alice: \"I'm fine too.\""
 ],
 [
 "대니는 말을 많이 하는 반면에 엘리스는 말을 별로 안 해요.",
-"Danny talks a lot, while Elice doesn't talk much."
+"Danny talks a lot, while Alice doesn't talk much."
 ],
 [
 "대니는 항상 덤벙거리는 반면에 엘리스는 항상 차분해요.",
-"Danny is always careless and hasty, while Elice is always calm."
+"Danny is always careless and hasty, while Alice is always calm."
 ],
 [
 "아이들은 치킨을 다 먹고 자기들 방으로 돌아갔어요.",
@@ -29788,8 +29788,8 @@ var READING = {
 ],
 [
 "“어, 대니하고 엘리스는 친구 집에서 먹고 온다고 하길래 니 저녁만 차렸어“",
-"Mom: \"Yeah, Danny and Elice said they'd eat at a friend's house, so I only made dinner for you.\"",
-"Mom: \"Yeah, since Danny and Elice said they would eat at a friend's house and come, I only set your dinner.\""
+"Mom: \"Yeah, Danny and Alice said they'd eat at a friend's house, so I only made dinner for you.\"",
+"Mom: \"Yeah, since Danny and Alice said they would eat at a friend's house and come, I only set your dinner.\""
 ]
 ],
 "w": [
@@ -30358,7 +30358,7 @@ var READING = {
 ],
 [
 "그런데 대니하고 엘리스도 조수석에 앉고 싶어했어요.",
-"But Danny and Elice wanted to sit in the front seat too."
+"But Danny and Alice wanted to sit in the front seat too."
 ],
 [
 "가위바위보를 해서 이기는 사람이 조수석에 앉기로 했어요.",
@@ -30449,8 +30449,8 @@ var READING = {
 ],
 [
 "제리는 텐트를 치면서 대니하고 엘리스한테 텐트 치는 방법을 가르쳐 줬어요.",
-"While putting up the tent, Jerry showed Danny and Elice how to do it.",
-"While pitching the tent, Jerry taught Danny and Elice the way to pitch a tent."
+"While putting up the tent, Jerry showed Danny and Alice how to do it.",
+"While pitching the tent, Jerry taught Danny and Alice the way to pitch a tent."
 ],
 [
 "날씨가 너무 더워서 다들 땀을 많이 흘렸어요.",
@@ -32794,8 +32794,8 @@ var READING = {
 ],
 [
 "그 때 엘리스가 집에 돌아왔어요.",
-"Just then, Elise came home.",
-"At that time, Elise came back home."
+"Just then, Alice came home.",
+"At that time, Alice came back home."
 ],
 [
 "집에 들어오자마자 냉장고에서 맥주를 꺼내서 벌컥벌컥 마시기 시작했어요.",
@@ -32808,8 +32808,8 @@ var READING = {
 ],
 [
 "맥주 한 캔을 다 먹고 나서 대니가 그랬던 것처럼 엘리스도 크게 한숨을 쉬었어요.",
-"After finishing a whole can of beer, Elise let out a big sigh, just like Danny had.",
-"After drinking a whole can of beer, just like Danny had done, Elise also sighed loudly."
+"After finishing a whole can of beer, Alice let out a big sigh, just like Danny had.",
+"After drinking a whole can of beer, just like Danny had done, Alice also sighed loudly."
 ],
 [
 "“너도 오늘 소개팅 했냐?”",
@@ -32818,13 +32818,13 @@ var READING = {
 ],
 [
 "“어? 오빠가 그거 어떻게 알았어?”",
-"Elise: \"Huh? How did you know?\"",
-"Elise: \"Huh? How did you (big brother) know that?\""
+"Alice: \"Huh? How did you know?\"",
+"Alice: \"Huh? How did you (big brother) know that?\""
 ],
 [
 "엘리스는 깜짝 놀라서 물었어요.",
-"Elise asked, surprised.",
-"Elise was startled and asked."
+"Alice asked, surprised.",
+"Alice was startled and asked."
 ],
 [
 "“대니처럼 한숨을 크게 쉬니까 알았지 크크”",
@@ -32833,42 +32833,42 @@ var READING = {
 ],
 [
 "“아~ 오늘 소개팅에 이상한 남자 나왔어.",
-"Elise: \"Ugh, a weird guy showed up to my blind date today.\"",
-"Elise: \"Ah~ A strange man came out to the blind date today.\""
+"Alice: \"Ugh, a weird guy showed up to my blind date today.\"",
+"Alice: \"Ah~ A strange man came out to the blind date today.\""
 ],
 [
 "나한테 인터뷰하는 것처럼 별 걸 다 물어보더라고.",
-"Elise: \"He asked me all kinds of things, like it was a job interview.\"",
-"Elise: \"He asked me all sorts of things, as if he was interviewing me.\""
+"Alice: \"He asked me all kinds of things, like it was a job interview.\"",
+"Alice: \"He asked me all sorts of things, as if he was interviewing me.\""
 ],
 [
 "그리고 자기가 엄청 잘생긴 것처럼 행동하는 거야.",
-"Elise: \"And he acted like he was super good-looking.\"",
-"Elise: \"And he was acting like he himself was super handsome.\""
+"Alice: \"And he acted like he was super good-looking.\"",
+"Alice: \"And he was acting like he himself was super handsome.\""
 ],
 [
 "아, 완전 짜증났어.”",
-"Elise: \"Ugh, it was so annoying.\"",
-"Elise: \"Ah, I was totally annoyed.\""
+"Alice: \"Ugh, it was so annoying.\"",
+"Alice: \"Ah, I was totally annoyed.\""
 ],
 [
 "엘리스는 그 남자가 지금 자기 바로 앞에 있는 것처럼 인상을 썼어요.",
-"Elise frowned as if the guy were right in front of her.",
-"Elise frowned as if that man were right in front of her now."
+"Alice frowned as if the guy were right in front of her.",
+"Alice frowned as if that man were right in front of her now."
 ],
 [
 "엘리스는 말이 끝나자마자 방으로 들어갔어요.",
-"As soon as she finished talking, Elise went into her room.",
-"As soon as her words ended, Elise went into her room."
+"As soon as she finished talking, Alice went into her room.",
+"As soon as her words ended, Alice went into her room."
 ],
 [
 "대니하고 제리는 말 잘하는 방법에 대해서 이야기 하다가 엘리스가 걱정이 돼서 엘리스 방에 갔어요.",
-"Danny and Jerry were talking about how to be a good talker, but they got worried about Elise and went to her room.",
-"Danny and Jerry were talking about ways to speak well, and then they got worried about Elise and went to her room."
+"Danny and Jerry were talking about how to be a good talker, but they got worried about Alice and went to her room.",
+"Danny and Jerry were talking about ways to speak well, and then they got worried about Alice and went to her room."
 ],
 [
 "방문을 여니까 엘리스가 방바닥에 죽은 듯이 누워 있었어요.",
-"When they opened the door, Elise was lying on the floor as if she were dead."
+"When they opened the door, Alice was lying on the floor as if she were dead."
 ],
 [
 "“괜찮냐?“",
@@ -32876,21 +32876,21 @@ var READING = {
 ],
 [
 "“아니, 안 괜찮아”",
-"Elise: \"No, I'm not okay.\""
+"Alice: \"No, I'm not okay.\""
 ],
 [
 "엘리스는 명상을 하듯이 숨을 깊게 들이마셨어요.",
-"Elise took a deep breath, as if she were meditating.",
-"Elise breathed in deeply, as if doing meditation."
+"Alice took a deep breath, as if she were meditating.",
+"Alice breathed in deeply, as if doing meditation."
 ],
 [
 "“내 방에서 나가 줄래?”",
-"Elise: \"Could you get out of my room?\"",
-"Elise: \"Will you go out of my room for me?\""
+"Alice: \"Could you get out of my room?\"",
+"Alice: \"Will you go out of my room for me?\""
 ],
 [
 "엘리스는 더 이상 말을 하고 싶지 않다는 듯이 눈을 감았어요.",
-"Elise closed her eyes, as if to say she didn't want to talk anymore."
+"Alice closed her eyes, as if to say she didn't want to talk anymore."
 ],
 [
 "“야, 인생 다 끝난 것처럼 왜 그래?”",
@@ -32899,8 +32899,8 @@ var READING = {
 ],
 [
 "제리는 엘리스가 너무 오바한다는 듯이 말했어요.",
-"Jerry said it as if Elise were overreacting.",
-"Jerry spoke as if to say Elise was overreacting too much."
+"Jerry said it as if Alice were overreacting.",
+"Jerry spoke as if to say Alice was overreacting too much."
 ],
 [
 "“니가 왜 소개팅이 잘 안 되는지 알아?",
@@ -32919,13 +32919,13 @@ var READING = {
 ],
 [
 "“아, 알았어~ 빨리 나가라고!“",
-"Elise: \"Okay, okay! Just get out!\"",
-"Elise: \"Ah, I got it~ I said get out quickly!\""
+"Alice: \"Okay, okay! Just get out!\"",
+"Alice: \"Ah, I got it~ I said get out quickly!\""
 ],
 [
 "엘리스는 귀찮다는 듯이 소리를 질렀어요.",
-"Elise yelled, as if they were bothering her.",
-"Elise shouted as if to say it was annoying."
+"Alice yelled, as if they were bothering her.",
+"Alice shouted as if to say it was annoying."
 ]
 ],
 "w": [
