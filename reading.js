@@ -35438,9 +35438,9 @@ var READING = {
 "(She) does coughing too, and a runny nose comes out too."
 ],
 [
-"민지가 오늘 오랜만에 토니를 만났어요.",
-"Today Minji saw Tony for the first time in a while.",
-"Minji met Tony today after a long time."
+"민지가 오늘 커피숍에서 오랜만에 토니를 만났어요.",
+"Today Minji met Tony at a coffee shop for the first time in a while.",
+"Minji met Tony at a coffee shop today after a long time."
 ],
 [
 "민지가 많이 아파 보여서 토니가 물었어요.",
@@ -35453,9 +35453,9 @@ var READING = {
 "Tony: \"Since being sick, how long has it become?\""
 ],
 [
-"민지: (아픈 지) 2주일 정도 됐어.",
-"Minji: \"It's been about two weeks.\"",
-"Minji: \"(Since being sick,) it has become about 2 weeks.\""
+"민지: 음... (아픈 지) 2주일 정도 됐어.",
+"Minji: \"Hmm... it's been about two weeks.\"",
+"Minji: \"Hmm... (since being sick,) it has become about 2 weeks.\""
 ],
 [
 "토니가 한국어 공부 책을 가지고 있었어요.",
@@ -35467,14 +35467,14 @@ var READING = {
 "So Minji asked."
 ],
 [
-"민지: 한국어 공부한 지 얼마나 됐어?",
+"민지: 너 한국어 공부한 지 얼마나 됐어?",
 "Minji: \"How long have you been studying Korean?\"",
-"Minji: \"Since studying Korean, how long has it become?\""
+"Minji: \"You, since studying Korean, how long has it become?\""
 ],
 [
-"토니: 한국어 공부한 지 1년 됐어.",
-"Tony: \"I've been studying Korean for a year.\"",
-"Tony: \"Since studying Korean, it has become 1 year.\""
+"토니: 음... 1년 됐어. 한국어 공부한 지 1년 됐어.",
+"Tony: \"Hmm... it's been a year. I've been studying Korean for a year.\"",
+"Tony: \"Hmm... it has become 1 year. Since studying Korean, it has become 1 year.\""
 ],
 [
 "민지: 이야, 1년 치고는 한국말 진짜 잘하네.",
@@ -35492,9 +35492,9 @@ var READING = {
 "Minji: \"You didn't eat lunch?\""
 ],
 [
-"토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
-"Tony: \"I ate lunch early today. It's already been three hours since I ate.\"",
-"Tony: \"Today (I) ate lunch early. Since eating a meal, it has already become 3 hours.\""
+"토니: 아니, 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
+"Tony: \"No, I did. I ate lunch early today. It's already been three hours since I ate.\"",
+"Tony: \"No, today (I) ate lunch early. Since eating a meal, it has already become 3 hours.\""
 ]
 ],
 "w": [
@@ -35521,6 +35521,10 @@ var READING = {
 [
 "오랜만에",
 "for the first time in a while"
+],
+[
+"커피숍",
+"coffee shop"
 ],
 [
 "-아/어 보이다",
@@ -35603,12 +35607,12 @@ var READING = {
 },
 {
 "e": "-(으)ㄴ 지 + time + 됐어",
-"s": "토니: 한국어 공부한 지 1년 됐어.",
+"s": "토니: 음... 1년 됐어. 한국어 공부한 지 1년 됐어.",
 "r": 1
 },
 {
 "e": "벌써 + time + 됐어",
-"s": "토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
+"s": "토니: 아니, 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
 "r": 1
 }
 ]

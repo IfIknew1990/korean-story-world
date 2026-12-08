@@ -5923,12 +5923,12 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 새 이야기(2026-12-08 주오 확정, 모리 지시서) — 슬라이드는 따로 새 pptx(기존 교재에 안 넣음). 그림 제미나이. 오디오는 나중에.
+    // 새 이야기(2026-12-08 주오 확정, 모리 지시서) — 슬라이드는 따로 새 pptx(기존 교재에 안 넣음). 그림 제미나이(2~6 커피숍으로 다시). 오디오 12-08 주오 녹음(Recording.mp3, 엔지 잘라냄).
     book: "아픈 지 얼마나 됐어?", level: "Beginner 3", episode: 1, title: "",
     en: "How Long Have You Been Sick?",
     date: "2026-12-08",
     images: ["apeunji-1.jpg", "apeunji-2.jpg", "apeunji-3.jpg", "apeunji-4.jpg", "apeunji-5.jpg", "apeunji-6.jpg"],
-    audioSoon: true,
+    audio: "https://drive.google.com/file/d/1bycc-2GtM95EN-T8-ddkU4DzqW6sSqiY/view?usp=drivesdk",
     repeatVideos: ["https://youtu.be/jns1izVQNxQ"],
     target: {
       title: "-(으)ㄴ 지 + time + 됐어요",
@@ -5936,7 +5936,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       note: "V-(으)ㄴ 지 + [time] + 됐어요 means \"it's been [time] since ~\" or \"I've been ~ing for [time].\" To ask, use 얼마나: -(으)ㄴ 지 얼마나 됐어요? = \"How long has it been since ~?\"",
       examples: [
         ["토니: 아픈 지 얼마나 됐어?", "Tony: \"How long have you been sick?\""],
-        ["토니: 한국어 공부한 지 1년 됐어.", "Tony: \"I've been studying Korean for a year.\""],
+        ["토니: 음... 1년 됐어. 한국어 공부한 지 1년 됐어.", "Tony: \"Hmm... it's been a year. I've been studying Korean for a year.\""],
       ],
     },
     text: `
@@ -5946,20 +5946,20 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
 [그림]
 
-민지가 오늘 오랜만에 토니를 만났어요.
+민지가 오늘 커피숍에서 오랜만에 토니를 만났어요.
 
 [그림]
 
 민지가 많이 아파 보여서 토니가 물었어요.
 토니: 아픈 지 얼마나 됐어?
-민지: (아픈 지) 2주일 정도 됐어.
+민지: 음... (아픈 지) 2주일 정도 됐어.
 
 [그림]
 
 토니가 한국어 공부 책을 가지고 있었어요.
 그래서 민지가 물었어요.
-민지: 한국어 공부한 지 얼마나 됐어?
-토니: 한국어 공부한 지 1년 됐어.
+민지: 너 한국어 공부한 지 얼마나 됐어?
+토니: 음... 1년 됐어. 한국어 공부한 지 1년 됐어.
 
 [그림]
 
@@ -5969,7 +5969,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 [그림]
 
 민지: 너 점심 안 먹었어?
-토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.
+토니: 아니, 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.
 `,
   },
 
