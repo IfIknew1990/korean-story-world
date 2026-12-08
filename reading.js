@@ -5157,7 +5157,7 @@ var READING = {
 "Jerry usually goes to school at eight."
 ],
 [
-"주로 버스(를) 타고 학교에 가요.",
+"주로 버스 타고 학교에 가요.",
 "He usually goes to school by bus.",
 "He usually rides the bus and goes to school."
 ],
@@ -5171,7 +5171,7 @@ var READING = {
 "But this morning, his stomach hurt a lot."
 ],
 [
-"그래서 (제리가) 화장실에 네 번 갔어요.",
+"그래서 화장실에 네 번 갔어요.",
 "So he went to the bathroom four times."
 ],
 [
@@ -5188,8 +5188,8 @@ var READING = {
 "He took a taxi at 8:50."
 ],
 [
-"9시 5분에 학교에 도착했어요.",
-"He arrived at school at 9:05."
+"그리고 9시 5분에 학교에 도착했어요.",
+"And he arrived at school at 9:05."
 ]
 ],
 "w": [
@@ -5277,7 +5277,7 @@ var READING = {
 "p": [
 {
 "e": "N(을/를) 타고 (by bus, by taxi …)",
-"s": "주로 버스(를) 타고 학교에 가요.",
+"s": "주로 버스 타고 학교에 가요.",
 "r": 1
 },
 {
@@ -5292,7 +5292,7 @@ var READING = {
 },
 {
 "e": "N시 N분에 도착했어요 (arrived at ~:~)",
-"s": "9시 5분에 학교에 도착했어요.",
+"s": "그리고 9시 5분에 학교에 도착했어요.",
 "r": 2
 }
 ]
