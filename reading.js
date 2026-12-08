@@ -4686,7 +4686,7 @@ var READING = {
 }
 ]
 },
-"제리가 배가 아팠어요 1": {
+"제리가 배가 아팠어요 2": {
 "s": [
 [
 "제리가 학교에서 물을 많이 마셨어요.",
@@ -4706,9 +4706,9 @@ var READING = {
 "Bread, he ate four of them."
 ],
 [
-"그런데 (제리가) 배가 아팠어요.",
-"But then he had a stomachache.",
-"But (Jerry's) stomach hurt."
+"그런데 (제리가) 또 배가 아팠어요.",
+"But then he had a stomachache again.",
+"But (Jerry's) stomach hurt again."
 ],
 [
 "그래서 (제리가) 학교에서도 화장실에 갔어요.",
@@ -4827,7 +4827,7 @@ var READING = {
 },
 {
 "e": "배가 아팠어요 (had a stomachache)",
-"s": "그런데 (제리가) 배가 아팠어요.",
+"s": "그런데 (제리가) 또 배가 아팠어요.",
 "v": "w3W9819x3QU",
 "t": "제리가 주로 8시에 학교에 가요 (Part 1/2)",
 "ev": "그런데 오늘 아침에 배가 아팠어요."
@@ -5150,7 +5150,7 @@ var READING = {
 }
 ]
 },
-"제리의 지각 1": {
+"제리가 배가 아팠어요 1": {
 "s": [
 [
 "제리가 주로 여덟(8)시에 학교에 가요.",

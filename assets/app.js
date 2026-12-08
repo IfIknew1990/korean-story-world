@@ -190,6 +190,7 @@
     var ep = {
       num: parseInt(e.episode, 10) || 0,
       title: String(e.title || '').trim(),
+      label: String(e.label || '').trim(),     // e.g. "Part 1" (shown instead of "Episode 1")
       en: String(e.en || '').trim(),
       text: String(e.text || ''),
       images: (e.images || []).filter(Boolean).slice(0, 8),
@@ -420,7 +421,7 @@
       var cover = h.ep.images[0], multi = h.b.episodes.length > 1;
       return '<a class="tile lift" href="' + bookHref(h.b) + '/' + h.ep.num + '">' +
         '<div class="tile-media book">' + (cover ? '<img loading="lazy" src="' + imgSrc(cover) + '" alt="">' : '') + '</div>' +
-        '<div class="tile-body"><span class="rail-kind">Book</span><p class="tile-title book-font" lang="ko">' + esc(h.b.name) + (multi ? ' · Ep ' + h.ep.num : '') + '</p>' +
+        '<div class="tile-body"><span class="rail-kind">Book</span><p class="tile-title book-font" lang="ko">' + esc(h.b.name) + (multi ? ' · ' + (h.ep.label || 'Ep ' + h.ep.num) : '') + '</p>' +
         (h.ep.en ? '<p class="tile-en">' + esc(h.ep.en) + '</p>' : '') +
         (h.snip ? '<p class="tile-snippet">' + esc(h.snip.length > 110 ? h.snip.slice(0, 108) + '…' : h.snip) + '</p>' : '') +
         '</div></a>';
@@ -561,7 +562,7 @@
   function bookHref(b) { return '#/books/' + slug(b.level) + '/' + encodeURIComponent(b.name); }
   // a book with one episode opens that episode straight away (no "choose an episode" page)
   function bookLink(b) { return b.episodes.length === 1 ? bookHref(b) + '/' + b.episodes[0].num : bookHref(b); }
-  function epLabel(ep) { return 'Episode ' + ep.num; }
+  function epLabel(ep) { return ep.label || ('Episode ' + ep.num); }
 
   function howToRead() {
     var steps = [['Read it once', "Don't stop. Just keep going."], ['Read it again', 'Look up only the words that stop you.'],
@@ -794,6 +795,9 @@
   }
 
   /* ---------- router ---------- */
+  // old book names that were merged into another book: old links still open the right episode
+  // (2026-12-08: 「제리의 지각」 became 「제리가 배가 아팠어요」 Part 1; its link was already sent to a student)
+  var BOOK_ALIAS = { '제리의 지각': { book: '제리가 배가 아팠어요', ep: { '1': 1 }, def: 1 } };
   function render(keepScroll) {
     var parts = location.hash.replace(/^#\/?/, '').split('/').map(function (s) {
       try { return decodeURIComponent(s); } catch (e) { return s; }
@@ -803,6 +807,8 @@
     if (!parts[0]) html = viewHome();
     else if (parts[0] === 'story' || parts[0] === 'shadowing' || parts[0] === 'hangul') html = viewVideos(parts[0], parts[1], parts[2], parts[3]);
     else if (parts[0] === 'books') {
+      var al = BOOK_ALIAS[parts[2]];
+      if (al && books[al.book] && !books[parts[2]]) { location.replace(bookHref(books[al.book]) + '/' + (al.ep[parts[3]] || al.def)); return; }
       if (parts[3]) html = viewEpisode(parts[2], parts[3]);
       else if (parts[2]) {
         if (books[parts[2]] && books[parts[2]].episodes.length === 1) { location.replace(bookLink(books[parts[2]])); return; }

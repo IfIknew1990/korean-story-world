@@ -1197,9 +1197,47 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #7 (65–68) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "제리가 배가 아팠어요", level: "Beginner 1", episode: 1, title: "",
-    en: "Jerry Has a Stomachache",
+    // 뉴스타일 기초 1.pptx 기초 1 #10 (96–103) — 슬라이드에서 옮김(2026-12-06). 오디오 2026-12-08 주오 녹음(Recording (7).mp3). 2026-12-08 「제리가 배가 아팠어요」 Part 1로 묶음(옛 책 이름 「제리의 지각」 주소는 app.js BOOK_ALIAS로 여기로 옴).
+    book: "제리가 배가 아팠어요", level: "Beginner 1", episode: 1, title: "", label: "Part 1",
+    en: "Jerry Has a Stomachache (Part 1)",
+    date: "2026-12-06",
+    images: ["g1-10-1.jpg", "g1-10-2.jpg", "g1-10-3.jpg", "g1-10-4.jpg"],
+    audio: "https://drive.google.com/file/d/14JUVmR0tC1EDdH61EChLE7jV62HLVOqE/view?usp=drivesdk",
+    repeatVideos: ["https://youtu.be/w3W9819x3QU", "https://youtu.be/6JECx7mJ8vM"],
+    target: {
+      title: "N(을/를) 타고 가요 / N을/를 탔어요",
+      banmal: "N(을/를) 타고 가 / N을/를 탔어",
+      note: "N(을/를) 타고 means \"by (taking) N\": 버스(를) 타고 학교에 가요 = \"goes to school by bus.\" 타다 means \"to ride / to take\" a bus, a taxi, or the subway.",
+      examples: [
+        ["주로 버스 타고 학교에 가요.", "He usually goes to school by bus."],
+        ["그래서 택시를 탔어요.", "So he took a taxi."],
+      ],
+    },
+    text: `
+제리가 주로 여덟(8)시에 학교에 가요.
+주로 버스 타고 학교에 가요.
+그리고 보통 8시 반에 학교에 도착해요.
+
+[그림]
+
+그런데 오늘 아침에 배가 많이 아팠어요.
+그래서 화장실에 네 번 갔어요.
+
+[그림]
+
+그래서 시간이 없었어요.
+그래서 택시를 탔어요.
+8시50분에 택시를 탔어요.
+
+[그림]
+
+그리고 9시 5분에 학교에 도착했어요.
+`,
+  },
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #7 (65–68) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-08 「제리의 지각」과 한 권으로 묶어 Part 2(모리 지시·주오 결정), "또" 넣음.
+    book: "제리가 배가 아팠어요", level: "Beginner 1", episode: 2, title: "", label: "Part 2",
+    en: "Jerry Has a Stomachache (Part 2)",
     date: "2026-12-06",
     images: ["g1-07-1.jpg", "g1-07-2.jpg", "g1-07-3.jpg"],
     audioSoon: true,
@@ -1222,7 +1260,7 @@ var EPISODES = [
 
 [그림]
 
-그런데 (제리가) 배가 아팠어요.
+그런데 (제리가) 또 배가 아팠어요.
 그래서 (제리가) 학교에서도 화장실에 갔어요.
 (제리가) 화장실에 세 번 갔어요.
 `,
@@ -1305,44 +1343,6 @@ var EPISODES = [
 `,
   },
 
-  {
-    // 뉴스타일 기초 1.pptx 기초 1 #10 (96–103) — 슬라이드에서 옮김(2026-12-06). 오디오 2026-12-08 주오 녹음(Recording (7).mp3).
-    book: "제리의 지각", level: "Beginner 1", episode: 1, title: "",
-    en: "Jerry Is Late for School",
-    date: "2026-12-06",
-    images: ["g1-10-1.jpg", "g1-10-2.jpg", "g1-10-3.jpg", "g1-10-4.jpg"],
-    audio: "https://drive.google.com/file/d/14JUVmR0tC1EDdH61EChLE7jV62HLVOqE/view?usp=drivesdk",
-    repeatVideos: ["https://youtu.be/w3W9819x3QU", "https://youtu.be/6JECx7mJ8vM"],
-    target: {
-      title: "N(을/를) 타고 가요 / N을/를 탔어요",
-      banmal: "N(을/를) 타고 가 / N을/를 탔어",
-      note: "N(을/를) 타고 means \"by (taking) N\": 버스(를) 타고 학교에 가요 = \"goes to school by bus.\" 타다 means \"to ride / to take\" a bus, a taxi, or the subway.",
-      examples: [
-        ["주로 버스 타고 학교에 가요.", "He usually goes to school by bus."],
-        ["그래서 택시를 탔어요.", "So he took a taxi."],
-      ],
-    },
-    text: `
-제리가 주로 여덟(8)시에 학교에 가요.
-주로 버스 타고 학교에 가요.
-그리고 보통 8시 반에 학교에 도착해요.
-
-[그림]
-
-그런데 오늘 아침에 배가 많이 아팠어요.
-그래서 화장실에 네 번 갔어요.
-
-[그림]
-
-그래서 시간이 없었어요.
-그래서 택시를 탔어요.
-8시50분에 택시를 탔어요.
-
-[그림]
-
-그리고 9시 5분에 학교에 도착했어요.
-`,
-  },
 
   {
     // 뉴스타일 기초 1.pptx 기초 1 #11 (104–115) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
