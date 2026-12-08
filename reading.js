@@ -27350,7 +27350,7 @@ var READING = {
 "So he was slowly looking around when someone came into the shop."
 ],
 [
-"(제리는 그 사람이) 손님이라고 생각했는데 사장님이었어요.",
+"(제리가 그 사람이) 손님이라고 생각했는데 사장님이었어요.",
 "Jerry thought the person was a customer, but it was the owner."
 ],
 [
@@ -29466,7 +29466,7 @@ var READING = {
 "Mom: 'Even if (Jerry) goes to America alone, will it really be okay...?'"
 ],
 [
-"어머니는 항상 덤벙거리는 제리가 혼자 사는 거에 적응을 못 할까 봐 몹시 걱정됐어요.",
+"어머니가 항상 덤벙거리는 제리가 혼자 사는 거에 적응을 못 할까 봐 몹시 걱정됐어요.",
 "Mom was very worried that Jerry, who is always careless, wouldn't be able to adjust to living alone.",
 "Mom was very worried that Jerry, who is always careless, might not adapt to living alone."
 ],
@@ -29697,7 +29697,7 @@ var READING = {
 },
 {
 "e": "-(으)ㄹ까 봐 (worried that ~ might)",
-"s": "어머니는 항상 덤벙거리는 제리가 혼자 사는 거에 적응을 못 할까 봐 몹시 걱정됐어요."
+"s": "어머니가 항상 덤벙거리는 제리가 혼자 사는 거에 적응을 못 할까 봐 몹시 걱정됐어요."
 }
 ]
 },
@@ -30693,7 +30693,7 @@ var READING = {
 "Seoyun: \"Understood.\""
 ],
 [
-"서윤은 프레젠테이션 준비 때문에 바빠 죽겠는데 다른 일을 시키는 박팀장이 너무 짜증났지만, 내색을 하지 않았다.",
+"서윤이 프레젠테이션 준비 때문에 바빠 죽겠는데 다른 일을 시키는 박팀장이 너무 짜증났지만, 내색을 하지 않았다.",
 "Seoyun was crazy busy with the presentation, so she was really annoyed at Team Leader Park for giving her more work, but she didn't show it.",
 "Seoyun was busy to death because of the presentation preparation, and Team Leader Park, who made her do other work, was so annoying, but she didn't show it on her face."
 ],
@@ -30733,7 +30733,7 @@ var READING = {
 "Seoyun was angry, but she held it in again."
 ],
 [
-"서윤은 해주는 것 없이 일만 시키는 이 회사가 점점 싫어지고 있었다.",
+"서윤이 해주는 것 없이 일만 시키는 이 회사가 점점 싫어지고 있었다.",
 "Seoyun was starting to hate this company more and more. It only gave her work and never did anything for her.",
 "Seoyun was gradually coming to dislike this company that only makes her work without doing anything for her."
 ],
@@ -30886,7 +30886,7 @@ var READING = {
 },
 {
 "e": "바빠 죽겠다 (be crazy busy)",
-"s": "서윤은 프레젠테이션 준비 때문에 바빠 죽겠는데 다른 일을 시키는 박팀장이 너무 짜증났지만, 내색을 하지 않았다."
+"s": "서윤이 프레젠테이션 준비 때문에 바빠 죽겠는데 다른 일을 시키는 박팀장이 너무 짜증났지만, 내색을 하지 않았다."
 },
 {
 "e": "미친 듯이 (like crazy)",
@@ -31375,7 +31375,7 @@ var READING = {
 "He was still breathing."
 ],
 [
-"제리는 토니가 심각한 상태인 것 같아서 급히 119에 전화하려고 했어요.",
+"제리가 토니가 심각한 상태인 것 같아서 급히 119에 전화하려고 했어요.",
 "It looked serious, so Jerry hurried to call 119 (the emergency number).",
 "Jerry thought Tony seemed to be in a serious condition, so he was about to hurriedly call 119."
 ],
@@ -31595,7 +31595,7 @@ var READING = {
 "Tony: \"Then since I'll go buy ice cream and come back, you do the dishes.\""
 ],
 [
-"토니는 자기가 아이스크림을 사러 가는 동안 제리가 설거지를 하게 했어요.",
+"토니가 자기가 아이스크림을 사러 가는 동안 제리가 설거지를 하게 했어요.",
 "Tony had Jerry do the dishes while he went to buy ice cream.",
 "While he himself went to buy ice cream, Tony made Jerry do the dishes."
 ],
@@ -32362,11 +32362,11 @@ var READING = {
 "A woman of the style Danny likes was seen."
 ],
 [
-"대니는 그 여자가 소개팅녀이기를 바랐어요.",
+"대니가 그 여자가 소개팅녀이기를 바랐어요.",
 "Danny hoped she was his date."
 ],
 [
-"대니는 그 여자가 전화를 받기를 바라면서 소개팅녀한테 전화했어요.",
+"대니가 그 여자가 전화를 받기를 바라면서 소개팅녀한테 전화했어요.",
 "Hoping she would pick up, Danny called his date.",
 "Danny called his blind date, hoping that woman would answer the phone."
 ],
@@ -32393,7 +32393,7 @@ var READING = {
 "She was a woman of the style Danny dislikes."
 ],
 [
-"대니는 제발 그 여자가 소개팅 상대가 아니기를 바랐어요.",
+"대니가 제발 그 여자가 소개팅 상대가 아니기를 바랐어요.",
 "Danny desperately hoped she wasn't his date.",
 "Danny hoped, please, that the woman was not his blind-date partner."
 ],
@@ -32600,7 +32600,7 @@ var READING = {
 "Alice: \"Ah, I was totally annoyed.\""
 ],
 [
-"엘리스는 그 남자가 지금 자기 바로 앞에 있는 것처럼 인상을 썼어요.",
+"엘리스가 그 남자가 지금 자기 바로 앞에 있는 것처럼 인상을 썼어요.",
 "Alice frowned as if the guy were right in front of her.",
 "Alice frowned as if that man were right in front of her now."
 ],
@@ -32646,7 +32646,7 @@ var READING = {
 "Jerry: \"Hey, why are you like that, as if your life is all over?\""
 ],
 [
-"제리는 엘리스가 너무 오바한다는 듯이 말했어요.",
+"제리가 엘리스가 너무 오바한다는 듯이 말했어요.",
 "Jerry said it as if Alice were overreacting.",
 "Jerry spoke as if to say Alice was overreacting too much."
 ],
@@ -32801,7 +32801,7 @@ var READING = {
 "p": [
 {
 "e": "-기를 바라다 (to hope that ~)",
-"s": "대니는 그 여자가 소개팅녀이기를 바랐어요."
+"s": "대니가 그 여자가 소개팅녀이기를 바랐어요."
 },
 {
 "e": "-는/은 눈치였다 (seemed to ~)",
@@ -32879,7 +32879,7 @@ var READING = {
 "James: \"Really? Yay! I'll take them to school next week.\""
 ],
 [
-"제리는 제임스가 좋아하는 모습이 보기 좋았어요.",
+"제리가 제임스가 좋아하는 모습이 보기 좋았어요.",
 "Jerry was happy to see James so pleased.",
 "Jerry found the sight of James being happy nice to see."
 ],
@@ -33003,7 +33003,7 @@ var READING = {
 },
 {
 "e": "A-는 모습이 보기 좋다 (happy to see A)",
-"s": "제리는 제임스가 좋아하는 모습이 보기 좋았어요."
+"s": "제리가 제임스가 좋아하는 모습이 보기 좋았어요."
 }
 ]
 },
