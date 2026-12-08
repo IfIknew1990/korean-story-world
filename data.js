@@ -5923,6 +5923,57 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
+    // 새 이야기(2026-12-08 주오 확정, 모리 지시서) — 슬라이드는 따로 새 pptx(기존 교재에 안 넣음). 그림 제미나이. 오디오는 나중에.
+    book: "아픈 지 얼마나 됐어?", level: "Beginner 3", episode: 1, title: "",
+    en: "How Long Have You Been Sick?",
+    date: "2026-12-08",
+    images: ["apeunji-1.jpg", "apeunji-2.jpg", "apeunji-3.jpg", "apeunji-4.jpg", "apeunji-5.jpg", "apeunji-6.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/jns1izVQNxQ"],
+    target: {
+      title: "-(으)ㄴ 지 + time + 됐어요",
+      banmal: "-(으)ㄴ 지 + time + 됐어",
+      note: "V-(으)ㄴ 지 + [time] + 됐어요 means \"it's been [time] since ~\" or \"I've been ~ing for [time].\" To ask, use 얼마나: -(으)ㄴ 지 얼마나 됐어요? = \"How long has it been since ~?\"",
+      examples: [
+        ["토니: 아픈 지 얼마나 됐어?", "Tony: \"How long have you been sick?\""],
+        ["토니: 한국어 공부한 지 1년 됐어.", "Tony: \"I've been studying Korean for a year.\""],
+      ],
+    },
+    text: `
+민지가 감기에 걸렸어요.
+그래서 요즘에 많이 아파요.
+기침도 하고 콧물도 나요.
+
+[그림]
+
+민지가 오늘 오랜만에 토니를 만났어요.
+
+[그림]
+
+민지가 많이 아파 보여서 토니가 물었어요.
+토니: 아픈 지 얼마나 됐어?
+민지: (아픈 지) 2주일 정도 됐어.
+
+[그림]
+
+토니가 한국어 공부 책을 가지고 있었어요.
+그래서 민지가 물었어요.
+민지: 한국어 공부한 지 얼마나 됐어?
+토니: 한국어 공부한 지 1년 됐어.
+
+[그림]
+
+민지: 이야, 1년 치고는 한국말 진짜 잘하네.
+토니: 그래? 고마워. 아, 배고파.
+
+[그림]
+
+민지: 너 점심 안 먹었어?
+토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.
+`,
+  },
+
+  {
     // 뉴스타일 중급 1.pptx 중급 1 #1 (1) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
     book: "지호의 온라인 쇼핑", level: "Intermediate 1", episode: 1, title: "",
     en: "Jiho's Online Shopping",

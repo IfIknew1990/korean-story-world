@@ -35420,5 +35420,197 @@ var READING = {
 "s": "민지가 울면서 가 버렸어."
 }
 ]
+},
+"아픈 지 얼마나 됐어? 1": {
+"s": [
+[
+"민지가 감기에 걸렸어요.",
+"Minji caught a cold."
+],
+[
+"그래서 요즘에 많이 아파요.",
+"So she's been really sick lately.",
+"So these days (she) is very sick."
+],
+[
+"기침도 하고 콧물도 나요.",
+"She's coughing and has a runny nose.",
+"(She) does coughing too, and a runny nose comes out too."
+],
+[
+"민지가 오늘 오랜만에 토니를 만났어요.",
+"Today Minji saw Tony for the first time in a while.",
+"Minji met Tony today after a long time."
+],
+[
+"민지가 많이 아파 보여서 토니가 물었어요.",
+"Minji looked really sick, so Tony asked.",
+"Minji seeming very sick, Tony asked."
+],
+[
+"토니: 아픈 지 얼마나 됐어?",
+"Tony: \"How long have you been sick?\"",
+"Tony: \"Since being sick, how long has it become?\""
+],
+[
+"민지: (아픈 지) 2주일 정도 됐어.",
+"Minji: \"It's been about two weeks.\"",
+"Minji: \"(Since being sick,) it has become about 2 weeks.\""
+],
+[
+"토니가 한국어 공부 책을 가지고 있었어요.",
+"Tony had a Korean textbook with him.",
+"Tony was holding a Korean study book."
+],
+[
+"그래서 민지가 물었어요.",
+"So Minji asked."
+],
+[
+"민지: 한국어 공부한 지 얼마나 됐어?",
+"Minji: \"How long have you been studying Korean?\"",
+"Minji: \"Since studying Korean, how long has it become?\""
+],
+[
+"토니: 한국어 공부한 지 1년 됐어.",
+"Tony: \"I've been studying Korean for a year.\"",
+"Tony: \"Since studying Korean, it has become 1 year.\""
+],
+[
+"민지: 이야, 1년 치고는 한국말 진짜 잘하네.",
+"Minji: \"Wow, your Korean is really good for just one year!\"",
+"Minji: \"Wow, for 1 year, (you) really speak Korean well!\""
+],
+[
+"토니: 그래? 고마워. 아, 배고파.",
+"Tony: \"Really? Thanks. Ugh, I'm hungry.\"",
+"Tony: \"Is that so? Thank you. Ah, (I'm) hungry.\""
+],
+[
+"민지: 너 점심 안 먹었어?",
+"Minji: \"Didn't you eat lunch?\"",
+"Minji: \"You didn't eat lunch?\""
+],
+[
+"토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
+"Tony: \"I ate lunch early today. It's already been three hours since I ate.\"",
+"Tony: \"Today (I) ate lunch early. Since eating a meal, it has already become 3 hours.\""
+]
+],
+"w": [
+[
+"감기에 걸리다",
+"to catch a cold"
+],
+[
+"요즘(에)",
+"these days, lately"
+],
+[
+"아프다",
+"to be sick, to hurt"
+],
+[
+"기침(을) 하다",
+"to cough"
+],
+[
+"콧물(이) 나다",
+"to have a runny nose"
+],
+[
+"오랜만에",
+"for the first time in a while"
+],
+[
+"-아/어 보이다",
+"to look, to seem"
+],
+[
+"묻다 (물었어요)",
+"to ask"
+],
+[
+"-(으)ㄴ 지 + time + 되다",
+"it's been (time) since ~"
+],
+[
+"얼마나",
+"how long, how much"
+],
+[
+"2주일",
+"two weeks"
+],
+[
+"정도",
+"about, around"
+],
+[
+"공부 책",
+"study book"
+],
+[
+"가지고 있다",
+"to have, to hold"
+],
+[
+"1년",
+"one year"
+],
+[
+"N 치고는",
+"for (a) N, considering it's N"
+],
+[
+"한국말",
+"Korean (language)"
+],
+[
+"잘하다",
+"to be good at"
+],
+[
+"배고프다",
+"to be hungry"
+],
+[
+"점심",
+"lunch"
+],
+[
+"일찍",
+"early"
+],
+[
+"밥",
+"meal, rice"
+],
+[
+"벌써",
+"already"
+],
+[
+"시간",
+"hour(s), time"
+]
+],
+"p": [
+{
+"e": "-(으)ㄴ 지 얼마나 됐어?",
+"s": "토니: 아픈 지 얼마나 됐어?",
+"r": 1
+},
+{
+"e": "-(으)ㄴ 지 + time + 됐어",
+"s": "토니: 한국어 공부한 지 1년 됐어.",
+"r": 1
+},
+{
+"e": "벌써 + time + 됐어",
+"s": "토니: 오늘 점심 일찍 먹었어. 밥 먹은 지 벌써 3시간 됐어.",
+"r": 1
+}
+]
 }
 };
