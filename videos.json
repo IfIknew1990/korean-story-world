@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-08 16:20 KST",
+ "updated": "2026-12-08 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -3615,19 +3615,59 @@
    "added": null
   },
   {
-   "id": "t8JmTWejN3o",
-   "url": "https://youtu.be/t8JmTWejN3o",
-   "title": "제리가 반바지를 입고 나갔어요",
+   "id": "xhRbtgQQocE",
+   "url": "https://youtu.be/xhRbtgQQocE",
+   "title": "제리가 반바지를 입고 나갔어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리가 반바지를 입고 나갔어요",
+    "제리가 반바지를 입고 나갔어요 (/2)",
     "그래서 제리가 반팔 티셔츠하고 반바지를 입고 (밖에) 나갔어요.",
     "제리가 지금 반바지를 입고 있어요. 제리가 지금 반바지를 입었어요.",
     "제리가 슬리퍼를 신고 (밖에) 나갔어요.",
     "제리가 슬리퍼를 신고 자전거를 탔어요.",
-    "제리가 양말을 안 신고 자전거를 탔어요.",
+    "제리가 양말을 안 신고 자전거를 탔어요."
+   ],
+   "en": [
+    "It was very hot today",
+    "So Jerry put on a short-sleeved T-shirt and shorts and went out.",
+    "So Jerry headed outside in a T-shirt and shorts.",
+    "Jerry is wearing shorts now. Jerry is dressed in shorts now.",
+    "Jerry is wearing shorts right now. Jerry is wearing shorts right now.",
+    "Jerry put on slippers and went out.",
+    "Jerry went outside in slippers.",
+    "Jerry wore slippers and rode a bike.",
+    "Jerry rode his bike in slippers.",
+    "Jerry didn’t wear socks and rode a bike.",
+    "Jerry rode his bike without socks.",
+    "Tony is wearing sneakers now. Tony has sneakers on now.",
+    "Tony is wearing sneakers right now. Tony is wearing sneakers right now.",
+    "Jerry put on a red hat today and went outside.",
+    "Jerry went out today wearing a red hat.",
+    "Tony didn't wear a hat and went out.",
+    "Tony went out without a hat.",
+    "Tony is wearing sunglasses now. Tony has sunglasses on now.",
+    "Tony is wearing sunglasses right now. Tony is wearing sunglasses right now."
+   ],
+   "patterns": [
+    "past",
+    "ibgo"
+   ],
+   "pattern": "past",
+   "pattern_en": "past tense (did)",
+   "pattern_ko": "-았어요/었어요",
+   "added": "2026-10-26"
+  },
+  {
+   "id": "7psK2StqLQg",
+   "url": "https://youtu.be/7psK2StqLQg",
+   "title": "제리가 반바지를 입고 나갔어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 반바지를 입고 나갔어요 (/2)",
     "토니가 지금 스니커즈를 신고 있어요. 토니가 지금 스니커즈를 신었어요.",
     "제리가 오늘 빨간(색) 모자를 쓰고 밖에 나갔어요.",
     "토니는 모자를 안 쓰고 나갔어요.",
@@ -4183,23 +4223,19 @@
    "added": "2026-10-26"
   },
   {
-   "id": "YdADhVvJGkg",
-   "url": "https://youtu.be/YdADhVvJGkg",
-   "title": "이 사람이 지금 앉아서 물을 마시고 있어요",
+   "id": "9iJdLYkginI",
+   "url": "https://youtu.be/9iJdLYkginI",
+   "title": "이 사람이 지금 앉아서 물을 마시고 있어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "이 사람이 지금 앉아서 물을 마시고 있어요",
+    "이 사람이 지금 앉아서 물을 마시고 있어요 (/2)",
     "이 사람이 앉아서 물을 마시고 있어요.",
     "이 사람이 벤치에 앉아서 물을 마시고 있어요.",
     "이 여자가 지금 서서 물을 마시고 있어요.",
     "이 남자가 지금 누워서 물을 마시고 있어요.",
-    "이 남자가 지금 바닥에 누워서 물을 마시고 있어요.",
-    "이 여자가 지금 소파에 앉아서 텔레비전을 보고 있어요.",
-    "민수는 항상 바닥에 앉아서 텔레비전을 봐요.",
-    "민수는 소파에 안 앉아요. 항상 바닥에 앉아요.",
-    "민수는 소파에 기대서 텔레비전을 봐요."
+    "이 남자가 지금 바닥에 누워서 물을 마시고 있어요."
    ],
    "en": [
     "This person is drinking water in a sitting position.",
@@ -4231,24 +4267,59 @@
    "added": "2026-10-27"
   },
   {
-   "id": "APyeZiKEfaM",
-   "url": "https://youtu.be/APyeZiKEfaM",
-   "title": "민수가 수영을 할 수 있어요",
+   "id": "9ea6IqfX-i0",
+   "url": "https://youtu.be/9ea6IqfX-i0",
+   "title": "이 사람이 지금 앉아서 물을 마시고 있어요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 수영을 할 수 있어요",
+    "이 사람이 지금 앉아서 물을 마시고 있어요 (/2)",
+    "이 여자가 지금 소파에 앉아서 텔레비전을 보고 있어요.",
+    "민수는 항상 바닥에 앉아서 텔레비전을 봐요.",
+    "민수는 소파에 안 앉아요. 항상 바닥에 앉아요.",
+    "민수는 소파에 기대서 텔레비전을 봐요."
+   ],
+   "en": [
+    "This person is drinking water in a sitting position.",
+    "This person is sitting there drinking water.",
+    "This person is drinking water in a sitting position on a bench.",
+    "This person is sitting on a bench drinking water.",
+    "This woman is drinking water in a standing position now.",
+    "This woman is standing there drinking water right now.",
+    "This man is drinking water in a lying position now.",
+    "This man is lying down drinking water right now.",
+    "This man is drinking water in a lying position on the floor now.",
+    "This man is lying on the floor drinking water right now.",
+    "This woman is watching TV in a sitting position on the sofa now.",
+    "This woman is sitting on the sofa watching TV right now.",
+    "Minsu always watches TV in a sitting position on the floor.",
+    "Minsu always sits on the floor to watch TV.",
+    "Minsu doesn’t sit on the sofa. He always sits on the floor.",
+    "Minsu watches TV in a leaning position against the sofa.",
+    "Minsu watches TV leaning back against the sofa."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": "2026-10-27"
+  },
+  {
+   "id": "JgfK_Ygj4RM",
+   "url": "https://youtu.be/JgfK_Ygj4RM",
+   "title": "민수가 수영을 할 수 있어요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 수영을 할 수 있어요 (/2)",
+    "민수가 수영을 할 수 있어요.",
     "그런데 민지는 수영을 못 해요.",
     "그래서 민지가 수영을 배우고 싶어해요.",
     "그래서 민지가 영어 선생님한테 수영을 배우러 갔어요.",
     "그 영어 선생님이 영어를 할 수 있어요.",
-    "그런데 그 영어 선생님이 수영은 못 해요.",
-    "그래서 민지가 실망했어요.",
-    "이번에는 민지가 피아노 선생님한테 수영을 배우러 갔어요.",
-    "그 피아노 선생님이 피아노를 칠 수 있어요.",
-    "그 피아노 선생님이 수영도 할 수 있어요. 그렇지만 잘 못 해요.",
-    "그래서 민지가 이번에도 또 실망했어요."
+    "그런데 그 영어 선생님이 수영은 못 해요."
    ],
    "en": [
     "Minsu can swim.",
@@ -4282,22 +4353,60 @@
    "added": "2026-10-27"
   },
   {
-   "id": "4XkidYDgFxQ",
-   "url": "https://youtu.be/4XkidYDgFxQ",
-   "title": "민수가 바벨을 10kg에서 100kg으로 바꿨어요",
+   "id": "MFMBDTplvnc",
+   "url": "https://youtu.be/MFMBDTplvnc",
+   "title": "민수가 수영을 할 수 있어요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 바벨을 10kg에서 100kg으로 바꿨어요",
+    "민수가 수영을 할 수 있어요 (/2)",
+    "그래서 민지가 실망했어요.",
+    "이번에는 민지가 피아노 선생님한테 수영을 배우러 갔어요.",
+    "그 피아노 선생님이 피아노를 칠 수 있어요.",
+    "그 피아노 선생님이 수영도 할 수 있어요. 그렇지만 잘 못 해요.",
+    "그래서 민지가 이번에도 또 실망했어요."
+   ],
+   "en": [
+    "Minsu can swim.",
+    "Minsu knows how to swim.",
+    "But Minji can’t swim.",
+    "But Minji doesn’t know how to swim.",
+    "So Minji wants to learn swimming.",
+    "So Minji wants to learn how to swim.",
+    "So Minji went to an English teacher to learn swimming.",
+    "So Minji went to her English teacher for swimming lessons.",
+    "That English teacher can speak English.",
+    "But that English teacher can’t swim.",
+    "But that English teacher doesn’t know how to swim.",
+    "So Minji was disappointed.",
+    "This time Minji went to a piano teacher to learn swimming.",
+    "This time Minji went to her piano teacher for swimming lessons.",
+    "That piano teacher can play the piano.",
+    "That piano teacher can swim too. But she can’t do it well.",
+    "That piano teacher can swim too, but she’s not very good at it.",
+    "So Minji was disappointed again this time too.",
+    "So Minji was let down once again."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": "2026-10-27"
+  },
+  {
+   "id": "9KhHCEkZ8w0",
+   "url": "https://youtu.be/9KhHCEkZ8w0",
+   "title": "민수가 바벨을 10kg에서 100kg으로 바꿨어요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 바벨을 10kg에서 100kg으로 바꿨어요 (/2)",
     "민수가 런닝머신을 다 하고 벤치프레스(기구)로 갔어요.",
     "처음에 벤치프레스 (기구)에 누워서 ‘10kg 바벨'을 들어봤어요.",
     "그런데 (바벨 무게가) 민수한테 너무 가벼웠어요.",
-    "그래서 (민수가) 바벨을 10kg에서 100kg으로 바꿨어요.",
-    "그리고 그 100kg 바벨을 들어봤는데 무게가 너무 무거웠어요.",
-    "제리가 핸드폰을 아이폰 17에서 갤럭시 25로 바꿨어요.",
-    "제리가 핸드폰 케이스를 빨간색에서 파란색으로 바꿨어요.",
-    "제리가 요가하는 날을 월요일에서 금요일로 바꿨어요."
+    "그래서 (민수가) 바벨을 10kg에서 100kg으로 바꿨어요."
    ],
    "en": [
     "Minsu finished the treadmill and went to the bench press (machine).",
@@ -4326,16 +4435,89 @@
    "added": "2026-10-27"
   },
   {
-   "id": "1EX2R9IzAjM",
-   "url": "https://youtu.be/1EX2R9IzAjM",
-   "title": "제리가 보통 안경을 끼고 학교에 가요",
+   "id": "u2OzC-FIfN8",
+   "url": "https://youtu.be/u2OzC-FIfN8",
+   "title": "민수가 바벨을 10kg에서 100kg으로 바꿨어요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리가 보통 안경을 끼고 학교에 가요",
+    "민수가 바벨을 10kg에서 100kg으로 바꿨어요 (/2)",
+    "그리고 그 100kg 바벨을 들어봤는데 무게가 너무 무거웠어요.",
+    "제리가 핸드폰을 아이폰 17에서 갤럭시 25로 바꿨어요.",
+    "제리가 핸드폰 케이스를 빨간색에서 파란색으로 바꿨어요.",
+    "제리가 요가하는 날을 월요일에서 금요일로 바꿨어요."
+   ],
+   "en": [
+    "Minsu finished the treadmill and went to the bench press (machine).",
+    "Minsu finished on the treadmill and moved over to the bench press.",
+    "At first, Minsu tried lifting a ‘10kg barbell’ in a lying position on the bench press (machine).",
+    "He started by lying down on the bench and trying a 10kg barbell.",
+    "But (the barbell’s weight) was too light to Minsu.",
+    "But it was way too light for him.",
+    "So (Minsu) changed the barbell from 10kg to 100kg.",
+    "So he switched to a 100kg barbell.",
+    "And he tried lifting that 100kg barbell, and the weight was too heavy.",
+    "Then he tried the 100kg barbell, but it was way too heavy.",
+    "Jerry changed his phone from an iPhone 17 to a Galaxy 25.",
+    "Jerry switched from an iPhone 17 to a Galaxy 25.",
+    "Jerry changed his phone case from red to blue.",
+    "Jerry changed his yoga day from Monday to Friday."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": "2026-10-27"
+  },
+  {
+   "id": "EGwKoVR9xYk",
+   "url": "https://youtu.be/EGwKoVR9xYk",
+   "title": "제리가 보통 안경을 끼고 학교에 가요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 보통 안경을 끼고 학교에 가요 (/2)",
+    "제리가 보통 안경을 끼고 학교에 가요.",
     "그런데 오늘은 수업 끝나고 소개팅이 있어서 (콘택트) 렌즈를 끼고 학교에 갔어요.",
-    "날씨가 추워서 코트를 입고 목도리를 매고 갔어요.",
+    "날씨가 추워서 코트를 입고 목도리를 매고 갔어요."
+   ],
+   "en": [
+    "Jerry usually goes to school wearing glasses.",
+    "Jerry usually wears glasses to school.",
+    "But today he had a blind date after class, so he put in (contact) lenses and went to school.",
+    "But today he had a blind date after class, so he wore contacts to school.",
+    "The weather was cold, so he put on a coat, tied a scarf, and went.",
+    "It was cold, so he bundled up in a coat and scarf.",
+    "After school (was) finished, Jerry went to the coffee shop (that is) in front of the school.",
+    "After school, Jerry went to the coffee shop across from the school.",
+    "In the coffee shop, there was only one customer.",
+    "That female customer seemed to be the blind date woman.",
+    "She looked like his blind date.",
+    "She was wearing a scarf on her neck.",
+    "She had a scarf around her neck.",
+    "And she was wearing many rings on her hands, and it was a little strange.",
+    "And she had a lot of rings on her fingers, which seemed a bit odd."
+   ],
+   "patterns": [
+    "ganda",
+    "kkigo"
+   ],
+   "pattern": "ganda",
+   "pattern_en": "to go to",
+   "pattern_ko": "-에 가요",
+   "added": "2026-10-27"
+  },
+  {
+   "id": "piWT52mEQyY",
+   "url": "https://youtu.be/piWT52mEQyY",
+   "title": "제리가 보통 안경을 끼고 학교에 가요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 보통 안경을 끼고 학교에 가요 (/2)",
     "학교(가) 끝나고 제리가 학교 앞에 (있는) 커피숍에 갔어요.",
     "커피숍에 손님이 한 명밖에 없었어요.",
     "그 여자 손님이 소개팅녀인 것 같았어요.",
@@ -4360,31 +4542,99 @@
     "And she had a lot of rings on her fingers, which seemed a bit odd."
    ],
    "patterns": [
-    "ganda",
-    "batkke",
-    "kkigo"
+    "batkke"
    ],
-   "pattern": "ganda",
-   "pattern_en": "to go to",
-   "pattern_ko": "-에 가요",
+   "pattern": "batkke",
+   "pattern_en": "only (with a negative)",
+   "pattern_ko": "밖에",
    "added": "2026-10-27"
   },
   {
-   "id": "J7RrbkxQkuo",
-   "url": "https://youtu.be/J7RrbkxQkuo",
-   "title": "민수가 그 킬러를 죽이려고 킬러가 됐어요.",
+   "id": "F7KtHWaxHGU",
+   "url": "https://youtu.be/F7KtHWaxHGU",
+   "title": "민수가 그 킬러를 죽이려고 킬러가 됐어요. (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 그 킬러를 죽이려고 킬러가 됐어요.",
+    "민수가 그 킬러를 죽이려고 킬러가 됐어요. (/3)",
     "민수의 부모님이 킬러한테 죽었어요.",
     "그래서 민수가 그 킬러를 죽이려고 킬러가 됐어요.",
     "어느 날 보스한테 문자가 왔어요. \"이 남자를 죽이러 가라.\"",
-    "민수의 부모님을 죽인 그 남자가 타겟이었어요.",
+    "민수의 부모님을 죽인 그 남자가 타겟이었어요."
+   ],
+   "en": [
+    "Minsu’s parents died to a killer.",
+    "Minsu’s parents were killed by a hitman.",
+    "So Minsu, in order to kill that killer, became a killer.",
+    "So Minsu became a hitman himself to take that hitman down.",
+    "One day a text came from the boss. “Go to kill this man.”",
+    "One day he got a text from his boss: “Go kill this man.”",
+    "That man who killed Minsu’s parents was the target.",
+    "The target was the man who killed Minsu’s parents.",
+    "Minsu went to Busan to kill that man.",
+    "To avoid being caught, he wore a hat and sunglasses.",
+    "At 10 p.m. he arrived in front of the man’s house. And at 11 p.m. the man finished work and came home.",
+    "Minsu opened his bag to take out his gun, but the man saw him and ran away.",
+    "Minsu chased after the man to kill him.",
+    "And he killed the man.",
+    "Minsu took out his phone to tell the boss that he had killed him."
+   ],
+   "patterns": [
+    "auto_82"
+   ],
+   "pattern": "auto_82",
+   "pattern_en": "in order to ~",
+   "pattern_ko": "~(으)러 / ~(으)려고",
+   "added": "2026-10-29"
+  },
+  {
+   "id": "pWHtFJ4xiBo",
+   "url": "https://youtu.be/pWHtFJ4xiBo",
+   "title": "민수가 그 킬러를 죽이려고 킬러가 됐어요. (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 그 킬러를 죽이려고 킬러가 됐어요. (/3)",
     "민수가 그 남자를 죽이러 부산에 갔어요.",
     "들키지 않으려고 모자하고 선글라스를 썼어요.",
-    "밤 10시에 그 남자 집 앞에 도착했어요. 그리고 밤 11시에 그 남자가 일을 끝내고 집에 왔어요.",
+    "밤 10시에 그 남자 집 앞에 도착했어요. 그리고 밤 11시에 그 남자가 일을 끝내고 집에 왔어요."
+   ],
+   "en": [
+    "Minsu’s parents died to a killer.",
+    "Minsu’s parents were killed by a hitman.",
+    "So Minsu, in order to kill that killer, became a killer.",
+    "So Minsu became a hitman himself to take that hitman down.",
+    "One day a text came from the boss. “Go to kill this man.”",
+    "One day he got a text from his boss: “Go kill this man.”",
+    "That man who killed Minsu’s parents was the target.",
+    "The target was the man who killed Minsu’s parents.",
+    "Minsu went to Busan to kill that man.",
+    "To avoid being caught, he wore a hat and sunglasses.",
+    "At 10 p.m. he arrived in front of the man’s house. And at 11 p.m. the man finished work and came home.",
+    "Minsu opened his bag to take out his gun, but the man saw him and ran away.",
+    "Minsu chased after the man to kill him.",
+    "And he killed the man.",
+    "Minsu took out his phone to tell the boss that he had killed him."
+   ],
+   "patterns": [
+    "auto_82"
+   ],
+   "pattern": "auto_82",
+   "pattern_en": "in order to ~",
+   "pattern_ko": "~(으)러 / ~(으)려고",
+   "added": "2026-10-29"
+  },
+  {
+   "id": "ywdoBDugBBA",
+   "url": "https://youtu.be/ywdoBDugBBA",
+   "title": "민수가 그 킬러를 죽이려고 킬러가 됐어요. (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 그 킬러를 죽이려고 킬러가 됐어요. (/3)",
     "민수가 총을 꺼내려고 가방을 열었는데 그 남자가 민수를 보고 도망갔어요.",
     "민수가 그 남자를 죽이러 쫓아갔어요.",
     "그리고 그 남자를 죽였어요.",
@@ -4416,16 +4666,49 @@
    "added": "2026-10-29"
   },
   {
-   "id": "qo-JE7awjIY",
-   "url": "https://youtu.be/qo-JE7awjIY",
-   "title": "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요",
+   "id": "XG2E-jgaxEE",
+   "url": "https://youtu.be/XG2E-jgaxEE",
+   "title": "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요",
+    "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요 (/2)",
     "미나가 요즘에 돈이 별로 없어요. 그렇지만 새 핸드폰을 사고 싶어 해요. 그래서 카페에서 알바를 시작했어요.",
     "첫날이었어요. 미나가 열심히 일을 했어요. 그런데 실수로 커피를 손님 옷에 쏟았어요.",
+    "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요."
+   ],
+   "en": [
+    "For Mina, there isn’t much money these days. But she wants to buy a new phone. So at a café, she started a part-time job.",
+    "Mina doesn’t have much money these days, but she wants to buy a new phone. So she started a part-time job at a café.",
+    "It was the first day. Mina worked hard. But by mistake, she spilled coffee onto a customer’s clothes.",
+    "It was her first day, and Mina was working hard, but she accidentally spilled coffee on a customer’s clothes.",
+    "Mina was very flustered. But quickly she said, “I am sorry.”",
+    "Mina totally panicked, but she quickly said, “I’m so sorry.”",
+    "At first, the customer got angry. But because Mina apologized so hard, the customer just, while smiling, said it was fine.",
+    "The customer was angry at first, but Mina apologized so sincerely that the customer just smiled and said it was okay.",
+    "It became time to leave work. But the boss said to Mina, “Please do overtime today.”",
+    "It was time to get off work, but the boss asked Mina to work overtime today.",
+    "Mina was tired. But because she needed money, she said she would do so.",
+    "Mina was tired, but she needed the money, so she agreed."
+   ],
+   "patterns": [
+    "geunde"
+   ],
+   "pattern": "geunde",
+   "pattern_en": "but / however",
+   "pattern_ko": "그렇지만 / 그런데",
+   "added": "2026-11-01"
+  },
+  {
+   "id": "Jvqwez3OOM0",
+   "url": "https://youtu.be/Jvqwez3OOM0",
+   "title": "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "미나가 너무 당황했어요. 그렇지만 재빨리 \"죄송합니다\"라고 했어요 (/2)",
     "손님이 처음에는 화를 냈어요. 그렇지만 미나가 너무 열심히 사과를 해서 그냥 웃으면서 괜찮다고 했어요.",
     "퇴근할 시간이 됐어요. 그런데 사장님이 (미나한테) 오늘 야근을 해달라고 했어요.",
     "미나가 피곤했어요. 그렇지만 돈이 필요해서 그러겠다고 했어요."
@@ -6278,20 +6561,18 @@
    "added": "2026-10-20"
   },
   {
-   "id": "qIqn167HrEs",
-   "url": "https://youtu.be/qIqn167HrEs",
-   "title": "아니거든, 바삭하거든!",
+   "id": "kBM6jubkgys",
+   "url": "https://youtu.be/kBM6jubkgys",
+   "title": "아니거든, 바삭하거든! (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 3",
    "playlist": "Korean Shadowing | Beginner 3",
    "sentences": [
-    "아니거든, 바삭하거든!",
+    "아니거든, 바삭하거든! (/2)",
     "\"니 파전은 맛있기는 한데, 바삭하지가 않아.\"",
+    "\"아니거든. 바삭하거든.\"",
     "제리하고 민수는 만나기만하면 티격태격해요.",
-    "제리가 민수랑 신나게 티격태격하고 있는데 파전을 너무 빨리 먹어서 그런지, 속이 조금씩 메슥거리기 시작했어요.",
-    "\"야, 나 속이 좀 메슥거려. 화장실 좀 갔다 올게.\"",
-    "제리가 화장실에 가서 먹은 걸 다 토해냈어요.",
-    "토를 하고 나니까 속이 좀 시원해졌어요."
+    "제리가 민수랑 신나게 티격태격하고 있는데 파전을 너무 빨리 먹어서 그런지, 속이 조금씩 메슥거리기 시작했어요."
    ],
    "en": [
     "“Your pajeon is tasty, but it’s not crispy.”",
@@ -6318,6 +6599,41 @@
    "pattern": "gi_sijak",
    "pattern_en": "started to",
    "pattern_ko": "-기 시작했어요",
+   "added": "2026-10-26"
+  },
+  {
+   "id": "_WGhGcOhUEI",
+   "url": "https://youtu.be/_WGhGcOhUEI",
+   "title": "아니거든, 바삭하거든! (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "아니거든, 바삭하거든! (/2)",
+    "\"야, 나 속이 좀 메슥거려. 화장실 좀 갔다 올게.\"",
+    "제리가 화장실에 가서 먹은 걸 다 토해냈어요.",
+    "토를 하고 나니까 속이 좀 시원해졌어요."
+   ],
+   "en": [
+    "“Your pajeon is tasty, but it’s not crispy.”",
+    "“Your pajeon tastes good, but it’s not crunchy.”",
+    "“No, it’s not. It is crispy.”",
+    "“No way. It’s totally crispy.”",
+    "Jerry and Minsu bicker whenever they only meet.",
+    "Jerry and Minsu bicker every time they get together.",
+    "While Jerry was happily bickering with Minsu, maybe because he ate the pajeon too fast, his stomach began to feel a little queasy bit by bit.",
+    "Jerry was happily bickering with Minsu when his stomach started to feel queasy, probably because he’d eaten the pajeon too fast.",
+    "“Hey, my stomach feels a little queasy. I’ll go to the bathroom and come back.”",
+    "“Hey, I feel kind of sick. I’m going to run to the bathroom.”",
+    "Jerry went to the bathroom and threw up everything he ate.",
+    "Jerry went to the bathroom and threw up everything he’d eaten.",
+    "After he threw up, his stomach felt a little relieved.",
+    "He felt a lot better after throwing up."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": "2026-10-26"
   },
   {
