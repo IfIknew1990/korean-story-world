@@ -210,6 +210,7 @@ var VIDEOS = [
     { title: "\"아니거든, 바삭하거든\" 막 이러는 거야.", youtube: "https://youtu.be/RXziWx__0AM", date: "2026-12-03" },
     { title: "하면 할수록 재미있어", youtube: "https://youtu.be/47vHnJ25CTQ", date: "2026-12-05" },
     { title: "많으면 많을수록 좋아", youtube: "https://youtu.be/3LkCSpr0cls", date: "2026-12-05" },
+    { title: "아픈 지 얼마나 됐어?", youtube: "https://youtu.be/jns1izVQNxQ", date: "2026-12-08" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Intermediate", ko: "중급", videos: [
     { title: "너 요즘에 소개팅녀랑 잘 되가냐?", youtube: "https://youtu.be/momhd8AzhW0" },

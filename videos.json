@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-06 22:00 KST",
+ "updated": "2026-12-08 16:20 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -740,6 +740,13 @@
    "letters": [
     "ㄷ"
    ]
+  },
+  "auto_104": {
+   "en": "it's been [time] since ~",
+   "ko": "-(으)ㄴ 지 + 시간 + 됐어(요)",
+   "letters": [
+    "ㄴ"
+   ]
   }
  },
  "pattern_order": [
@@ -845,7 +852,8 @@
   "auto_100",
   "auto_101",
   "auto_102",
-  "auto_103"
+  "auto_103",
+  "auto_104"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -6703,6 +6711,43 @@
    "pattern_en": "the more ..., the more ...",
    "pattern_ko": "-(으)면 -(으)ㄹ수록",
    "added": "2026-12-05"
+  },
+  {
+   "id": "jns1izVQNxQ",
+   "url": "https://youtu.be/jns1izVQNxQ",
+   "title": "아픈 지 얼마나 됐어?",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "아픈 지 얼마나 됐어?",
+    "민지가 많이 아파 보여서 토니가 물었어요.",
+    "(아픈 지) 2주일 정도 됐어.",
+    "너 한국어 공부한 지 얼마나 됐어?",
+    "한국어 공부한 지 1년 됐어.",
+    "아, 배고파. 밥 먹은 지 벌써 3시간 됐어."
+   ],
+   "en": [
+    "Minji seeming very sick, Tony asked.",
+    "Minji looked really sick, so Tony asked.",
+    "Since being sick, how long has it become?",
+    "How long have you been sick?",
+    "(Since being sick,) it has become about 2 weeks.",
+    "It's been about two weeks.",
+    "You, since studying Korean, how long has it become?",
+    "How long have you been studying Korean?",
+    "Since studying Korean, it has become 1 year.",
+    "I've been studying Korean for a year.",
+    "Ah, (I'm) hungry. Since eating a meal, it has already become 3 hours.",
+    "Ah, I'm hungry. It's already been 3 hours since I ate."
+   ],
+   "patterns": [
+    "auto_104"
+   ],
+   "pattern": "auto_104",
+   "pattern_en": "it's been [time] since ~",
+   "pattern_ko": "-(으)ㄴ 지 + 시간 + 됐어(요)",
+   "added": "2026-12-08"
   },
   {
    "id": "momhd8AzhW0",
