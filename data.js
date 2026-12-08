@@ -1031,9 +1031,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #2 (11–27) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "맥도날드에서 만난 요코", level: "Beginner 1", episode: 1, title: "",
-    en: "Meeting Yoko at McDonald's",
+    // 뉴스타일 기초 1.pptx 기초 1 #2 (11–27) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「맥도날드에서 만난 요코」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리가 오늘 맥도날드에 갔어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Went to McDonald's Today",
     date: "2026-12-06",
     images: ["g1-02-1.jpg", "g1-02-2.jpg", "g1-02-3.jpg", "g1-02-4.jpg", "g1-02-5.jpg", "g1-02-6.jpg"],
     audioSoon: true,
@@ -1125,9 +1125,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #4 (35–40) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "제리의 강아지와 고양이", level: "Beginner 1", episode: 1, title: "",
-    en: "Jerry's Dog and Cat",
+    // 뉴스타일 기초 1.pptx 기초 1 #4 (35–40) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「제리의 강아지와 고양이」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리가 강아지가 있어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Has a Dog",
     date: "2026-12-06",
     images: ["g1-04-1.jpg", "g1-04-2.jpg"],
     audioSoon: true,
@@ -1162,9 +1162,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #5 (41–45) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "강아지 한 마리, 고양이 한 마리", level: "Beginner 1", episode: 1, title: "",
-    en: "One Dog, One Cat",
+    // 뉴스타일 기초 1.pptx 기초 1 #5 (41–45) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「강아지 한 마리, 고양이 한 마리」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리가 고양이가 한 마리 있어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Has One Cat",
     date: "2026-12-06",
     images: ["g1-05-1.jpg", "g1-05-2.jpg"],
     audioSoon: true,
@@ -1345,9 +1345,9 @@ var EPISODES = [
 
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #11 (104–115) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "제리의 피곤한 하루", level: "Beginner 1", episode: 1, title: "",
-    en: "Jerry's Tiring Day",
+    // 뉴스타일 기초 1.pptx 기초 1 #11 (104–115) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「제리의 피곤한 하루」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "4시에 학교가 끝나요", level: "Beginner 1", episode: 1, title: "",
+    en: "School Ends at Four",
     date: "2026-12-06",
     images: ["g1-11-1.jpg", "g1-11-2.jpg"],
     audioSoon: true,
@@ -1377,9 +1377,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #12 (116–128) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "사냥개들 시즌 2", level: "Beginner 1", episode: 1, title: "",
-    en: "Bloodhounds Season 2",
+    // 뉴스타일 기초 1.pptx 기초 1 #12 (116–128) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「사냥개들 시즌 2」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리가 넷플릭스를 봤어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry Watched Netflix",
     date: "2026-12-06",
     images: ["g1-12-1.jpg", "g1-12-2.jpg"],
     audioSoon: true,
@@ -1411,9 +1411,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #13 (129–146) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "거꾸로 가는 밤", level: "Beginner 1", episode: 1, title: "",
-    en: "The Night in Reverse",
+    // 뉴스타일 기초 1.pptx 기초 1 #13 (129–146) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「거꾸로 가는 밤」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리하고 민수가 자고 있어요", level: "Beginner 1", episode: 1, title: "",
+    en: "Jerry and Minsu Are Sleeping",
     date: "2026-12-06",
     images: ["g1-13-1.jpg", "g1-13-2.jpg", "g1-13-3.jpg", "g1-13-4.jpg", "g1-13-5.jpg", "g1-13-6.jpg", "g1-13-7.jpg", "g1-13-8.jpg"],
     audioSoon: true,
@@ -1529,32 +1529,6 @@ var EPISODES = [
 `,
   },
 
-  {
-    // 뉴스타일 기초 1.pptx 기초 1 #17 (166–172) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "티나의 로봇 청소기", level: "Beginner 1", episode: 1, title: "",
-    en: "Tina's Robot Vacuum",
-    date: "2026-12-06",
-    images: [],
-    audioSoon: true,
-    target: {
-      title: "-(으)려고 하는데 / -아/어야겠다",
-      banmal: "-(으)려고 하는데 / -아/어야겠어",
-      note: "-(으)려고 하는데 means \"was about to ~, but …\" (something got in the way). -아/어야겠다 means \"I should ~ / I'd better ~\": a decision made on the spot.",
-      examples: [
-        ["청소를 하려고 하는데 슬리퍼가 안 보였어요.", "She was about to clean, but she couldn't find her slippers."],
-        ["티나가 로봇 청소기를 사야겠다고 생각했어요.", "Tina thought she should buy a robot vacuum."],
-      ],
-    },
-    text: `
-청소를 하려고 하는데 슬리퍼가 안 보였어요.
-그래서 그냥 맨발로 했어요.
-(진공)청소기로 구석구석 청소를 했어요.
-40분 정도 걸렸어요.
-허리가 아팠어요.
-티나가 로봇 청소기를 사야겠다고 생각했어요.
-친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.
-`,
-  },
 
   {
     // 뉴스타일 기초 2.pptx 기초 2 #1 (1–6) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
@@ -4665,6 +4639,34 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 그러니까 갑자기 아주머니가 눈물을 흘리면서 말했어요.
 “제 딸이에요.”
 “그 목도리는 제가 만들어 줬어요. 딸아이가 작년 겨울에 죽었어요.”
+`,
+  },
+
+  {
+    // 뉴스타일 기초 1.pptx 기초 1 #17 (166–172) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 Beginner 1 → Beginner 2, 본문 고침(모리 지시). 2026-12-09 제목 바꿈(옛 제목 「티나의 로봇 청소기」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "청소를 하려고 하는데 슬리퍼가 안 보였어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Was About to Clean, but She Couldn't Find Her Slippers",
+    date: "2026-12-06",
+    images: [],
+    audioSoon: true,
+    target: {
+      title: "-(으)려고 하는데 / -아/어야겠다",
+      banmal: "-(으)려고 하는데 / -아/어야겠어",
+      note: "-(으)려고 하는데 means \"was about to ~, but …\" (something got in the way). -아/어야겠다 means \"I should ~ / I'd better ~\": a decision made on the spot.",
+      examples: [
+        ["티나가 청소를 하려고 하는데 슬리퍼가 안 보였어요.", "Tina was about to clean, but she couldn't find her slippers."],
+        ["그래서 로봇 청소기를 사야겠다고 생각했어요.", "So she thought she should buy a robot vacuum."],
+      ],
+    },
+    text: `
+티나가 청소를 하려고 하는데 슬리퍼가 안 보였어요.
+그래서 그냥 맨발로 했어요.
+(진공)청소기로 구석구석 청소를 했어요.
+40분 정도 걸렸어요.
+허리가 아팠어요.
+그래서 로봇 청소기를 사야겠다고 생각했어요.
+친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.
+그래서 다음 주에 남편하고 같이 로봇 청소기를 사러 가기로 했어요.
 `,
   },
 

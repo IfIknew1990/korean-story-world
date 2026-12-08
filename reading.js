@@ -3957,7 +3957,7 @@ var READING = {
 }
 ]
 },
-"맥도날드에서 만난 요코 1": {
+"제리가 오늘 맥도날드에 갔어요 1": {
 "s": [
 [
 "제리가 미국 사람이에요.",
@@ -4381,7 +4381,7 @@ var READING = {
 }
 ]
 },
-"제리의 강아지와 고양이 1": {
+"제리가 강아지가 있어요 1": {
 "s": [
 [
 "제리가 강아지가 있어요.",
@@ -4533,7 +4533,7 @@ var READING = {
 }
 ]
 },
-"강아지 한 마리, 고양이 한 마리 1": {
+"제리가 고양이가 한 마리 있어요 1": {
 "s": [
 [
 "제리가 강아지가 한 마리 있어요.",
@@ -5297,7 +5297,7 @@ var READING = {
 }
 ]
 },
-"제리의 피곤한 하루 1": {
+"4시에 학교가 끝나요 1": {
 "s": [
 [
 "보통 제리가 4시에 학교가 끝나요.",
@@ -5455,7 +5455,7 @@ var READING = {
 }
 ]
 },
-"사냥개들 시즌 2 1": {
+"제리가 넷플릭스를 봤어요 1": {
 "s": [
 [
 "오늘(은) 수요일이에요.",
@@ -5644,7 +5644,7 @@ var READING = {
 }
 ]
 },
-"거꾸로 가는 밤 1": {
+"제리하고 민수가 자고 있어요 1": {
 "s": [
 [
 "지금 오후 11시예요.",
@@ -6126,12 +6126,12 @@ var READING = {
 }
 ]
 },
-"티나의 로봇 청소기 1": {
+"청소를 하려고 하는데 슬리퍼가 안 보였어요 1": {
 "s": [
 [
-"청소를 하려고 하는데 슬리퍼가 안 보였어요.",
-"She was about to clean, but she couldn't find her slippers.",
-"She was going to clean, but the slippers couldn't be seen."
+"티나가 청소를 하려고 하는데 슬리퍼가 안 보였어요.",
+"Tina was about to clean, but she couldn't find her slippers.",
+"Tina was going to clean, but the slippers couldn't be seen."
 ],
 [
 "그래서 그냥 맨발로 했어요.",
@@ -6152,14 +6152,19 @@ var READING = {
 "Her back hurt."
 ],
 [
-"티나가 로봇 청소기를 사야겠다고 생각했어요.",
-"Tina thought she should buy a robot vacuum.",
-"Tina thought, \"I should buy a robot vacuum.\""
+"그래서 로봇 청소기를 사야겠다고 생각했어요.",
+"So she thought she should buy a robot vacuum.",
+"So (she) thought, \"I should buy a robot vacuum.\""
 ],
 [
 "친구가 로봇 청소기를 샀는데 너무 편하다고 했어요.",
 "A friend bought a robot vacuum and said it was really convenient.",
 "A friend bought a robot vacuum, and said that it's so convenient."
+],
+[
+"그래서 다음 주에 남편하고 같이 로봇 청소기를 사러 가기로 했어요.",
+"So she decided to go buy a robot vacuum with her husband next week.",
+"So next week, together with (her) husband, (she) decided to go to buy a robot vacuum."
 ]
 ],
 "w": [
@@ -6258,19 +6263,39 @@ var READING = {
 [
 "-다고 하다",
 "to say that ~"
+],
+[
+"다음 주",
+"next week"
+],
+[
+"남편",
+"husband"
+],
+[
+"-하고 같이",
+"together with"
+],
+[
+"-(으)러 가다",
+"to go (in order) to"
+],
+[
+"-기로 하다",
+"to decide to"
 ]
 ],
 "p": [
 {
 "e": "-(으)려고 하는데 (was about to ~, but)",
-"s": "청소를 하려고 하는데 슬리퍼가 안 보였어요.",
+"s": "티나가 청소를 하려고 하는데 슬리퍼가 안 보였어요.",
 "v": "rsnrmAJMlP0",
 "t": "키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구",
 "ev": "어쨌든 키오스크에서 표 사려고 하는데, 좋은 자리는 이미 다 팔렸더라구."
 },
 {
 "e": "-아/어야겠다 (I should ~)",
-"s": "티나가 로봇 청소기를 사야겠다고 생각했어요.",
+"s": "그래서 로봇 청소기를 사야겠다고 생각했어요.",
 "v": "ygTOeFbCDb8",
 "t": "맞아, 그래도 여기가 맛있긴 해 (Part 3/3)",
 "ev": "편의점이든지 카페든지 빨리 알바 시작해야겠다.”"

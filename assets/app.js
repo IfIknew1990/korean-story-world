@@ -797,7 +797,18 @@
   /* ---------- router ---------- */
   // old book names that were merged into another book: old links still open the right episode
   // (2026-12-08: 「제리의 지각」 became 「제리가 배가 아팠어요」 Part 1; its link was already sent to a student)
-  var BOOK_ALIAS = { '제리의 지각': { book: '제리가 배가 아팠어요', ep: { '1': 1 }, def: 1 } };
+  // { old name: { book: new name, ep: { old episode: new episode }, def: episode when none given } } — no ep = same episode number
+  var BOOK_ALIAS = {
+    '제리의 지각': { book: '제리가 배가 아팠어요', ep: { '1': 1 }, def: 1 },
+    // 2026-12-09 title changes (old links were sent to students)
+    '맥도날드에서 만난 요코': { book: '제리가 오늘 맥도날드에 갔어요' },
+    '제리의 강아지와 고양이': { book: '제리가 강아지가 있어요' },
+    '강아지 한 마리, 고양이 한 마리': { book: '제리가 고양이가 한 마리 있어요' },
+    '제리의 피곤한 하루': { book: '4시에 학교가 끝나요' },
+    '사냥개들 시즌 2': { book: '제리가 넷플릭스를 봤어요' },
+    '거꾸로 가는 밤': { book: '제리하고 민수가 자고 있어요' },
+    '티나의 로봇 청소기': { book: '청소를 하려고 하는데 슬리퍼가 안 보였어요' }    // also moved Beginner 1 → Beginner 2
+  };
   function render(keepScroll) {
     var parts = location.hash.replace(/^#\/?/, '').split('/').map(function (s) {
       try { return decodeURIComponent(s); } catch (e) { return s; }
@@ -808,7 +819,10 @@
     else if (parts[0] === 'story' || parts[0] === 'shadowing' || parts[0] === 'hangul') html = viewVideos(parts[0], parts[1], parts[2], parts[3]);
     else if (parts[0] === 'books') {
       var al = BOOK_ALIAS[parts[2]];
-      if (al && books[al.book] && !books[parts[2]]) { location.replace(bookHref(books[al.book]) + '/' + (al.ep[parts[3]] || al.def)); return; }
+      if (al && books[al.book] && !books[parts[2]]) {
+        var nb = books[al.book], en = al.ep ? (al.ep[parts[3]] || al.def) : parts[3];
+        location.replace(en ? bookHref(nb) + '/' + en : bookLink(nb)); return;
+      }
       if (parts[3]) html = viewEpisode(parts[2], parts[3]);
       else if (parts[2]) {
         if (books[parts[2]] && books[parts[2]].episodes.length === 1) { location.replace(bookLink(books[parts[2]])); return; }
