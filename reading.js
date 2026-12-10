@@ -13701,12 +13701,12 @@ var READING = {
 "Today the weather was very hot."
 ],
 [
-"민지가 아버지하고 거실에서 영화를 보고 있었어요.",
-"Minji was watching a movie with her father in the living room."
+"제리가 아버지하고 거실에서 영화를 보고 있었어요.",
+"Jerry was watching a movie with his father in the living room."
 ],
 [
 "“우와… 너무 덥다. 아버지 창문 좀 열까요?”",
-"Minji: \"Wow... it's so hot. Dad, shall I open the window?\""
+"Jerry: \"Wow... it's so hot. Dad, shall I open the window?\""
 ],
 [
 "“응, 열자”",
@@ -13718,7 +13718,7 @@ var READING = {
 ],
 [
 "“아직도 덥네. 아버지, 베란다 문도 열까요?”",
-"Minji: \"It's still hot. Dad, shall I open the balcony door too?\""
+"Jerry: \"It's still hot. Dad, shall I open the balcony door too?\""
 ],
 [
 "“어, 좀 열어 줄래?”",
@@ -13731,37 +13731,37 @@ var READING = {
 ],
 [
 "“아직도 덥네. 아버지, 창문하고 베란다 문 닫고 에어컨 틀까요/켤까요?”",
-"Minji: \"It's still hot. Dad, shall we close the window and the balcony door and turn on the air conditioner?\""
+"Jerry: \"It's still hot. Dad, shall we close the window and the balcony door and turn on the air conditioner?\""
 ],
 [
 "“그래, 에어컨 틀자/켜자”",
 "Father: \"Okay, let's turn on the air conditioner.\""
 ],
 [
-"민지 집 에어컨이 오래 됐어요.",
-"The air conditioner at Minji's house is old.",
-"Minji's house air conditioner has been around a long time."
+"제리 집 에어컨이 오래 됐어요.",
+"The air conditioner at Jerry's house is old.",
+"Jerry's house air conditioner has been around a long time."
 ],
 [
 "그래서 여전히 더웠어요.",
 "So it was still hot."
 ],
 [
-"민지가 커피를 마시고 싶었어요.",
-"Minji wanted to drink some coffee."
+"제리가 커피를 마시고 싶었어요.",
+"Jerry wanted to drink some coffee."
 ],
 [
-"“아직도 덥네. 아버지, 아이스 커피 드실래요?” 민지가 물었어요.",
-"\"It's still hot. Dad, would you like some iced coffee?\" Minji asked."
+"“아직도 덥네. 아버지, 아이스 커피 드실래요?” 제리가 물었어요.",
+"\"It's still hot. Dad, would you like some iced coffee?\" Jerry asked."
 ],
 [
 "“어, 한 잔 만들어 줄래?” 아버지가 대답했어요.",
-"\"Yeah, could you make me a cup?\" her father answered.",
-"\"Yeah, will you make one cup for me?\" her father answered."
+"\"Yeah, could you make me a cup?\" his father answered.",
+"\"Yeah, will you make one cup for me?\" his father answered."
 ],
 [
 "“설탕 넣을까요?”",
-"Minji: \"Shall I put in sugar?\""
+"Jerry: \"Shall I put in sugar?\""
 ],
 [
 "“어, 두 스푼만 넣어줘“",
@@ -13770,7 +13770,7 @@ var READING = {
 ],
 [
 "“얼음 많이 넣을까요?”",
-"Minji: \"Shall I put in a lot of ice?\""
+"Jerry: \"Shall I put in a lot of ice?\""
 ],
 [
 "“아니, 조금만 넣어“",
@@ -13909,7 +13909,7 @@ var READING = {
 },
 {
 "e": "드실래요? (Would you like ~? polite)",
-"s": "“아직도 덥네. 아버지, 아이스 커피 드실래요?” 민지가 물었어요."
+"s": "“아직도 덥네. 아버지, 아이스 커피 드실래요?” 제리가 물었어요."
 }
 ]
 },
