@@ -385,6 +385,15 @@ button { font: inherit; color: inherit; }
 /* Beginner books are short: bigger story text */
 .story-beginner .story-text p { font-size: 1.3rem; line-height: 1.85; }
 .story.text-hidden .story-text { display: none; }
+/* side note ("> line" in data.js): small, to the right of the paragraph before it; below and indented on phones */
+.story-text .story-row { display: flex; align-items: flex-end; gap: 1.2rem; flex-wrap: wrap; }
+.story-text .story-row > p:first-child { flex: 1 1 auto; }
+.story-text .story-row > p.story-aside, .story-beginner .story-text .story-row > p.story-aside {
+  flex: 0 1 15rem; font-size: .98rem; line-height: 1.6; color: #6b5f52;
+  border-left: 3px solid #e8c9a0; padding: .15rem 0 .15rem .7rem; margin-top: 0; }
+@media (max-width: 560px) {
+  .story-text .story-row > p.story-aside, .story-beginner .story-text .story-row > p.story-aside { flex-basis: 100%; margin-left: 1.5rem; }
+}
 .target {
   margin: 0 0 20px; padding: 10px 12px;
   background: rgba(27, 32, 80, 0.05); border-left: 4px solid var(--yellow); border-radius: 4px;

@@ -659,11 +659,17 @@
     var body = '';
     var many = ep.images.length > 2;     // 3+ pictures: picture n+1 goes at the n-th [그림] line
     var gap = '</div>' + '%F%' + '<div class="story-text" lang="ko">';
+    var isAside = function (q) { return /^>\s?/.test(q || ''); };
     p.list.forEach(function (para, i) {
+      if (isAside(para)) return;          // drawn together with the paragraph before it
       if (many) {
         p.markers.forEach(function (m, k) { if (m === i && ep.images[k + 1]) body += gap.replace('%F%', fig(k + 1, 'mid')); });
       } else if (i === mid) body += gap.replace('%F%', fig(1, 'mid'));
-      body += '<p>' + mark(para) + '</p>';
+      var nx = p.list[i + 1];
+      if (isAside(nx)) {                  // "> line" right after a paragraph: side note to its right (below on phones)
+        body += '<div class="story-row"><p>' + mark(para) + '</p><p class="story-aside">' +
+          mark(nx.replace(/^>\s?/gm, '')) + '</p></div>';
+      } else body += '<p>' + mark(para) + '</p>';
     });
     if (many) {
       p.markers.forEach(function (m, k) { if (m >= p.list.length && ep.images[k + 1]) body += gap.replace('%F%', fig(k + 1, 'mid')); });

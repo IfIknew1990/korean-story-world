@@ -6320,6 +6320,15 @@ var READING = {
 "Minsu wants to buy a puppy."
 ],
 [
+"민수가 큰 검은색 강아지를 한 마리 사고 싶어해요.",
+"Minsu wants to get a big black dog.",
+"Minsu wants to buy one big black puppy."
+],
+[
+"요코는 작은 핑크색 돼지를 두 마리 사고 싶어해요.",
+"Yoko wants to buy two small pink pigs."
+],
+[
 "민수가 강아지를 사러 갔어요.",
 "Minsu went to buy a puppy."
 ],
@@ -6422,6 +6431,30 @@ var READING = {
 [
 "검은색",
 "black"
+],
+[
+"큰",
+"big"
+],
+[
+"요코",
+"Yoko (a name)"
+],
+[
+"작은",
+"small"
+],
+[
+"핑크색",
+"pink"
+],
+[
+"돼지",
+"pig"
+],
+[
+"두 마리",
+"two (animals)"
 ],
 [
 "-만",

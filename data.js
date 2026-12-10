@@ -1548,12 +1548,12 @@ var EPISODES = [
 
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #1 (1–6) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수의 강아지」, 옛 주소는 app.js BOOK_ALIAS).
+    // 뉴스타일 기초 2.pptx 기초 2 #1 (1–6) — 슬라이드에서 옮김(2026-12-06). 2026-12-11 민수 큰 검은 강아지 문장·요코 덧말("> " 줄) 더함, 오디오 붙임. 2026-12-10 제목 바꿈(옛 제목 「민수의 강아지」, 옛 주소는 app.js BOOK_ALIAS).
     book: "민수가 강아지를 사고 싶어해요", level: "Beginner 2", episode: 1, title: "",
     en: "Minsu Wants to Buy a Puppy",
     date: "2026-12-06",
     images: ["g2-01-1.jpg", "g2-01-2.jpg", "g2-01-3.jpg"],
-    audioSoon: true,
+    audio: "https://drive.google.com/file/d/1AD3-fsQkkAeoCBLwAD7eYMAB8muXEe3v/view?usp=drivesdk",   // 2026-12-11 주오 녹음 Recording (6) → 드라이브 B2, 사본 originals/audio/
     repeatVideos: ["https://youtu.be/Xbw441soIzU"],
     target: {
       title: "-고 싶어해요 / -(으)러 갔어요",
@@ -1566,6 +1566,9 @@ var EPISODES = [
     },
     text: `
 민수가 강아지를 사고 싶어해요.
+민수가 큰 검은색 강아지를 한 마리 사고 싶어해요.
+
+> 요코는 작은 핑크색 돼지를 두 마리 사고 싶어해요.
 
 [그림]
 
