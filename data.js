@@ -7479,8 +7479,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-1 (218–221) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 1, title: "말과 걸음마",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 1, title: "말과 걸음마",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-1-1.jpg"],
     audioSoon: true,
@@ -7489,29 +7489,29 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       banmal: "-기 시작해 / -(으)ㄹ 때마다",
       note: "-기 시작하다 = to start doing something. -(으)ㄹ 때마다 = every time ~.",
       examples: [
-        ["요즘 아라가 말을 하기 시작했어요.", "These days, Ara has started to talk."],
-        ["아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.", "Every time Ara took a step, the two of them clapped."],
+        ["요즘 사라가 말을 하기 시작했어요.", "These days, Sara has started to talk."],
+        ["사라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.", "Every time Sara took a step, the two of them clapped."],
       ],
     },
     text: `
-민준 씨랑 제니 씨한테 아라라는 딸이 있어요.
-아라는 이제 한 살이에요.
-요즘 아라가 말을 하기 시작했어요.
+민준 씨랑 제니 씨한테 사라라는 딸이 있어요.
+사라는 이제 한 살이에요.
+요즘 사라가 말을 하기 시작했어요.
 “맘마”, “아빠” 이런 말들을 해요.
 민준 씨가 너무 좋아서 영상을 찍었어요.
-“자기야, 빨리 와봐! 아라가 또 말한다!”
+“자기야, 빨리 와봐! 사라가 또 말한다!”
 
-아라가 걸음마를 뗐어요.
+사라가 걸음마를 뗐어요.
 아직 좀 비틀비틀하지만 혼자 걸어요.
-아라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.
-“잘한다, 잘한다! 그렇지! 우리 아라 최고!”
+사라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.
+“잘한다, 잘한다! 그렇지! 우리 사라 최고!”
 `,
   },
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-2 (222–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 2, title: "잠과 낮잠",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 2, title: "잠과 낮잠",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-2-1.jpg"],
     audioSoon: true,
@@ -7520,24 +7520,24 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       banmal: "-(으)ㄹ 때도 있고 -(으)ㄹ 때도 있어",
       note: "Use this to say 'sometimes A, sometimes B.' 어떨 때는 means 'sometimes / at times.'",
       examples: [
-        ["아라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.", "Ara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't."],
+        ["사라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.", "Sara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't."],
         ["어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.", "Sometimes she doesn't wake up at all, sometimes only once, and sometimes many times."],
       ],
     },
     text: `
-아라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.
+사라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.
 어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.
 그리고 어떨 때는 수유하면 바로 자는데 어떨 때는 수유를 해도 바로 안 자요.
 낮잠은 하루에 두 번 자요.
 오전에 한 번, 오후에 한 번이에요.
-아라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.
+사라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.
 `,
   },
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-3 (226–228) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 3, title: "모유와 분유",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 3, title: "모유와 분유",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-3-1.jpg"],
     audioSoon: true,
@@ -7551,7 +7551,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       ],
     },
     text: `
-제니 씨가 아직 아라한테 모유 수유를 해요.
+제니 씨가 아직 사라한테 모유 수유를 해요.
 가끔 분유도 같이 먹여요.
 전에는 한국산을 먹였는데 요즘은 엔파밀(미국산)을 먹여요.
 분유는 베이비브레짜로 타요.
@@ -7561,8 +7561,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-4 (229–231) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 4, title: "육아 도우미",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 4, title: "육아 도우미",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-4-1.jpg"],
     audioSoon: true,
@@ -7571,27 +7571,27 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       banmal: "먹여 줘 · 재워 줘",
       note: "-아/어 주다 = to do something for someone. It often goes with causative verbs: 먹이다 (to feed), 재우다 (to put to sleep), 태우다 (to put in, give a ride).",
       examples: [
-        ["이유식도 먹여 주고, 기저귀도 갈아 줘요.", "She feeds Ara baby food and changes her diapers."],
+        ["이유식도 먹여 주고, 기저귀도 갈아 줘요.", "She feeds Sara baby food and changes her diapers."],
         ["낮잠도 재워 줘요.", "She also puts her down for naps."],
       ],
     },
     text: `
-아라는 지금 12개월이에요.
-아라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.
+사라는 지금 12개월이에요.
+사라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.
 육아 도우미가 매일 10시에 와요.
 이유식도 먹여 주고, 기저귀도 갈아 줘요.
-낮에는 아라하고 놀아 줘요.
+낮에는 사라하고 놀아 줘요.
 낮잠도 재워 줘요.
-아라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.
-아라가 도우미 이모를 많이 좋아해요.
+사라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.
+사라가 도우미 이모를 많이 좋아해요.
 내년에는 어린이집에 보낼 거예요.
 `,
   },
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-5 (232–234) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 5, title: "그림책",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 5, title: "그림책",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-5-1.jpg"],
     audioSoon: true,
@@ -7605,7 +7605,7 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       ],
     },
     text: `
-아라가 책 읽어 주는 걸 아주 좋아해요.
+사라가 책 읽어 주는 걸 아주 좋아해요.
 책을 읽어 주면 눈을 반짝이면서 집중해요.
 신기한 건, 책장에서 직접 책을 꺼내서 가져와요.
 요즘은 동물에 관심이 많아요.
@@ -7615,8 +7615,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
 
   {
     // 뉴스타일 중급 1.pptx 중급 1 #19-6 (235–237) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아기 아라", level: "Intermediate 1", episode: 6, title: "아라의 하루",
-    en: "Baby Ara",
+    book: "아기 사라", level: "Intermediate 1", episode: 6, title: "사라의 하루",
+    en: "Baby Sara",
     date: "2026-12-06",
     images: ["m1-19-6-1.jpg"],
     audioSoon: true,
@@ -7626,14 +7626,14 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
       note: "-기도 하다 = also / sometimes do ~. -고 나면 = after (finishing) ~.",
       examples: [
         ["날씨가 좋으면 밖에 나가기도 해요.", "If the weather is nice, they sometimes go outside."],
-        ["아라가 아침을 먹고 나면 놀아요.", "After Ara eats breakfast, she plays."],
+        ["사라가 아침을 먹고 나면 놀아요.", "After Sara eats breakfast, she plays."],
       ],
     },
     text: `
-아라가 보통 일곱 시쯤 일어나요.
+사라가 보통 일곱 시쯤 일어나요.
 아침 먹이기 전에 옷을 갈아입혀요.
 여덟 시쯤에는 아침을 먹여요.
-아라가 아침을 먹고 나면 놀아요.
+사라가 아침을 먹고 나면 놀아요.
 날씨가 좋으면 밖에 나가기도 해요.
 열 시 반쯤 되면 졸려하기 시작해요.
 열두 시까지 낮잠을 자요.
@@ -7863,8 +7863,8 @@ A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약
 
   {
     // 뉴스타일 중급 2.pptx 중급 2 #40 (29) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "아라의 돌잔치", level: "Intermediate 2", episode: 1, title: "",
-    en: "Ara's First Birthday Party",
+    book: "사라의 돌잔치", level: "Intermediate 2", episode: 1, title: "",
+    en: "Sara's First Birthday Party",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -7878,9 +7878,9 @@ A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약
       ],
     },
     text: `
-고모: 어머, 디나 더 예뻐졌네~ 잘 지냈어?
+고모: 어머, 티나 더 예뻐졌네~ 잘 지냈어?
 나: 고모님도 잘 지내셨어요? 바쁘신데 와주셔서 감사합니다.
-고모: 아이고, 우리 아라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!
+고모: 아이고, 우리 사라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!
 나: 네, 다들 붕어빵이래요. 그래도 웃을 때 아빠 모습도 있는 것 같아요. (웃음)
 고모: 그래, 그래, 엄마 닮아서 피부도 뽀얗고 예쁘네. 벌써 돌이라니 시간 참 빠르다. 그동안 키우느라 고생 많았어.
 아기 엄마: 아니에요. 어머님, 아버님께서 많이 도와주셔서 잘 키울 수 있었어요. 바쁘신데 이렇게 와주셔서 정말 감사합니다.
