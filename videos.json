@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-08 22:00 KST",
+ "updated": "2026-12-10 11:51 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -2402,6 +2402,38 @@
    "pattern_en": "not (do)",
    "pattern_ko": "안 + 동사",
    "added": "2026-12-04"
+  },
+  {
+   "id": "8xUefbqpjV0",
+   "url": "https://youtu.be/8xUefbqpjV0",
+   "title": "9시에 스쿼트를 10번 해요",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "9시에 스쿼트를 10번 해요",
+    "제리가 보통 5시에 집에 와요. 그리고 햄버거를 6개 먹어요.",
+    "그리고 7시에 강아지 8마리랑 산책해요.",
+    "그리고 9시에 스쿼트를 10번 해요.",
+    "그리고 11시부터 12시까지 인스타그램을 봐요."
+   ],
+   "en": [
+    "Jerry usually at 5 o'clock comes home. And hamburgers, 6 of them, he eats.",
+    "Jerry usually comes home at 5. And he eats 6 hamburgers.",
+    "And at 7, with 8 dogs, he walks.",
+    "And at 7, he walks 8 dogs.",
+    "And at 9, squats, 10 times, he does.",
+    "And at 9, he does 10 squats.",
+    "And from 11 until 12, Instagram he looks at.",
+    "And from 11 to 12, he scrolls Instagram."
+   ],
+   "patterns": [
+    "counter"
+   ],
+   "pattern": "counter",
+   "pattern_en": "counters (animals, people, things)",
+   "pattern_ko": "마리 · 명 · 개 (세는 말)",
+   "added": "2026-12-10"
   },
   {
    "id": "Y9QlQyF8bWg",

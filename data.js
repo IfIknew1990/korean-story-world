@@ -106,6 +106,7 @@ var VIDEOS = [
     { title: "제리가 울고 있어요. (Part 1/2)", youtube: "https://youtu.be/P40_ef-SEjo", full: "https://youtu.be/p82QZWmL5Gw", date: "2026-11-18" },
     { title: "제리가 울고 있어요. (Part 2/2)", youtube: "https://youtu.be/LMqbZBAwR30", full: "https://youtu.be/p82QZWmL5Gw", date: "2026-11-18" },
     { title: "요코가 일요일에 일 안 해요.", youtube: "https://youtu.be/6kt6rTN8qMo", date: "2026-12-04" },
+    { title: "9시에 스쿼트를 10번 해요", youtube: "https://youtu.be/8xUefbqpjV0", date: "2026-12-10" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 2", ko: "초급 2", videos: [
     { title: "S018-1 제리는 미국 사람이고 토니는 영국사람이에요", youtube: "https://youtu.be/Y9QlQyF8bWg" },
