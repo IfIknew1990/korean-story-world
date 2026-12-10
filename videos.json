@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-10 22:00 KST",
+ "updated": "2026-12-11 02:08 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -761,6 +761,13 @@
    "letters": [
     "ㄹ"
    ]
+  },
+  "auto_107": {
+   "en": "Will you ~ for me?",
+   "ko": "V-(으)ㄹ까요? (Shall I ~?) / -아/어 줄래?",
+   "letters": [
+    "ㅇ"
+   ]
   }
  },
  "pattern_order": [
@@ -869,7 +876,8 @@
   "auto_103",
   "auto_104",
   "auto_105",
-  "auto_106"
+  "auto_106",
+  "auto_107"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -5877,6 +5885,44 @@
    "pattern_en": "I'll ~ / Did you ~? / Can you ~ for me?",
    "pattern_ko": "~(으)ㄹ게 · ~았/었어? · ~아/어 줄래? — 반말·존댓말",
    "added": "2026-12-10"
+  },
+  {
+   "id": "IFO2GDggtic",
+   "url": "https://youtu.be/IFO2GDggtic",
+   "title": "아버지, 창문 좀 열까요? (-(으)ㄹ까요 / -아/어 줄래?)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "아버지, 창문 좀 열까요? (-(으)ㄹ까요 / -아/어 줄래?)",
+    "아버지, 창문 좀 열까요? 응, 열자.",
+    "아버지, 베란다 문도 열까요? 어, 좀 열어 줄래?",
+    "창문하고 베란다 문 닫고 에어컨 틀까요? 그래, 에어컨 틀자.",
+    "아버지, 아이스 커피 드실래요? 어, 한 잔 만들어 줄래?",
+    "설탕 넣을까요? 어, 두 스푼만 넣어 줘.",
+    "얼음 많이 넣을까요? 아니, 조금만 넣어."
+   ],
+   "en": [
+    "Dad, the window, shall I open it? — Yeah, let's open it.",
+    "Dad, should I open the window? — Yeah, let's.",
+    "Dad, the balcony door too, shall I open it? — Yeah, will you open it for me?",
+    "Dad, should I open the balcony door too? — Sure, could you open it?",
+    "The window and the balcony door, I close them and shall I turn on the AC? — Okay, let's turn on the AC.",
+    "Should I close the window and the balcony door and turn on the AC? — Sure, let's turn it on.",
+    "Dad, iced coffee, would you like to have some? — Yeah, will you make one cup for me?",
+    "Dad, do you want some iced coffee? — Sure, could you make me a cup?",
+    "Sugar, shall I put it in? — Yeah, put in just two spoons for me.",
+    "Should I add sugar? — Yeah, just two spoons, please.",
+    "Ice, shall I put in a lot? — No, put in just a little.",
+    "Should I add a lot of ice? — No, just a little."
+   ],
+   "patterns": [
+    "auto_107"
+   ],
+   "pattern": "auto_107",
+   "pattern_en": "Will you ~ for me?",
+   "pattern_ko": "V-(으)ㄹ까요? (Shall I ~?) / -아/어 줄래?",
+   "added": "2026-12-11"
   },
   {
    "id": "tPYKTtj2vcM",

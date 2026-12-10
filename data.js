@@ -192,6 +192,7 @@ var VIDEOS = [
     { title: "아기4 (내가 아기 안을게)", youtube: "https://youtu.be/LtprBX7ypbs", date: "2026-12-10" },
     { title: "아기5 (아기 씻기셨어요?)", youtube: "https://youtu.be/7QBDxKXfXLI", date: "2026-12-10" },
     { title: "아기6 (아기 옷 좀 입혀 줄래?)", youtube: "https://youtu.be/vpWXYeB_dbo", date: "2026-12-10" },
+    { title: "아버지, 창문 좀 열까요? (-(으)ㄹ까요 / -아/어 줄래?)", youtube: "https://youtu.be/IFO2GDggtic", date: "2026-12-11" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
