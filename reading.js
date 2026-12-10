@@ -35641,5 +35641,377 @@ var READING = {
 "r": 1
 }
 ]
+},
+"아기 좀 잠깐 봐 주실래요? 1": {
+"s": [
+[
+"저녁 여덟 시였어요.",
+"It was eight in the evening.",
+"(It) was evening, eight o'clock."
+],
+[
+"제이크가 일 끝나고 집에 왔어요.",
+"Jake came home after work.",
+"Jake, work finishing, came home."
+],
+[
+"수진이가 방에서 자고 있었어요.",
+"Sujin was sleeping in the bedroom.",
+"Sujin was sleeping in the room."
+],
+[
+"장모님이 거실에서 하늘이를 (돌)보고 있었어요.",
+"His mother-in-law was taking care of Haneul in the living room."
+],
+[
+"하늘이가 울고 있었어요.",
+"Haneul was crying."
+],
+[
+"제이크: \"어머님, 저 왔어요.\"",
+"Jake: \"Mother, I'm home.\"",
+"Jake: \"Mother, I came.\""
+],
+[
+"장모님: \"왔어? 오늘도 늦었네. 힘들겠다.\"",
+"Mother-in-law: \"You're back? You're late again today. You must be tired.\"",
+"Mother-in-law: \"(You) came? Today too (you) are late. (It) must be hard.\""
+],
+[
+"제이크: \"네, 오늘도 일이 늦게 끝났어요.\"",
+"Jake: \"Yes, work finished late again today.\"",
+"Jake: \"Yes, today too work finished late.\""
+],
+[
+"제이크: \"어머님, 제가 안을게요.\"",
+"Jake: \"Mother, I'll hold him.\"",
+"Jake: \"Mother, I will hold (him).\""
+],
+[
+"제이크가 하늘이를 안았어요.",
+"Jake held Haneul."
+],
+[
+"그런데 하늘이가 계속 울었어요.",
+"But Haneul kept crying.",
+"But Haneul cried continuously."
+],
+[
+"제이크: \"하늘이가 배(가) 고픈 것 같아요.\"",
+"Jake: \"I think Haneul is hungry.\"",
+"Jake: \"Haneul seems (his) stomach (is) hungry.\""
+],
+[
+"장모님: \"아니야,방금 분유 먹였어.\"",
+"Mother-in-law: \"No, I just fed him formula.\"",
+"Mother-in-law: \"No, just now (I) fed (him) formula.\""
+],
+[
+"제이크: \"그럼… 졸린 것 같아요.\"",
+"Jake: \"Then… I think he's sleepy.\"",
+"Jake: \"Then… (he) seems sleepy.\""
+],
+[
+"장모님: \"아니야, 아까 잤어.\"",
+"Mother-in-law: \"No, he slept a little while ago.\"",
+"Mother-in-law: \"No, a little while ago (he) slept.\""
+],
+[
+"그때 냄새가 났어요.",
+"Just then, there was a smell.",
+"At that time, a smell came out."
+],
+[
+"제이크: \"어? 하늘이가 똥(을) 싼 것 같아요. 제가 씻기고 기저귀 갈아 줄게요.\"",
+"Jake: \"Huh? I think Haneul pooped. I'll wash him and change his diaper.\"",
+"Jake: \"Huh? Haneul seems to have pooped. I will wash (him) and change the diaper for (him).\""
+],
+[
+"제이크가 하늘이를 씻기고 기저귀를 갈았어요.",
+"Jake washed Haneul and changed his diaper.",
+"Jake washed Haneul and changed the diaper."
+],
+[
+"그리고 새 옷을 입혔어요.",
+"And he put new clothes on him.",
+"And (he) dressed (him in) new clothes."
+],
+[
+"하늘이가 웃었어요.",
+"Haneul smiled."
+],
+[
+"제이크: \"이제 기분이 좋은 것 같아요.\"",
+"Jake: \"I think he feels good now.\"",
+"Jake: \"Now (his) mood seems good.\""
+],
+[
+"장모님: \"우리 사위, 잘하네!\"",
+"Mother-in-law: \"My son-in-law is doing great!\"",
+"Mother-in-law: \"Our son-in-law does well!\""
+],
+[
+"제이크: \"어머님도 이제 쉬세요. 제가 하늘이 재울게요.\"",
+"Jake: \"You should rest now too, Mother. I'll put Haneul to sleep.\"",
+"Jake: \"Mother too, now please rest. I will put Haneul to sleep.\""
+],
+[
+"장모님이 소파에 앉았어요.",
+"His mother-in-law sat down on the sofa."
+],
+[
+"제이크가 하늘이를 재웠어요.",
+"Jake put Haneul to sleep."
+],
+[
+"하늘이가 잠이 들었어요.",
+"Haneul fell asleep.",
+"Haneul entered sleep."
+],
+[
+"그런데 제이크도 하늘이 옆에서 잠이 들었어요.",
+"But Jake fell asleep next to Haneul, too.",
+"But Jake too fell asleep beside Haneul."
+],
+[
+"장모님: \"아이고, 둘 다 자네.\"",
+"Mother-in-law: \"Oh my, they're both asleep.\"",
+"Mother-in-law: \"Oh my, both (of them) are sleeping.\""
+],
+[
+"장모님이 웃었어요.",
+"His mother-in-law smiled."
+]
+],
+"w": [
+[
+"저녁",
+"evening"
+],
+[
+"방",
+"room"
+],
+[
+"자고 있었어요",
+"was sleeping"
+],
+[
+"장모님",
+"mother-in-law (wife's mother)"
+],
+[
+"거실",
+"living room"
+],
+[
+"(돌)보다",
+"take care of (a child)"
+],
+[
+"울었어요",
+"cried"
+],
+[
+"어머님",
+"Mother (polite, to a mother-in-law)"
+],
+[
+"저",
+"I (polite)"
+],
+[
+"늦었네",
+"you're late"
+],
+[
+"힘들겠다",
+"must be tired (hard)"
+],
+[
+"안을게요",
+"I'll hold (him)"
+],
+[
+"안았어요",
+"held"
+],
+[
+"그런데",
+"but"
+],
+[
+"계속",
+"keep (doing)"
+],
+[
+"배(가) 고파요",
+"is hungry"
+],
+[
+"-(으)ㄴ 것 같아요",
+"I think ~ / seems ~"
+],
+[
+"방금",
+"just now"
+],
+[
+"분유",
+"baby formula"
+],
+[
+"먹였어",
+"fed"
+],
+[
+"그럼",
+"then"
+],
+[
+"졸려요",
+"is sleepy"
+],
+[
+"아까",
+"a little while ago"
+],
+[
+"잤어",
+"slept"
+],
+[
+"그때",
+"just then"
+],
+[
+"냄새가 나요",
+"it smells"
+],
+[
+"똥",
+"poop"
+],
+[
+"싸요",
+"poops"
+],
+[
+"씻기다",
+"wash (someone)"
+],
+[
+"갈아 줄게요",
+"I'll change (it for him)"
+],
+[
+"기저귀",
+"diaper"
+],
+[
+"갈았어요",
+"changed"
+],
+[
+"새 옷",
+"new clothes"
+],
+[
+"입히다",
+"dress (someone)"
+],
+[
+"웃었어요",
+"smiled"
+],
+[
+"이제",
+"now"
+],
+[
+"기분이 좋아요",
+"feels good"
+],
+[
+"사위",
+"son-in-law"
+],
+[
+"잘하네",
+"you're doing well"
+],
+[
+"-도",
+"too, also"
+],
+[
+"쉬세요",
+"please rest"
+],
+[
+"재우다",
+"put (someone) to sleep"
+],
+[
+"소파",
+"sofa"
+],
+[
+"앉았어요",
+"sat down"
+],
+[
+"재웠어요",
+"put to sleep"
+],
+[
+"잠이 들었어요",
+"fell asleep"
+],
+[
+"옆에서",
+"next to"
+],
+[
+"아이고",
+"oh my"
+],
+[
+"둘 다",
+"both"
+]
+],
+"p": [
+{
+"e": "갈게 / 갈게요",
+"s": "제이크: \"어? 하늘이가 똥(을) 싼 것 같아요. 제가 씻기고 기저귀 갈아 줄게요.\"",
+"r": 1
+},
+{
+"e": "먹였어? / 먹이셨어요?",
+"s": "장모님: \"아니야,방금 분유 먹였어.\"",
+"r": 2
+},
+{
+"e": "재워 줄래? / 재워 주실래요?",
+"s": "제이크: \"어머님도 이제 쉬세요. 제가 하늘이 재울게요.\"",
+"r": 3
+},
+{
+"e": "안을게 / 안을게요",
+"s": "제이크: \"어머님, 제가 안을게요.\"",
+"r": 4
+},
+{
+"e": "씻겼어? / 씻기셨어요?",
+"s": "제이크가 하늘이를 씻기고 기저귀를 갈았어요.",
+"r": 5
+},
+{
+"e": "입혀 줄래? / 입혀 주실래요?",
+"s": "그리고 새 옷을 입혔어요.",
+"r": 6
+}
+]
 }
 };
