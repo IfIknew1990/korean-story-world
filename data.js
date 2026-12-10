@@ -109,6 +109,7 @@ var VIDEOS = [
     { title: "제리가 울고 있어요. (Part 1/2)", youtube: "https://youtu.be/P40_ef-SEjo", full: "https://youtu.be/p82QZWmL5Gw", date: "2026-11-18" },
     { title: "제리가 울고 있어요. (Part 2/2)", youtube: "https://youtu.be/LMqbZBAwR30", full: "https://youtu.be/p82QZWmL5Gw", date: "2026-11-18" },
     { title: "요코가 일요일에 일 안 해요.", youtube: "https://youtu.be/6kt6rTN8qMo", date: "2026-12-04" },
+    { title: "9시에 스쿼트를 10번 해요", youtube: "https://youtu.be/8xUefbqpjV0", date: "2026-12-10" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 2", ko: "초급 2", videos: [
     { title: "S018-1 제리는 미국 사람이고 토니는 영국사람이에요", youtube: "https://youtu.be/Y9QlQyF8bWg" },
@@ -182,6 +183,11 @@ var VIDEOS = [
     { title: "귀신 (Ghost) 6", youtube: "https://youtu.be/lFWq-q9x5TI", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
     { title: "귀신 (Ghost) 7", youtube: "https://youtu.be/_1hrLq5mygk", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
     { title: "귀신 (Ghost) 8", youtube: "https://youtu.be/BO1kS1nceV0", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
+    { title: "내가 기저귀 갈게", youtube: "https://youtu.be/cyY6hAlqpM8", date: "2026-12-10" },
+    { title: "아기 분유 먹이셨어요?", youtube: "https://youtu.be/Y-7K6kCBctQ", date: "2026-12-10" },
+    { title: "아기 좀 재워 줄래?", youtube: "https://youtu.be/GXWZAixfEfE", date: "2026-12-10" },
+    { title: "내가 아기 안을게", youtube: "https://youtu.be/LtprBX7ypbs", date: "2026-12-10" },
+    { title: "아기 씻기셨어요?", youtube: "https://youtu.be/7QBDxKXfXLI", date: "2026-12-10" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
