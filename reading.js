@@ -19211,9 +19211,9 @@ var READING = {
 "30분만 더 가면 돼요 1": {
 "s": [
 [
-"이만: 안녕하세요. 수고하십니다.",
-"Iman: Hello. Keep it up!",
-"Iman: Hello. You are working hard."
+"라나: 안녕하세요. 수고하십니다.",
+"Rana: Hello. Keep it up!",
+"Rana: Hello. You are working hard."
 ],
 [
 "윤주: 네, 수고하십니다.",
@@ -19221,9 +19221,9 @@ var READING = {
 "Yunju: Yes, you are working hard."
 ],
 [
-"이만: 정상까지 얼마나 걸려요?",
-"Iman: How long does it take to get to the top?",
-"Iman: Up to the top, how long does it take?"
+"라나: 정상까지 얼마나 걸려요?",
+"Rana: How long does it take to get to the top?",
+"Rana: Up to the top, how long does it take?"
 ],
 [
 "윤주: 30분만 더 가면 돼요.",
@@ -19231,8 +19231,8 @@ var READING = {
 "Yunju: If you go only 30 more minutes, that's it."
 ],
 [
-"이만: 약수터가 어디에 있어요?",
-"Iman: Where is the mineral spring?"
+"라나: 약수터가 어디에 있어요?",
+"Rana: Where is the mineral spring?"
 ],
 [
 "윤주: 10분 정도만 더 가면 있어요.",
@@ -19245,9 +19245,9 @@ var READING = {
 "Yunju: You do Korean well! Where did you come from?"
 ],
 [
-"이만: 아랍에미리트에서 왔어요.",
-"Iman: I'm from the UAE.",
-"Iman: I came from the United Arab Emirates."
+"라나: 아랍에미리트에서 왔어요.",
+"Rana: I'm from the UAE.",
+"Rana: I came from the United Arab Emirates."
 ]
 ],
 "w": [
@@ -19339,11 +19339,11 @@ var READING = {
 "p": [
 {
 "e": "수고하십니다 (a friendly greeting to people working or hiking)",
-"s": "이만: 안녕하세요. 수고하십니다."
+"s": "라나: 안녕하세요. 수고하십니다."
 },
 {
 "e": "N까지 얼마나 걸려요? (How long does it take to get to N?)",
-"s": "이만: 정상까지 얼마나 걸려요?"
+"s": "라나: 정상까지 얼마나 걸려요?"
 },
 {
 "e": "-(으)면 돼요 (you just need to ~)",
@@ -19354,16 +19354,16 @@ var READING = {
 },
 {
 "e": "N에서 왔어요 (I'm from N)",
-"s": "이만: 아랍에미리트에서 왔어요."
+"s": "라나: 아랍에미리트에서 왔어요."
 }
 ]
 },
 "2개는 여기서 먹을게요 1": {
 "s": [
 [
-"이만: 안녕하세요. 이거 어떻게 팔아요?",
-"Iman: Hello. How much are these?",
-"Iman: Hello. How do you sell this?"
+"라나: 안녕하세요. 이거 어떻게 팔아요?",
+"Rana: Hello. How much are these?",
+"Rana: Hello. How do you sell this?"
 ],
 [
 "상인: 2개 5천원이에요.",
@@ -19371,9 +19371,9 @@ var READING = {
 "Vendor: 2 pieces are 5,000 won."
 ],
 [
-"이만: 혹시 여기 돼지고기 들어가요?",
-"Iman: By any chance, is there any pork in these?",
-"Iman: By any chance, does pork go in here?"
+"라나: 혹시 여기 돼지고기 들어가요?",
+"Rana: By any chance, is there any pork in these?",
+"Rana: By any chance, does pork go in here?"
 ],
 [
 "상인: 아니요. 안 들어가요.",
@@ -19381,9 +19381,9 @@ var READING = {
 "Vendor: No. It doesn't go in."
 ],
 [
-"이만: 그럼 4개 주세요. 2개는 포장 주시고요. 2개는 여기서 먹을게요.",
-"Iman: Then I'll have four, please. Two to go, and I'll eat two here.",
-"Iman: Then please give me 4. Two, please give as takeout. Two, I'll eat here."
+"라나: 그럼 4개 주세요. 2개는 포장 주시고요. 2개는 여기서 먹을게요.",
+"Rana: Then I'll have four, please. Two to go, and I'll eat two here.",
+"Rana: Then please give me 4. Two, please give as takeout. Two, I'll eat here."
 ],
 [
 "상인: 네, 여기 있습니다.",
@@ -19391,9 +19391,9 @@ var READING = {
 "Vendor: Yes, here they are."
 ],
 [
-"이만: 여기 카드 돼요?",
-"Iman: Do you take cards here?",
-"Iman: Here, does a card work?"
+"라나: 여기 카드 돼요?",
+"Rana: Do you take cards here?",
+"Rana: Here, does a card work?"
 ],
 [
 "상인: 카드는 안 되고, 현금만 돼요. 계좌 이체도 돼요.",
@@ -19401,9 +19401,9 @@ var READING = {
 "Vendor: Card doesn't work, and only cash works. Bank transfer works too."
 ],
 [
-"이만: 현금 드릴게요.",
-"Iman: I'll pay in cash.",
-"Iman: I'll give you cash."
+"라나: 현금 드릴게요.",
+"Rana: I'll pay in cash.",
+"Rana: I'll give you cash."
 ]
 ],
 "w": [
@@ -19499,22 +19499,22 @@ var READING = {
 "p": [
 {
 "e": "이거 어떻게 팔아요? (How much is this? / How do you sell this?)",
-"s": "이만: 안녕하세요. 이거 어떻게 팔아요?"
+"s": "라나: 안녕하세요. 이거 어떻게 팔아요?"
 },
 {
 "e": "혹시 (by any chance)",
-"s": "이만: 혹시 여기 돼지고기 들어가요?",
+"s": "라나: 혹시 여기 돼지고기 들어가요?",
 "v": "BO1kS1nceV0",
 "t": "귀신 (Ghost) 8",
 "ev": "아주머니: \"혹시 그 여자 빨간 목도리 하고 있었어요?\" 민우: \"네, 맞아요.\""
 },
 {
 "e": "카드 돼요? (Do you take cards?)",
-"s": "이만: 여기 카드 돼요?"
+"s": "라나: 여기 카드 돼요?"
 },
 {
 "e": "-(으)ㄹ게요 (I'll ~)",
-"s": "이만: 현금 드릴게요.",
+"s": "라나: 현금 드릴게요.",
 "v": "c2iIca8ocYs",
 "t": "식당 한국어",
 "ev": "계산할게요."
