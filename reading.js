@@ -35702,7 +35702,7 @@ var READING = {
 "Jake: \"Haneul seems (his) stomach (is) hungry.\""
 ],
 [
-"장모님: \"아니야,방금 분유 먹였어.\"",
+"장모님: \"아니야, 방금 분유 먹였어.\"",
 "Mother-in-law: \"No, I just fed him formula.\"",
 "Mother-in-law: \"No, just now (I) fed (him) formula.\""
 ],
@@ -35989,7 +35989,7 @@ var READING = {
 },
 {
 "e": "먹였어? / 먹이셨어요?",
-"s": "장모님: \"아니야,방금 분유 먹였어.\"",
+"s": "장모님: \"아니야, 방금 분유 먹였어.\"",
 "r": 2
 },
 {
