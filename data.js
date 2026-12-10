@@ -178,6 +178,11 @@ var VIDEOS = [
     { title: "귀신 (Ghost) 6", youtube: "https://youtu.be/lFWq-q9x5TI", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
     { title: "귀신 (Ghost) 7", youtube: "https://youtu.be/_1hrLq5mygk", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
     { title: "귀신 (Ghost) 8", youtube: "https://youtu.be/BO1kS1nceV0", full: "https://youtu.be/GlA22-wRdYA", date: "2026-12-05" },
+    { title: "내가 기저귀 갈게", youtube: "https://youtu.be/cyY6hAlqpM8", date: "2026-12-10" },
+    { title: "아기 분유 먹이셨어요?", youtube: "https://youtu.be/Y-7K6kCBctQ", date: "2026-12-10" },
+    { title: "아기 좀 재워 줄래?", youtube: "https://youtu.be/GXWZAixfEfE", date: "2026-12-10" },
+    { title: "내가 아기 안을게", youtube: "https://youtu.be/LtprBX7ypbs", date: "2026-12-10" },
+    { title: "아기 씻기셨어요?", youtube: "https://youtu.be/7QBDxKXfXLI", date: "2026-12-10" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
