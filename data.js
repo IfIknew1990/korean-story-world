@@ -999,9 +999,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 56~65번 슬라이드(시험판, 2026-12-05). 오디오는 나중에.
-    book: "민지의 수영 배우기", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji Learns to Swim",
+    // 뉴스타일 기초 2.pptx 56~65번 슬라이드(시험판, 2026-12-05). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 수영 배우기」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "수영 선생님은 수영을 할 수 있어요", level: "Beginner 2", episode: 1, title: "",
+    en: "The Swimming Teacher Can Swim",
     date: "2026-12-05",
     images: ["swim-1.jpg", "swim-2.jpg", "swim-3.jpg", "swim-4.jpg"],   // 첫째는 글 맨 위, 나머지는 [그림] 줄 자리(슬라이드 59·62·64의 그림 두 장씩)
     audioSoon: true,
@@ -1544,9 +1544,9 @@ var EPISODES = [
 
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #1 (1–6) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민수의 강아지", level: "Beginner 2", episode: 1, title: "",
-    en: "Minsu's Puppy",
+    // 뉴스타일 기초 2.pptx 기초 2 #1 (1–6) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수의 강아지」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민수가 강아지를 사고 싶어해요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu Wants to Buy a Puppy",
     date: "2026-12-06",
     images: ["g2-01-1.jpg", "g2-01-2.jpg", "g2-01-3.jpg"],
     audioSoon: true,
@@ -1581,9 +1581,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #3 (37–46) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 부산 스시", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Sushi in Busan",
+    // 뉴스타일 기초 2.pptx 기초 2 #3 (37–46) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 부산 스시」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 스시를 먹으러 횟집에 갔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Went to a Raw Fish Restaurant to Eat Sushi",
     date: "2026-12-06",
     images: ["g2-03-1.jpg", "g2-03-2.jpg", "g2-03-3.jpg", "g2-03-4.jpg"],
     audioSoon: true,
@@ -1628,9 +1628,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #6 (69–81) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 민수의 맛있는 하루", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Minsu's Tasty Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #6 (69–81) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 민수의 맛있는 하루」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "떡볶이가 많이 매웠어요", level: "Beginner 2", episode: 1, title: "",
+    en: "The Tteokbokki Was Really Spicy",
     date: "2026-12-06",
     images: ["g2-06-1.jpg", "g2-06-2.jpg", "g2-06-3.jpg", "g2-06-4.jpg"],
     audioSoon: true,
@@ -1684,9 +1684,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #7 (82–85, 88–90) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 첫 헬스장", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's First Day at the Gym",
+    // 뉴스타일 기초 2.pptx 기초 2 #7 (82–85, 88–90) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 첫 헬스장」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 100kg 바벨을 들어봤어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Tried Lifting a 100kg Barbell",
     date: "2026-12-06",
     images: ["g2-07-1.jpg", "g2-07-2.jpg"],
     audioSoon: true,
@@ -1728,9 +1728,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #8 (86–87) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "빠른 민지", level: "Beginner 2", episode: 1, title: "",
-    en: "Fast Minji",
+    // 뉴스타일 기초 2.pptx 기초 2 #8 (86–87) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「빠른 민지」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 항상 밥을 빨리 먹어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Always Eats Fast",
     date: "2026-12-06",
     images: ["g2-08-1.jpg", "g2-08-2.jpg"],
     audioSoon: true,
@@ -1758,9 +1758,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #9 (91–104) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지네·민수네 태국 여행", level: "Beginner 2", episode: 1, title: "",
-    en: "Two Families' Trip to Thailand",
+    // 뉴스타일 기초 2.pptx 기초 2 #9 (91–104) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지네·민수네 태국 여행」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지네 가족은 태국에 안 가 봤어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Family Has Never Been to Thailand",
     date: "2026-12-06",
     images: ["g2-09-1.jpg", "g2-09-2.jpg", "g2-09-3.jpg", "g2-09-4.jpg", "g2-09-5.jpg"],
     audioSoon: true,
@@ -1822,9 +1822,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #10 (126–127) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "6시에 일어난 민지", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji Gets Up at Six",
+    // 뉴스타일 기초 2.pptx 기초 2 #10 (126–127) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「6시에 일어난 민지」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "아침에 밥을 먹고 스트레칭을 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Ate Breakfast and Then Stretched",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -1855,9 +1855,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #11 (128–129) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "오늘은 조금 달라요", level: "Beginner 2", episode: 1, title: "",
-    en: "Today Is a Little Different",
+    // 뉴스타일 기초 2.pptx 기초 2 #11 (128–129) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「오늘은 조금 달라요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "오늘 아침에는 아침을 먹고 학교에 갔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "This Morning She Ate Breakfast and Went to School",
     date: "2026-12-06",
     images: ["g2-11-1.jpg", "g2-11-2.jpg", "g2-11-3.jpg"],
     audioSoon: true,
@@ -1891,9 +1891,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #12 (130–141) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 토요일", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Saturday",
+    // 뉴스타일 기초 2.pptx 기초 2 #12 (130–141) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 토요일」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 오후에 민수를 만나서 영화를 봤어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Met Minsu in the Afternoon and Saw a Movie",
     date: "2026-12-06",
     images: ["g2-12-1.jpg", "g2-12-2.jpg", "g2-12-3.jpg", "g2-12-4.jpg"],
     audioSoon: true,
@@ -1925,9 +1925,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #13 (143) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민수의 하루", level: "Beginner 2", episode: 1, title: "",
-    en: "Minsu's Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #13 (143) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수의 하루」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "편의점에 가서 커피를 사 마셨어요", level: "Beginner 2", episode: 1, title: "",
+    en: "He Went to the Convenience Store and Bought a Coffee",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -1982,9 +1982,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #15 (152–155) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "요코의 시험 준비", level: "Beginner 2", episode: 1, title: "",
-    en: "Yoko Gets Ready for a Test",
+    // 뉴스타일 기초 2.pptx 기초 2 #15 (152–155) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「요코의 시험 준비」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "내일 시험이 있어서 늦게까지 공부했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Has a Test Tomorrow, So She Studied Late",
     date: "2026-12-06",
     images: ["g2-15-1.jpg", "g2-15-2.jpg", "g2-15-3.jpg"],
     audioSoon: true,
@@ -2016,9 +2016,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #16 (156–157, 317–320) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "식빵도 원두도 없어요", level: "Beginner 2", episode: 1, title: "",
-    en: "No Bread, No Coffee Beans",
+    // 뉴스타일 기초 2.pptx 기초 2 #16 (156–157, 317–320) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「식빵도 원두도 없어요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "오늘은 식빵이 없어서 샌드위치를 못 만들었어요", level: "Beginner 2", episode: 1, title: "",
+    en: "There Was No Bread Today, So She Couldn't Make a Sandwich",
     date: "2026-12-06",
     images: ["g2-16-1.jpg", "g2-16-2.jpg"],
     audioSoon: true,
@@ -2043,9 +2043,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #18 (164–169) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "더운 날 제리의 옷차림", level: "Beginner 2", episode: 1, title: "",
-    en: "What Jerry Wore on a Hot Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #18 (164–169) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「더운 날 제리의 옷차림」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리가 반팔 티셔츠하고 반바지를 입고 나갔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Jerry Went Out in a T-Shirt and Shorts",
     date: "2026-12-06",
     images: ["g2-18-1.jpg", "g2-18-2.jpg"],
     audioSoon: true,
@@ -2076,9 +2076,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #19 (170–173) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "비 오는 날 축구", level: "Beginner 2", episode: 1, title: "",
-    en: "Soccer on a Rainy Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #19 (170–173) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「비 오는 날 축구」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "오늘 비가 오는데 제리가 밖에서 축구를 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "It Was Raining Today, but Jerry Played Soccer Outside",
     date: "2026-12-06",
     images: ["g2-19-1.jpg", "g2-19-2.jpg", "g2-19-3.jpg", "g2-19-4.jpg"],
     audioSoon: true,
@@ -2113,9 +2113,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #20 (174–177, 250) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "제리의 소개팅", level: "Beginner 2", episode: 1, title: "",
-    en: "Jerry's Blind Date",
+    // 뉴스타일 기초 2.pptx 기초 2 #20 (174–177, 250) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「제리의 소개팅」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "손가락에 반지를 많이 끼고 있었어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Was Wearing a Lot of Rings",
     date: "2026-12-06",
     images: ["g2-20-1.jpg", "g2-20-2.jpg", "g2-20-3.jpg"],
     audioSoon: true,
@@ -2148,9 +2148,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #21 (178–201) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "지은이의 빨간 팔찌", level: "Beginner 2", episode: 1, title: "",
-    en: "Jieun's Red Bracelet",
+    // 뉴스타일 기초 2.pptx 기초 2 #21 (178–201) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「지은이의 빨간 팔찌」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민수가 선물한 팔찌하고 똑같았어요", level: "Beginner 2", episode: 1, title: "",
+    en: "It Was Exactly Like the Bracelet Minsu Gave Her",
     date: "2026-12-06",
     images: ["g2-21-1.jpg", "g2-21-2.jpg", "g2-21-3.jpg", "g2-21-4.jpg", "g2-21-5.jpg", "g2-21-6.jpg", "g2-21-7.jpg", "g2-21-8.jpg"],
     audioSoon: true,
@@ -2230,9 +2230,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #22 (207–208) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민수와 도서관 여학생", level: "Beginner 2", episode: 1, title: "",
-    en: "Minsu and the Girl in the Library",
+    // 뉴스타일 기초 2.pptx 기초 2 #22 (207–208) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수와 도서관 여학생」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "그렇지만 다음 주에 시험이 있어요", level: "Beginner 2", episode: 1, title: "",
+    en: "But He Has an Exam Next Week",
     date: "2026-12-06",
     images: ["g2-22-1.jpg"],
     audioSoon: true,
@@ -2267,9 +2267,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #23 (209) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "미나의 알바 첫날", level: "Beginner 2", episode: 1, title: "",
-    en: "Mina's First Day at Work",
+    // 뉴스타일 기초 2.pptx 기초 2 #23 (209) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「미나의 알바 첫날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "그렇지만 재빨리 \"죄송합니다\"라고 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "But She Quickly Said, \"I'm Sorry\"",
     date: "2026-12-06",
     images: ["g2-23-1.jpg", "g2-23-2.jpg"],
     audioSoon: true,
@@ -2304,9 +2304,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #24 (210) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "비행기가 무서운 준호", level: "Beginner 2", episode: 1, title: "",
-    en: "Junho Is Afraid of Flying",
+    // 뉴스타일 기초 2.pptx 기초 2 #24 (210) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「비행기가 무서운 준호」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "그렇지만 아직도 무서웠어요", level: "Beginner 2", episode: 1, title: "",
+    en: "But He Was Still Scared",
     date: "2026-12-06",
     images: ["g2-24-1.jpg", "g2-24-2.jpg"],
     audioSoon: true,
@@ -2342,9 +2342,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #25 (211) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "소연이의 다이어트", level: "Beginner 2", episode: 1, title: "",
-    en: "Soyeon's Diet",
+    // 뉴스타일 기초 2.pptx 기초 2 #25 (211) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「소연이의 다이어트」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "그렇지만 다이어트 중이라서 거절했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "But She Said No Because She's on a Diet",
     date: "2026-12-06",
     images: ["g2-25-1.jpg", "g2-25-2.jpg"],
     audioSoon: true,
@@ -2377,9 +2377,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #26 (221–223) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "엄마는 몰라요", level: "Beginner 2", episode: 1, title: "",
-    en: "Mom Doesn't Know",
+    // 뉴스타일 기초 2.pptx 기초 2 #26 (221–223) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「엄마는 몰라요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "엄마는 민지가 학교를 싫어하는 거 몰라요", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom Doesn't Know Minji Hates School",
     date: "2026-12-06",
     images: ["g2-26-1.jpg"],
     audioSoon: true,
@@ -2401,9 +2401,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #27 (224–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "티나의 짝사랑", level: "Beginner 2", episode: 1, title: "",
-    en: "Tina's Secret Crush",
+    // 뉴스타일 기초 2.pptx 기초 2 #27 (224–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「티나의 짝사랑」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지는 티나가 자기를 좋아하는 거 몰라요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Doesn't Know Tina Likes Her",
     date: "2026-12-06",
     images: ["g2-27-1.jpg"],
     audioSoon: true,
@@ -2424,9 +2424,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #28 (231–232) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 티나의 모자 쇼핑", level: "Beginner 2", episode: 1, title: "",
-    en: "Hat Shopping with Minji and Tina",
+    // 뉴스타일 기초 2.pptx 기초 2 #28 (231–232) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 티나의 모자 쇼핑」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "흰 게 더 예뻐", level: "Beginner 2", episode: 1, title: "",
+    en: "The White One Is Prettier",
     date: "2026-12-06",
     images: ["g2-28-1.jpg", "g2-28-2.jpg"],
     audioSoon: true,
@@ -2457,9 +2457,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #29 (240–243) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "멤버들의 숙소 회의", level: "Beginner 2", episode: 1, title: "",
-    en: "The Members' Dorm Talk",
+    // 뉴스타일 기초 2.pptx 기초 2 #29 (240–243) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「멤버들의 숙소 회의」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "우리 멤버들이 다 같이 아침 먹으면 좋을 것 같아", level: "Beginner 2", episode: 1, title: "",
+    en: "It Would Be Nice If All of Us Ate Breakfast Together",
     date: "2026-12-06",
     images: ["g2-29-1.jpg", "g2-29-2.jpg"],
     audioSoon: true,
@@ -2500,9 +2500,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #31 (255–259) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지 어디 있어?", level: "Beginner 2", episode: 1, title: "",
-    en: "Where's Minji?",
+    // 뉴스타일 기초 2.pptx 기초 2 #31 (255–259) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지 어디 있어?」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "자기 방에서 자고 있을 거예요", level: "Beginner 2", episode: 1, title: "",
+    en: "She's Probably Sleeping in Her Room",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -2527,9 +2527,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #32 (260–265) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 일기", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Diary",
+    // 뉴스타일 기초 2.pptx 기초 2 #32 (260–265) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 일기」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "그냥 화해하기로 했다", level: "Beginner 2", episode: 1, title: "",
+    en: "I Decided to Just Make Up",
     date: "2026-12-06",
     images: ["g2-32-1.jpg"],
     audioSoon: true,
@@ -2572,9 +2572,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #33 (268–272) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 할머니", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Grandma",
+    // 뉴스타일 기초 2.pptx 기초 2 #33 (268–272) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 할머니」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "이번 주에는 할머니 집에 못 갔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Couldn't Go to Grandma's This Week",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -2610,9 +2610,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #34 (274) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "지훈이의 소개팅", level: "Beginner 2", episode: 1, title: "",
-    en: "Jihun's Blind Date",
+    // 뉴스타일 기초 2.pptx 기초 2 #34 (274) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「지훈이의 소개팅」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "지훈이가 자기가 옷을 잘 입는 줄 알아요", level: "Beginner 2", episode: 1, title: "",
+    en: "Jihun Thinks He Dresses Well",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -2637,9 +2637,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #35 (278–279) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 일요일", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Sunday",
+    // 뉴스타일 기초 2.pptx 기초 2 #35 (278–279) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 일요일」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 전에 김밥을 안 만들어 봤어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Had Never Made Gimbap Before",
     date: "2026-12-06",
     images: ["g2-35-1.jpg", "g2-35-2.jpg", "g2-35-3.jpg"],
     audioSoon: true,
@@ -2669,9 +2669,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #36 (286–287) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지가 아픈 날", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Sick Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #36 (286–287) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지가 아픈 날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 오늘 아침에 몸이 좋지 않았어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Didn't Feel Well This Morning",
     date: "2026-12-06",
     images: ["g2-36-1.jpg", "g2-36-2.jpg"],
     audioSoon: true,
@@ -2706,9 +2706,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #37 (288–289) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "티나의 생일 선물", level: "Beginner 2", episode: 1, title: "",
-    en: "A Birthday Present for Tina",
+    // 뉴스타일 기초 2.pptx 기초 2 #37 (288–289) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「티나의 생일 선물」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "티나 흰색 싫어하지 않아?", level: "Beginner 2", episode: 1, title: "",
+    en: "Doesn't Tina Hate White?",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -2736,9 +2736,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #38 (290–291) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 티나의 에버랜드", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Tina at Everland",
+    // 뉴스타일 기초 2.pptx 기초 2 #38 (290–291) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 티나의 에버랜드」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "티나가 롤러코스터를 타지 못해요", level: "Beginner 2", episode: 1, title: "",
+    en: "Tina Can't Ride Roller Coasters",
     date: "2026-12-06",
     images: ["g2-38-1.jpg", "g2-38-2.jpg"],
     audioSoon: true,
@@ -2774,9 +2774,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #39 (330–331) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "호프집에 간 민지와 민수", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Minsu at the Pub",
+    // 뉴스타일 기초 2.pptx 기초 2 #39 (330–331) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「호프집에 간 민지와 민수」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지는 술을 많이 마시면 다음 날 머리가 아파요", level: "Beginner 2", episode: 1, title: "",
+    en: "When Minji Drinks a Lot, She Gets a Headache the Next Day",
     date: "2026-12-06",
     images: ["g2-39-1.jpg", "g2-39-2.jpg"],
     audioSoon: true,
@@ -2804,9 +2804,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #40 (332–343) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 한식 뷔페 가는 날", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Korean Buffet Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #40 (332–343) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 한식 뷔페 가는 날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "친구들하고 한식 뷔페에 점심을 먹으러 가기로 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Decided to Go to a Korean Buffet for Lunch with Friends",
     date: "2026-12-06",
     images: ["g2-40-1.jpg", "g2-40-2.jpg", "g2-40-3.jpg"],
     audioSoon: true,
@@ -2847,9 +2847,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #41 (346–347) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민수의 머리", level: "Beginner 2", episode: 1, title: "",
-    en: "Minsu's Hair",
+    // 뉴스타일 기초 2.pptx 기초 2 #41 (346–347) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수의 머리」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "너 머리 염색했어?", level: "Beginner 2", episode: 1, title: "",
+    en: "Did You Dye Your Hair?",
     date: "2026-12-06",
     images: ["g2-41-1.jpg", "g2-41-2.jpg"],
     audioSoon: true,
@@ -2885,9 +2885,9 @@ var EPISODES = [
   // 「민수의 소개팅」(기초 2 #2, 슬라이드 353–356)은 주오가 나중에 다시 쓸 이야기라 사이트에서 뺌(2026-12-06). 슬라이드는 그대로.
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #3 (357–362) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 큰 개", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and the Big Dog",
+    // 뉴스타일 기초 2.pptx 기초 2 #3 (357–362) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 큰 개」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "점점 숨이 빨라졌어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Breathed Faster and Faster",
     date: "2026-12-06",
     images: ["g2b-03-1.jpg", "g2b-03-2.jpg", "g2b-03-3.jpg"],
     audioSoon: true,
@@ -2938,9 +2938,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #4 (363–370) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 시험 공부와 데이트", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Study Day and a Date",
+    // 뉴스타일 기초 2.pptx 기초 2 #4 (363–370) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 시험 공부와 데이트」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "오늘 티나하고 데이트를 하기로 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Planned a Date with Tina Today",
     date: "2026-12-06",
     images: ["g2b-04-1.jpg", "g2b-04-2.jpg", "g2b-04-3.jpg", "g2b-04-4.jpg"],
     audioSoon: true,
@@ -3008,9 +3008,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #5 (371–372) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 새해 결심", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's New Year's Resolutions",
+    // 뉴스타일 기초 2.pptx 기초 2 #5 (371–372) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 새해 결심」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "매일 아침에 조깅을 하기로 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Decided to Go Jogging Every Morning",
     date: "2026-12-06",
     images: ["g2b-05-1.jpg"],
     audioSoon: true,
@@ -3035,9 +3035,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #6 (376–377, 526–527) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "어머니께 커피 타 드리기", level: "Beginner 2", episode: 1, title: "",
-    en: "Making Coffee for Mom",
+    // 뉴스타일 기초 2.pptx 기초 2 #6 (376–377, 526–527) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「어머니께 커피 타 드리기」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 어머니한테 커피를 타 드렸어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Made Coffee for Her Mother",
     date: "2026-12-06",
     images: ["g2b-06-1.jpg"],
     audioSoon: true,
@@ -3063,9 +3063,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #7 (379–384) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "엘리스는 음식을 남겨요", level: "Beginner 2", episode: 1, title: "",
-    en: "Alice Always Leaves Food",
+    // 뉴스타일 기초 2.pptx 기초 2 #7 (379–384) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「엘리스는 음식을 남겨요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "제리는 절대 음식을 안 남겨요", level: "Beginner 2", episode: 1, title: "",
+    en: "Jerry Never Leaves Food on His Plate",
     date: "2026-12-06",
     images: ["g2b-07-1.jpg"],
     audioSoon: true,
@@ -3093,9 +3093,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #8 (388–389) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "너무 더운 날", level: "Beginner 2", episode: 1, title: "",
-    en: "A Really Hot Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #8 (388–389) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「너무 더운 날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "아버지, 창문 좀 열까요?", level: "Beginner 2", episode: 1, title: "",
+    en: "Dad, Shall I Open the Window?",
     date: "2026-12-06",
     images: ["g2b-08-1.jpg", "g2b-08-2.jpg"],
     audioSoon: true,
@@ -3135,9 +3135,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #9 (391–398) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "미주가 배가 아파요", level: "Beginner 2", episode: 1, title: "",
-    en: "Miju Has a Stomachache",
+    // 뉴스타일 기초 2.pptx 기초 2 #9 (391–398) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「미주가 배가 아파요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "엄마가 미주를 점집에 데리고 갔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Mom Took Miju to a Fortune-Teller",
     date: "2026-12-06",
     images: ["g2b-09-1.jpg", "g2b-09-2.jpg", "g2b-09-3.jpg", "g2b-09-4.jpg"],
     audioSoon: true,
@@ -3186,9 +3186,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #10 (399–404) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "미주와 주인 없는 강아지", level: "Beginner 2", episode: 1, title: "",
-    en: "Miju Brings Home a Puppy",
+    // 뉴스타일 기초 2.pptx 기초 2 #10 (399–404) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「미주와 주인 없는 강아지」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "왜 더러운 강아지를 집에 데리고 왔어?", level: "Beginner 2", episode: 1, title: "",
+    en: "Why Did You Bring a Dirty Dog Home?",
     date: "2026-12-06",
     images: ["g2b-10-1.jpg", "g2b-10-2.jpg", "g2b-10-3.jpg"],
     audioSoon: true,
@@ -3232,9 +3232,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #11 (405–419) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "비 오는 날 학교 가는 길", level: "Beginner 2", episode: 1, title: "",
-    en: "A Rainy Walk to School",
+    // 뉴스타일 기초 2.pptx 기초 2 #11 (405–419) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「비 오는 날 학교 가는 길」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 여동생을 매일 학교에 데려다 줘요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Takes Her Little Sister to School Every Day",
     date: "2026-12-06",
     images: ["g2b-11-1.jpg", "g2b-11-2.jpg"],
     audioSoon: true,
@@ -3270,9 +3270,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #12 (420–424) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "엘리스의 캠핑과 버너", level: "Beginner 2", episode: 1, title: "",
-    en: "Alice's Camping Trip and the Burner",
+    // 뉴스타일 기초 2.pptx 기초 2 #12 (420–424) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「엘리스의 캠핑과 버너」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "버너를 안 가지고 왔어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Didn't Bring the Burner",
     date: "2026-12-06",
     images: ["g2b-12-1.jpg", "g2b-12-2.jpg"],
     audioSoon: true,
@@ -3345,9 +3345,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #14 (428–433) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "또 못 한 데이트", level: "Beginner 2", episode: 1, title: "",
-    en: "The Date That Keeps Getting Canceled",
+    // 뉴스타일 기초 2.pptx 기초 2 #14 (428–433) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「또 못 한 데이트」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 티나랑 뮤지컬을 보려고 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Was Going to See a Musical with Tina",
     date: "2026-12-06",
     images: ["g2b-14-1.jpg", "g2b-14-2.jpg", "g2b-14-3.jpg"],
     audioSoon: true,
@@ -3389,9 +3389,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #15 (434–441) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 바쁜 하루", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Busy Day",
+    // 뉴스타일 기초 2.pptx 기초 2 #15 (434–441) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 바쁜 하루」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "내일 일찍 일어나려고 오늘 일찍 잤어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Went to Bed Early to Get Up Early Tomorrow",
     date: "2026-12-06",
     images: ["g2b-15-1.jpg", "g2b-15-2.jpg", "g2b-15-3.jpg", "g2b-15-4.jpg", "g2b-15-5.jpg", "g2b-15-6.jpg"],
     audioSoon: true,
@@ -3436,9 +3436,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #16 (444–447) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 태국 비행기표", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Plane Ticket to Thailand",
+    // 뉴스타일 기초 2.pptx 기초 2 #16 (444–447) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 태국 비행기표」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 태국에 가려고 돈을 모았어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Saved Money to Go to Thailand",
     date: "2026-12-06",
     images: ["g2b-16-1.jpg"],
     audioSoon: true,
@@ -3462,9 +3462,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #17 (448–449) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 에어 조던", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Air Jordans",
+    // 뉴스타일 기초 2.pptx 기초 2 #17 (448–449) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 에어 조던」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "돈을 모으려고 네 달 동안 일을 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Worked for Four Months to Save Money",
     date: "2026-12-06",
     images: ["g2b-17-1.jpg"],
     audioSoon: true,
@@ -3489,9 +3489,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #18 (450–451) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 토니의 철권", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Tony Play Tekken",
+    // 뉴스타일 기초 2.pptx 기초 2 #18 (450–451) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 토니의 철권」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "토니한테 이기려고 연습을 많이 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Practiced a Lot to Beat Tony",
     date: "2026-12-06",
     images: ["g2b-18-1.jpg"],
     audioSoon: true,
@@ -3522,9 +3522,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #19 (456–457) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 주중과 주말", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Weekdays and Weekends",
+    // 뉴스타일 기초 2.pptx 기초 2 #19 (456–457) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 주중과 주말」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "주중에 일찍 일어나야 돼요", level: "Beginner 2", episode: 1, title: "",
+    en: "On Weekdays She Has to Get Up Early",
     date: "2026-12-06",
     images: ["g2b-19-1.jpg"],
     audioSoon: true,
@@ -3548,9 +3548,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #20 (464–465) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민수의 발렌타인 선물", level: "Beginner 2", episode: 1, title: "",
-    en: "Minsu's Valentine's Day Gift",
+    // 뉴스타일 기초 2.pptx 기초 2 #20 (464–465) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민수의 발렌타인 선물」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "오늘 선물을 사야 돼요", level: "Beginner 2", episode: 1, title: "",
+    en: "He Has to Buy a Gift Today",
     date: "2026-12-06",
     images: ["g2b-20-1.jpg"],
     audioSoon: true,
@@ -3579,9 +3579,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #21 (466–467) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 한국어 수업", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Korean Class",
+    // 뉴스타일 기초 2.pptx 기초 2b #21 (466–467) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 한국어 수업」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "수업시간에 하품을 해도 돼요", level: "Beginner 2", episode: 1, title: "",
+    en: "You Can Yawn in Class",
     date: "2026-12-06",
     images: ["g2b-21-1.jpg"],
     audioSoon: true,
@@ -3606,9 +3606,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #22 (472–474) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "BTS 알아요?", level: "Beginner 2", episode: 1, title: "",
-    en: "Do You Know BTS?",
+    // 뉴스타일 기초 2.pptx 기초 2b #22 (472–474) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「BTS 알아요?」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "잘 생겼죠?", level: "Beginner 2", episode: 1, title: "",
+    en: "They're Handsome, Right?",
     date: "2026-12-06",
     images: ["g2b-22-1.jpg"],
     audioSoon: true,
@@ -3642,9 +3642,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #23 (500–512) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지와 토니의 추억", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji and Tony's Memories",
+    // 뉴스타일 기초 2.pptx 기초 2b #23 (500–512) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지와 토니의 추억」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "버스에서 내릴 때 발목을 접질렸어", level: "Beginner 2", episode: 1, title: "",
+    en: "I Sprained My Ankle Getting Off the Bus",
     date: "2026-12-06",
     images: ["g2b-23-1.jpg", "g2b-23-2.jpg", "g2b-23-3.jpg", "g2b-23-4.jpg", "g2b-23-5.jpg", "g2b-23-6.jpg"],
     audioSoon: true,
@@ -3739,9 +3739,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #24 (513–514) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "시험 끝난 날", level: "Beginner 2", episode: 1, title: "",
-    en: "The Day the Exam Ended",
+    // 뉴스타일 기초 2.pptx 기초 2b #24 (513–514) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「시험 끝난 날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 오늘 축구를 하거나 골프를 칠 거예요", level: "Beginner 2", episode: 1, title: "",
+    en: "Today Minji Will Play Soccer or Golf",
     date: "2026-12-06",
     images: ["g2b-24-1.jpg"],
     audioSoon: true,
@@ -3763,9 +3763,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #25 (516–519) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "심심한 민수", level: "Beginner 2", episode: 1, title: "",
-    en: "Bored Minsu",
+    // 뉴스타일 기초 2.pptx 기초 2b #25 (516–519) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「심심한 민수」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민수가 민지하고 같이 놀고 싶어 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minsu Wanted to Hang Out with Minji",
     date: "2026-12-06",
     images: ["g2b-25-1.jpg", "g2b-25-2.jpg"],
     audioSoon: true,
@@ -3800,9 +3800,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #28 (531–534) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 피자 네 조각", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Four Slices of Pizza",
+    // 뉴스타일 기초 2.pptx 기초 2b #28 (531–534) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 피자 네 조각」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "내일 먹으려고 네 조각 남겼어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Saved Four Slices to Eat Tomorrow",
     date: "2026-12-06",
     images: ["g2b-28-1.jpg", "g2b-28-2.jpg"],
     audioSoon: true,
@@ -3829,9 +3829,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #29 (535–536) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "남은 라면", level: "Beginner 2", episode: 1, title: "",
-    en: "The Leftover Ramyeon",
+    // 뉴스타일 기초 2.pptx 기초 2b #29 (535–536) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「남은 라면」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "라면이 반 정도 남았어요", level: "Beginner 2", episode: 1, title: "",
+    en: "About Half of the Ramyeon Was Left",
     date: "2026-12-06",
     images: ["g2b-29-1.jpg", "g2b-29-2.jpg"],
     audioSoon: true,
@@ -3859,9 +3859,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #30 (537–544) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "게임 벌칙", level: "Beginner 2", episode: 1, title: "",
-    en: "The Game Penalty",
+    // 뉴스타일 기초 2.pptx 기초 2b #30 (537–544) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「게임 벌칙」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "복수하려고 자기가 이길 때까지 기다렸어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Waited Until She Won to Get Revenge",
     date: "2026-12-06",
     images: ["g2b-30-1.jpg", "g2b-30-2.jpg", "g2b-30-3.jpg"],
     audioSoon: true,
@@ -3898,9 +3898,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #31 (545–549) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "엄마의 쿠키", level: "Beginner 2", episode: 1, title: "",
-    en: "Mom's Cookies",
+    // 뉴스타일 기초 2.pptx 기초 2b #31 (545–549) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「엄마의 쿠키」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "엄마한테 쿠키 만들어 달라고 졸랐거든요", level: "Beginner 2", episode: 1, title: "",
+    en: "I Begged Mom to Make Cookies",
     date: "2026-12-06",
     images: ["g2b-31-1.jpg", "g2b-31-2.jpg"],
     audioSoon: true,
@@ -3926,9 +3926,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2b #32 (550–555) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "티나의 강아지 쿠키", level: "Beginner 2", episode: 1, title: "",
-    en: "Tina's Dog Cookies",
+    // 뉴스타일 기초 2.pptx 기초 2b #32 (550–555) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「티나의 강아지 쿠키」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "만들 줄 몰라서 엄마한테 도와달라고 했어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Didn't Know How to Make Them, So She Asked Mom for Help",
     date: "2026-12-06",
     images: ["g2b-32-1.jpg", "g2b-32-2.jpg"],
     audioSoon: true,
@@ -3956,9 +3956,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #34 (561–583) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "햄버거가 땡기는 날", level: "Beginner 2", episode: 1, title: "",
-    en: "Craving a Burger",
+    // 뉴스타일 기초 2.pptx 기초 2 #34 (561–583) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「햄버거가 땡기는 날」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "햄버거 당기는데, 롯데리아 갈래?", level: "Beginner 2", episode: 1, title: "",
+    en: "I'm Craving a Burger. Wanna Go to Lotteria?",
     date: "2026-12-06",
     images: ["g2b-34-1.jpg", "g2b-34-2.jpg", "g2b-34-3.jpg", "g2b-34-4.jpg", "g2b-34-5.jpg"],
     audioSoon: true,
@@ -4038,9 +4038,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #35 (591–592) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지 아버지의 젊은 시절", level: "Beginner 2", episode: 1, title: "",
-    en: "When Minji's Dad Was Young",
+    // 뉴스타일 기초 2.pptx 기초 2 #35 (591–592) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지 아버지의 젊은 시절」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지 아버지가 어렸을 때 강남에 살았었어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji's Dad Used to Live in Gangnam When He Was Young",
     date: "2026-12-06",
     images: ["g2b-35-1.jpg", "g2b-35-2.jpg"],
     audioSoon: true,
@@ -4109,9 +4109,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #38 (600–603) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "엄마의 크리스마스 선물 작전", level: "Beginner 2", episode: 1, title: "",
-    en: "Mom's Secret Christmas Mission",
+    // 뉴스타일 기초 2.pptx 기초 2 #38 (600–603) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「엄마의 크리스마스 선물 작전」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "노트북을 넣어야 하기 때문에 큰 걸로 샀어요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Bought Big Ones Because She Had to Fit Laptops in Them",
     date: "2026-12-06",
     images: ["g2b-38-1.jpg", "g2b-38-2.jpg", "g2b-38-3.jpg", "g2b-38-4.jpg"],
     audioSoon: true,
@@ -4162,9 +4162,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #40 (611–612) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "해도 지고 사랑도 지고", level: "Beginner 2", episode: 1, title: "",
-    en: "The Sun Sets, and So Does Love",
+    // 뉴스타일 기초 2.pptx 기초 2 #40 (611–612) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「해도 지고 사랑도 지고」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "고개를 숙이고 걷다가 고개를 드니까 앞에 노을이 보였어요", level: "Beginner 2", episode: 1, title: "",
+    en: "Walking with Her Head Down, She Looked Up and Saw the Sunset",
     date: "2026-12-06",
     images: ["g2b-40-1.jpg", "g2b-40-2.jpg"],
     audioSoon: true,
@@ -4196,9 +4196,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #41 (613–614) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 모자 모으기", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Hat Collection",
+    // 뉴스타일 기초 2.pptx 기초 2 #41 (613–614) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 모자 모으기」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "돈이 없어서 싼 모자밖에 안 사요", level: "Beginner 2", episode: 1, title: "",
+    en: "She Only Buys Cheap Hats Because She Has No Money",
     date: "2026-12-06",
     images: ["g2b-41-1.jpg"],
     audioSoon: true,
@@ -4224,9 +4224,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #42 (615–617) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "민지의 토요일 등산", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji's Saturday Hikes",
+    // 뉴스타일 기초 2.pptx 기초 2 #42 (615–617) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「민지의 토요일 등산」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "민지가 맑은 날에만 등산 가요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Only Goes Hiking on Clear Days",
     date: "2026-12-06",
     images: ["g2b-42-1.jpg"],
     audioSoon: true,
@@ -4256,9 +4256,9 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #43 (618–634) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "경포대 여행", level: "Beginner 2", episode: 1, title: "",
-    en: "A Trip to Gyeongpodae",
+    // 뉴스타일 기초 2.pptx 기초 2 #43 (618–634) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「경포대 여행」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "탄 삼겹살을 먹었어요", level: "Beginner 2", episode: 1, title: "",
+    en: "They Ate Burnt Samgyeopsal",
     date: "2026-12-06",
     images: ["g2b-43-1.jpg", "g2b-43-2.jpg", "g2b-43-3.jpg"],
     audioSoon: true,
@@ -4313,9 +4313,9 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #44 (635–636) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "이만의 등산", level: "Beginner 2", episode: 1, title: "",
-    en: "Iman Goes Hiking",
+    // 뉴스타일 기초 2.pptx 기초 2 #44 (635–636) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「이만의 등산」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "30분만 더 가면 돼요", level: "Beginner 2", episode: 1, title: "",
+    en: "Just 30 More Minutes",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -4341,9 +4341,9 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #45 (637–638) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "이만의 시장 쇼핑", level: "Beginner 2", episode: 1, title: "",
-    en: "Iman at the Market",
+    // 뉴스타일 기초 2.pptx 기초 2 #45 (637–638) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「이만의 시장 쇼핑」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "2개는 여기서 먹을게요", level: "Beginner 2", episode: 1, title: "",
+    en: "I'll Eat Two Here",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -4370,9 +4370,9 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #47 (642–666) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "하늘이가 울어요", level: "Beginner 2", episode: 1, title: "",
-    en: "Haneul Is Crying",
+    // 뉴스타일 기초 2.pptx 기초 2 #47 (642–666) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「하늘이가 울어요」, 옛 주소는 app.js BOOK_ALIAS).
+    book: "수진이가 하늘이한테 분유를 먹여요", level: "Beginner 2", episode: 1, title: "",
+    en: "Sujin Feeds Haneul Formula",
     date: "2026-12-06",
     images: [],
     audioSoon: true,
@@ -4475,8 +4475,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #49 (679–687) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "귀신", level: "Beginner 2", episode: 1, title: "비 오는 밤의 손님",
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (679–687) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 에피소드 제목 「비 오는 밤의 손님」).
+    book: "귀신", level: "Beginner 2", episode: 1, title: "화장을 하지 않았는데 얼굴이 아주 하얬어요",
     en: "The Ghost",
     date: "2026-12-06",
     images: ["g2b-49-1-1.jpg", "g2b-49-1-2.jpg", "g2b-49-1-3.jpg", "g2b-49-1-4.jpg", "g2b-49-1-5.jpg", "g2b-49-1-6.jpg", "g2b-49-1-7.jpg"],
@@ -4527,8 +4527,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #49 (687–695) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "귀신", level: "Beginner 2", episode: 2, title: "성수동 행복 아파트로",
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (687–695) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 에피소드 제목 「성수동 행복 아파트로」).
+    book: "귀신", level: "Beginner 2", episode: 2, title: "백미러에 여자가 보이지 않았어요",
     en: "The Ghost",
     date: "2026-12-06",
     images: ["g2b-49-2-1.jpg", "g2b-49-2-2.jpg", "g2b-49-2-3.jpg", "g2b-49-2-4.jpg", "g2b-49-2-5.jpg", "g2b-49-2-6.jpg"],
@@ -4581,8 +4581,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #49 (695–700) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "귀신", level: "Beginner 2", episode: 3, title: "101호",
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (695–700) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 에피소드 제목 「101호」).
+    book: "귀신", level: "Beginner 2", episode: 3, title: "여자가 집에 가서 가지고 오겠다고 했어요",
     en: "The Ghost",
     date: "2026-12-06",
     images: ["g2b-49-3-1.jpg", "g2b-49-3-2.jpg", "g2b-49-3-3.jpg", "g2b-49-3-4.jpg"],
@@ -4619,8 +4619,8 @@ December의 “깊은 밤 슬픈 노래”를 불렀어요.
   },
 
   {
-    // 뉴스타일 기초 2.pptx 기초 2 #49 (701–705) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에.
-    book: "귀신", level: "Beginner 2", episode: 4, title: "빨간 목도리",
+    // 뉴스타일 기초 2.pptx 기초 2 #49 (701–705) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 에피소드 제목 「빨간 목도리」).
+    book: "귀신", level: "Beginner 2", episode: 4, title: "손님이 여기가 자기 집이라고 했어요",
     en: "The Ghost",
     date: "2026-12-06",
     images: ["g2b-49-4-1.jpg", "g2b-49-4-2.jpg", "g2b-49-4-3.jpg"],
