@@ -3106,7 +3106,8 @@ var EPISODES = [
     en: "Dad, Shall I Open the Window?",
     date: "2026-12-06",
     images: ["g2b-08-1.jpg", "g2b-08-2.jpg"],
-    audioSoon: true,
+    audio: "https://drive.google.com/file/d/1Be-oBdaJGUXT_Xo-J44qVdGVIHFMZgnH/view?usp=drivesdk",   // 2026-12-11 주오 녹음 Recording (8) → 드라이브 B2, 사본 originals/audio/
+    repeatVideos: ["https://youtu.be/IFO2GDggtic"],
     target: {
       title: "V-(으)ㄹ까요?",
       banmal: "V-(으)ㄹ까?",
