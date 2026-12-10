@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-10 14:54 KST",
+ "updated": "2026-12-10 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -1498,21 +1498,18 @@
    "added": null
   },
   {
-   "id": "1Yy8DJlV_4Y",
-   "url": "https://youtu.be/1Yy8DJlV_4Y",
-   "title": "수영을 배우고 싶어요",
+   "id": "LT8BFWj3RgA",
+   "url": "https://youtu.be/LT8BFWj3RgA",
+   "title": "수영을 배우고 싶어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 1 (old)",
    "playlist": "Korean Shadowing | Beginner 1 (old)",
    "sentences": [
-    "수영을 배우고 싶어요",
+    "수영을 배우고 싶어요 (/2)",
     "요즘 너무 피곤해요. 그래서 내일은 집에서 그냥 쉬고 싶어요.",
     "제가 수영을 배우고 싶어요. 근데 요즘 시간이 없어요.",
     "오늘은 혼자 있고 싶어요.",
-    "올해 생일에는 아이패드를 받고 싶어요.",
-    "한국 여행 재미있었어? 네, 재미있었어요. 또 가고 싶어요.",
-    "어제 갑자기 짜장면이 너무 먹고 싶었어요. 그래서 한국 식당에 갔어요.",
-    "원래 아이폰 16을 사고 싶었어요. 근데 돈이 없어서 아이폰 14을 샀어요."
+    "올해 생일에는 아이패드를 받고 싶어요."
    ],
    "en": [
     "I'm so tired these days, so tomorrow I just want to rest at home.",
@@ -1529,6 +1526,34 @@
    "pattern": "go_sipeo",
    "pattern_en": "want to",
    "pattern_ko": "-고 싶어요",
+   "added": null
+  },
+  {
+   "id": "5Xb6YVbz3zA",
+   "url": "https://youtu.be/5Xb6YVbz3zA",
+   "title": "수영을 배우고 싶어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "수영을 배우고 싶어요 (/2)",
+    "한국 여행 재미있었어? 네, 재미있었어요. 또 가고 싶어요.",
+    "어제 갑자기 짜장면이 너무 먹고 싶었어요. 그래서 한국 식당에 갔어요.",
+    "원래 아이폰 16을 사고 싶었어요. 근데 돈이 없어서 아이폰 14을 샀어요."
+   ],
+   "en": [
+    "I'm so tired these days, so tomorrow I just want to rest at home.",
+    "I want to learn to swim. But I don't have time these days.",
+    "Today I want to be alone.",
+    "This year for my birthday, I want to get an iPad.",
+    "Mom: Was your trip to Korea fun? Minsu: Yes, it was fun. I want to go again.",
+    "Yesterday I suddenly really wanted to eat jjajangmyeon, so I went to a Korean restaurant.",
+    "I originally wanted to buy an iPhone 16, but I didn't have the money, so I bought an iPhone 14."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -1871,20 +1896,18 @@
    "added": null
   },
   {
-   "id": "Y7-my-X0j-w",
-   "url": "https://youtu.be/Y7-my-X0j-w",
-   "title": "티나가 고모 집에서 살아요",
+   "id": "BQSi9yKcR24",
+   "url": "https://youtu.be/BQSi9yKcR24",
+   "title": "티나가 고모 집에서 살아요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 1 (old)",
    "playlist": "Korean Shadowing | Beginner 1 (old)",
    "sentences": [
-    "티나가 고모 집에서 살아요",
+    "티나가 고모 집에서 살아요 (/2)",
     "티나가 미국 사람이에요.",
     "그런데 지금 미국에 안 살아요. 한국에 살아요.",
     "아빠하고 엄마는 지금 미국에 있어요.",
-    "고모 집이 수원에 있어요.",
-    "티나가 BTS를 좋아해요. BTS 회사 빌딩이 서울에 있어요.",
-    "그래서 자주 서울에 가요. 매주 일요일에 버스로 서울에 가요."
+    "티나가 고모 집에서 살아요."
    ],
    "en": [
     "Tina is American.",
@@ -1902,6 +1925,34 @@
    "pattern": "eseo",
    "pattern_en": "at (a place, doing something)",
    "pattern_ko": "-에서",
+   "added": null
+  },
+  {
+   "id": "1uyrHo_GPY4",
+   "url": "https://youtu.be/1uyrHo_GPY4",
+   "title": "티나가 고모 집에서 살아요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "티나가 고모 집에서 살아요 (/2)",
+    "고모 집이 수원에 있어요.",
+    "티나가 BTS를 좋아해요. BTS 회사 빌딩이 서울에 있어요.",
+    "그래서 자주 서울에 가요. 매주 일요일에 버스로 서울에 가요."
+   ],
+   "en": [
+    "Tina is American.",
+    "But she doesn’t live in the U.S. now. She lives in Korea.",
+    "Her dad and mom are in the U.S. now.",
+    "Tina lives at her aunt’s house.",
+    "Her aunt’s house is in Suwon.",
+    "Tina likes BTS. The BTS company building is in Seoul.",
+    "So she often goes to Seoul. Every Sunday she goes to Seoul by bus."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -1947,22 +1998,17 @@
    "added": null
   },
   {
-   "id": "2XZJMZI9C2M",
-   "url": "https://youtu.be/2XZJMZI9C2M",
-   "title": "티나가 몇 시에 일어났어요",
+   "id": "Kg5OaEwq6F0",
+   "url": "https://youtu.be/Kg5OaEwq6F0",
+   "title": "티나가 몇 시에 일어났어요 (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 1 (old)",
    "playlist": "Korean Shadowing | Beginner 1 (old)",
    "sentences": [
-    "티나가 몇 시에 일어났어요",
+    "티나가 몇 시에 일어났어요 (/3)",
+    "티나가 몇 시에 일어났어요?",
     "티나가 아침 다섯 시에 일어났어요.",
-    "\"어? 다섯 시네.\" 너무 일찍 일어났어요.",
-    "그래서 다시 잤어요. 그리고 일곱 시에 다시 일어났어요.",
-    "\"티나야, 밥 먹어!\"",
-    "고모가 토스트를 만들었어요.",
-    "티나가 토스트를 다섯 개 먹었어요. 많이 먹었어요.",
-    "티나가 다이어트를 해요. 그래서 제로 콜라를 마셨어요.",
-    "티나가 제로 콜라를 다섯 캔 마셨어요."
+    "\"어? 다섯 시네.\" 너무 일찍 일어났어요."
    ],
    "en": [
     "What time did Tina wake up?",
@@ -1982,6 +2028,66 @@
    "pattern": "past",
    "pattern_en": "past tense (did)",
    "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "BCePAVAxpu8",
+   "url": "https://youtu.be/BCePAVAxpu8",
+   "title": "티나가 몇 시에 일어났어요 (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "티나가 몇 시에 일어났어요 (/3)",
+    "그래서 다시 잤어요. 그리고 일곱 시에 다시 일어났어요.",
+    "\"티나야, 밥 먹어!\"",
+    "고모가 토스트를 만들었어요."
+   ],
+   "en": [
+    "What time did Tina wake up?",
+    "Tina woke up at five in the morning.",
+    "“Huh? It’s five o’clock.” She woke up too early.",
+    "So she went back to sleep. And she woke up again at seven.",
+    "“Tina, come eat!”",
+    "Her aunt made toast.",
+    "Tina ate five pieces of toast. She ate a lot.",
+    "Tina is on a diet. So she drank Zero Coke.",
+    "Tina drank five cans of Zero Coke."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "W4vVRS5oCGw",
+   "url": "https://youtu.be/W4vVRS5oCGw",
+   "title": "티나가 몇 시에 일어났어요 (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "티나가 몇 시에 일어났어요 (/3)",
+    "티나가 토스트를 다섯 개 먹었어요. 많이 먹었어요.",
+    "티나가 다이어트를 해요. 그래서 제로 콜라를 마셨어요.",
+    "티나가 제로 콜라를 다섯 캔 마셨어요."
+   ],
+   "en": [
+    "What time did Tina wake up?",
+    "Tina woke up at five in the morning.",
+    "“Huh? It’s five o’clock.” She woke up too early.",
+    "So she went back to sleep. And she woke up again at seven.",
+    "“Tina, come eat!”",
+    "Her aunt made toast.",
+    "Tina ate five pieces of toast. She ate a lot.",
+    "Tina is on a diet. So she drank Zero Coke.",
+    "Tina drank five cans of Zero Coke."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -3588,20 +3694,17 @@
    "added": null
   },
   {
-   "id": "5QM8y4Kia7M",
-   "url": "https://youtu.be/5QM8y4Kia7M",
-   "title": "먹지 마  그거 상했어",
+   "id": "sh3igBK8PUc",
+   "url": "https://youtu.be/sh3igBK8PUc",
+   "title": "먹지 마 그거 상했어 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "먹지 마 그거 상했어",
+    "먹지 마 그거 상했어 (/2)",
     "서준이가 오늘 국가대표 축구경기를 보려고 집에 일찍 왔어요.",
     "식탁 위에 떡이 있어서 서준이가 그 떡을 먹으려고 했어요.",
-    "그 때 민지가 \"먹지 마. 그거 상했어\"라고 했어요.",
-    "서준이가 텔레비전으로 축구 경기를 보려고 했어요.",
-    "그런데 민지가 \"거실에서 텔레비전 보지 마. 나 거실에서 숙제 해야 돼.\"라고 했어요.",
-    "그래서 서준이가 방에 들어가서 축구를 봤어요."
+    "그 때 민지가 \"먹지 마. 그거 상했어\"라고 했어요."
    ],
    "en": [
     "Seojun came home early today to watch the national soccer team match.",
@@ -3624,6 +3727,39 @@
    "pattern": "ryeogo",
    "pattern_en": "to intend to do",
    "pattern_ko": "~려고 / ~려고요",
+   "added": null
+  },
+  {
+   "id": "FNbKMGDWTgQ",
+   "url": "https://youtu.be/FNbKMGDWTgQ",
+   "title": "먹지 마 그거 상했어 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "먹지 마 그거 상했어 (/2)",
+    "서준이가 텔레비전으로 축구 경기를 보려고 했어요.",
+    "그런데 민지가 \"거실에서 텔레비전 보지 마. 나 거실에서 숙제 해야 돼.\"라고 했어요.",
+    "그래서 서준이가 방에 들어가서 축구를 봤어요."
+   ],
+   "en": [
+    "Seojun came home early today to watch the national soccer team match.",
+    "Seojun came home early today to catch the national soccer game.",
+    "There were rice cakes on the dining table, and Seojun was going to eat them.",
+    "Spotting some rice cakes on the dining table, Seojun reached for a bite.",
+    "At that moment, Minji said, \"Don't eat that. It has gone bad.\"",
+    "Just then, Minji stopped him, saying, \"Don't eat those, they're spoiled.\"",
+    "Seojun tried to watch the soccer match on television.",
+    "He turned to the TV to watch the game.",
+    "But Minji said, \"Don't watch TV in the living room. I have to do my homework in the living room.\"",
+    "However, Minji spoke up, \"Don't watch TV in the living room, I need to do my homework here.\"",
+    "So Seojun went into his room and watched soccer.",
+    "So Seojun headed to his room and watched the match there instead."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -3752,17 +3888,45 @@
    "added": "2026-10-26"
   },
   {
-   "id": "0bjJatCxJWM",
-   "url": "https://youtu.be/0bjJatCxJWM",
-   "title": "돈이 2천원 밖에 없었어요",
+   "id": "N0S2GY1TdA0",
+   "url": "https://youtu.be/N0S2GY1TdA0",
+   "title": "돈이 2천원 밖에 없었어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "돈이 2천원 밖에 없었어요",
+    "돈이 2천원 밖에 없었어요 (/2)",
     "호영이가 아침을 조금밖에 안 먹어서 배가 고팠어요.",
     "그런데 편의점에 김치김밥밖에 없었어요.",
-    "김치김밥을 사려고 했는데, (김치김밥이) 2500원이었어요.",
+    "김치김밥을 사려고 했는데, (김치김밥이) 2500원이었어요."
+   ],
+   "en": [
+    "→ Hoyoung only ate a little breakfast, so he was hungry.",
+    "→ So he went to the convenience store to buy cheese gimbap.",
+    "→ But the convenience store only had kimchi gimbap.",
+    "→ He was going to buy the kimchi gimbap, but it was 2,500 won.",
+    "→ He only had 2,000 won, so he bought a hot bar (sausage snack).",
+    "→ But it was already 8:40. He only had a little time.",
+    "→ Because he only had a little time, he could only eat a little of the hot bar."
+   ],
+   "patterns": [
+    "past",
+    "batkke"
+   ],
+   "pattern": "past",
+   "pattern_en": "past tense (did)",
+   "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "N6j-Pzt703g",
+   "url": "https://youtu.be/N6j-Pzt703g",
+   "title": "돈이 2천원 밖에 없었어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "돈이 2천원 밖에 없었어요 (/2)",
     "돈이 2천 원밖에 없어서 핫바를 샀어요.",
     "그런데 벌써 8시 40분이었어요. 시간이 조금밖에 없었어요.",
     "시간이 조금밖에 없어서 핫바를 조금밖에 못 먹었어요."
@@ -4135,17 +4299,54 @@
    "added": null
   },
   {
-   "id": "ep6u4ypk3N4",
-   "url": "https://youtu.be/ep6u4ypk3N4",
-   "title": "미주가 강아지를 집에 데리고 왔어요",
+   "id": "bIJGyZ1Wo7I",
+   "url": "https://youtu.be/bIJGyZ1Wo7I",
+   "title": "미주가 강아지를 집에 데리고 왔어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "미주가 강아지를 집에 데리고 왔어요",
+    "미주가 강아지를 집에 데리고 왔어요 (/2)",
     "미주가 오늘 밖에서 주인(이) 없는 강아지를 봤어요.",
     "그런데 (강아지가) 너무 귀여워서 집에 데리고 왔어요.",
-    "\"야, 너 왜 더러운 강아지(를) 집에 데리고 왔어?\"",
+    "\"야, 너 왜 더러운 강아지(를) 집에 데리고 왔어?\""
+   ],
+   "en": [
+    "Today, outside, Mijoo saw a puppy that had no owner.",
+    "Today Mijoo saw a stray puppy outside.",
+    "But because the puppy was so cute, she brought it home.",
+    "But it was so cute that she took it home with her.",
+    "“Hey, why did you bring a dirty puppy home?”",
+    "“Hey, why’d you bring a filthy dog home?”",
+    "Mom saw the puppy and got angry at Mijoo.",
+    "When Mom saw the puppy, she got angry at Mijoo.",
+    "“Where did you bring it from?”",
+    "“Where did you get it?”",
+    "“I brought it from the park.”",
+    "“I got it at the park.”",
+    "There was a necklace on the puppy’s neck.",
+    "The puppy had a collar on.",
+    "On the necklace, there was the puppy owner’s phone number.",
+    "The collar had the owner’s phone number on it."
+   ],
+   "patterns": [
+    "past",
+    "deriogada"
+   ],
+   "pattern": "past",
+   "pattern_en": "past tense (did)",
+   "pattern_ko": "-았어요/었어요",
+   "added": "2026-10-26"
+  },
+  {
+   "id": "QlO1iR3mZqk",
+   "url": "https://youtu.be/QlO1iR3mZqk",
+   "title": "미주가 강아지를 집에 데리고 왔어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "미주가 강아지를 집에 데리고 왔어요 (/2)",
     "엄마가 강아지를 보고 미주한테 화를 냈어요.",
     "\"어디서 데리고 왔어?\"",
     "\"공원에서 데리고 왔어요\"",
@@ -4181,17 +4382,54 @@
    "added": "2026-10-26"
   },
   {
-   "id": "51PYqobRMB4",
-   "url": "https://youtu.be/51PYqobRMB4",
-   "title": "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요.",
+   "id": "yWQLsaF0bDM",
+   "url": "https://youtu.be/yWQLsaF0bDM",
+   "title": "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요. (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요.",
+    "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요. (/2)",
     "민수가 공부를 잘 못해요. (그렇지만/그런데) 서울대학교에 가고 싶어해요.",
     "민수가 오늘도 항상 앉는[안는] 자리에 앉으려고 했어요. (그런데) 그 자리에 어떤 여학생이 앉아 있었어요.",
-    "민수가 조금 짜증이 났어요. (그렇지만) 그냥 그 옆 자리에 앉아서 공부를 했어요.",
+    "민수가 조금 짜증이 났어요. (그렇지만) 그냥 그 옆 자리에 앉아서 공부를 했어요."
+   ],
+   "en": [
+    "Minsu is not good at studying. (But) he wants to go to Seoul National University.",
+    "Minsu isn’t a good student, but he wants to get into Seoul National University.",
+    "Minsu tried to sit in the seat where he always sits today too. (But) a girl student was sitting in that seat.",
+    "Minsu was about to sit in his usual seat again today, but some girl was already sitting there.",
+    "Minsu got a little annoyed. (But) he just sat in the seat next to it and studied.",
+    "Minsu was a little annoyed, but he just sat in the seat next to hers and studied.",
+    "(Then) that girl student suddenly spoke to Minsu.",
+    "(Then) the girl suddenly started talking to Minsu.",
+    "“Um… are you by any chance a student in Class 3 of the second year at Gangnam High School?”",
+    "“Excuse me… aren’t you in Gangnam High School, year 2, class 3?”",
+    "Minsu was glad. (But) because he was shy, he didn’t show that he was glad.",
+    "Minsu was happy to hear it, but he was too shy to show it.",
+    "(Then) that girl student suddenly said let’s go to Lotte World together tomorrow.",
+    "(Then) the girl suddenly asked him to go to Lotte World with her tomorrow.",
+    "Minsu wanted to go too. (But) there is an exam next week.",
+    "Minsu wanted to go too, but he had an exam the following week."
+   ],
+   "patterns": [
+    "go_sipeohae",
+    "geunde"
+   ],
+   "pattern": "go_sipeohae",
+   "pattern_en": "he / she wants to",
+   "pattern_ko": "-고 싶어 해요",
+   "added": "2026-10-26"
+  },
+  {
+   "id": "q0dKxL6f6xQ",
+   "url": "https://youtu.be/q0dKxL6f6xQ",
+   "title": "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요. (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 공부를 잘 못해요. ( 그렇지만) 서울 대학교에 가고 싶어해요. (/2)",
     "(그런데) 그 여학생이 갑자기 민수한테 말을 했어요.",
     "\"혹시 강남 고등학교 2학년 3반 학생(이) 아니에요?\"",
     "민수가 반가웠어요. (그렇지만) 수줍어서 반가운 내색을 하지 않았어요.",
@@ -4217,13 +4455,11 @@
     "Minsu wanted to go too, but he had an exam the following week."
    ],
    "patterns": [
-    "go_sipeohae",
-    "geunde",
     "hante"
    ],
-   "pattern": "go_sipeohae",
-   "pattern_en": "he / she wants to",
-   "pattern_ko": "-고 싶어 해요",
+   "pattern": "hante",
+   "pattern_en": "to / by (a person)",
+   "pattern_ko": "-한테",
    "added": "2026-10-26"
   },
   {
@@ -5450,12 +5686,12 @@
   {
    "id": "cyY6hAlqpM8",
    "url": "https://youtu.be/cyY6hAlqpM8",
-   "title": "내가 기저귀 갈게",
+   "title": "아기1 (내가 기저귀 갈게)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "내가 기저귀 갈게",
+    "아기1 (내가 기저귀 갈게)",
     "내가 갈게. 내가 기저귀 갈게. 제가 기저귀 갈게요. 제가 갈게요.",
     "기저귀 갈았어? 기저귀 가셨어요?",
     "혹시 기저귀 갈았어? 혹시 기저귀 가셨어요?",
@@ -5482,12 +5718,12 @@
   {
    "id": "Y-7K6kCBctQ",
    "url": "https://youtu.be/Y-7K6kCBctQ",
-   "title": "아기 분유 먹이셨어요?",
+   "title": "아기2 (아기 분유 먹이셨어요?)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "아기 분유 먹이셨어요?",
+    "아기2 (아기 분유 먹이셨어요?)",
     "내가 먹일게. 내가 분유 먹일게. 제가 먹일게요. 제가 분유 먹일게요.",
     "아기 먹였어? 아기한테 분유 먹였어? 아기 먹이셨어요? 아기 분유 먹이셨어요?",
     "혹시 아기 먹였어? 혹시 아기 먹이셨어요?",
@@ -5514,12 +5750,12 @@
   {
    "id": "GXWZAixfEfE",
    "url": "https://youtu.be/GXWZAixfEfE",
-   "title": "아기 좀 재워 줄래?",
+   "title": "아기3 (아기 좀 재워 줄래?)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "아기 좀 재워 줄래?",
+    "아기3 (아기 좀 재워 줄래?)",
     "내가 재울게. 내가 아기 재울게. 제가 재울게요. 제가 아기 재울게요.",
     "아기 재웠어? 아기 재우셨어요?",
     "아기 몇 시부터 자는 거야? 아기 몇 시부터 자는 거예요[거에요]?",
@@ -5546,12 +5782,12 @@
   {
    "id": "LtprBX7ypbs",
    "url": "https://youtu.be/LtprBX7ypbs",
-   "title": "내가 아기 안을게",
+   "title": "아기4 (내가 아기 안을게)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "내가 아기 안을게",
+    "아기4 (내가 아기 안을게)",
     "내가 안을게. 내가 아기 안을게. 제가 안을게요. 제가 아기 안을게요.",
     "아기 좀 잠깐 안아 줄래? 아기 좀 잠깐 안아 주실래요?",
     "내가 볼게. 내가 아기 볼게. 제가 볼게요. 제가 아기 볼게요.",
@@ -5578,12 +5814,12 @@
   {
    "id": "7QBDxKXfXLI",
    "url": "https://youtu.be/7QBDxKXfXLI",
-   "title": "아기 씻기셨어요?",
+   "title": "아기5 (아기 씻기셨어요?)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "아기 씻기셨어요?",
+    "아기5 (아기 씻기셨어요?)",
     "내가 씻길게. 내가 아기 씻길게. 제가 씻길게요. 제가 아기 씻길게요.",
     "아기 씻겼어? 아기 씻기셨어요?",
     "혹시 아기 씻겼어? 혹시 아기 씻기셨어요?",
@@ -5613,12 +5849,12 @@
   {
    "id": "vpWXYeB_dbo",
    "url": "https://youtu.be/vpWXYeB_dbo",
-   "title": "아기 옷 좀 입혀 줄래?",
+   "title": "아기6 (아기 옷 좀 입혀 줄래?)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "아기 옷 좀 입혀 줄래?",
+    "아기6 (아기 옷 좀 입혀 줄래?)",
     "내가 입힐게. 내가 아기 옷 입힐게. 제가 입힐게요. 제가 아기 옷 입힐게요.",
     "아기 옷 입혔어? 아기 옷 입히셨어요?",
     "혹시 아기 옷 입히셨어요?",
@@ -5711,20 +5947,124 @@
    "added": null
   },
   {
-   "id": "yrc7Arrtie4",
-   "url": "https://youtu.be/yrc7Arrtie4",
-   "title": "헤어지자는 말이야",
+   "id": "qQyOSsu02p8",
+   "url": "https://youtu.be/qQyOSsu02p8",
+   "title": "헤어지자는 말이야 (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 3",
    "playlist": "Korean Shadowing | Beginner 3",
    "sentences": [
-    "헤어지자는 말이야",
+    "헤어지자는 말이야 (/3)",
     "\"우리 이제 그만할까?\" \"무슨 말이야?\" \"헤어지자는 말이야.\"",
     "민서의 헤어지자는 말에 지훈이가 아무 말도 못 했어요.",
-    "갑자기 왜 그러냐는 말에 민서는 바로 대답을 하지 않고 창밖을 봤어요.",
+    "갑자기 왜 그러냐는 말에 민서는 바로 대답을 하지 않고 창밖을 봤어요."
+   ],
+   "en": [
+    "\"Shall we stop now?\"",
+    "\"Maybe we should end this.\"",
+    "Minseo said, setting down her coffee cup. Jihoon thought he had misheard.",
+    "\"What do you mean?\"",
+    "\"It's the words that say let's break up.\"",
+    "\"I'm saying I want to break up.\"",
+    "At Minseo's words that said let's break up, Jihoon couldn't say anything for a long while.",
+    "Minseo's saying she wanted to end it left Jihoon speechless for a long moment.",
+    "Even up until last week, the person who was doing the talk that said let's go to Jeju together in the summer was Minseo.",
+    "Only last week, Minseo had been the one making plans for the two of them to go to Jeju that summer.",
+    "\"You're joking, right? Why are you doing this all of a sudden?\"",
+    "At the words that asked why she was suddenly like this, Minseo did not answer right away and looked out the window.",
+    "Minseo didn't answer his question. She just looked out the window.",
+    "There was no news that said rain would come, but raindrops began to fall.",
+    "There'd been nothing on the news about rain, but it started coming down anyway.",
+    "\"I'm quitting my job.\"",
+    "\"What?\"",
+    "\"I received a notice that told me to go to the Busan branch.\"",
+    "\"They're transferring me to the Busan office.\"",
+    "Jihoon couldn't say anything more.",
+    "He and his last girlfriend had broken up over the same distance, so he couldn't bring himself to ask her to stay.",
+    "〈Eight months later〉",
+    "Jihoon sometimes heard from friends the talk that said Minseo was living well in Busan.",
+    "Now and then friends mentioned that Minseo was doing fine down in Busan.",
+    "He also heard the news that said she had been promoted a few months ago.",
+    "He heard about her promotion too, a few months back.",
+    "And he heard the talk that said she was coming back to Seoul next month.",
+    "And then he heard she was moving back to Seoul the following month.",
+    "Jihoon reached out to her exactly once.",
+    "\"You doing okay?\"",
+    "But Minseo did not reply to the text that asked whether she was living well.",
+    "She never answered."
+   ],
+   "patterns": [
+    "quoted_noun"
+   ],
+   "pattern": "quoted_noun",
+   "pattern_en": "the (words / news) that ...",
+   "pattern_ko": "-자는/-다는/-라는 + 명사",
+   "added": null
+  },
+  {
+   "id": "d0l64Wy4r-4",
+   "url": "https://youtu.be/d0l64Wy4r-4",
+   "title": "헤어지자는 말이야 (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "헤어지자는 말이야 (/3)",
     "비가 온다는 뉴스는 없었는데, 빗방울이 떨어지기 시작했어요.",
     "\"부산 지사로 가라는 통보를 받았어.\"",
-    "지훈이가 가끔 친구들한테 민서가 부산에서 잘 지낸다는 이야기를 들었어요.",
+    "지훈이가 가끔 친구들한테 민서가 부산에서 잘 지낸다는 이야기를 들었어요."
+   ],
+   "en": [
+    "\"Shall we stop now?\"",
+    "\"Maybe we should end this.\"",
+    "Minseo said, setting down her coffee cup. Jihoon thought he had misheard.",
+    "\"What do you mean?\"",
+    "\"It's the words that say let's break up.\"",
+    "\"I'm saying I want to break up.\"",
+    "At Minseo's words that said let's break up, Jihoon couldn't say anything for a long while.",
+    "Minseo's saying she wanted to end it left Jihoon speechless for a long moment.",
+    "Even up until last week, the person who was doing the talk that said let's go to Jeju together in the summer was Minseo.",
+    "Only last week, Minseo had been the one making plans for the two of them to go to Jeju that summer.",
+    "\"You're joking, right? Why are you doing this all of a sudden?\"",
+    "At the words that asked why she was suddenly like this, Minseo did not answer right away and looked out the window.",
+    "Minseo didn't answer his question. She just looked out the window.",
+    "There was no news that said rain would come, but raindrops began to fall.",
+    "There'd been nothing on the news about rain, but it started coming down anyway.",
+    "\"I'm quitting my job.\"",
+    "\"What?\"",
+    "\"I received a notice that told me to go to the Busan branch.\"",
+    "\"They're transferring me to the Busan office.\"",
+    "Jihoon couldn't say anything more.",
+    "He and his last girlfriend had broken up over the same distance, so he couldn't bring himself to ask her to stay.",
+    "〈Eight months later〉",
+    "Jihoon sometimes heard from friends the talk that said Minseo was living well in Busan.",
+    "Now and then friends mentioned that Minseo was doing fine down in Busan.",
+    "He also heard the news that said she had been promoted a few months ago.",
+    "He heard about her promotion too, a few months back.",
+    "And he heard the talk that said she was coming back to Seoul next month.",
+    "And then he heard she was moving back to Seoul the following month.",
+    "Jihoon reached out to her exactly once.",
+    "\"You doing okay?\"",
+    "But Minseo did not reply to the text that asked whether she was living well.",
+    "She never answered."
+   ],
+   "patterns": [
+    "hante"
+   ],
+   "pattern": "hante",
+   "pattern_en": "to / by (a person)",
+   "pattern_ko": "-한테",
+   "added": null
+  },
+  {
+   "id": "mGaQQQSx5lw",
+   "url": "https://youtu.be/mGaQQQSx5lw",
+   "title": "헤어지자는 말이야 (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 3",
+   "playlist": "Korean Shadowing | Beginner 3",
+   "sentences": [
+    "헤어지자는 말이야 (/3)",
     "몇 달 전에 승진했다는 소식도 들었어요.",
     "그리고 다음 달에 서울로 다시 돌아온다는 이야기를 들었어요.",
     "그런데 민서는 잘 지내냐는 문자에 답장을 하지 않았어요."
@@ -5763,13 +6103,10 @@
     "But Minseo did not reply to the text that asked whether she was living well.",
     "She never answered."
    ],
-   "patterns": [
-    "quoted_noun",
-    "hante"
-   ],
-   "pattern": "quoted_noun",
-   "pattern_en": "the (words / news) that ...",
-   "pattern_ko": "-자는/-다는/-라는 + 명사",
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
