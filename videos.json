@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-10 13:25 KST",
+ "updated": "2026-12-10 14:54 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -5601,6 +5601,38 @@
     "Can you wash the baby? / Would you wash the baby?",
     "Just today, the baby, will you wash for me? I, work is too much. Sorry. Tomorrow I'll wash him.",
     "Can you wash the baby just today? I have too much work. Sorry. I'll wash him tomorrow."
+   ],
+   "patterns": [
+    "auto_105"
+   ],
+   "pattern": "auto_105",
+   "pattern_en": "I'll ~ / Did you ~? / Can you ~ for me?",
+   "pattern_ko": "~(으)ㄹ게 · ~았/었어? · ~아/어 줄래? — 반말·존댓말",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "vpWXYeB_dbo",
+   "url": "https://youtu.be/vpWXYeB_dbo",
+   "title": "아기 옷 좀 입혀 줄래?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "아기 옷 좀 입혀 줄래?",
+    "내가 입힐게. 내가 아기 옷 입힐게. 제가 입힐게요. 제가 아기 옷 입힐게요.",
+    "아기 옷 입혔어? 아기 옷 입히셨어요?",
+    "혹시 아기 옷 입히셨어요?",
+    "아기 옷 좀 입혀 줄래? 아기 옷 좀 입혀 주실래요?"
+   ],
+   "en": [
+    "I will dress. I, the baby's clothes, will put on. / (polite)",
+    "I'll dress him. I'll dress the baby. (casual, then polite)",
+    "The baby's clothes, did you put on? / (polite)",
+    "Did you dress the baby?",
+    "By any chance, the baby's clothes, did you put on? (polite)",
+    "Did you dress the baby, by any chance?",
+    "The baby, clothes, will you put on for me? / would you put on for me? (polite)",
+    "Can you dress the baby? / Would you dress the baby?"
    ],
    "patterns": [
     "auto_105"
