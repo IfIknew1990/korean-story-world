@@ -33356,20 +33356,20 @@ var READING = {
 }
 ]
 },
-"아기 사라 1": {
+"아기 나라 1": {
 "s": [
 [
-"민준 씨랑 제니 씨한테 사라라는 딸이 있어요.",
-"Minjun and Jenny have a daughter named Sara.",
-"To Minjun and Jenny, there is a daughter called Sara."
+"민준 씨랑 제니 씨한테 나라라는 딸이 있어요.",
+"Minjun and Jenny have a daughter named Nara.",
+"To Minjun and Jenny, there is a daughter called Nara."
 ],
 [
-"사라는 이제 한 살이에요.",
-"Sara is one year old now."
+"나라는 이제 한 살이에요.",
+"Nara is one year old now."
 ],
 [
-"요즘 사라가 말을 하기 시작했어요.",
-"These days, Sara has started to talk."
+"요즘 나라가 말을 하기 시작했어요.",
+"These days, Nara has started to talk."
 ],
 [
 "“맘마”, “아빠” 이런 말들을 해요.",
@@ -33381,25 +33381,25 @@ var READING = {
 "Minjun liked it so much that he filmed a video."
 ],
 [
-"“자기야, 빨리 와봐! 사라가 또 말한다!”",
-"Minjun: \"Honey, come here quick! Sara's talking again!\""
+"“자기야, 빨리 와봐! 나라가 또 말한다!”",
+"Minjun: \"Honey, come here quick! Nara's talking again!\""
 ],
 [
-"사라가 걸음마를 뗐어요.",
-"Sara has taken her first steps."
+"나라가 걸음마를 뗐어요.",
+"Nara has taken her first steps."
 ],
 [
 "아직 좀 비틀비틀하지만 혼자 걸어요.",
 "She's still a little wobbly, but she walks by herself."
 ],
 [
-"사라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.",
-"Every time Sara took a step, the two of them clapped.",
-"Every time Sara stepped forward one step, the two clapped."
+"나라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요.",
+"Every time Nara took a step, the two of them clapped.",
+"Every time Nara stepped forward one step, the two clapped."
 ],
 [
-"“잘한다, 잘한다! 그렇지! 우리 사라 최고!”",
-"\"Good job, good job! That's it! Our Sara is the best!\""
+"“잘한다, 잘한다! 그렇지! 우리 나라 최고!”",
+"\"Good job, good job! That's it! Our Nara is the best!\""
 ]
 ],
 "w": [
@@ -33467,27 +33467,27 @@ var READING = {
 "p": [
 {
 "e": "-기 시작하다 (to start ~ing)",
-"s": "요즘 사라가 말을 하기 시작했어요.",
+"s": "요즘 나라가 말을 하기 시작했어요.",
 "v": "cWkDSyMrsZM",
 "t": "민지가 여동생을 매일 학교에 데려다 줘요. (Part 1/2)",
 "ev": "두 사람이 학교에 가고 있는데 갑자기 비가 오기 시작했어요."
 },
 {
 "e": "-(으)ㄹ 때마다 (every time ~)",
-"s": "사라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요."
+"s": "나라가 한 발짝 내디딜 때마다 두 사람이 박수를 쳤어요."
 },
 {
 "e": "N(이)라는 N (a N named ~)",
-"s": "민준 씨랑 제니 씨한테 사라라는 딸이 있어요."
+"s": "민준 씨랑 제니 씨한테 나라라는 딸이 있어요."
 }
 ]
 },
-"아기 사라 2": {
+"아기 나라 2": {
 "s": [
 [
-"사라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.",
-"Sara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't.",
-"Sara originally slept well, but these days there are times she sleeps well and times she can't."
+"나라가 원래(는) 잘 잤는데 요즘에는 잠을 잘 잘 때도 있고 못 잘 때도 있어요.",
+"Nara used to sleep well, but these days she sometimes sleeps well and sometimes doesn't.",
+"Nara originally slept well, but these days there are times she sleeps well and times she can't."
 ],
 [
 "어떨 때는 한 번도 안 깨고 어떨 때는 한 번만 깨고, 어떨 때는 여러 번 깨요.",
@@ -33509,9 +33509,9 @@ var READING = {
 "Once in the morning and once in the afternoon."
 ],
 [
-"사라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
-"Jenny should rest while Sara naps, but she has so much work that she can't.",
-"When Sara naps, (I) should rest, but because there is a lot of work, (I) can't rest."
+"나라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
+"Jenny should rest while Nara naps, but she has so much work that she can't.",
+"When Nara naps, (I) should rest, but because there is a lot of work, (I) can't rest."
 ]
 ],
 "w": [
@@ -33595,18 +33595,18 @@ var READING = {
 },
 {
 "e": "-아/어야 되는데 (should ~, but)",
-"s": "사라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
+"s": "나라가 낮잠 잘 때 쉬어야 되는데, 일이 많아서 못 쉬어요.",
 "v": "U3QPfe8c-So",
 "t": "F001 먹을래?",
 "ev": "나 지금 일해야 되는데, 미안하지만 오늘 니가 설거지 좀 할래?"
 }
 ]
 },
-"아기 사라 3": {
+"아기 나라 3": {
 "s": [
 [
-"제니 씨가 아직 사라한테 모유 수유를 해요.",
-"Jenny is still breastfeeding Sara."
+"제니 씨가 아직 나라한테 모유 수유를 해요.",
+"Jenny is still breastfeeding Nara."
 ],
 [
 "가끔 분유도 같이 먹여요.",
@@ -33705,16 +33705,16 @@ var READING = {
 }
 ]
 },
-"아기 사라 4": {
+"아기 나라 4": {
 "s": [
 [
-"사라는 지금 12개월이에요.",
-"Sara is 12 months old now."
+"나라는 지금 12개월이에요.",
+"Nara is 12 months old now."
 ],
 [
-"사라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.",
-"Sara's mom and dad need someone to look after her while they work, so they have a nanny.",
-"Because (they) need a person who will look after (her) when Sara's mom and dad work, (they) are using a childcare helper."
+"나라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요.",
+"Nara's mom and dad need someone to look after her while they work, so they have a nanny.",
+"Because (they) need a person who will look after (her) when Nara's mom and dad work, (they) are using a childcare helper."
 ],
 [
 "육아 도우미가 매일 10시에 와요.",
@@ -33722,12 +33722,12 @@ var READING = {
 ],
 [
 "이유식도 먹여 주고, 기저귀도 갈아 줘요.",
-"She feeds Sara baby food and changes her diapers.",
+"She feeds Nara baby food and changes her diapers.",
 "She feeds (her) baby food for them, and changes diapers too."
 ],
 [
-"낮에는 사라하고 놀아 줘요.",
-"During the day, she plays with Sara."
+"낮에는 나라하고 놀아 줘요.",
+"During the day, she plays with Nara."
 ],
 [
 "낮잠도 재워 줘요.",
@@ -33735,13 +33735,13 @@ var READING = {
 "(She) also puts (her) to sleep for naps."
 ],
 [
-"사라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.",
-"When Sara goes out for some fresh air, her mom and dad take her out in the stroller themselves.",
-"When going out for Sara to get some air, mom and dad themselves put her in the stroller and go out."
+"나라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요.",
+"When Nara goes out for some fresh air, her mom and dad take her out in the stroller themselves.",
+"When going out for Nara to get some air, mom and dad themselves put her in the stroller and go out."
 ],
 [
-"사라가 도우미 이모를 많이 좋아해요.",
-"Sara really likes her nanny, her \"auntie.\""
+"나라가 도우미 이모를 많이 좋아해요.",
+"Nara really likes her nanny, her \"auntie.\""
 ],
 [
 "내년에는 어린이집에 보낼 거예요.",
@@ -33829,7 +33829,7 @@ var READING = {
 "p": [
 {
 "e": "-(으)ㄹ 사람 (someone who will ~)",
-"s": "사라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요."
+"s": "나라 엄마하고 아빠가 일할 때 돌봐줄 사람이 필요해서 육아 도우미를 쓰고 있어요."
 },
 {
 "e": "기저귀를 갈다 (to change a diaper)",
@@ -33840,16 +33840,16 @@ var READING = {
 },
 {
 "e": "바람(을) 쐬러 나가다 (to go out for fresh air)",
-"s": "사라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요."
+"s": "나라 바람 쐬러 나갈 때는 엄마 아빠가 직접 유모차에 태워서 나가요."
 }
 ]
 },
-"아기 사라 5": {
+"아기 나라 5": {
 "s": [
 [
-"사라가 책 읽어 주는 걸 아주 좋아해요.",
-"Sara loves being read to.",
-"Sara likes (people) reading books (to her) very much."
+"나라가 책 읽어 주는 걸 아주 좋아해요.",
+"Nara loves being read to.",
+"Nara likes (people) reading books (to her) very much."
 ],
 [
 "책을 읽어 주면 눈을 반짝이면서 집중해요.",
@@ -33940,7 +33940,7 @@ var READING = {
 },
 {
 "e": "-는 걸 좋아하다 (to like ~ing)",
-"s": "사라가 책 읽어 주는 걸 아주 좋아해요."
+"s": "나라가 책 읽어 주는 걸 아주 좋아해요."
 },
 {
 "e": "N에 관심이 많다 (to be very interested in N)",
@@ -33948,11 +33948,11 @@ var READING = {
 }
 ]
 },
-"아기 사라 6": {
+"아기 나라 6": {
 "s": [
 [
-"사라가 보통 일곱 시쯤 일어나요.",
-"Sara usually wakes up around seven."
+"나라가 보통 일곱 시쯤 일어나요.",
+"Nara usually wakes up around seven."
 ],
 [
 "아침 먹이기 전에 옷을 갈아입혀요.",
@@ -33964,8 +33964,8 @@ var READING = {
 "Around eight, she feeds her breakfast."
 ],
 [
-"사라가 아침을 먹고 나면 놀아요.",
-"After Sara eats breakfast, she plays."
+"나라가 아침을 먹고 나면 놀아요.",
+"After Nara eats breakfast, she plays."
 ],
 [
 "날씨가 좋으면 밖에 나가기도 해요.",
@@ -35184,7 +35184,7 @@ var READING = {
 }
 ]
 },
-"사라의 돌잔치 1": {
+"나라의 돌잔치 1": {
 "s": [
 [
 "고모: 어머, 티나 더 예뻐졌네~ 잘 지냈어?",
@@ -35196,9 +35196,9 @@ var READING = {
 "Me: Aunt, have you also been well? You're busy, but thank you for coming."
 ],
 [
-"고모: 아이고, 우리 사라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!",
-"Aunt: Oh my, look at our Sara! How can she look so exactly like her mom? But her eyes are just like her dad's when he was little!",
-"Aunt: Aigo, look at our Sara! How does she so completely take after her mom? Her eye shape is exactly the same as dad's when he was young!"
+"고모: 아이고, 우리 나라 좀 봐! 어쩜 이렇게 엄마를 쏙 빼닮았니? 눈매가 아주 아빠 어릴 때랑 똑같다!",
+"Aunt: Oh my, look at our Nara! How can she look so exactly like her mom? But her eyes are just like her dad's when he was little!",
+"Aunt: Aigo, look at our Nara! How does she so completely take after her mom? Her eye shape is exactly the same as dad's when he was young!"
 ],
 [
 "나: 네, 다들 붕어빵이래요. 그래도 웃을 때 아빠 모습도 있는 것 같아요. (웃음)",
