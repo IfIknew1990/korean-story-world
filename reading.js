@@ -36044,5 +36044,129 @@ var READING = {
 "r": 6
 }
 ]
+},
+"같이 식사하실래요? 1": {
+"s": [
+[
+"수진: 식사하셨어요?",
+"Sujin: \"Have you eaten?\"",
+"Sujin: \"Meal, did you have it?\""
+],
+[
+"민수: 아니요, 바빠가지고 아직… (못 먹었어요.)",
+"Minsu: \"No, I've been too busy… not yet.\"",
+"Minsu: \"No, because I was busy, not yet… (I couldn't eat.)\""
+],
+[
+"수진: 식사하러 갈 건데, 같이 식사하실래요?",
+"Sujin: \"I'm heading out to eat. Would you like to join me?\"",
+"Sujin: \"I'm going to go to eat, so would you like to eat together?\""
+],
+[
+"민수: 그럴까요?",
+"Minsu: \"Sure, why not?\"",
+"Minsu: \"Shall we do that?\""
+],
+[
+"수진: 뭐 좋아해요?",
+"Sujin: \"What kind of food do you like?\"",
+"Sujin: \"What do you like?\""
+],
+[
+"민수: 아무거나 괜찮아요.",
+"Minsu: \"Anything's fine with me.\"",
+"Minsu: \"Anything is okay.\""
+],
+[
+"수진: 비빔밥 괜찮아요? 제가 비빔밥 잘하는 데 알아요.",
+"Sujin: \"How about bibimbap? I know a great place for it.\"",
+"Sujin: \"Is bibimbap okay? I know a place that does bibimbap well.\""
+],
+[
+"민수: 좋죠.",
+"Minsu: \"Sounds good.\"",
+"Minsu: \"Good, of course.\""
+]
+],
+"w": [
+[
+"식사하다",
+"to have a meal (polite)"
+],
+[
+"식사하셨어요?",
+"Have you eaten? (polite greeting)"
+],
+[
+"바쁘다 → 바빠가지고",
+"because (I was) busy (-아/어 가지고, spoken)"
+],
+[
+"아직",
+"not yet, still"
+],
+[
+"-(으)러 가다",
+"to go (in order) to ~"
+],
+[
+"-(으)ㄹ 건데",
+"I'm going to ~, so…"
+],
+[
+"같이",
+"together"
+],
+[
+"-(으)실래요?",
+"would you like to ~? (polite offer)"
+],
+[
+"그럴까요?",
+"Shall we? / Sure, why not?"
+],
+[
+"아무거나",
+"anything"
+],
+[
+"괜찮다",
+"to be okay, fine"
+],
+[
+"잘하는 데",
+"a place that's good at (a food)"
+],
+[
+"알다 → 알아요",
+"to know"
+],
+[
+"좋죠",
+"sounds good, sure"
+]
+],
+"p": [
+{
+"e": "같이 -(으)실래요? (would you like to ~ together?)",
+"s": "수진: 식사하러 갈 건데, 같이 식사하실래요?",
+"r": 1
+},
+{
+"e": "-아/어 가지고 (because, spoken)",
+"s": "민수: 아니요, 바빠가지고 아직… (못 먹었어요.)",
+"r": 1
+},
+{
+"e": "-(으)러 갈 건데 (I'm going to go ~, so…)",
+"s": "수진: 식사하러 갈 건데, 같이 식사하실래요?",
+"r": 1
+},
+{
+"e": "N 잘하는 데 (a place good at N)",
+"s": "수진: 비빔밥 괜찮아요? 제가 비빔밥 잘하는 데 알아요.",
+"r": 1
+}
+]
 }
 };

@@ -953,6 +953,43 @@ var EPISODES = [
   },
 
   {
+    book: "같이 식사하실래요?", level: "Real-Life Korean", episode: 1, title: "",
+    en: "Would You Like to Eat Together?",
+    date: "2026-12-12",
+    images: ["meal-1.jpg", "meal-2.jpg", "meal-3.jpg", "meal-4.jpg"],
+    audio: "https://drive.google.com/file/d/1vG-4TqeEK9jcwM4OnW8wr4yVZPcB0o8G/view?usp=drivesdk",
+    repeatVideos: ["https://youtu.be/beAiX5rZEiI"],
+    target: {
+      title: "같이 -(으)실래요?",
+      banmal: "같이 -(으)ㄹ래?",
+      note: "같이 V-(으)실래요? is a polite way to invite someone: \"Would you like to ~ together?\" Also in this talk: -아/어 가지고 = \"because\" (spoken, like -아/어서): 바쁘다 → 바빠가지고.",
+      examples: [
+        ["수진: 식사하러 갈 건데, 같이 식사하실래요?", "Sujin: \"I'm heading out to eat. Would you like to join me?\""],
+        ["민수: 아니요, 바빠가지고 아직… (못 먹었어요.)", "Minsu: \"No, I've been too busy… not yet.\""],
+      ],
+    },
+    text: `
+수진: 식사하셨어요?
+민수: 아니요, 바빠가지고 아직… (못 먹었어요.)
+
+[그림]
+
+수진: 식사하러 갈 건데, 같이 식사하실래요?
+민수: 그럴까요?
+
+[그림]
+
+수진: 뭐 좋아해요?
+민수: 아무거나 괜찮아요.
+
+[그림]
+
+수진: 비빔밥 괜찮아요? 제가 비빔밥 잘하는 데 알아요.
+민수: 좋죠.
+`,
+  },
+
+  {
     book: "골목 국밥집", level: "Intermediate 1", episode: 1, title: "",
     date: "2026-11-15",
     images: ["gukbap-1.jpg", "gukbap-2.jpg", "gukbap-3.jpg", "gukbap-4.jpg", "gukbap-5.jpg", "gukbap-6.jpg", "gukbap-7.jpg"],   // 첫째는 글 맨 위, 나머지는 [그림] 줄 자리
