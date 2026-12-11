@@ -280,6 +280,7 @@ var VIDEOS = [
     { title: "상황별 미국 식당 2 중국집 (Part 2/4)", youtube: "https://youtu.be/jIruQK6brFE", full: "https://youtu.be/gU-TRUjsuQQ", date: "2026-11-14" },
     { title: "상황별 미국 식당 2 중국집 (Part 3/4)", youtube: "https://youtu.be/vMuQKHxCPYA", full: "https://youtu.be/gU-TRUjsuQQ", date: "2026-11-14" },
     { title: "상황별 미국 식당 2 중국집 (Part 4/4)", youtube: "https://youtu.be/DkqGHOKc3Gg", full: "https://youtu.be/gU-TRUjsuQQ", date: "2026-11-14" },
+    { title: "같이 식사하실래요?", youtube: "https://youtu.be/beAiX5rZEiI", date: "2026-12-12" },
   ]},
 
   // ==================== Hangul ====================

@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-11 19:54 KST",
+ "updated": "2026-12-12 01:40 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -775,6 +775,13 @@
    "letters": [
     "ㅇ"
    ]
+  },
+  "auto_109": {
+   "en": "because, spoken",
+   "ko": "같이 -(으)실래요? (Would you like to ~ together?) / -아/어 가지고",
+   "letters": [
+    "ㄱ"
+   ]
   }
  },
  "pattern_order": [
@@ -885,7 +892,8 @@
   "auto_105",
   "auto_106",
   "auto_107",
-  "auto_108"
+  "auto_108",
+  "auto_109"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -9363,6 +9371,38 @@
    "pattern_en": null,
    "pattern_ko": null,
    "added": "2026-11-14"
+  },
+  {
+   "id": "beAiX5rZEiI",
+   "url": "https://youtu.be/beAiX5rZEiI",
+   "title": "같이 식사하실래요?",
+   "section": "Shadowing",
+   "tab": "Real-Life Situations",
+   "playlist": "Korean Shadowing | Real-Life Situations",
+   "sentences": [
+    "같이 식사하실래요?",
+    "식사하셨어요? 아니요, 바빠가지고 아직… (못 먹었어요.)",
+    "식사하러 갈 건데, 같이 식사하실래요? 그럴까요?",
+    "뭐 좋아해요? 아무거나 괜찮아요.",
+    "비빔밥 괜찮아요? 제가 비빔밥 잘하는 데 알아요. 좋죠."
+   ],
+   "en": [
+    "Meal, did you have it? — No, because I was busy, not yet… (I couldn't eat.)",
+    "Have you eaten? — No, I've been too busy… not yet.",
+    "I'm going to go to eat, so would you like to eat together? — Shall we do that?",
+    "I'm heading out to eat — want to join me? — Sure, why not?",
+    "What do you like? — Anything is okay.",
+    "What kind of food do you like? — Anything's fine with me.",
+    "Is bibimbap okay? I know a place that does bibimbap well. — Good, of course.",
+    "How about bibimbap? I know a great place for it. — Sounds good."
+   ],
+   "patterns": [
+    "auto_109"
+   ],
+   "pattern": "auto_109",
+   "pattern_en": "because, spoken",
+   "pattern_ko": "같이 -(으)실래요? (Would you like to ~ together?) / -아/어 가지고",
+   "added": "2026-12-12"
   },
   {
    "id": "IcHob0k5S8k",
