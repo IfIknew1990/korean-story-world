@@ -2410,24 +2410,25 @@ var EPISODES = [
 
   {
     // 뉴스타일 기초 2.pptx 기초 2 #27 (224–225) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-10 제목 바꿈(옛 제목 「티나의 짝사랑」, 옛 주소는 app.js BOOK_ALIAS).
-    book: "민지는 티나가 자기를 좋아하는 거 몰라요", level: "Beginner 2", episode: 1, title: "",
-    en: "Minji Doesn't Know Tina Likes Her",
+    // 2026-12-11 그림에 맞춰 티나 → 민수(옛 제목 「민지는 티나가 자기를 좋아하는 거 몰라요」도 BOOK_ALIAS).
+    book: "민지는 민수가 자기를 좋아하는 거 몰라요", level: "Beginner 2", episode: 1, title: "",
+    en: "Minji Doesn't Know Minsu Likes Her",
     date: "2026-12-06",
     images: ["g2-27-1.jpg"],
     audioSoon: true,
     target: {
       title: "-는 거 몰라요 (doesn't know that ~)",
-      note: "-는 거 turns a sentence into a noun, so you can say what someone doesn't know: 티나가 자기를 좋아하는 거 몰라요 = doesn't know that Tina likes her.",
+      note: "-는 거 turns a sentence into a noun, so you can say what someone doesn't know: 민수가 자기를 좋아하는 거 몰라요 = doesn't know that Minsu likes her.",
       examples: [
-        ["그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.", "But Minji doesn't know that Tina likes her."],
-        ["그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.", "But Minji doesn't know that Tina is always looking at her."],
+        ["그런데 민지는 민수가 자기를 좋아하는 거(를) 몰라요.", "But Minji doesn't know that Minsu likes her."],
+        ["그런데 민지는 민수가 항상 자기를 바라보는 거 몰라요.", "But Minji doesn't know that Minsu is always looking at her."],
       ],
     },
     text: `
-티나가 민지를 짝사랑해요.
-그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.
-티나가 학교에서 항상 민지를 바라봐요.
-그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.
+민수가 민지를 짝사랑해요.
+그런데 민지는 민수가 자기를 좋아하는 거(를) 몰라요.
+민수가 학교에서 항상 민지를 바라봐요.
+그런데 민지는 민수가 항상 자기를 바라보는 거 몰라요.
 `,
   },
 
@@ -3329,26 +3330,26 @@ var EPISODES = [
       note: "가져다 주다 means to bring something to someone for them. 가지고 오다 means to come with something.",
       examples: [
         ["이따가 우산 좀 가져다 주세요.", "Please bring me an umbrella later."],
-        ["엄마가 우산을 가지고 왔어요.", "Her mom brought the umbrella."],
+        ["엄마가 우산을 가지고 왔어요.", "His mom brought the umbrella."],
       ],
     },
     text: `
-민지가 오늘 8시 반에 학교에 도착했어요.
+제리가 오늘 8시 반에 학교에 도착했어요.
 첫 번째 수업이 영어였어요.
 첫 번째 수업이 9시에 시작했어요.
 그리고 9시 45분에 끝났어요.
 그 때 갑자기 비가 오기 시작했어요.
-그런데 민지가 오늘 학교에 우산을 안 가지고 왔어요.
+그런데 제리가 오늘 학교에 우산을 안 가지고 왔어요.
 그래서 엄마한테 전화했어요.
 “엄마, 저 오늘 우산 안 가지고 왔어요. 이따가 우산 좀 가져다 주세요.”
 
 [그림]
 
 3시에 마지막 수업이 끝났어요.
-선생님이 민지한테 물으셨어요.
+선생님이 제리한테 물으셨어요.
 “너 우산 가지고 왔어?”
 “아니요. 근데 엄마가 우산을 가지고 올 거예요”
-민지가 학교 현관에서 엄마를 기다렸어요.
+제리가 학교 현관에서 엄마를 기다렸어요.
 엄마가 우산을 가지고 왔어요.
 `,
   },
@@ -3604,11 +3605,11 @@ var EPISODES = [
       ],
     },
     text: `
-민지가 오늘 ‘한국어 수업’을 들었어요.
+제리가 오늘 ‘한국어 수업’을 들었어요.
 수업 시간에 물을 마셨어요.
 수업시간에 물을 마셔도 돼요.
 그렇지만 음식을 먹으면 안 돼요.
-민지가 수업시간에 하품을 했어요.
+제리가 수업시간에 하품을 했어요.
 수업시간에 하품을 해도 돼요.
 그렇지만 자면 안 돼요.
 `,

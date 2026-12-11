@@ -10378,27 +10378,27 @@ var READING = {
 }
 ]
 },
-"민지는 티나가 자기를 좋아하는 거 몰라요 1": {
+"민지는 민수가 자기를 좋아하는 거 몰라요 1": {
 "s": [
 [
-"티나가 민지를 짝사랑해요.",
-"Tina has a secret crush on Minji.",
-"Tina loves Minji one-sidedly."
+"민수가 민지를 짝사랑해요.",
+"Minsu has a secret crush on Minji.",
+"Minsu loves Minji one-sidedly."
 ],
 [
-"그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요.",
-"But Minji doesn't know that Tina likes her.",
-"But Minji doesn't know the fact that Tina likes her."
+"그런데 민지는 민수가 자기를 좋아하는 거(를) 몰라요.",
+"But Minji doesn't know that Minsu likes her.",
+"But Minji doesn't know the fact that Minsu likes her."
 ],
 [
-"티나가 학교에서 항상 민지를 바라봐요.",
-"At school, Tina is always looking at Minji.",
-"At school, Tina always gazes at Minji."
+"민수가 학교에서 항상 민지를 바라봐요.",
+"At school, Minsu is always looking at Minji.",
+"At school, Minsu always gazes at Minji."
 ],
 [
-"그런데 민지는 티나가 항상 자기를 바라보는 거 몰라요.",
-"But Minji doesn't know that Tina is always looking at her.",
-"But Minji doesn't know the fact that Tina always gazes at her."
+"그런데 민지는 민수가 항상 자기를 바라보는 거 몰라요.",
+"But Minji doesn't know that Minsu is always looking at her.",
+"But Minji doesn't know the fact that Minsu always gazes at her."
 ]
 ],
 "w": [
@@ -10454,18 +10454,18 @@ var READING = {
 "p": [
 {
 "e": "-는 거 몰라요 (doesn't know that ~)",
-"s": "그런데 민지는 티나가 자기를 좋아하는 거(를) 몰라요."
+"s": "그런데 민지는 민수가 자기를 좋아하는 거(를) 몰라요."
 },
 {
 "e": "바라보다 (to look at, to gaze at)",
-"s": "티나가 학교에서 항상 민지를 바라봐요.",
+"s": "민수가 학교에서 항상 민지를 바라봐요.",
 "v": "rjdRDbSmaL8",
 "t": "내가 이제 그만하자고 하니까 무슨 말이냐고 묻는 거야.",
 "ev": "갑자기 왜 그러냐고 물어서 내가 바로 대답을 못하고 창밖만 바라봤어."
 },
 {
 "e": "짝사랑하다 (to have a one-sided crush)",
-"s": "티나가 민지를 짝사랑해요."
+"s": "민수가 민지를 짝사랑해요."
 }
 ]
 },
@@ -14714,12 +14714,12 @@ var READING = {
 "엄마, 우산 좀 가져다 주세요 1": {
 "s": [
 [
-"민지가 오늘 8시 반에 학교에 도착했어요.",
-"Minji got to school at 8:30 today."
+"제리가 오늘 8시 반에 학교에 도착했어요.",
+"Jerry got to school at 8:30 today."
 ],
 [
 "첫 번째 수업이 영어였어요.",
-"Her first class was English."
+"His first class was English."
 ],
 [
 "첫 번째 수업이 9시에 시작했어요.",
@@ -14735,25 +14735,25 @@ var READING = {
 "At that time, suddenly the rain started to come."
 ],
 [
-"그런데 민지가 오늘 학교에 우산을 안 가지고 왔어요.",
-"But Minji hadn't brought an umbrella to school today."
+"그런데 제리가 오늘 학교에 우산을 안 가지고 왔어요.",
+"But Jerry hadn't brought an umbrella to school today."
 ],
 [
 "그래서 엄마한테 전화했어요.",
-"So she called her mom."
+"So he called his mom."
 ],
 [
 "“엄마, 저 오늘 우산 안 가지고 왔어요. 이따가 우산 좀 가져다 주세요.”",
-"Minji: \"Mom, I didn't bring an umbrella today. Could you bring me one later?\"",
-"Minji: \"Mom, I didn't bring an umbrella today. Later, please bring me an umbrella.\""
+"Jerry: \"Mom, I didn't bring an umbrella today. Could you bring me one later?\"",
+"Jerry: \"Mom, I didn't bring an umbrella today. Later, please bring me an umbrella.\""
 ],
 [
 "3시에 마지막 수업이 끝났어요.",
 "The last class ended at 3."
 ],
 [
-"선생님이 민지한테 물으셨어요.",
-"The teacher asked Minji."
+"선생님이 제리한테 물으셨어요.",
+"The teacher asked Jerry."
 ],
 [
 "“너 우산 가지고 왔어?”",
@@ -14761,16 +14761,16 @@ var READING = {
 ],
 [
 "“아니요. 근데 엄마가 우산을 가지고 올 거예요”",
-"Minji: \"No. But my mom is going to bring one.\"",
-"Minji: \"No. But Mom will come with an umbrella.\""
+"Jerry: \"No. But my mom is going to bring one.\"",
+"Jerry: \"No. But Mom will come with an umbrella.\""
 ],
 [
-"민지가 학교 현관에서 엄마를 기다렸어요.",
-"Minji waited for her mom at the school entrance."
+"제리가 학교 현관에서 엄마를 기다렸어요.",
+"Jerry waited for his mom at the school entrance."
 ],
 [
 "엄마가 우산을 가지고 왔어요.",
-"Her mom brought the umbrella.",
+"His mom brought the umbrella.",
 "Mom came with the umbrella."
 ]
 ],
@@ -15931,13 +15931,13 @@ var READING = {
 "수업시간에 하품을 해도 돼요 1": {
 "s": [
 [
-"민지가 오늘 ‘한국어 수업’을 들었어요.",
-"Minji took a 'Korean class' today.",
-"Minji listened to a 'Korean class' today."
+"제리가 오늘 ‘한국어 수업’을 들었어요.",
+"Jerry took a 'Korean class' today.",
+"Jerry listened to a 'Korean class' today."
 ],
 [
 "수업 시간에 물을 마셨어요.",
-"She drank water during class."
+"He drank water during class."
 ],
 [
 "수업시간에 물을 마셔도 돼요.",
@@ -15950,8 +15950,8 @@ var READING = {
 "But if you eat food, it's not okay."
 ],
 [
-"민지가 수업시간에 하품을 했어요.",
-"Minji yawned during class."
+"제리가 수업시간에 하품을 했어요.",
+"Jerry yawned during class."
 ],
 [
 "수업시간에 하품을 해도 돼요.",
@@ -16039,7 +16039,7 @@ var READING = {
 },
 {
 "e": "하품을 하다 (to yawn)",
-"s": "민지가 수업시간에 하품을 했어요."
+"s": "제리가 수업시간에 하품을 했어요."
 }
 ]
 },
