@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-11 02:08 KST",
+ "updated": "2026-12-11 19:54 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -768,6 +768,13 @@
    "letters": [
     "ㅇ"
    ]
+  },
+  "auto_108": {
+   "en": "by: bus, taxi",
+   "ko": "N(으)로 가요",
+   "letters": [
+    "ㅇ"
+   ]
   }
  },
  "pattern_order": [
@@ -877,7 +884,8 @@
   "auto_104",
   "auto_105",
   "auto_106",
-  "auto_107"
+  "auto_107",
+  "auto_108"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -2564,6 +2572,38 @@
    "pattern_en": "counters (animals, people, things)",
    "pattern_ko": "마리 · 명 · 개 (세는 말)",
    "added": "2026-12-10"
+  },
+  {
+   "id": "6ZTfqJe4fM0",
+   "url": "https://youtu.be/6ZTfqJe4fM0",
+   "title": "제리가 버스로 마트에 가요 (-(으)로: by bus / by taxi)",
+   "section": "Shadowing",
+   "tab": "Beginner 1 (old)",
+   "playlist": "Korean Shadowing | Beginner 1 (old)",
+   "sentences": [
+    "제리가 버스로 마트에 가요 (-(으)로: by bus / by taxi)",
+    "제리가 버스로 마트에 가요.",
+    "제리가 보통 버스로 마트에 가요.",
+    "그런데 오늘 비가 왔어요.",
+    "그래서 택시로 마트에 갔어요."
+   ],
+   "en": [
+    "Jerry, by bus, goes to the mart.",
+    "Jerry goes to the supermarket by bus.",
+    "Jerry usually, by bus, goes to the mart.",
+    "Jerry usually takes the bus to the supermarket.",
+    "But today, rain came.",
+    "But it rained today.",
+    "So, by taxi, he went to the mart.",
+    "So he took a taxi to the supermarket."
+   ],
+   "patterns": [
+    "auto_108"
+   ],
+   "pattern": "auto_108",
+   "pattern_en": "by: bus, taxi",
+   "pattern_ko": "N(으)로 가요",
+   "added": "2026-12-11"
   },
   {
    "id": "Y9QlQyF8bWg",
