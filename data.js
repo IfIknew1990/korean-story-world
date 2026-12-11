@@ -1143,12 +1143,12 @@ var EPISODES = [
   },
 
   {
-    // 뉴스타일 기초 1.pptx 기초 1 #4 (35–40) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「제리의 강아지와 고양이」, 옛 주소는 app.js BOOK_ALIAS).
+    // 뉴스타일 기초 1.pptx 기초 1 #4 (35–40) — 슬라이드에서 옮김(2026-12-06). 오디오는 나중에. 2026-12-09 제목 바꿈(옛 제목 「제리의 강아지와 고양이」, 옛 주소는 app.js BOOK_ALIAS). 2026-12-11 주오 녹음 붙이고 본문을 녹음에 맞춤.
     book: "제리가 강아지가 있어요", level: "Beginner 1", episode: 1, title: "",
     en: "Jerry Has a Dog",
     date: "2026-12-06",
     images: ["g1-04-1.jpg", "g1-04-2.jpg"],
-    audioSoon: true,
+    audio: "https://drive.google.com/file/d/15W-7LHSPYjn9lnP5Kes5CxVBgoVD7Fh4/view?usp=drivesdk",   // 2026-12-11 주오 녹음 Recording (15) → 드라이브 B1, 사본 originals/audio/
     repeatVideos: ["https://youtu.be/c1vUxwRw3m4"],
     target: {
       title: "N이/가 N이/가 있어요",
@@ -1156,13 +1156,13 @@ var EPISODES = [
       note: "제리가 강아지가 있어요 means \"Jerry has a dog.\" The owner comes first, then the thing + 이/가 있어요.",
       examples: [
         ["제리가 강아지가 있어요.", "Jerry has a dog."],
-        ["제리가 여동생도 있어요.", "Jerry has a younger sister, too."],
+        ["제리가 고양이도 있어요.", "Jerry has a cat, too."],
       ],
     },
     text: `
 제리가 강아지가 있어요.
 그 강아지가 진짜 커요.
-제리가 고양이가 있어요.
+제리가 고양이도 있어요.
 그 고양이가 진짜 작아요.
 ‘강아지하고 고양이’가 항상 싸워요.
 오늘도 싸웠어요.
@@ -1171,8 +1171,8 @@ var EPISODES = [
 
 제리가 동생이 있어요.
 제리가 남동생이 있어요.
-제리가 여동생도 있어요.
-제리 남동생은 커요.
+여동생도 있어요.
+제리 남동생이 커요.
 제리 여동생은 작아요.
 남동생하고 여동생이 항상 싸워요.
 오늘도 싸웠어요.

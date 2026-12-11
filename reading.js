@@ -4393,9 +4393,9 @@ var READING = {
 "That dog is really big."
 ],
 [
-"제리가 고양이가 있어요.",
-"Jerry has a cat.",
-"For Jerry, there is a cat."
+"제리가 고양이도 있어요.",
+"Jerry has a cat, too.",
+"For Jerry, there is a cat too."
 ],
 [
 "그 고양이가 진짜 작아요.",
@@ -4419,11 +4419,12 @@ var READING = {
 "Jerry has a younger brother."
 ],
 [
-"제리가 여동생도 있어요.",
-"Jerry has a younger sister, too."
+"여동생도 있어요.",
+"He has a younger sister, too.",
+"There is a younger sister, too."
 ],
 [
-"제리 남동생은 커요.",
+"제리 남동생이 커요.",
 "Jerry's younger brother is big."
 ],
 [
