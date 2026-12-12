@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-12 01:40 KST",
+ "updated": "2026-12-12 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -9394,7 +9394,23 @@
     "What do you like? — Anything is okay.",
     "What kind of food do you like? — Anything's fine with me.",
     "Is bibimbap okay? I know a place that does bibimbap well. — Good, of course.",
-    "How about bibimbap? I know a great place for it. — Sounds good."
+    "How about bibimbap? I know a great place for it. — Sounds good.",
+    "Sujin: \"Meal, did you have it?\"",
+    "Sujin: \"Have you eaten?\"",
+    "Minsu: \"No, because I was busy, not yet… (I couldn't eat.)\"",
+    "Minsu: \"No, I've been too busy… not yet.\"",
+    "Sujin: \"I'm going to go to eat, so would you like to eat together?\"",
+    "Sujin: \"I'm heading out to eat. Would you like to join me?\"",
+    "Minsu: \"Shall we do that?\"",
+    "Minsu: \"Sure, why not?\"",
+    "Sujin: \"What do you like?\"",
+    "Sujin: \"What kind of food do you like?\"",
+    "Minsu: \"Anything is okay.\"",
+    "Minsu: \"Anything's fine with me.\"",
+    "Sujin: \"Is bibimbap okay? I know a place that does bibimbap well.\"",
+    "Sujin: \"How about bibimbap? I know a great place for it.\"",
+    "Minsu: \"Good, of course.\"",
+    "Minsu: \"Sounds good.\""
    ],
    "patterns": [
     "auto_109"
