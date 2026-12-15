@@ -36375,5 +36375,710 @@ var READING = {
 "r": 1
 }
 ]
+},
+"수학을 잘 가르친다고 해서 인성까지 좋은 건 아니야 1": {
+"s": [
+[
+"야, 나 고등학교 3학년 때 진짜 개미친 일 하나 있었어.",
+"Hey, something totally insane happened to me in my last year of high school.",
+"Hey, when I was a high school senior, there was one really freaking crazy thing."
+],
+[
+"그때 나 18살이었고, 학교 끝나면 바로 수학 학원에 갔거든.",
+"I was 18 then, and right after school I'd go straight to a math cram school.",
+"Back then I was 18, and when school ended, I went right to the math cram school, you see."
+],
+[
+"수업이 가끔 새벽 2시까지 이어질 정도로 빡셌어.",
+"The classes were so intense they sometimes went on until 2 a.m.",
+"The classes were tough to the point of sometimes continuing until 2 in the morning."
+],
+[
+"몸도 피곤한 데다가 수능 때문에 초조하기도 했는데, 그래도 쌤 믿고 열심히 따라갔지.",
+"I was exhausted, and on top of that anxious about the college entrance exam, but I trusted my teacher and worked hard to keep up.",
+"My body was tired, and on top of that I was also anxious because of the exam, but still, trusting the teacher, I followed along hard."
+],
+[
+"수학쌤이 그때 34살이었는데 서울대 출신이었어.",
+"My math teacher was 34 at the time, and he was a Seoul National University graduate."
+],
+[
+"여자친구도 있었고 다음 해에 결혼할 예정이었거든.",
+"He had a girlfriend, too, and they were planning to get married the next year."
+],
+[
+"나는 그 사람이 진짜 개멋있고 대단하다고 생각했어.",
+"I thought he was freaking cool and amazing.",
+"I thought that that person was really super-cool and amazing."
+],
+[
+"처음에는 그냥 존경하는 마음이었는데, 자꾸 보다 보니까 은근히 호감도 생기더라고.",
+"At first I just respected him, but as I kept seeing him, I low-key started to like him, too.",
+"At first it was just a feeling of respect, but as I kept seeing him, a liking also quietly grew, I found."
+],
+[
+"근데 호감이 있다고 해서 진짜 사귀고 싶었던 건 아니야.",
+"But just because I liked him doesn't mean I actually wanted to date him.",
+"But just because there was a liking, it's not that I really wanted to date him."
+],
+[
+"그냥 선생님으로서 멋있다고 생각했던 거지.",
+"I just thought he was cool as a teacher."
+],
+[
+"그때까지만 해도 그 사람이 나한테 그런 말을 할 거라는 건 진짜 상상도 못 했어.",
+"Up until then, I never could have imagined he'd say something like that to me.",
+"Even up to that time, that that person would say such words to me, I really couldn't even imagine."
+],
+[
+"사실 내가 그 쌤을 그렇게 좋아했던 이유가 있긴 해.",
+"Actually, there is a reason I liked that teacher so much."
+],
+[
+"그때 내가 수학을 진짜 못했거든.",
+"Back then, I was really bad at math, you see."
+],
+[
+"다른 애들에 비해 진도도 느리고 자꾸 뒤처지는 느낌이었어.",
+"Compared to the other kids, I was slow, and I kept feeling like I was falling behind.",
+"Compared to other kids, my pace was slow too, and it felt like I kept falling behind."
+],
+[
+"어려운 문제는 아예 풀 엄두도 안 났고.",
+"I couldn't even bring myself to try the hard problems.",
+"Hard problems, I didn't even have the nerve to solve at all."
+],
+[
+"근데 쌤이 의외로 설명을 엄청 잘해주는 거야.",
+"But surprisingly, he was really good at explaining things.",
+"But the teacher, surprisingly, explained things really well (for me)."
+],
+[
+"내가 이해 못 하면 이해할 때까지 몇 번이고 설명해 줬어.",
+"If I didn't get it, he'd explain it again and again until I did."
+],
+[
+"“지금 못한다고 너무 걱정하지 마. 계속 하다 보면 늘어.”",
+"\"Don't worry too much just because you can't do it now. If you keep at it, you'll get better.\"",
+"\"Don't worry too much saying you can't do it now. If you keep doing it, it improves.\""
+],
+[
+"이런 말도 자주 해줬거든.",
+"He often said things like that to me, too."
+],
+[
+"그러다 보니까 나도 점점 자신감이 생기더라.",
+"And as that went on, I slowly started to feel more confident.",
+"As that kept happening, I too gradually got confidence, I found."
+],
+[
+"혼자서는 절대 못 풀 것 같았던 문제도 결국 풀어냈어.",
+"In the end, I even managed to solve problems I thought I could never solve on my own.",
+"Even problems that seemed like I could never solve alone, I managed to solve in the end."
+],
+[
+"와, 그때 진짜 개뿌듯했음ㅋㅋㅋ.",
+"Wow, I was so freaking proud back then, lol."
+],
+[
+"나를 잘 이끌어주는 사람이라고 생각했지.",
+"I thought he was someone who really guided me well."
+],
+[
+"쌤이 좀 무뚝뚝해 보이는 데다가 첫인상도 살짝 무서웠는데, 막상 알고 보니까 잘 챙겨주더라고.",
+"He looked kind of gruff, and on top of that his first impression was a little scary, but once I actually got to know him, he really looked out for me.",
+"The teacher looked a bit gruff, and on top of that the first impression was slightly scary too, but when it came to it, once I knew him, he looked after me well, I found."
+],
+[
+"그래서 더 믿었던 것 같아.",
+"I think that's why I trusted him even more."
+],
+[
+"내가 그렇게 믿었던 사람이 나중에 그런 말을 할 줄 누가 알았겠냐고.",
+"Who could've known that someone I trusted so much would later say something like that?",
+"Who would have known that a person I trusted that much would later say such words, I'm saying."
+],
+[
+"어느 날 밤이었어.",
+"It was one night."
+],
+[
+"수업이 끝나고 나는 다른 방에 남아서 혼자 공부하고 있었거든.",
+"Class was over, and I'd stayed behind in another room, studying by myself."
+],
+[
+"근데 쌤이 나한테 다가오더니 뜬금없이 따로 부르더라.",
+"But the teacher came up to me and, out of nowhere, called me aside.",
+"But the teacher came up to me and then randomly called me separately, I saw."
+],
+[
+"“잠깐 나 좀 볼래?”",
+"\"Can I see you for a minute?\"",
+"\"Will you see me for a moment?\""
+],
+[
+"그래서 별생각 없이 따라갔지.",
+"So I followed him without thinking much of it."
+],
+[
+"근데 갑자기 쌤이 나한테 이렇게 말하는 거야.",
+"But then he suddenly said this to me."
+],
+[
+"“나 너 진짜 좋아해.”",
+"\"I really like you.\""
+],
+[
+"너무 갑자기 훅 들어와서 순간 머리가 하얘졌어.",
+"It came at me so suddenly that for a moment my mind went blank.",
+"It came in so suddenly that for a moment my head went white."
+],
+[
+"무슨 뜻인지도 모르겠고, 어떻게 반응해야 될지 감도 안 왔어.",
+"I didn't even know what he meant, and I had no clue how to react.",
+"I didn't even know what it meant, and I didn't even get a feel for how I should react."
+],
+[
+"그래서 내가 물어봤지.",
+"So I asked him."
+],
+[
+"“네? 뭐라고요? 저 잘한다고 좋아하신다는 거예요?”",
+"\"Sorry? What? You mean you like me because I'm doing well?\"",
+"\"Yes? What did you say? You're saying you like me because I do well?\""
+],
+[
+"내가 혹시 혼자 넘겨짚은 건가 싶었거든.",
+"I thought maybe I was just jumping to conclusions on my own.",
+"I thought, by any chance, was it that I jumped to conclusions alone."
+],
+[
+"근데 쌤이 고개를 저으면서 그러더라.",
+"But he shook his head and said,",
+"But the teacher, shaking his head, said this, I saw."
+],
+[
+"“아니, 그런 거 아니고. 나 너 진짜 진심으로 좋아해.”",
+"\"No, it's not like that. I really, truly like you.\""
+],
+[
+"와, 그 말 듣자마자 진짜 뇌 정지 옴.",
+"Wow, the second I heard that, my brain just froze.",
+"Wow, as soon as I heard those words, a brain freeze really came."
+],
+[
+"순간 몸이 굳어 버렸어.",
+"For a moment, my whole body froze.",
+"For a moment, my body went completely stiff."
+],
+[
+"그래서 내가 바로 그 자리에서 물어봤어.",
+"So I asked him right then and there."
+],
+[
+"“선생님, 내년에 결혼하신다면서요?”",
+"\"Sir, I heard you're getting married next year, aren't you?\"",
+"\"Teacher, you're getting married next year, I heard?\""
+],
+[
+"근데 결혼할 사람이 있는데도 아무렇지도 않게 웃으면서 진심이라고 하는 거야.",
+"But even though he had someone he was going to marry, he just smiled like it was nothing and said he meant it.",
+"But even though there was a person to marry, smiling as if it were nothing, he said it was from his heart."
+],
+[
+"그리고 뭐라고 했는지 알아?",
+"And you know what he said?"
+],
+[
+"“결혼은 꼭 사랑해서만 하는 게 아니야. 나이가 되면 그냥 하게 되는 경우도 있어.”",
+"\"You don't only get married because you're in love. Sometimes you just end up doing it when you reach a certain age.\"",
+"\"Marriage isn't something you do only because you love. There are also cases where, when the age comes, you just end up doing it.\""
+],
+[
+"와… 그 말 듣는 순간 완전 현타 옴.",
+"Wow... the moment I heard that, reality totally hit me.",
+"Wow... the moment I heard those words, a total reality check came."
+],
+[
+"처음에는 내가 뭔가 잘못 이해했나 싶었는데, 들으면 들을수록 어이가 없는 거야.",
+"At first I thought maybe I'd misunderstood something, but the more I listened, the more ridiculous it got.",
+"At first I thought maybe I understood something wrong, but the more I heard, the more absurd it was."
+],
+[
+"아니, 아무리 나이가 찼다고 해도 그렇지.",
+"I mean, even if he was at the age to get married, come on.",
+"No, no matter how much his age had filled up, still (that's not right)."
+],
+[
+"결혼할 사람까지 있는 사람이 고등학생한테 그런 말을 하는 게 맞아?",
+"Is it okay for someone who's even engaged to say that to a high school student?",
+"A person who even has someone to marry saying such words to a high schooler, is that right?"
+],
+[
+"진짜 소름 돋더라.",
+"It honestly gave me chills.",
+"I really got goosebumps, I found."
+],
+[
+"내가 존경했던 사람이 대놓고 그런 말을 하니까 너무 충격적이었어.",
+"It was so shocking that someone I'd respected would say that so openly.",
+"Because the person I respected said such words openly, it was so shocking."
+],
+[
+"그동안 쌓였던 존경심이랑 호감이 한꺼번에 와르르 무너졌지.",
+"All the respect and liking I'd built up came crashing down at once.",
+"The respect and liking that had piled up all that time collapsed with a crash all at once."
+],
+[
+"심지어 그 사람이 싫어지기까지 하더라.",
+"I even started to dislike him.",
+"It even got to the point that I came to dislike that person, I found."
+],
+[
+"진짜 개에바였음.",
+"It was seriously way too much.",
+"It was really freaking over the top."
+],
+[
+"솔직히 아무리 존경했던 사람이라도 그건 너무 지나쳤잖아.",
+"Honestly, no matter how much I respected him, that went way too far, right?",
+"Honestly, even if it's a person I respected, no matter how much, that went too far, you know."
+],
+[
+"그 사람이 나한테 잘해줬다고 해서 그런 행동까지 봐줄 수 있는 건 아니니까.",
+"Just because he was good to me doesn't mean I could let that kind of behavior slide.",
+"Because just because that person treated me well, it's not that I can overlook even that kind of behavior."
+],
+[
+"그래서 확실하게 선을 그어야겠다 싶었어.",
+"So I felt I had to draw a clear line.",
+"So I thought, I should draw the line clearly."
+],
+[
+"더 이상 얘기 듣기도 싫어서 그날 바로 학원 때려치우고 연락도 끊었어.",
+"I didn't even want to hear any more, so I quit the cram school that very day and cut off contact.",
+"Because I didn't even want to hear any more talk, that day I quit the cram school right away and cut contact too."
+],
+[
+"엄마한테도 무슨 일이 있었는지 다 말했는데, 엄마가 이유를 듣고 완전 난리 났지.",
+"I told my mom everything that happened, too, and when she heard why, she totally lost it.",
+"I told Mom too all about what happened, and Mom heard the reason and a total uproar broke out."
+],
+[
+"엄마가 쌤한테 다시는 나한테 연락하지 말라고 경고했고, 또 연락하면 신고할 거라고 했어.",
+"My mom warned him never to contact me again, and said she'd report him if he did.",
+"Mom warned the teacher not to contact me ever again, and said that if he contacted me again, she would report him."
+],
+[
+"그렇게 끝났어.",
+"And that was the end of it.",
+"It ended like that."
+],
+[
+"며칠 뒤에 친한 친구한테도 그 얘기를 다 했거든.",
+"A few days later, I told a close friend the whole story, too."
+],
+[
+"혼자 계속 곱씹는 것보다 누군가한테 마음을 터놓는 게 나을 것 같았어.",
+"I felt opening up to someone would be better than going over it again and again by myself.",
+"Rather than chewing it over alone, opening my heart to someone seemed better."
+],
+[
+"근데 친구 반응이 진짜 개웃겼음.",
+"But my friend's reaction was freaking hilarious."
+],
+[
+"친구: “야, 미친 거 아니야? 잠깐만. 그 쌤 결혼한다며?”",
+"Friend: \"Hey, is he crazy? Wait. Isn't that teacher getting married?\"",
+"Friend: \"Hey, isn't he crazy? Wait a sec. That teacher's getting married, you said?\""
+],
+[
+"나: “그러니까 내 말이ㅋㅋㅋ.”",
+"Me: \"That's exactly what I'm saying, lol.\""
+],
+[
+"친구: “혹시 예전부터 너한테 간 보고 있었던 거 아니야?”",
+"Friend: \"Maybe he'd been feeling you out for a while?\"",
+"Friend: \"By any chance, wasn't he testing the waters with you from before?\""
+],
+[
+"나: “몰라. 근데 그런 건 딱히 못 느꼈는데?”",
+"Me: \"I don't know. But I didn't really notice anything like that.\""
+],
+[
+"친구: “아니, 걔가 너를 너무 만만하게 본 거 아니냐고.”",
+"Friend: \"No, I'm saying, didn't he think you'd be an easy target?\"",
+"Friend: \"No, I'm asking, didn't that guy see you as too easy?\""
+],
+[
+"친구가 나보다 더 빡쳐 가지고 당장 쌤한테 따지고 싶다고 하는 거야.",
+"My friend was even angrier than I was and wanted to go confront the teacher right away.",
+"My friend got more pissed off than me and was saying they wanted to go argue with the teacher right now."
+],
+[
+"내가 괜히 혼자 넘겨짚는 걸 수도 있으니까 예전에 있었던 일까지 하나하나 의미 부여하고 싶지는 않았어.",
+"I might just be jumping to conclusions on my own, so I didn't want to read meaning into every little thing from before.",
+"Since it could be that I'm needlessly jumping to conclusions alone, I didn't want to give meaning one by one even to things that happened before."
+],
+[
+"근데 친구랑 얘기하다 보니까 좀 찔리는 게 있긴 하더라.",
+"But as I kept talking with my friend, a few things did start to bother me.",
+"But as I kept talking with my friend, there was something that pricked (me) a bit, I found."
+],
+[
+"내가 그 사람을 너무 믿는 바람에 이상한 행동을 했어도 그냥 넘어갔을 수도 있겠다는 생각이 들었어.",
+"It hit me that because I trusted him so much, I might have just let weird things slide.",
+"The thought came that because I trusted that person too much, even if he did strange things, I might have just passed over them."
+],
+[
+"친구가 마지막에 그러더라고.",
+"At the end, my friend said this:",
+"My friend said this at the end, I found."
+],
+[
+"친구: “아무리 좋아하는 사람이라도 선 넘으면 바로 손절해야 돼. 상대방이 기분 나빠하더라도 니가 참을 필요는 없어.”",
+"Friend: \"No matter how much you like someone, if they cross the line, cut them off right away. Even if they get upset, you don't have to put up with it.\"",
+"Friend: \"Even if it's a person you like, no matter how much, if they cross the line, you have to cut them off right away. Even if the other person feels bad, there's no need for you to endure it.\""
+],
+[
+"듣고 보니까 맞는 말이더라.",
+"When I heard it, I realized my friend was right.",
+"Having heard it, it was the right words, I found."
+],
+[
+"근데 학원을 갑자기 그만둔 바람에 수학 공부가 좀 애매해졌어.",
+"But because I quit the cram school so suddenly, my math studying was kind of up in the air.",
+"But because I suddenly quit the cram school, math studying became a bit unclear."
+],
+[
+"수능도 얼마 안 남았는데 새로운 학원 알아보려니까 너무 번거로운 거야.",
+"The exam was coming up soon, and looking for a new cram school felt like such a hassle.",
+"The exam didn't have much time left either, and trying to look into a new cram school was so troublesome."
+],
+[
+"그렇다고 공부에 아예 손을 놓을 수도 없잖아.",
+"But that doesn't mean I could just give up on studying completely, right?",
+"Even so, I can't completely let go of studying either, you know."
+],
+[
+"그래서 일단 다른 학원을 알아보기로 했지.",
+"So for now, I decided to look for another cram school."
+],
+[
+"처음에는 새로운 쌤한테 적응하는 것도 좀 힘들었어.",
+"At first, even getting used to a new teacher was a bit hard."
+],
+[
+"괜히 또 이상한 사람일까 봐 은근히 경계하게 되더라고.",
+"I worried the new teacher might be another weird one, so I found myself quietly on guard.",
+"Worried that it might be a strange person again for no reason, I came to be quietly wary, I found."
+],
+[
+"근데 몇 번 수업을 들어 보고 나서야 좀 마음이 놓였어.",
+"But it was only after taking a few classes that I could relax a little.",
+"But only after trying a few classes did my mind settle a bit."
+],
+[
+"생각해 보면 이상한 선생님 한 명 만났다고 해서 모든 선생님이 이상한 건 아니잖아.",
+"If you think about it, just because I met one weird teacher doesn't mean all teachers are weird."
+],
+[
+"그 일 때문에 다른 사람한테까지 선입견을 갖고 싶지는 않았어.",
+"I didn't want that to give me prejudices about other people, too.",
+"Because of that thing, I didn't want to have prejudice even toward other people."
+],
+[
+"시간이 지나면서 그때 일도 조금씩 털어낼 수 있었고, 공부에 다시 집중하게 됐지.",
+"As time went by, I was able to shake off what happened little by little, and I got back to focusing on studying."
+],
+[
+"물론 완전히 잊어버린 건 아니야.",
+"Of course, it's not like I've completely forgotten it."
+],
+[
+"근데 뭐, 내가 잘못한 것도 아닌데 그 일 때문에 계속 스트레스받으면 나만 손해 보는 거잖아.",
+"But hey, I didn't do anything wrong, so if I keep stressing over it, I'm the only one who loses out.",
+"But well, it's not even that I did wrong, and if I keep getting stressed because of that, it's only me who loses, you know."
+],
+[
+"가끔 SNS에 그 사람이 뜨는데, 지금은 결혼해서 애도 있고 평범하게 잘 사는 것처럼 보이더라고.",
+"Sometimes he pops up on social media, and now he seems to be married with a kid, living a normal, happy life.",
+"Sometimes that person shows up on social media, and now he got married, has a kid too, and looks like he's living well in an ordinary way, I saw."
+],
+[
+"근데 그날 밤에 했던 말은 아직도 기억나.",
+"But I still remember what he said that night."
+],
+[
+"지금 와서 그때를 되돌아보면, 내가 그 사람을 너무 좋게만 봤던 것 같아.",
+"Looking back on it now, I think I only ever saw the good in him.",
+"Coming to now and looking back at that time, I think I saw that person only too positively."
+],
+[
+"서울대 출신이고 수학을 잘 가르친다고 해서 인성까지 좋은 건 아닌데 말이야.",
+"Just because he went to Seoul National University and taught math well doesn't mean he was a good person.",
+"Just because he's a Seoul National University graduate and teaches math well, it's not that even his character is good, you know."
+],
+[
+"그 일을 계기로 사람을 보는 시각도 좀 달라진 것 같아.",
+"I think that experience changed how I see people a bit.",
+"With that incident as a turning point, the way I see people also seems to have changed a bit."
+],
+[
+"아무리 대단한 사람이라도 무조건 믿기보다는 어떤 사람인지 알아가면서 판단해야겠다는 생각이 들더라고.",
+"I realized that no matter how impressive someone is, instead of trusting them blindly, I should get to know what kind of person they are and then judge.",
+"The thought came that, even if it's a great person, rather than believing unconditionally, I should judge while getting to know what kind of person they are."
+],
+[
+"지금도 가끔 그때 일을 곱씹어 보면 좀 씁쓸해.",
+"Even now, when I go back over what happened, it leaves a bitter taste.",
+"Even now, sometimes when I chew over what happened then, it's a bit bitter."
+],
+[
+"내가 그렇게 대단하다고 믿었던 사람이 한순간에 완전히 다르게 보인 날이었으니까.",
+"Because that was the day someone I'd believed was so amazing suddenly looked completely different.",
+"Because it was the day the person I believed was so great looked completely different in one moment."
+]
+],
+"w": [
+[
+"썰",
+"a juicy true story (slang)"
+],
+[
+"고3 (고등학교 3학년)",
+"high school senior"
+],
+[
+"쌤",
+"teacher (casual, short for 선생님)"
+],
+[
+"개-",
+"super-, freaking (slang prefix)"
+],
+[
+"학원",
+"cram school, private academy"
+],
+[
+"빡세다",
+"really tough, intense (slang)"
+],
+[
+"수능",
+"Korean college entrance exam"
+],
+[
+"초조하다",
+"anxious, on edge"
+],
+[
+"출신",
+"graduate of, from"
+],
+[
+"존경하다",
+"to respect"
+],
+[
+"호감",
+"a liking, good feeling"
+],
+[
+"은근히",
+"subtly, low-key"
+],
+[
+"사귀다",
+"to date"
+],
+[
+"뒤처지다",
+"to fall behind"
+],
+[
+"엄두가 안 나다",
+"too daunting to even try"
+],
+[
+"의외로",
+"surprisingly"
+],
+[
+"늘다",
+"to improve"
+],
+[
+"뿌듯하다",
+"proud"
+],
+[
+"이끌어주다",
+"to guide"
+],
+[
+"무뚝뚝하다",
+"gruff, curt"
+],
+[
+"챙겨주다",
+"to look after"
+],
+[
+"뜬금없이",
+"out of the blue"
+],
+[
+"훅 들어오다",
+"to come at you out of nowhere"
+],
+[
+"감도 안 오다",
+"to have no clue"
+],
+[
+"넘겨짚다",
+"to jump to conclusions"
+],
+[
+"뇌 정지",
+"brain freeze, too shocked to think (slang)"
+],
+[
+"굳다",
+"to freeze, stiffen"
+],
+[
+"현타",
+"reality check (slang)"
+],
+[
+"어이가 없다",
+"ridiculous, absurd"
+],
+[
+"나이가 차다",
+"to reach marrying age"
+],
+[
+"소름 돋다",
+"to get chills"
+],
+[
+"대놓고",
+"openly"
+],
+[
+"에바",
+"too much, over the top (slang)"
+],
+[
+"지나치다",
+"to go too far"
+],
+[
+"봐주다",
+"to let something slide"
+],
+[
+"선을 긋다",
+"to draw a line"
+],
+[
+"때려치우다",
+"to quit (slang)"
+],
+[
+"신고하다",
+"to report (to the police)"
+],
+[
+"곱씹다",
+"to go over again and again"
+],
+[
+"마음을 터놓다",
+"to open up"
+],
+[
+"간을 보다",
+"to test the waters, feel someone out"
+],
+[
+"만만하다",
+"easy to push around"
+],
+[
+"빡치다",
+"to get pissed off (slang)"
+],
+[
+"따지다",
+"to confront, argue"
+],
+[
+"찔리다",
+"to feel uneasy, guilty"
+],
+[
+"손절하다",
+"to cut someone off (slang)"
+],
+[
+"애매하다",
+"unclear, up in the air"
+],
+[
+"번거롭다",
+"a hassle"
+],
+[
+"경계하다",
+"to be on guard"
+],
+[
+"선입견",
+"prejudice"
+],
+[
+"털어내다",
+"to shake off"
+],
+[
+"손해 보다",
+"to lose out"
+],
+[
+"인성",
+"character, personality"
+],
+[
+"계기",
+"turning point"
+],
+[
+"씁쓸하다",
+"bitter"
+]
+],
+"p": [
+{
+"e": "-다고 해서 -는 건 아니다 (just because ~ doesn't mean ~)",
+"s": "근데 호감이 있다고 해서 진짜 사귀고 싶었던 건 아니야."
+},
+{
+"e": "-다 보니까 (as I kept ~ing)",
+"s": "처음에는 그냥 존경하는 마음이었는데, 자꾸 보다 보니까 은근히 호감도 생기더라고."
+},
+{
+"e": "-는 데다가 (on top of ~)",
+"s": "몸도 피곤한 데다가 수능 때문에 초조하기도 했는데, 그래도 쌤 믿고 열심히 따라갔지."
+},
+{
+"e": "-는 바람에 (because ~, with a bad result)",
+"s": "근데 학원을 갑자기 그만둔 바람에 수학 공부가 좀 애매해졌어."
+}
+]
 }
 };

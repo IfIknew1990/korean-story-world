@@ -412,7 +412,7 @@
         }
         if (!snip) ep.text.split(/[\r\n]+/).some(function (ln) {
           if (/^\s*\[(?:그림|image|picture)\]\s*$/i.test(ln)) return false;
-          if (has(ln)) { snip = ln.trim(); return true; }
+          if (has(ln)) { snip = ln.replace(/^##\s+/, '').trim(); return true; }
           return false;
         });
         if (hit || snip) out.push({ b: b, ep: ep, snip: snip });
@@ -674,6 +674,11 @@
     var isAside = function (q) { return /^>\s?/.test(q || ''); };
     p.list.forEach(function (para, i) {
       if (isAside(para)) return;          // drawn together with the paragraph before it
+      if (/^##\s/.test(para)) {          // "## 01 chapter title": small chapter heading, no sentence number
+        if (many) p.markers.forEach(function (m, k) { if (m === i && ep.images[k + 1]) body += gap.replace('%F%', fig(k + 1, 'mid')); });
+        body += '<h3 class="story-ch">' + esc(para.replace(/^##\s+/, '')) + '</h3>';
+        return;
+      }
       if (many) {
         p.markers.forEach(function (m, k) { if (m === i && ep.images[k + 1]) body += gap.replace('%F%', fig(k + 1, 'mid')); });
       } else if (i === mid) body += gap.replace('%F%', fig(1, 'mid'));

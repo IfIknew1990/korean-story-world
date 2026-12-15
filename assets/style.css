@@ -676,3 +676,7 @@ a.letter-btn:hover { border-color: var(--text-soft); }
 /* Listening & Reading level buttons: selected = reading green (same as the LISTENING & READING band), dark text 6.9:1+ */
 .tabs-books .tab[aria-selected="true"] { background: #2fc06f; border-color: #2fc06f; color: #06301a; }
 .tabs-books .tab[aria-selected="true"] .t-ko { color: #06301a; }
+
+/* chapter heading inside a story ("## 01 ..." in data.js text) */
+.story-text h3.story-ch { font-size: 1rem; font-weight: 700; color: #2f6b3a; margin: 1.6rem 0 .5rem; letter-spacing: .01em; }
+.story-text h3.story-ch:first-child { margin-top: .4rem; }
