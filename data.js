@@ -21,7 +21,7 @@
    ■ 새 책 에피소드 추가: EPISODES 맨 아래에 아래 덩어리를 복사해서 붙이고 고치기
      {
        book: "책 이름", level: "Beginner 1", episode: 2, title: "에피소드 제목(없어도 됨)",
-       date: "2026-11-01",          // 올린 날짜. 14일 동안 "New" 표시가 붙고, 첫 화면 New 줄에도 나와요
+       date: "2026-11-01",          // 올린 날짜. 7일 동안 "New" 표시가 붙고, 첫 화면 New 줄에도 나와요
        images: ["tina-2.png", "tina-3.png"],   // 1~2장. 첫째는 글 맨 위, 둘째는 이야기 중간
        en: "영어 제목(없어도 됨. 책 목록과 이야기 맨 위에 작게 나와요)",
        audio: "https://drive.google.com/file/d/xxxx/view?usp=sharing",   // 드라이브 공유 링크

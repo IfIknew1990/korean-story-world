@@ -3,7 +3,7 @@
   'use strict';
 
   var LEVELS = ['Beginner 1', 'Beginner 2', 'Beginner 3', 'Intermediate 1', 'Intermediate 2', 'Real-Life Korean'];
-  var NEW_DAYS = 14;        // books
+  var NEW_DAYS = 7;         // books (same as videos)
   var VIDEO_NEW_DAYS = 7;   // video cards: NEW for 7 days after the day they were added to this site (date in data.js)
   var NEW_RAIL = 8;
   var LEVELS_KO = { 'Beginner 1': '초급 1', 'Beginner 2': '초급 2', 'Beginner 3': '초급 3', 'Intermediate 1': '중급 1', 'Intermediate 2': '중급 2', 'Real-Life Korean': '상황별 한국어' };
@@ -126,7 +126,10 @@
   }
   function videoIsNew(v) { return isNew(v.date, VIDEO_NEW_DAYS); }
   function tabHasNew(t) { return t.videos.some(videoIsNew); }
-  function sectionHasNew(section) { return (tabsBySection[section] || []).some(tabHasNew); }
+  function sectionHasNew(section) {
+    if (section === 'books') return Object.keys(books).some(function (n) { return bookIsNew(books[n]); });
+    return (tabsBySection[section] || []).some(tabHasNew);
+  }
 
   /* ---------- sentences + grammar patterns: videos.json (made daily from the teacher's video list) ---------- */
   var INFO = {};            // id -> { s: [sentences], e: [English lines], p: pattern key }
