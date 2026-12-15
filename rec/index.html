@@ -92,7 +92,8 @@ function getAudio(o) {                         // o = {id} 또는 {name}
     .catch(() => { delete audioCache[key]; return null; });
   return audioCache[key];
 }
-function prefetch(k) { const l = D && D.lines[k]; if (!l) return; if (l.prev) getAudio(l.prev); if (l.guide) getAudio({ id: l.guide }); }
+function hasPrev(l) { return !!(l.prev && (l.prev.id || l.prev.name)); }   // (12-16) 앞 대사는 사람 녹음이 있을 때만 소리
+function prefetch(k) { const l = D && D.lines[k]; if (!l) return; if (hasPrev(l)) getAudio(l.prev); if (l.guide) getAudio({ id: l.guide }); }
 
 // ── 소리 재생(녹음 중에는 안 됨) ─────────────
 function stopPlay() { player.pause(); player.removeAttribute('src'); playing = null; refresh(); }
@@ -176,7 +177,7 @@ async function send(l) {
 
 // ── 화면 ─────────────────────────────
 function setHint(t, bad) { const h = $('#hint'); if (h) { h.textContent = t; h.className = 'hint' + (bad ? ' err' : ''); } }
-function hintIdle() { const l = D.lines[i]; return rec[l.n] ? '다시 하고 싶으면 "다시 녹음".' : (l.prev ? '앞 대사를 듣고, 빨간 버튼을 눌러 말해요.' : '빨간 버튼을 누르고 말해요.'); }
+function hintIdle() { const l = D.lines[i]; return rec[l.n] ? '다시 하고 싶으면 "다시 녹음".' : (hasPrev(l) ? '앞 대사를 듣고, 빨간 버튼을 눌러 말해요.' : '빨간 버튼을 누르고 말해요.'); }
 function label() { return GUIDE ? '가이드 녹음' : (WHO === '주오' ? '주오 대사' : WHO + ' 대사'); }
 
 function start() {
@@ -205,7 +206,7 @@ function render() {
     <div class="top"><span class="count">${i + 1} / ${n}</span><div class="bar"><i style="width:${(i + 1) / n * 100}%"></i></div></div>
     ${l.memo ? `<div class="memo">상황·말투: ${esc(l.memo)}</div>` : ''}
     ${l.prev ? `<div class="card prev"><div class="who">앞 대사 · ${esc(l.prev.who)}</div><div class="txt">${esc(l.prev.text)}</div>
-      <button class="play" id="pPrev">▶ 앞 대사 듣기</button></div>` : ''}
+      ${hasPrev(l) ? `<button class="play" id="pPrev">▶ 앞 대사 듣기</button>` : `<div class="say">앞 대사 녹음이 아직 없어요. 글을 읽고 이어서 말해 주세요.</div>`}</div>` : ''}
     <div class="card mine"><div class="who">${GUIDE ? '가이드 · ' : '내 대사 · '}${esc(l.label)}</div><div class="txt">${esc(l.text)}</div>
       ${l.say && l.say !== l.text ? `<div class="say">읽는 법: ${esc(l.say)}</div>` : ''}
       ${l.guide ? `<button class="play" id="pGuide">▶ 가이드 듣기 (주오 예시)</button>` : ''}</div>
@@ -218,7 +219,7 @@ function render() {
   if ($('#pMine')) $('#pMine').onclick = () => play('mine');
   if ($('#bAgain')) $('#bAgain').onclick = () => { stopPlay(); startRec(); };
   setHint(hintIdle()); refresh(); prefetch(i + 1);
-  if (l.prev && !firstView[l.n] && !r) { firstView[l.n] = 1; setTimeout(() => { if (D.lines[i] === l && !playing && !recNow) play('prev'); }, 350); }
+  if (hasPrev(l) && !firstView[l.n] && !r) { firstView[l.n] = 1; setTimeout(() => { if (D.lines[i] === l && !playing && !recNow) play('prev'); }, 350); }
 }
 function refresh() {
   if (!D || !$('#bRec')) return;
