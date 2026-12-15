@@ -672,3 +672,7 @@ a.letter-btn:hover { border-color: var(--text-soft); }
 .kind-reading { background: #2fc06f; color: #06301a; }
 .kind-shadowing { background: #f5c518; color: #3a2600; }
 @media (max-width: 420px) { .kind-band { padding: 5px 8px; font-size: 0.66rem; letter-spacing: 0; } }
+
+/* Listening & Reading level buttons: selected = reading green (same as the LISTENING & READING band), dark text 6.9:1+ */
+.tabs-books .tab[aria-selected="true"] { background: #2fc06f; border-color: #2fc06f; color: #06301a; }
+.tabs-books .tab[aria-selected="true"] .t-ko { color: #06301a; }

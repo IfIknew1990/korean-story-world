@@ -535,7 +535,7 @@
   function tabBar(section, current) {
     var tabs = tabsFor(section);
     if (!tabs.length) return '';
-    return '<div class="tabs" role="tablist" aria-label="Choose a list">' + tabs.map(function (t) {
+    return '<div class="tabs tabs-' + section + '" role="tablist" aria-label="Choose a list">' + tabs.map(function (t) {
       return '<a class="tab" role="tab" data-replace href="#/' + section + '/' + t.slug + '" aria-selected="' + (t.slug === current.slug) + '">' + twoLine(t.label, t.ko) +
         (t.videos && tabHasNew(t) ? '<span class="badge-new tab-new">New</span>' : '') + '</a>';
     }).join('') + '</div>';
