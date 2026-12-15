@@ -659,3 +659,16 @@ a.letter-btn:hover { border-color: var(--text-soft); }
 @media (max-width: 639px) { .letter-bar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); } .letter-btn { min-width: 0; padding: 0; } }
 
 .tile-snippet { margin: 4px 0 0; font-size: 0.82rem; color: var(--text-soft); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+
+/* ---------- Search results: one block per kind + colour band under the picture (2026-12-15) ---------- */
+.result-group { margin: 0 0 26px; }
+.result-title { margin: 6px 0 12px; font-size: 1.25rem; line-height: 1.25; }
+.result-count { color: var(--text-mute); font-weight: 700; }
+.kind-band {
+  display: flex; align-items: center; min-height: 32px; padding: 5px 10px;
+  font-size: 0.74rem; font-weight: 900; line-height: 1.2; letter-spacing: 0.03em; text-transform: uppercase;
+  border-bottom: 3px solid var(--edge);
+}
+.kind-reading { background: #2fc06f; color: #06301a; }
+.kind-shadowing { background: #f5c518; color: #3a2600; }
+@media (max-width: 420px) { .kind-band { padding: 5px 8px; font-size: 0.66rem; letter-spacing: 0; } }

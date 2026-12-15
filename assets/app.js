@@ -10,7 +10,7 @@
   var SECTIONS = {
     story: { title: 'Story Videos', ko: '이야기 영상', desc: 'Watch a story in Korean', char: 'peter-fixed' },
     shadowing: { title: 'Shadowing', ko: '섀도잉', desc: 'Watch and repeat out loud', char: 'alien' },
-    books: { title: 'Books + Audio', ko: '책과 오디오', desc: 'Read and listen to stories', char: 'ghost' },
+    books: { title: 'Listening & Reading', ko: '듣기와 읽기', desc: 'Read and listen to stories', char: 'ghost' },
     hangul: { title: 'Hangul', ko: '한글', desc: 'Learn the Korean alphabet', char: 'knight' }
   };
   var ORDER = ['story', 'shadowing', 'books', 'hangul'];
@@ -308,7 +308,8 @@
     return '<div class="tile lift video-tile' + (picked ? ' picked' : '') + '" data-id="' + v.id + '">' +
       '<a class="tile-link" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener" title="' + esc(v.title) + '">' + thumb(v.id) +
       (videoIsNew(v) ? '<span class="badge-new">New</span>' : '') +
-      '<div class="tile-body">' + (label ? '<span class="rail-kind">' + (KIND[v.section] || '') + '</span>' : '') + titleHtml(v.title) + '</div></a>' +
+      (label && v.section === 'shadowing' ? '<span class="kind-band kind-shadowing">Shadowing</span>' : '') +
+      '<div class="tile-body">' + (label && v.section !== 'shadowing' ? '<span class="rail-kind">' + (KIND[v.section] || '') + '</span>' : '') + titleHtml(v.title) + '</div></a>' +
       (v.full ? '<a class="tile-full" href="https://www.youtube.com/watch?v=' + v.full + '" target="_blank" rel="noopener" aria-label="Full version: ' + name + '">' + icon('external') + '<span>Full version</span></a>' : '') +
       '<div class="tile-actions">' +
       '<button type="button" class="tile-btn" data-copy="' + v.id + '" aria-label="Copy title and link: ' + name + '">' + icon('link') + '<span>Copy</span></button>' +
@@ -359,7 +360,7 @@
     var hint = window.matchMedia('(max-width: 480px)').matches ? 'Korean or English, e.g. 학교 / school' : 'Search in Korean or English (e.g. 학교 / school)';
     return '<form class="search" role="search" onsubmit="return false">' +
       '<label class="search-field">' + icon('search') +
-      '<input type="search" id="q" placeholder="' + hint + '" value="' + esc(query) + '" autocomplete="off" aria-label="Search videos and books by sentence, word or title">' +
+      '<input type="search" id="q" placeholder="' + hint + '" value="' + esc(query) + '" autocomplete="off" aria-label="Search videos and stories by sentence, word or title">' +
       '</label></form><div id="search-results" aria-live="polite"></div>';
   }
   function patternHits(q) {             // grammar patterns whose Korean name or English meaning has the words
@@ -421,11 +422,15 @@
       var cover = h.ep.images[0], multi = h.b.episodes.length > 1;
       return '<a class="tile lift" href="' + bookHref(h.b) + '/' + h.ep.num + '">' +
         '<div class="tile-media book">' + (cover ? '<img loading="lazy" src="' + imgSrc(cover) + '" alt="">' : '') + '</div>' +
-        '<div class="tile-body"><span class="rail-kind">Book</span><p class="tile-title book-font" lang="ko">' + esc(h.b.name) + (multi ? ' · ' + (h.ep.label || 'Ep ' + h.ep.num) : '') + '</p>' +
+        '<span class="kind-band kind-reading">' + esc(SECTIONS.books.title) + '</span>' +
+        '<div class="tile-body"><p class="tile-title book-font" lang="ko">' + esc(h.b.name) + (multi ? ' · ' + (h.ep.label || 'Ep ' + h.ep.num) : '') + '</p>' +
         (h.ep.en ? '<p class="tile-en">' + esc(h.ep.en) + '</p>' : '') +
         (h.snip ? '<p class="tile-snippet">' + esc(h.snip.length > 110 ? h.snip.slice(0, 108) + '…' : h.snip) + '</p>' : '') +
         '</div></a>';
     }).join('') + '</div>';
+  }
+  function resultGroup(title, n, cards) {   // one titled block of search results; nothing when empty
+    return n ? '<section class="result-group"><h2 class="result-title">' + esc(title) + ' <span class="result-count">(' + n + ')</span></h2>' + cards + '</section>' : '';
   }
   function showSearch() {
     var box = document.getElementById('search-results');
@@ -440,8 +445,12 @@
     var bk = bookHits(q);
     box.innerHTML = (pk.length ? '<div class="search-patterns"><p class="tab-count">Grammar patterns</p><div class="pattern-list">' +
         pk.map(function (k) { return patternItem(k, patternLetters(k)[0]); }).join('') + '</div></div>' : '') +
-      (hits.length || !bk.length ? '<p class="tab-count">' + (hits.length ? hits.length + (hits.length === 1 ? ' video' : ' videos') + ' with “' + esc(q) + '”' : 'No results for “' + esc(q) + '”') + '</p>' + grid(hits, true) : '') +
-      (bk.length ? '<p class="tab-count">' + bk.length + (bk.length === 1 ? ' book' : ' books') + ' with “' + esc(q) + '”</p>' + bookResults(bk) : '');
+      resultGroup(SECTIONS.books.title, bk.length, bk.length ? bookResults(bk) : '') +
+      ['shadowing', 'story', 'hangul'].map(function (sec) {
+        var list = hits.filter(function (v) { return v.section === sec; });
+        return resultGroup(SECTIONS[sec].title, list.length, grid(list, true));
+      }).join('') +
+      (!hits.length && !bk.length ? '<p class="tab-count">No results for “' + esc(q) + '”</p>' : '');
   }
 
   // "Just added": only items that carry a date in data.js (the day they were added to this site).
@@ -458,7 +467,7 @@
         var cover = b.episodes[0].images[0];
         return '<a class="rail-item lift" href="' + bookLink(b) + '">' +
           '<div class="tile-media video">' + (cover ? '<img loading="lazy" src="' + imgSrc(cover) + '" alt="">' : '') + '</div>' +
-          '<div class="tile-body"><span class="rail-kind">Books + Audio</span>' +
+          '<div class="tile-body"><span class="rail-kind">' + esc(SECTIONS.books.title) + '</span>' +
           '<p class="tile-title book-font" lang="ko">' + esc(b.name) + '</p></div></a>';
       } });
     });
