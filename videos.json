@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-13 22:00 KST",
+ "updated": "2026-12-15 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -4265,20 +4265,16 @@
    "added": null
   },
   {
-   "id": "kP6PqxpOmfA",
-   "url": "https://youtu.be/kP6PqxpOmfA",
-   "title": "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요.",
+   "id": "sBc2PkX43as",
+   "url": "https://youtu.be/sBc2PkX43as",
+   "title": "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
+    "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (/3)",
     "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요.",
-    "바지도 다 젖고 티셔츠도 다 젖고 모자도 다 젖고 신발도 다 젖었어요.",
-    "핸드폰은 주머니에 있어서 조금 밖에 안 젖었어요.",
-    "옷이 다 젖어서 옷을 벗고 축구를 했어요.",
-    "신발도 다 젖어서 신발도 벗고 축구를 했어요.",
-    "제리가 몸이 다 젖었는데 계속 축구를 해서 감기에 걸렸어요.",
-    "감기에 걸렸는데 다음날 학교에 가서 감기가 더 심해졌어요."
+    "바지도 다 젖고 티셔츠도 다 젖고 모자도 다 젖고 신발도 다 젖었어요."
    ],
    "en": [
     "Today it was raining, but Jerry played soccer outside, so his clothes all got wet.",
@@ -4299,7 +4295,6 @@
    "patterns": [
     "eseo",
     "past",
-    "aseo",
     "neunde"
    ],
    "pattern": "eseo",
@@ -4308,19 +4303,88 @@
    "added": null
   },
   {
-   "id": "Tt_oNk8LuPk",
-   "url": "https://youtu.be/Tt_oNk8LuPk",
-   "title": "제리가 제일 좋아하는 음식은 돈까스예요.",
+   "id": "7vKKp75ZyJo",
+   "url": "https://youtu.be/7vKKp75ZyJo",
+   "title": "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (Part 2/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
+    "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (/3)",
+    "핸드폰은 주머니에 있어서 조금 밖에 안 젖었어요.",
+    "옷이 다 젖어서 옷을 벗고 축구를 했어요.",
+    "신발도 다 젖어서 신발도 벗고 축구를 했어요."
+   ],
+   "en": [
+    "Today it was raining, but Jerry played soccer outside, so his clothes all got wet.",
+    "Jerry played soccer outside even though it was raining today, so all his clothes got wet.",
+    "His pants got all wet, his T-shirt got all wet, his hat got all wet, and his shoes got all wet.",
+    "His pants, T-shirt, hat, and shoes all got wet.",
+    "His phone was in his pocket, so it only got a little wet.",
+    "His phone was in his pocket, so it only got slightly wet.",
+    "His clothes all got wet, so he took off his clothes and played soccer.",
+    "All his clothes were wet, so he took them off and played soccer.",
+    "His shoes all got wet too, so he took off his shoes too and played soccer.",
+    "His shoes were wet too, so he took them off as well and played soccer.",
+    "Jerry's body was all wet, but he kept playing soccer, so he caught a cold.",
+    "Jerry was wet all over, but he kept playing soccer, so he caught a cold.",
+    "He caught a cold, but he went to school the next day, so his cold got worse.",
+    "He had a cold but went to school the next day, so it got worse."
+   ],
+   "patterns": [
+    "aseo"
+   ],
+   "pattern": "aseo",
+   "pattern_en": "because, so / and then",
+   "pattern_ko": "-아/어서",
+   "added": null
+  },
+  {
+   "id": "B73MR10KLTs",
+   "url": "https://youtu.be/B73MR10KLTs",
+   "title": "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 오늘 비가 오는데 밖에서 축구를 해서 옷이 다 젖었어요. (/3)",
+    "제리가 몸이 다 젖었는데 계속 축구를 해서 감기에 걸렸어요.",
+    "감기에 걸렸는데 다음날 학교에 가서 감기가 더 심해졌어요."
+   ],
+   "en": [
+    "Today it was raining, but Jerry played soccer outside, so his clothes all got wet.",
+    "Jerry played soccer outside even though it was raining today, so all his clothes got wet.",
+    "His pants got all wet, his T-shirt got all wet, his hat got all wet, and his shoes got all wet.",
+    "His pants, T-shirt, hat, and shoes all got wet.",
+    "His phone was in his pocket, so it only got a little wet.",
+    "His phone was in his pocket, so it only got slightly wet.",
+    "His clothes all got wet, so he took off his clothes and played soccer.",
+    "All his clothes were wet, so he took them off and played soccer.",
+    "His shoes all got wet too, so he took off his shoes too and played soccer.",
+    "His shoes were wet too, so he took them off as well and played soccer.",
+    "Jerry's body was all wet, but he kept playing soccer, so he caught a cold.",
+    "Jerry was wet all over, but he kept playing soccer, so he caught a cold.",
+    "He caught a cold, but he went to school the next day, so his cold got worse.",
+    "He had a cold but went to school the next day, so it got worse."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "7ldWwj5E1YY",
+   "url": "https://youtu.be/7ldWwj5E1YY",
+   "title": "제리가 제일 좋아하는 음식은 돈까스예요. (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 제일 좋아하는 음식은 돈까스예요. (/2)",
     "제리가 제일 좋아하는 음식은 돈까스예요.",
     "강남에 맛있는 돈까스 집이 있어요.",
-    "그래서 제리가 매주 주말에 강남에 있는 그 돈까스 집에 가요.",
-    "티나가 수원에 있는 고모 집에 살아요,",
-    "티나가 제일 좋아하는 가수는 BTS예요.",
-    "그래서 티나가 매주 BTS 회사가 있는 서울에 가요."
+    "그래서 제리가 매주 주말에 강남에 있는 그 돈까스 집에 가요."
    ],
    "en": [
     "Jerry's favorite food is tonkatsu.",
@@ -4347,19 +4411,49 @@
    "added": null
   },
   {
-   "id": "s3U9-j2fl3s",
-   "url": "https://youtu.be/s3U9-j2fl3s",
-   "title": "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요.",
+   "id": "cfvPyY16o6Q",
+   "url": "https://youtu.be/cfvPyY16o6Q",
+   "title": "제리가 제일 좋아하는 음식은 돈까스예요. (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
+    "제리가 제일 좋아하는 음식은 돈까스예요. (/2)",
+    "티나가 수원에 있는 고모 집에 살아요,",
+    "티나가 제일 좋아하는 가수는 BTS예요.",
+    "그래서 티나가 매주 BTS 회사가 있는 서울에 가요."
+   ],
+   "en": [
+    "Jerry's favorite food is tonkatsu.",
+    "The food Jerry likes the most is tonkatsu.",
+    "There is a delicious tonkatsu restaurant in Gangnam.",
+    "There's a tasty tonkatsu place in Gangnam.",
+    "So Jerry goes to that tonkatsu restaurant in Gangnam every weekend.",
+    "That's why Jerry goes to that tonkatsu place in Gangnam every weekend.",
+    "Tina lives at her aunt's house in Suwon.",
+    "Tina lives in her aunt's house, which is in Suwon.",
+    "Tina's favorite singer is BTS.",
+    "The singer Tina likes the most is BTS.",
+    "So Tina goes every week to Seoul, where the BTS company is.",
+    "That's why Tina goes every week to Seoul, where BTS's company is."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "vYRWNff9teY",
+   "url": "https://youtu.be/vYRWNff9teY",
+   "title": "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (Part 1/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (/3)",
     "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요.",
-    "그런데 의사 선생님이 아무 문제도 없다고 해서 더 큰 병원에 데리고 갔어요.",
-    "큰 병원 의사 선생님도 아무 문제도 없다고 해서 점집에 데리고 갔어요.",
-    "그런데 엄마가 점집에 돈을 안 가지고 갔어요.",
-    "\"나 돈(을) 안 가지고 왔어. 돈 좀 가지고 여기로 와.\"",
-    "아빠가 점집에 돈을 가지고 왔어요."
+    "그런데 의사 선생님이 아무 문제도 없다고 해서 더 큰 병원에 데리고 갔어요."
    ],
    "en": [
     "Because Mijoo’s stomach hurt, her mom took Mijoo to the hospital.",
@@ -4385,6 +4479,74 @@
    "pattern": "past",
    "pattern_en": "past tense (did)",
    "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "lOjLx-A-yoQ",
+   "url": "https://youtu.be/lOjLx-A-yoQ",
+   "title": "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (/3)",
+    "큰 병원 의사 선생님도 아무 문제도 없다고 해서 점집에 데리고 갔어요.",
+    "그런데 엄마가 점집에 돈을 안 가지고 갔어요."
+   ],
+   "en": [
+    "Because Mijoo’s stomach hurt, her mom took Mijoo to the hospital.",
+    "Mijoo had a stomachache, so her mom took her to the hospital.",
+    "But because the doctor said there was no problem at all, she took her to a bigger hospital.",
+    "But the doctor said nothing was wrong, so she took her to a bigger hospital.",
+    "Because the doctor at the big hospital also said there was no problem at all, she took her to a fortune-teller’s place.",
+    "The doctor at the big hospital said nothing was wrong either, so she took her to a fortune teller.",
+    "But the mom didn’t take any money to the fortune-teller’s place.",
+    "But Mom had gone to the fortune teller without any money.",
+    "So she made a phone call to Dad.",
+    "So she gave Dad a call.",
+    "“I didn’t bring money. Bring some money and come here.”",
+    "“I forgot to bring any cash. Grab some money and come over here.”",
+    "Dad brought money to the fortune-teller’s place.",
+    "Dad showed up at the fortune teller’s with the money."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "1v-arM6fR5E",
+   "url": "https://youtu.be/1v-arM6fR5E",
+   "title": "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "미주가 배가 아파서 엄마가 미주를 병원에 데리고 갔어요. (/3)",
+    "\"나 돈(을) 안 가지고 왔어. 돈 좀 가지고 여기로 와.\"",
+    "아빠가 점집에 돈을 가지고 왔어요."
+   ],
+   "en": [
+    "Because Mijoo’s stomach hurt, her mom took Mijoo to the hospital.",
+    "Mijoo had a stomachache, so her mom took her to the hospital.",
+    "But because the doctor said there was no problem at all, she took her to a bigger hospital.",
+    "But the doctor said nothing was wrong, so she took her to a bigger hospital.",
+    "Because the doctor at the big hospital also said there was no problem at all, she took her to a fortune-teller’s place.",
+    "The doctor at the big hospital said nothing was wrong either, so she took her to a fortune teller.",
+    "But the mom didn’t take any money to the fortune-teller’s place.",
+    "But Mom had gone to the fortune teller without any money.",
+    "So she made a phone call to Dad.",
+    "So she gave Dad a call.",
+    "“I didn’t bring money. Bring some money and come here.”",
+    "“I forgot to bring any cash. Grab some money and come over here.”",
+    "Dad brought money to the fortune-teller’s place.",
+    "Dad showed up at the fortune teller’s with the money."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
