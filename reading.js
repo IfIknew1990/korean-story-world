@@ -36168,5 +36168,212 @@ var READING = {
 "r": 1
 }
 ]
+},
+"민수가 그 킬러를 죽이려고 킬러가 됐어요 1": {
+"s": [
+[
+"민수의 부모님이 킬러한테 죽었어요.",
+"Minsu's parents were killed by a killer.",
+"Minsu's parents died by a killer."
+],
+[
+"그래서 민수가 부모님을 죽인 킬러를 죽이려고 킬러가 됐어요.",
+"So Minsu became a killer to kill the killer who killed his parents.",
+"So Minsu, in order to kill the killer who killed his parents, became a killer."
+],
+[
+"어느 날 보스한테(서) 문자가 왔어요.",
+"One day, a text came from the boss.",
+"One day, from the boss, a text came."
+],
+[
+"‘이 남자를 죽이러 가라.’",
+"\"Go kill this man.\""
+],
+[
+"그런데 그 남자가 타겟이었어요.",
+"And it turned out that man was the target.",
+"But that man was the target."
+],
+[
+"민수가 그 남자를 죽이러 / 죽이려고 부산에 갔어요.",
+"Minsu went to Busan to kill that man."
+],
+[
+"들키지 않으려고 모자하고 선글라스를 썼어요.",
+"So that he wouldn't get caught, he put on a hat and sunglasses.",
+"In order not to get caught, he wore a hat and sunglasses."
+],
+[
+"밤 10시에 그 남자(의) 집 앞에 도착했어요.",
+"At 10 p.m., he arrived in front of the man's house."
+],
+[
+"밤 11시에 그 남자가 일(을) 끝내고 집에 왔어요.",
+"At 11 p.m., the man finished work and came home."
+],
+[
+"민수가 (총을 꺼내려고) 가방을 열었는데, 그 남자가 민수를 보고 도망갔어요.",
+"Minsu opened his bag to take out his gun, but the man saw him and ran away."
+],
+[
+"민수가 그 남자를 죽이러 / 죽이려고 쫓아갔어요.",
+"Minsu chased after the man to kill him.",
+"Minsu, to kill that man, chased after him."
+],
+[
+"그리고 그 남자를 죽였어요.",
+"And he killed the man."
+],
+[
+"민수가 보스한테 그 남자를 죽였다고 말하려고 핸드폰을 꺼냈어요.",
+"Minsu took out his phone to tell the boss that he had killed the man.",
+"Minsu, in order to say to the boss that he killed that man, took out his phone."
+]
+],
+"w": [
+[
+"부모님",
+"parents"
+],
+[
+"킬러",
+"killer"
+],
+[
+"죽다",
+"to die"
+],
+[
+"죽이다",
+"to kill"
+],
+[
+"~한테",
+"by (a person)"
+],
+[
+"되다",
+"to become"
+],
+[
+"-(으)려고",
+"in order to"
+],
+[
+"어느 날",
+"one day"
+],
+[
+"보스",
+"boss"
+],
+[
+"문자",
+"text message"
+],
+[
+"-(으)러 가다",
+"to go to do"
+],
+[
+"남자",
+"man"
+],
+[
+"타겟",
+"target"
+],
+[
+"부산",
+"Busan"
+],
+[
+"들키다",
+"to get caught"
+],
+[
+"-지 않으려고",
+"so as not to"
+],
+[
+"모자",
+"hat"
+],
+[
+"선글라스",
+"sunglasses"
+],
+[
+"쓰다",
+"to wear (on the head or face)"
+],
+[
+"앞",
+"front"
+],
+[
+"도착하다",
+"to arrive"
+],
+[
+"끝내다",
+"to finish"
+],
+[
+"총",
+"gun"
+],
+[
+"꺼내다",
+"to take out"
+],
+[
+"가방",
+"bag"
+],
+[
+"열다",
+"to open"
+],
+[
+"도망가다",
+"to run away"
+],
+[
+"쫓아가다",
+"to chase"
+],
+[
+"-었다고 말하다",
+"to say that (one) did"
+],
+[
+"핸드폰",
+"cell phone"
+]
+],
+"p": [
+{
+"e": "N한테 죽다 (to be killed by N)",
+"s": "민수의 부모님이 킬러한테 죽었어요.",
+"r": 1
+},
+{
+"e": "-(으)려고 (in order to)",
+"s": "그래서 민수가 부모님을 죽인 킬러를 죽이려고 킬러가 됐어요.",
+"r": 1
+},
+{
+"e": "-지 않으려고 (so as not to ~)",
+"s": "들키지 않으려고 모자하고 선글라스를 썼어요.",
+"r": 1
+},
+{
+"e": "-았/었다고 말하다 (to say that one did ~)",
+"s": "민수가 보스한테 그 남자를 죽였다고 말하려고 핸드폰을 꺼냈어요.",
+"r": 1
+}
+]
 }
 };

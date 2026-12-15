@@ -8042,6 +8042,60 @@ A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약
 그래서 민수가 후회했어.
 `,
   },
+
+  {
+    // 뉴스타일 기초 2.pptx 기초 2 (663–674) — 슬라이드에서 옮김(2026-12-15). 오디오는 나중에.
+    book: "민수가 그 킬러를 죽이려고 킬러가 됐어요", level: "Beginner 3", episode: 1, title: "",
+    en: "Minsu Became a Killer to Kill That Killer",
+    date: "2026-12-15",
+    images: ["g2b-48-1.jpg", "g2b-48-2.jpg", "g2b-48-3.jpg", "g2b-48-4.jpg", "g2b-48-5.jpg", "g2b-48-6.jpg", "g2b-48-7.jpg", "g2b-48-8.jpg"],
+    audioSoon: true,
+    repeatVideos: ["https://youtu.be/J7RrbkxQkuo"],
+    target: {
+      title: "-(으)려고 / -(으)러",
+      note: "-(으)려고 = in order to, intending to (works with any verb). -(으)러 = (go/come) to do something; use it only before movement verbs like 가다 and 오다.",
+      examples: [
+        ["그래서 민수가 부모님을 죽인 킬러를 죽이려고 킬러가 됐어요.", "So Minsu became a killer to kill the killer who killed his parents."],
+        ["‘이 남자를 죽이러 가라.’", "\"Go kill this man.\""],
+      ],
+    },
+    text: `
+민수의 부모님이 킬러한테 죽었어요.
+
+[그림]
+
+그래서 민수가 부모님을 죽인 킬러를 죽이려고 킬러가 됐어요.
+
+[그림]
+
+어느 날 보스한테(서) 문자가 왔어요.
+‘이 남자를 죽이러 가라.’
+그런데 그 남자가 타겟이었어요.
+
+[그림]
+
+민수가 그 남자를 죽이러 / 죽이려고 부산에 갔어요.
+들키지 않으려고 모자하고 선글라스를 썼어요.
+
+[그림]
+
+밤 10시에 그 남자(의) 집 앞에 도착했어요.
+밤 11시에 그 남자가 일(을) 끝내고 집에 왔어요.
+
+[그림]
+
+민수가 (총을 꺼내려고) 가방을 열었는데, 그 남자가 민수를 보고 도망갔어요.
+
+[그림]
+
+민수가 그 남자를 죽이러 / 죽이려고 쫓아갔어요.
+그리고 그 남자를 죽였어요.
+
+[그림]
+
+민수가 보스한테 그 남자를 죽였다고 말하려고 핸드폰을 꺼냈어요.
+`,
+  },
 ];
 
 /* ---------- 화면에서 뺀 예전 자료 (지우지 않고 기록만 해 둠) ----------
