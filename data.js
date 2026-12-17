@@ -205,6 +205,7 @@ var VIDEOS = [
     { title: "이사 오신 지 얼마나 됐어요?", youtube: "https://youtu.be/3V5WgKSalLU", date: "2026-12-18" },
     { title: "주말에 뭐 하고 시간 보내요?", youtube: "https://youtu.be/jZWKwUhngag", date: "2026-12-18" },
     { title: "전에는 수업을 들었는데, 이제는 혼자 해요.", youtube: "https://youtu.be/NflTiZxgzuc", date: "2026-12-18" },
+    { title: "제리가 요즘에도 아버지랑 일해요?", youtube: "https://youtu.be/4AqhmEnFDig", date: "2026-12-18" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
