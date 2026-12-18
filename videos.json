@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-15 22:00 KST",
+ "updated": "2026-12-18 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -782,6 +782,27 @@
    "letters": [
     "ㄱ"
    ]
+  },
+  "auto_110": {
+   "en": "still / these days",
+   "ko": "요즘에도 / 요즘에는",
+   "letters": [
+    "ㅇ"
+   ]
+  },
+  "auto_111": {
+   "en": "",
+   "ko": "-았/었는데",
+   "letters": [
+    "ㅇ"
+   ]
+  },
+  "auto_112": {
+   "en": "",
+   "ko": "뭐 하고 시간을 보내요? / -거나",
+   "letters": [
+    "ㅁ"
+   ]
   }
  },
  "pattern_order": [
@@ -893,7 +914,10 @@
   "auto_106",
   "auto_107",
   "auto_108",
-  "auto_109"
+  "auto_109",
+  "auto_110",
+  "auto_111",
+  "auto_112"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -6247,6 +6271,137 @@
    "pattern_en": "Will you ~ for me?",
    "pattern_ko": "V-(으)ㄹ까요? (Shall I ~?) / -아/어 줄래?",
    "added": "2026-12-11"
+  },
+  {
+   "id": "3V5WgKSalLU",
+   "url": "https://youtu.be/3V5WgKSalLU",
+   "title": "이사 오신 지 얼마나 됐어요?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "이사 오신 지 얼마나 됐어요?",
+    "한 달 정도 됐어요.",
+    "아, 근데 도예를 해요? 한 지 얼마나 됐어요?",
+    "1년밖에 안 됐어요.",
+    "그, 문을 연 지 얼마 안 됐는데, 어, 장사가 잘 돼요.",
+    "결혼한 지 13년 됐어요.",
+    "딸아이가 태어난 지 18개월 됐는데, 고기보다 야채를 더 좋아해요."
+   ],
+   "en": [
+    "How long has it been since you moved in?",
+    "How long have you lived here?",
+    "It's been about a month.",
+    "Oh, you do pottery? How long has it been since you started?",
+    "Oh, you do pottery? How long have you been doing it?",
+    "It's only been a year.",
+    "It hasn't been long since they opened, but business is good.",
+    "They just opened, and they're already doing well.",
+    "It's been 13 years since we got married.",
+    "We've been married for 13 years.",
+    "It's been 18 months since my daughter was born, and she likes vegetables more than meat.",
+    "My daughter is 18 months old, and she prefers veggies to meat."
+   ],
+   "patterns": [
+    "auto_104"
+   ],
+   "pattern": "auto_104",
+   "pattern_en": "it's been [time] since ~",
+   "pattern_ko": "-(으)ㄴ 지 + 시간 + 됐어(요)",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "jZWKwUhngag",
+   "url": "https://youtu.be/jZWKwUhngag",
+   "title": "주말에 뭐 하고 시간 보내요?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "주말에 뭐 하고 시간 보내요?",
+    "딸아이하고 공원에 가거나 공방에 가요.",
+    "아빠, 아빠는 젊었을 때 주말에 뭐 하고 시간을 보냈어?",
+    "어, 나는 산에 가거나 친구들하고 술 마셨어.",
+    "그, 회식 날에는 고기를 먹거나 노래방에 가요."
+   ],
+   "en": [
+    "How do you spend your weekends?",
+    "What do you do on weekends?",
+    "With my daughter, I either go to the park or go to the pottery studio.",
+    "I take my daughter to the park or the pottery studio.",
+    "Dad, when you were young, how did you spend your weekends?",
+    "Dad, what did you do on weekends when you were younger?",
+    "Well, I went to the mountains or drank with friends.",
+    "Well, I'd go hiking or go out for drinks with friends.",
+    "On days when we have a team dinner, we eat meat or go to karaoke.",
+    "For team outings, we go out for barbecue or sing karaoke."
+   ],
+   "patterns": [
+    "auto_112"
+   ],
+   "pattern": "auto_112",
+   "pattern_en": "",
+   "pattern_ko": "뭐 하고 시간을 보내요? / -거나",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "NflTiZxgzuc",
+   "url": "https://youtu.be/NflTiZxgzuc",
+   "title": "전에는 수업을 들었는데, 이제는 혼자 해요.",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "전에는 수업을 들었는데, 이제는 혼자 해요.",
+    "아, 거기 봤는데 아직 안 가 봤어요.",
+    "처음에는 한국어 발음이 정말 어려웠는데, 한국 사람 말을 흉내 내는 느낌으로 하니까, 이제는 좀 쉬워졌어요.",
+    "어제 갔던 식당은 고기가 엄청 부드러웠는데..."
+   ],
+   "en": [
+    "I used to take classes, but now I do it on my own.",
+    "Oh, I've seen it, but I haven't been there yet.",
+    "Korean pronunciation was hard at first, but imitating how Koreans speak has made it a bit easier.",
+    "I used to really struggle with Korean pronunciation. Copying native speakers has helped.",
+    "At the restaurant we went to yesterday, the meat was so tender...",
+    "The meat was so tender at that place we went to yesterday, though..."
+   ],
+   "patterns": [
+    "auto_111"
+   ],
+   "pattern": "auto_111",
+   "pattern_en": "",
+   "pattern_ko": "-았/었는데",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "4AqhmEnFDig",
+   "url": "https://youtu.be/4AqhmEnFDig",
+   "title": "제리가 요즘에도 아버지랑 일해요?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 요즘에도 아버지랑 일해요?",
+    "아니요. 요즘에는 친구랑 일해요.",
+    "제리가 요즘에도 버거킹에서 일해요?",
+    "아니요. 요즘에는 맥도날드에서 일해요."
+   ],
+   "en": [
+    "Does Jerry still work with his father these days?",
+    "Does Jerry still work with his dad?",
+    "No. These days, he works with a friend.",
+    "Does Jerry still work at Burger King these days?",
+    "Does Jerry still work at Burger King?",
+    "No. These days, he works at McDonald's.",
+    "No. He works at McDonald's now."
+   ],
+   "patterns": [
+    "auto_110"
+   ],
+   "pattern": "auto_110",
+   "pattern_en": "still / these days",
+   "pattern_ko": "요즘에도 / 요즘에는",
+   "added": "2026-12-18"
   },
   {
    "id": "tPYKTtj2vcM",
