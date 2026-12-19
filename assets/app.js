@@ -541,13 +541,17 @@
     }).join('') + '</div>';
   }
 
+  // short note above the Story Videos tabs (new channel, first story)
+  var STORY_NOTE = '<div class="story-note"><p>New channel, first story! If you enjoy it, please let it play all the way through. YouTube shows a new channel to other learners based on watch time, so every minute helps. Thank you! 🙏</p>' +
+    '<p lang="ko">새 채널의 첫 이야기예요. 재미있게 보셨다면 끝까지 틀어 두세요. 새 채널은 시청 시간을 보고 다른 학습자에게 보여 주기 때문에, 한 분 한 분이 큰 도움이 돼요. 고마워요!</p></div>';
+
   function viewVideos(section, tabSlug, sub, sub2) {
     var tab = pickTab(section, tabSlug);
     if (!tab) return null;
     if (tab.grammar) return backLink('#/') + heading(section) + searchBox() + '<div id="page-body">' + tabBar(section, tab) + viewGrammar(sub, sub2) + '</div>';
     // NEW videos first (in their data.js order), then everything else in its usual order.
     var list = tab.videos.filter(videoIsNew).concat(tab.videos.filter(function (v) { return !videoIsNew(v); }));
-    return backLink('#/') + heading(section) + searchBox() + '<div id="page-body">' + tabBar(section, tab) +
+    return backLink('#/') + heading(section) + searchBox() + '<div id="page-body">' + (section === 'story' ? STORY_NOTE : '') + tabBar(section, tab) +
       '<p class="tab-count">' + list.length + (list.length === 1 ? ' video' : ' videos') + '</p>' +
       (PATTERN_TABS.indexOf(tab.name) >= 0 ? patternGroups(list) : grid(list)) + '</div>';
   }

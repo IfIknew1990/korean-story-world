@@ -680,3 +680,8 @@ a.letter-btn:hover { border-color: var(--text-soft); }
 /* chapter heading inside a story ("## 01 ..." in data.js text) */
 .story-text h3.story-ch { font-size: 1rem; font-weight: 700; color: #2f6b3a; margin: 1.6rem 0 .5rem; letter-spacing: .01em; }
 .story-text h3.story-ch:first-child { margin-top: .4rem; }
+
+/* note above the Story Videos tabs */
+.story-note { margin: 4px 0 8px; font-size: 0.78rem; line-height: 1.4; color: var(--text-mute); }
+.story-note p { margin: 0 0 2px; }
+.story-note [lang="ko"] { word-break: keep-all; }

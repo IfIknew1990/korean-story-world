@@ -63,6 +63,10 @@ var VIDEOS = [
     { title: "Beginner Korean Story | Peter Hates Bananas? EP1", youtube: "https://youtu.be/tPmjW4tIt5I", date: "2026-10-20" },
     { title: "Beginner Korean Story | A Gorilla Works at Starbucks? EP2", youtube: "https://youtu.be/zlph8Dxw7MM", date: "2026-10-20" },
   ]},
+  // 새 공개 채널(Korean Teacher Hanssaem) 영상: 주오가 직접 시킨 예외(2026-12-20). 자동으로 늘리지 않아요.
+  { section: "story", playlist: "Korean Teacher Hanssaem | Beginner 2", ko: "초급 2", videos: [
+    { title: "At a Korean Convenience Store 🏪", youtube: "https://youtu.be/1DX9COCaIKE", date: "2026-12-20" },
+  ]},
 
   // ==================== Shadowing ====================
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 1 (old)", ko: "초급 1", videos: [
