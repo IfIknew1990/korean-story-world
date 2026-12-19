@@ -8109,7 +8109,6 @@ A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약
     date: "2026-12-15",
     images: ["math-ssam-1.jpg", "math-ssam-2.jpg", "math-ssam-3.jpg", "math-ssam-4.jpg", "math-ssam-5.jpg", "math-ssam-6.jpg", "math-ssam-7.jpg", "math-ssam-8.jpg"],
     audioSoon: true,
-    repeatVideos: ["https://youtu.be/xY0KYSY8Ey4"],
     target: {
       title: "-다고 해서 -는 건 아니다",
       banmal: "-다고 해서 -는 건 아니야",

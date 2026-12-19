@@ -766,7 +766,7 @@
       return '<li><p class="key-expr" lang="ko">' + keep(k.e) + '</p><p class="key-sent" lang="ko">' + esc(k.s) + '</p>' +
         (rid ? '<a class="key-video" href="' + linkOf(rid) + '" target="_blank" rel="noopener">▶ Practice video<span>Repeat video ' + k.r + '</span></a>'
           : k.v ? '<a class="key-video" href="https://www.youtube.com/watch?v=' + k.v + '" target="_blank" rel="noopener">▶ Practice video' +
-          '<span lang="ko">' + esc(shortTitle(k.t).text) + '</span></a>'
+          (k.r ? '<span>Repeat video ' + k.r + '</span>' : '<span lang="ko">' + esc(shortTitle(k.t).text) + '</span>') + '</a>'
           : '<p class="key-empty">Practice video · coming soon</p>') + '</li>';
     }).join('');
     var trans = x.s.map(function (r, i) {
