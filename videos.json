@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-18 22:00 KST",
+ "updated": "2026-12-19 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -803,6 +803,13 @@
    "letters": [
     "ㅁ"
    ]
+  },
+  "auto_113": {
+   "en": "there is / there isn’t",
+   "ko": "장소에 ~이/가 있어요 / 없어요",
+   "letters": [
+    "ㅈ"
+   ]
   }
  },
  "pattern_order": [
@@ -917,7 +924,8 @@
   "auto_109",
   "auto_110",
   "auto_111",
-  "auto_112"
+  "auto_112",
+  "auto_113"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -6402,6 +6410,38 @@
    "pattern_en": "still / these days",
    "pattern_ko": "요즘에도 / 요즘에는",
    "added": "2026-12-18"
+  },
+  {
+   "id": "RhpKtcqKee0",
+   "url": "https://youtu.be/RhpKtcqKee0",
+   "title": "커피숍에 뭐 하러 갔어요?",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "커피숍에 뭐 하러 갔어요?",
+    "집 근처에 팀 홀튼이 3개 있어요.",
+    "그런데 안타깝게도 집 근처에 공원이 없어요.",
+    "커피숍에 뭐 하러 갔어요? 혼자 시간을 보내러 갔어요.",
+    "그 방에서 버스 정류장이 보여요? 네. 이 방에서 버스 정류장이 보여요.",
+    "저 버스 정류장에는 우리 회사에 가는 버스가 없어요."
+   ],
+   "en": [
+    "There are three Tim Hortons locations near my home.",
+    "But unfortunately, there’s no park near my home.",
+    "What did you go to the coffee shop to do? I went to spend time alone.",
+    "Why did you go to the coffee shop? To spend some time by myself.",
+    "Can you see the bus stop from that room? Yes, I can see the bus stop from this room.",
+    "At that bus stop, there’s no bus that goes to our office.",
+    "You can’t catch a bus to our office from that stop."
+   ],
+   "patterns": [
+    "auto_113"
+   ],
+   "pattern": "auto_113",
+   "pattern_en": "there is / there isn’t",
+   "pattern_ko": "장소에 ~이/가 있어요 / 없어요",
+   "added": "2026-12-19"
   },
   {
    "id": "tPYKTtj2vcM",
