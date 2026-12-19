@@ -682,6 +682,10 @@ a.letter-btn:hover { border-color: var(--text-soft); }
 .story-text h3.story-ch:first-child { margin-top: .4rem; }
 
 /* note above the Story Videos tabs */
-.story-note { margin: 4px 0 8px; font-size: 0.78rem; line-height: 1.4; color: var(--text-mute); }
-.story-note p { margin: 0 0 2px; }
-.story-note [lang="ko"] { word-break: keep-all; }
+.story-note { margin: 10px 0 12px; padding: 12px 14px; border-radius: 14px; background: var(--panel); border: 2px solid var(--panel-hi); line-height: 1.35; color: var(--text); }
+.story-note p { margin: 0; font-size: 18px; color: var(--text-soft); }
+.story-note .story-note-main { margin-bottom: 4px; font-size: 20px; font-weight: 800; color: var(--text); }
+@media (max-width: 480px) {
+  .story-note p { font-size: 16px; }
+  .story-note .story-note-main { font-size: 18px; }
+}

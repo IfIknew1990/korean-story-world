@@ -542,8 +542,8 @@
   }
 
   // short note above the Story Videos tabs (new channel, first story)
-  var STORY_NOTE = '<div class="story-note"><p>New channel, first story! If you enjoy it, please let it play all the way through. YouTube shows a new channel to other learners based on watch time, so every minute helps. Thank you! 🙏</p>' +
-    '<p lang="ko">새 채널의 첫 이야기예요. 재미있게 보셨다면 끝까지 틀어 두세요. 새 채널은 시청 시간을 보고 다른 학습자에게 보여 주기 때문에, 한 분 한 분이 큰 도움이 돼요. 고마워요!</p></div>';
+  var STORY_NOTE = '<div class="story-note"><p class="story-note-main">Please watch this one all the way through 🙏</p>' +
+    '<p>New channel: the longer you watch, the more learners YouTube shows it to.</p></div>';
 
   function viewVideos(section, tabSlug, sub, sub2) {
     var tab = pickTab(section, tabSlug);
