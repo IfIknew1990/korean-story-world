@@ -209,6 +209,7 @@
       var d = /drive\.google|docs\.google/.test(e.audio) ? driveId(e.audio) : null;
       if (d) ep.audio = { kind: 'drive', id: d };
       else if (y) ep.audio = { kind: 'youtube', id: y, start: e.start != null && e.start !== '' ? seconds(e.start) : startFromUrl(e.audio) };
+      else if (/^[a-z0-9_-]+\.mp3$/i.test(e.audio)) ep.audio = { kind: 'file', path: e.audio };
       else problems.push(where + ': audio link not recognised (use a Google Drive or YouTube link).');
     }
     if (!books[name]) { books[name] = { name: name, level: level, episodes: [] }; bookOrder.push(name); }
@@ -400,7 +401,7 @@
     bookOrder.forEach(function (n) {
       var b = books[n];
       b.episodes.forEach(function (ep) {
-        var x = (window.READING || {})[b.name + ' ' + ep.num];
+    var x = (window.NARA_READING || {})[b.name + ' ' + ep.num] || (window.READING || {})[b.name + ' ' + ep.num];
         var hit = [b.name, ep.title, ep.en].some(has), snip = '';
         if (x) {
           (x.s || []).some(function (r) {
@@ -643,6 +644,7 @@
   }
 
   function audioPlayer(a) {
+    if (a.kind === 'file') return '<audio controls preload="metadata" style="width:100%" src="' + a.path + '">Your browser does not support audio playback.</audio>';
     if (a.kind === 'drive') {
       return '<iframe class="drive" src="https://drive.google.com/file/d/' + a.id + '/preview" title="Story audio" allow="autoplay" loading="lazy"></iframe>';
     }
@@ -666,7 +668,7 @@
       rs.onload = render;
       document.head.appendChild(rs);
     }
-    var extra = (window.READING || {})[b.name + ' ' + ep.num] || null;
+    var extra = (window.NARA_READING || {})[b.name + ' ' + ep.num] || (window.READING || {})[b.name + ' ' + ep.num] || null;
     var mark = sentenceMarker(extra);
     var fig = function (n, cls) {
       return ep.images[n] ? '<figure class="story-figure ' + cls + '"><img src="' + imgSrc(ep.images[n]) + '" alt="Illustration ' + (n + 1) + '"></figure>' : '';
