@@ -10,7 +10,7 @@ EPISODES.unshift({
     "nara-rice-cakes.png"
   ],
   "audio": "nara-rice-cakes.mp3",
-  "text": "\n나라가 방금 잠이 들었어요.\n\n시어머니한테서 전화가 왔어요.\n\n시어머니: 나라 지금 뭐 해? 자?\n\n티나: 네, 방금 잠들었어요.\n\n딩동! 누가 벨을 눌렀어요.\n\n그런데 벨소리에 나라가 깨서 울기 시작했어요.\n\n티나: 잠시만요, 어머님. 누가 온 것 같아요.\n\n티나가 급하게 전화를 끊고, 나라를 안고 현관문으로 갔어요.\n\n2401호에 새로 이사 온 아주머니가 떡을 가지고 왔어요.\n\n아주머니: 안녕하세요. 옆집에 이사 온 사람인데요, 떡 좀 드시라고 가져왔어요.\n\n티나: 감사합니다. 지난주에 이사 오셨죠?\n\n아주머니: 네, 이사 온 지 딱 일주일 됐어요.\n\n아주머니: 아이고, 아기가 너무 예쁘네. 아기가 몇 개월 됐어요?\n\n티나: 18개월 됐어요.\n\n아주머니: 아이고, 내가 아기를 깨웠나 보네.\n\n아주머니: 연말 잘 보내시고 내년에 봐요! 새해 복 많이 받으세요!\n\n티나: 네, 떡 잘 먹을게요. 새해 복 많이 받으세요.\n\n티나가 떡을 식탁 위에 놓고 다시 어머님한테 전화를 했어요.\n\n티나: 죄송해요, 어머님. 옆집에서 이사떡을 가지고 와서요.\n"
+  "text": "\n나라가 방금 잠이 들었어요.\n\n시어머니한테서 전화가 왔어요.\n\n시어머니: 나라 지금 뭐 해? 자?\n\n티나: 네, 방금 잠들었어요.\n\n딩동! 누가 벨을 눌렀어요.\n\n그런데 벨소리에 나라가 깨서 울기 시작했어요.\n\n티나: 잠시만요, 어머님. 누가 온 것 같아요.\n\n티나가 급하게 전화를 끊고, 나라를 안고 현관문으로 갔어요.\n\n2401호에 새로 이사 온 아주머니가 떡을 가지고 왔어요.\n\n아주머니: 안녕하세요. 옆집에 이사 온 사람인데요, 떡 좀 드시라고 가져왔어요.\n\n티나: 감사합니다. 지난주에 이사 오셨죠?\n\n아주머니: 네, 이사 온 지 딱 일주일 됐어요. 아이고, 아기가 너무 예쁘네. 아기가 몇 개월 됐어요?\n\n티나: 18개월 됐어요.\n\n나라가 그 아주머니를 보고 더 크게 울기 시작했어요.\n\n아주머니: 아이고, 내가 아기를 깨웠나 보네. 연말 잘 보내시고 내년에 봐요! 새해 복 많이 받으세요!\n\n티나: 네, 떡 잘 먹을게요. 새해 복 많이 받으세요.\n\n티나가 떡을 식탁 위에 놓고 다시 어머님한테 전화를 했어요.\n\n티나: 죄송해요, 어머님. 옆집에서 이사떡을 가지고 와서요.\n"
 });
 var NARA_READING = {
   "나라와 이사떡 1": {
@@ -64,27 +64,22 @@ var NARA_READING = {
         "Thank you. You moved in last week, right?"
       ],
       [
-        "아주머니: 네, 이사 온 지 딱 일주일 됐어요.",
-        "Yes, it's been exactly one week since I moved in."
-      ],
-      [
-        "아주머니: 아이고, 아기가 너무 예쁘네. 아기가 몇 개월 됐어요?",
-        "Oh my, your baby is so cute. How old is she?",
-        "Oh my, your baby is so pretty. How many months old is your baby?"
+        "아주머니: 네, 이사 온 지 딱 일주일 됐어요. 아이고, 아기가 너무 예쁘네. 아기가 몇 개월 됐어요?",
+        "Yes, it's been exactly one week since I moved in. Oh my, your baby is so cute. How old is she?",
+        "Yes, it's been exactly one week since I moved in. Oh my, your baby is so pretty. How many months old is your baby?"
       ],
       [
         "티나: 18개월 됐어요.",
         "She's 18 months old."
       ],
       [
-        "아주머니: 아이고, 내가 아기를 깨웠나 보네.",
-        "Oh no, I must have woken her up.",
-        "Oh my, it looks like I woke the baby up."
+        "나라가 그 아주머니를 보고 더 크게 울기 시작했어요.",
+        "Nara saw the lady and started crying even harder."
       ],
       [
-        "아주머니: 연말 잘 보내시고 내년에 봐요! 새해 복 많이 받으세요!",
-        "Enjoy the rest of the year, and I'll see you next year! Happy New Year!",
-        "Have a good end of the year, and I'll see you next year! Receive lots of blessings in the new year!"
+        "아주머니: 아이고, 내가 아기를 깨웠나 보네. 연말 잘 보내시고 내년에 봐요! 새해 복 많이 받으세요!",
+        "Oh no, I must have woken her up. Enjoy the rest of the year, and I'll see you next year! Happy New Year!",
+        "Oh my, it looks like I woke the baby up. Have a good end of the year, and I'll see you next year! Receive lots of blessings in the new year!"
       ],
       [
         "티나: 네, 떡 잘 먹을게요. 새해 복 많이 받으세요.",
