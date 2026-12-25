@@ -36721,9 +36721,9 @@ var READING = {
 "Since it could be that I'm needlessly jumping to conclusions alone, I didn't want to give meaning one by one even to things that happened before."
 ],
 [
-"근데 친구랑 얘기하다 보니까 좀 찔리는 게 있긴 하더라.",
-"But as I kept talking with my friend, a few things did start to bother me.",
-"But as I kept talking with my friend, there was something that pricked (me) a bit, I found."
+"근데 친구랑 얘기하다 보니까 좀 걸리는 게 있긴 하더라.",
+"But as I kept talking with my friend, a few things did start to nag at me.",
+"But as I kept talking with my friend, there was something that caught (on my mind) a bit, I found."
 ],
 [
 "내가 그 사람을 너무 믿는 바람에 이상한 행동을 했어도 그냥 넘어갔을 수도 있겠다는 생각이 들었어.",
