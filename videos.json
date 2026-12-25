@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-19 22:00 KST",
+ "updated": "2026-12-25 22:00 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -4088,21 +4088,18 @@
    "added": null
   },
   {
-   "id": "2qX2iZCCe1M",
-   "url": "https://youtu.be/2qX2iZCCe1M",
-   "title": "민수가 오늘 아침을 조금밖에 안 먹었어요",
+   "id": "XlV9SaarDqI",
+   "url": "https://youtu.be/XlV9SaarDqI",
+   "title": "민수가 오늘 아침을 조금밖에 안 먹었어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 오늘 아침을 조금밖에 안 먹었어요",
+    "민수가 오늘 아침을 조금밖에 안 먹었어요 (/2)",
+    "민수가 오늘 아침을 조금밖에 안 먹었어요.",
     "아침을 조금밖에 안 먹어서 점심 때 배가 고팠어요.",
     "점심시간에 제리하고 같이 학교 앞에 있는 카레집에 갔어요.",
-    "그 식당에는 메뉴가 카레밖에 없어요.",
-    "그리고 음료수가 콜라밖에 없어요.",
-    "\"사장님, 제로콜라 있어요?\" \"죄송해요. 보통 콜라밖에 없어요.\"",
-    "카레라이스가 나왔어요. 그래서 한 입 먹었어요. 너무 매웠어요.",
-    "\"너 수학 숙제 다 했어?\" \"아니, 조금밖에 못 했어.\""
+    "그 식당에는 메뉴가 카레밖에 없어요."
    ],
    "en": [
     "Minsu today ate only a little breakfast.",
@@ -4139,21 +4136,63 @@
    "added": null
   },
   {
-   "id": "8JIhoPqQo_g",
-   "url": "https://youtu.be/8JIhoPqQo_g",
-   "title": "토니가 직업이 의사예요",
+   "id": "FPVQ7IgeTIo",
+   "url": "https://youtu.be/FPVQ7IgeTIo",
+   "title": "민수가 오늘 아침을 조금밖에 안 먹었어요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "토니가 직업이 의사예요",
+    "민수가 오늘 아침을 조금밖에 안 먹었어요 (/2)",
+    "그리고 음료수가 콜라밖에 없어요.",
+    "\"사장님, 제로콜라 있어요?\" \"죄송해요. 보통 콜라밖에 없어요.\"",
+    "카레라이스가 나왔어요. 그래서 한 입 먹었어요. 너무 매웠어요.",
+    "\"너 수학 숙제 다 했어?\" \"아니, 조금밖에 못 했어.\""
+   ],
+   "en": [
+    "Minsu today ate only a little breakfast.",
+    "Minsu only ate a little breakfast this morning.",
+    "Because he ate only a little breakfast, at lunchtime his stomach was hungry.",
+    "Since he'd only eaten a little breakfast, he was hungry by lunchtime.",
+    "At lunchtime, together with Jerry, he went to the curry restaurant that is in front of the school.",
+    "At lunch he went with Jerry to the curry place near the school.",
+    "At that restaurant, as for the menu, there is only curry.",
+    "That place doesn't serve anything but curry.",
+    "And as for drinks, there is only cola.",
+    "And the only drink they have is cola.",
+    "Boss, is there Zero Coke?",
+    "Excuse me, do you have Coke Zero?",
+    "Sorry. There is only regular cola.",
+    "Sorry, we've only got regular Coke.",
+    "The curry rice came out. So he ate one bite.",
+    "The curry rice arrived, and he took a bite.",
+    "It was too spicy.",
+    "It was way too spicy.",
+    "You, math homework, did you do it all? Minsu asked to Jerry.",
+    "\"Did you finish the math homework?\" Minsu asked Jerry.",
+    "No, I could only do a little.",
+    "Nah, I've only done a little of it so far."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "OxHw2JDoNhE",
+   "url": "https://youtu.be/OxHw2JDoNhE",
+   "title": "토니가 직업이 의사예요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "토니가 직업이 의사예요 (/2)",
+    "토니가 직업이 의사예요.",
     "토니가 돈이 많아요.",
     "토니가 차가 포르쉐예요.",
     "토니가 취미가 레이싱이에요.",
-    "그런데 토니가 눈이 나빠요. 그래서 (토니가) 안경을 써요.",
-    "이 커피숍이 라떼가 맛있어요.",
-    "그래서 이 커피숍이 손님이 많아요.",
-    "이 커피숍이 인테리어가 안 예뻐요. 그렇지만 (이 커피숍이) 손님이 많아요."
+    "그런데 토니가 눈이 나빠요. 그래서 (토니가) 안경을 써요."
    ],
    "en": [
     "Tony, his job is doctor.",
@@ -4183,17 +4222,91 @@
    "added": null
   },
   {
-   "id": "X8bAik9LpnE",
-   "url": "https://youtu.be/X8bAik9LpnE",
-   "title": "제리 할아버지가 담배를 끊기로 했어요",
+   "id": "hMSDFcL8cKQ",
+   "url": "https://youtu.be/hMSDFcL8cKQ",
+   "title": "토니가 직업이 의사예요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리 할아버지가 담배를 끊기로 했어요",
+    "토니가 직업이 의사예요 (/2)",
+    "이 커피숍이 라떼가 맛있어요.",
+    "그래서 이 커피숍이 손님이 많아요.",
+    "이 커피숍이 인테리어가 안 예뻐요. 그렇지만 (이 커피숍이) 손님이 많아요."
+   ],
+   "en": [
+    "Tony, his job is doctor.",
+    "Tony is a doctor.",
+    "Tony, his money is a lot.",
+    "Tony is rich.",
+    "Tony, his car is Porsche.",
+    "Tony drives a Porsche.",
+    "Tony, his hobby is racing.",
+    "Tony is into racing.",
+    "But Tony, his eyes are bad. So (Tony) wears glasses.",
+    "But Tony has bad eyesight, so he wears glasses.",
+    "This coffee shop, its latte is delicious.",
+    "This coffee shop has a great latte.",
+    "So this coffee shop, its customers are many.",
+    "So this coffee shop gets a lot of customers.",
+    "This coffee shop, its interior is not pretty. However, this coffee shop, its customers are many.",
+    "The interior of this coffee shop isn't pretty, but it's always busy."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "gZjAcxq6fkc",
+   "url": "https://youtu.be/gZjAcxq6fkc",
+   "title": "제리 할아버지가 담배를 끊기로 했어요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리 할아버지가 담배를 끊기로 했어요 (/2)",
     "제리 할아버지가 담배를 많이 피워요.",
     "그런데 기침을 많이 해서 담배를 끊기로 했어요.",
-    "담배 대신에 커피를 마시기 시작했어요.",
+    "담배 대신에 커피를 마시기 시작했어요."
+   ],
+   "en": [
+    "Jerry's grandfather smokes cigarettes a lot.",
+    "Jerry's grandfather smokes a lot.",
+    "But because (he) coughs a lot, (he) decided to quit cigarettes.",
+    "But he was coughing so much that he decided to quit smoking.",
+    "Instead of cigarettes, (he) started to drink coffee.",
+    "He started drinking coffee instead.",
+    "But because (he) drank coffee too much, at night sleep didn't come.",
+    "But he drank so much coffee that he couldn't sleep at night.",
+    "So (he) decided to quit coffee too.",
+    "So he decided to give up coffee too.",
+    "Instead of coffee, (he) decided to eat fruit.",
+    "He decided to eat fruit instead of coffee.",
+    "But grandfather keeps forgetting the buying of fruit.",
+    "But he keeps forgetting to buy fruit."
+   ],
+   "patterns": [
+    "past",
+    "giro",
+    "gi_sijak",
+    "daesine"
+   ],
+   "pattern": "past",
+   "pattern_en": "past tense (did)",
+   "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "2-1Dyagoneg",
+   "url": "https://youtu.be/2-1Dyagoneg",
+   "title": "제리 할아버지가 담배를 끊기로 했어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리 할아버지가 담배를 끊기로 했어요 (/2)",
     "그런데 커피를 너무 많이 마셔서 밤에 잠이 안 왔어요.",
     "그래서 커피도 끊기로 했어요.",
     "커피 대신에 과일을 먹기로 했어요.",
@@ -4217,9 +4330,7 @@
    ],
    "patterns": [
     "past",
-    "giro",
-    "gi_sijak",
-    "daesine"
+    "giro"
    ],
    "pattern": "past",
    "pattern_en": "past tense (did)",
@@ -6442,6 +6553,34 @@
    "pattern_en": "there is / there isn’t",
    "pattern_ko": "장소에 ~이/가 있어요 / 없어요",
    "added": "2026-12-19"
+  },
+  {
+   "id": "UKn1QfgdlsY",
+   "url": "https://youtu.be/UKn1QfgdlsY",
+   "title": "S023 new 제리가 강아지를 사러 갔어요 (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 강아지를 사러 갔어요 (/3)",
+    "민지가 지금 펫샵에 강아지를 사러 가고 있어요.",
+    "진수가 지금 맥도날드에 점심을 먹으러 가고 있어요."
+   ],
+   "en": [
+    "Jerry went to buy a puppy.",
+    "Jerry went to the BTS concert (venue) to buy a puppy.",
+    "But there were no puppies at the concert venue.",
+    "So Jerry was very disappointed.",
+    "Minsu went to his friend's house to study on Sunday.",
+    "Yunseo is going to go study tomorrow.",
+    "Minji is going to the pet shop now to buy a puppy.",
+    "Jinsu is going to McDonald's now to eat lunch."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": "2026-12-25"
   },
   {
    "id": "tPYKTtj2vcM",

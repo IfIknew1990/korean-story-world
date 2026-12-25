@@ -214,6 +214,7 @@ var VIDEOS = [
     { title: "전에는 수업을 들었는데, 이제는 혼자 해요.", youtube: "https://youtu.be/NflTiZxgzuc", date: "2026-12-18" },
     { title: "제리가 요즘에도 아버지랑 일해요?", youtube: "https://youtu.be/4AqhmEnFDig", date: "2026-12-18" },
     { title: "커피숍에 뭐 하러 갔어요?", youtube: "https://youtu.be/RhpKtcqKee0", date: "2026-12-19" },
+    { title: "S023 new 제리가 강아지를 사러 갔어요 (Part 3/3)", youtube: "https://youtu.be/UKn1QfgdlsY", date: "2026-12-25" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
