@@ -37019,7 +37019,7 @@ var READING = {
 ],
 [
 "걸리다",
-"to bother, weigh on one\'s mind"
+"to bother, weigh on one's mind"
 ],
 [
 "손절하다",
