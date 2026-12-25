@@ -36605,9 +36605,9 @@ var READING = {
 "At first I thought maybe I understood something wrong, but the more I heard, the more absurd it was."
 ],
 [
-"아니, 아무리 나이가 찼다고 해도 그렇지.",
-"I mean, even if he was at the age to get married, come on.",
-"No, no matter how much his age had filled up, still (that's not right)."
+"아니, 아무리 나이가 차서 결혼한다고 해도 그렇지.",
+"I mean, even if he was getting married just because he'd reached that age, come on.",
+"No, even if (he) says (he's) getting married because his age had filled up, still (that's not right)."
 ],
 [
 "결혼할 사람까지 있는 사람이 고등학생한테 그런 말을 하는 게 맞아?",
