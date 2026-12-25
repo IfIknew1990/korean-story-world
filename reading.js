@@ -37018,8 +37018,8 @@ var READING = {
 "to confront, argue"
 ],
 [
-"찔리다",
-"to feel uneasy, guilty"
+"걸리다",
+"to bother, weigh on one\'s mind"
 ],
 [
 "손절하다",
