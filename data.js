@@ -280,6 +280,7 @@ var VIDEOS = [
     { title: "골목 국밥집 (The Alley Gukbap Place) 1 | 거기 보기보다 맛있더라고 (Part 2/2)", youtube: "https://youtu.be/pPwzNgQ-Nrg", full: "https://youtu.be/CECZnSE7H6U", date: "2026-11-15" },
     { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고 (Part 1/2)", youtube: "https://youtu.be/JlHzzNUCADI", full: "https://youtu.be/m5TNCI5RXsI", date: "2026-11-16" },
     { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고 (Part 2/2)", youtube: "https://youtu.be/3QlQ7xNaqkk", full: "https://youtu.be/m5TNCI5RXsI", date: "2026-11-16" },
+    { title: "서울대 출신이고 수학을 잘 가르친다고 해서 인성까지 좋은 건 아닌데 말이야", youtube: "https://youtu.be/9LbVN7vp4A8", date: "2026-12-25" },
   ]},
   { section: "shadowing", playlist: "Beginner Korean Shadowing | Series 1", ko: "시리즈 1", videos: [
     { title: "Beginner Korean Shadowing | Where Is Jerry? | S0001", youtube: "https://youtu.be/zUzSxWer1bw", date: "2026-10-20" },

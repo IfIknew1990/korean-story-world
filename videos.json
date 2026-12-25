@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-25 22:00 KST",
+ "updated": "2026-12-25 23:05 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -810,6 +810,13 @@
    "letters": [
     "ㅈ"
    ]
+  },
+  "auto_115": {
+   "en": "just because ~ doesn't mean ~",
+   "ko": "-다고 해서 -는 건 아니다",
+   "letters": [
+    "ㄷ"
+   ]
   }
  },
  "pattern_order": [
@@ -925,7 +932,8 @@
   "auto_110",
   "auto_111",
   "auto_112",
-  "auto_113"
+  "auto_113",
+  "auto_115"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -9013,6 +9021,41 @@
    "pattern_en": "I said let's…, and you said…?",
    "pattern_ko": "-자니까 …다며?",
    "added": "2026-11-16"
+  },
+  {
+   "id": "9LbVN7vp4A8",
+   "url": "https://youtu.be/9LbVN7vp4A8",
+   "title": "서울대 출신이고 수학을 잘 가르친다고 해서 인성까지 좋은 건 아닌데 말이야",
+   "section": "Shadowing",
+   "tab": "Intermediate",
+   "playlist": "Korean Shadowing | Intermediate",
+   "sentences": [
+    "서울대 출신이고 수학을 잘 가르친다고 해서 인성까지 좋은 건 아닌데 말이야",
+    "근데 호감이 있다고 해서 진짜 사귀고 싶었던 건 아니야. 그냥 선생님으로서 멋있다고 생각했던 거지.",
+    "지금 못한다고 해서 너무 걱정하지 마. 계속 하다 보면 늘어. 지금 못한다고 너무 걱정하지 마.",
+    "그 사람이 나한테 잘해줬다고 해서 그런 행동까지 봐줄 수 있는 건 아니니까.",
+    "생각해 보면 이상한 선생님 한 명 만났다고 해서 모든 선생님이 이상한 건 아니잖아."
+   ],
+   "en": [
+    "But just because I had feelings for him doesn't mean I really wanted to date him. I just thought he was cool as a teacher.",
+    "But having a crush on him didn't mean I actually wanted to date him. I just thought he was cool as a teacher.",
+    "Just because you can't do it now, don't worry too much. If you keep doing it, you'll get better. Don't worry too much that you can't do it now.",
+    "Don't stress just because you can't do it yet. Keep at it and you'll improve. (The last sentence is the same idea without 해서.)",
+    "Because just because he was nice to me doesn't mean I can let even that kind of behavior slide.",
+    "He may have been good to me, but that doesn't mean I could overlook that kind of behavior.",
+    "If you think about it, just because I met one weird teacher doesn't mean all teachers are weird, right?",
+    "When you think about it, meeting one weird teacher doesn't make every teacher weird.",
+    "Just because he's from Seoul National University and teaches math well doesn't mean his character is good too, you know.",
+    "Going to a top university and teaching math well doesn't make someone a good person, you know.",
+    "LEVEL: intermediate"
+   ],
+   "patterns": [
+    "auto_115"
+   ],
+   "pattern": "auto_115",
+   "pattern_en": "just because ~ doesn't mean ~",
+   "pattern_ko": "-다고 해서 -는 건 아니다",
+   "added": "2026-12-25"
   },
   {
    "id": "zUzSxWer1bw",
