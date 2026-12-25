@@ -8116,7 +8116,7 @@ A: 처음 시작 부분은 ‘이게 공포영화라고?’ 싶을 정도로 약
     en: "Teaching Math Well Doesn't Make Him a Good Person",
     date: "2026-12-15",
     images: ["math-ssam-1.jpg", "math-ssam-2.jpg", "math-ssam-3.jpg", "math-ssam-4.jpg", "math-ssam-5.jpg", "math-ssam-6.jpg", "math-ssam-7.jpg", "math-ssam-8.jpg"],
-    audioSoon: true,
+    audio: "https://drive.google.com/file/d/18--72m6TxVIUyxuaEm6QLLT6sREioA83/view?usp=drivesdk",   // 2026-12-25 전체음성 7:10판(다시 녹음 두 곳) → 드라이브 I2 (모노 96k 사본)
     target: {
       title: "-다고 해서 -는 건 아니다",
       banmal: "-다고 해서 -는 건 아니야",
