@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-25 23:05 KST",
+ "updated": "2026-12-25 23:28 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -817,6 +817,13 @@
    "letters": [
     "ㄷ"
    ]
+  },
+  "auto_116": {
+   "en": "because ~, with a bad result",
+   "ko": "-다 보니까 (as I kept ~ing) / -는 바람에",
+   "letters": [
+    "ㄷ"
+   ]
   }
  },
  "pattern_order": [
@@ -933,7 +940,8 @@
   "auto_111",
   "auto_112",
   "auto_113",
-  "auto_115"
+  "auto_115",
+  "auto_116"
  ],
  "pattern_tabs": [],
  "videos": [
@@ -9055,6 +9063,41 @@
    "pattern": "auto_115",
    "pattern_en": "just because ~ doesn't mean ~",
    "pattern_ko": "-다고 해서 -는 건 아니다",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mbSuRXc_Mnc",
+   "url": "https://youtu.be/mbSuRXc_Mnc",
+   "title": "처음에는 그냥 존경하는 마음이었는데, 자꾸 보다 보니까 은근히 호감도 생기더라고",
+   "section": "Shadowing",
+   "tab": "Intermediate",
+   "playlist": "Korean Shadowing | Intermediate",
+   "sentences": [
+    "처음에는 그냥 존경하는 마음이었는데, 자꾸 보다 보니까 은근히 호감도 생기더라고",
+    "그러다 보니까 나도 점점 자신감이 생기더라.",
+    "근데 친구랑 얘기하다 보니까 좀 걸리는 게 있긴 하더라.",
+    "내가 그 사람을 너무 믿는 바람에 이상한 행동을 했어도 그냥 넘어갔을 수도 있겠다는 생각이 들었어.",
+    "근데 학원을 갑자기 그만둔 바람에 수학 공부가 좀 애매해졌어."
+   ],
+   "en": [
+    "At first it was just a feeling of respect, but as I kept seeing him, I found I was quietly starting to like him too.",
+    "At first I just respected him, but the more I saw him, the more I kind of started to like him.",
+    "As that kept happening, I found I was gradually getting confidence too.",
+    "Because of that, I slowly started to feel more confident.",
+    "But as I kept talking with my friend, there was something that bothered me a bit.",
+    "But while talking it over with my friend, something started to bother me.",
+    "I thought that because I trusted him too much, I might have just let it go even if he did something strange.",
+    "It hit me that I trusted him so much I might have overlooked his weird behavior.",
+    "But because I suddenly quit the academy, my math studying became a bit up in the air.",
+    "But since I quit the academy so suddenly, my math studies were kind of left hanging.",
+    "LEVEL: intermediate"
+   ],
+   "patterns": [
+    "auto_116"
+   ],
+   "pattern": "auto_116",
+   "pattern_en": "because ~, with a bad result",
+   "pattern_ko": "-다 보니까 (as I kept ~ing) / -는 바람에",
    "added": "2026-12-25"
   },
   {
