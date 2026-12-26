@@ -282,6 +282,7 @@ var VIDEOS = [
     { title: "골목 국밥집 (The Alley Gukbap Place) 2 | 은근히 괜찮더라고 (Part 2/2)", youtube: "https://youtu.be/3QlQ7xNaqkk", full: "https://youtu.be/m5TNCI5RXsI", date: "2026-11-16" },
     { title: "서울대 출신이고 수학을 잘 가르친다고 해서 인성까지 좋은 건 아닌데 말이야", youtube: "https://youtu.be/9LbVN7vp4A8", date: "2026-12-25" },
     { title: "처음에는 그냥 존경하는 마음이었는데, 자꾸 보다 보니까 은근히 호감도 생기더라고", youtube: "https://youtu.be/mbSuRXc_Mnc", date: "2026-12-25" },
+    { title: "내가 평생 크레이프만 먹고 살 수 있을 정도로 크레이프를 좋아해", youtube: "https://youtu.be/xY0KYSY8Ey4", date: "2026-12-26" },
   ]},
   { section: "shadowing", playlist: "Beginner Korean Shadowing | Series 1", ko: "시리즈 1", videos: [
     { title: "Beginner Korean Shadowing | Where Is Jerry? | S0001", youtube: "https://youtu.be/zUzSxWer1bw", date: "2026-10-20" },
