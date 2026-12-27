@@ -66,6 +66,7 @@ var VIDEOS = [
   // 새 공개 채널(Korean Teacher Hanssaem) 영상: 주오가 직접 시킨 예외(2026-12-20). 자동으로 늘리지 않아요.
   { section: "story", playlist: "Korean Teacher Hanssaem | Beginner 2", ko: "초급 2", videos: [
     { title: "At a Korean Convenience Store 🏪", youtube: "https://youtu.be/1DX9COCaIKE", date: "2026-12-20" },
+    { title: "A Part-Time Job at a Café ☕", youtube: "https://youtu.be/ZZMtiLStQIY", date: "2026-12-27" },
   ]},
 
   // ==================== Shadowing ====================
