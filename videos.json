@@ -1,6 +1,6 @@
 {
  "about": "K-Storyteller Library video list (public/unlisted videos shown on this site). Auto-made daily.",
- "updated": "2026-12-26 23:32 KST",
+ "updated": "2026-12-28 00:42 KST",
  "patterns": {
   "itda_loc": {
    "en": "to be somewhere / at a place",
@@ -811,6 +811,13 @@
     "ㅈ"
    ]
   },
+  "auto_114": {
+   "en": "I think / probably",
+   "ko": "-(으)ㄹ 것 같아",
+   "letters": [
+    "ㄹ"
+   ]
+  },
   "auto_115": {
    "en": "just because ~ doesn't mean ~",
    "ko": "-다고 해서 -는 건 아니다",
@@ -964,6 +971,7 @@
   "auto_111",
   "auto_112",
   "auto_113",
+  "auto_114",
   "auto_115",
   "auto_116",
   "auto_117",
@@ -3351,20 +3359,79 @@
    "added": null
   },
   {
-   "id": "uRtQ0Xvehog",
-   "url": "https://youtu.be/uRtQ0Xvehog",
-   "title": "벌칙이 손목을 때리는 거 였어",
+   "id": "dLfdER4Ci78",
+   "url": "https://youtu.be/dLfdER4Ci78",
+   "title": "벌칙이 손목을 때리는 거 였어 (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "벌칙이 손목을 때리는 거 였어",
+    "벌칙이 손목을 때리는 거 였어 (/3)",
     "어제 제리하고 게임을 했거든.",
     "첫 번째 게임 벌칙이 손목을 한 대 때리는 거였어.",
-    "처음에 내가 이겨서 벌칙으로 제리 손목을 살살 한 대 때렸어.",
+    "처음에 내가 이겨서 벌칙으로 제리 손목을 살살 한 대 때렸어."
+   ],
+   "en": [
+    "Yesterday I played a game with Jerry.",
+    "The first game's penalty was to hit the wrist one time.",
+    "I won first, so I gave Jerry a light tap on the wrist as the penalty.",
+    "Next Jerry won, but the penalty was to hit the forehead one time.",
+    "But he hit me hard.",
+    "I mean, I hit him gently, but that guy hit me hard.",
+    "I waited until I won in order to take revenge on him.",
+    "Finally I won, but this time the penalty was to hit the cheek.",
+    "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
+   ],
+   "patterns": [
+    "geodeun",
+    "neun_geoya"
+   ],
+   "pattern": "geodeun",
+   "pattern_en": "you see, ... (giving a reason or background)",
+   "pattern_ko": "-거든(요)",
+   "added": null
+  },
+  {
+   "id": "ohWY36RqaLc",
+   "url": "https://youtu.be/ohWY36RqaLc",
+   "title": "벌칙이 손목을 때리는 거 였어 (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "벌칙이 손목을 때리는 거 였어 (/3)",
     "그다음에는 제리가 이겼는데, 벌칙이 이마를 한 대 때리는 거였어.",
     "근데 걔는 세게 때리더라고.",
-    "아니, 나는 살살 때렸는데 그 자식은 세게 때리는 거야.",
+    "아니, 나는 살살 때렸는데 그 자식은 세게 때리는 거야."
+   ],
+   "en": [
+    "Yesterday I played a game with Jerry.",
+    "The first game's penalty was to hit the wrist one time.",
+    "I won first, so I gave Jerry a light tap on the wrist as the penalty.",
+    "Next Jerry won, but the penalty was to hit the forehead one time.",
+    "But he hit me hard.",
+    "I mean, I hit him gently, but that guy hit me hard.",
+    "I waited until I won in order to take revenge on him.",
+    "Finally I won, but this time the penalty was to hit the cheek.",
+    "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
+   ],
+   "patterns": [
+    "deora"
+   ],
+   "pattern": "deora",
+   "pattern_en": "I noticed / it turned out (telling what I saw)",
+   "pattern_ko": "-더라고(요)",
+   "added": null
+  },
+  {
+   "id": "ngPb-fhCbQ0",
+   "url": "https://youtu.be/ngPb-fhCbQ0",
+   "title": "벌칙이 손목을 때리는 거 였어 (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "벌칙이 손목을 때리는 거 였어 (/3)",
     "복수하려고 내가 이길 때까지 기다렸어.",
     "마침내 내가 이겼는데 이번에는 벌칙이 뺨을 때리는 거였어.",
     "그래서 제리 뺨을 진짜 세게 때렸어. 엄청 아파하더라고."
@@ -3380,10 +3447,72 @@
     "Finally I won, but this time the penalty was to hit the cheek.",
     "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
    ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "af7Br7K_2aY",
+   "url": "https://youtu.be/af7Br7K_2aY",
+   "title": "벌칙이 손목을 때리는 거 였어요 (Part 1/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "벌칙이 손목을 때리는 거 였어요 (/3)",
+    "어제 제리하고 게임을 했거든요.",
+    "첫 번째 게임은 벌칙이 손목을 한 대 때리는 거였어요.",
+    "처음에 제가 이겨서 벌칙으로 제리 손목을 살살 한 대 때렸어요."
+   ],
+   "en": [
+    "Yesterday I played a game with Jerry.",
+    "The first game's penalty was to hit the wrist one time.",
+    "I won first, so I gave Jerry a light tap on the wrist as the penalty.",
+    "Next Jerry won, but the penalty was to hit the forehead one time.",
+    "But he hit me hard.",
+    "I mean, I hit him gently, but that guy hit me hard.",
+    "I waited until I won in order to take revenge on him.",
+    "Finally I won, but this time the penalty was to hit the cheek.",
+    "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
+   ],
    "patterns": [
-    "deora",
+    "past",
     "geodeun",
     "neun_geoya"
+   ],
+   "pattern": "past",
+   "pattern_en": "past tense (did)",
+   "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "sF1LR_4dgbw",
+   "url": "https://youtu.be/sF1LR_4dgbw",
+   "title": "벌칙이 손목을 때리는 거 였어요 (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "벌칙이 손목을 때리는 거 였어요 (/3)",
+    "그다음에는 제리가 이겼는데, 벌칙이 이마를 한 대 때리는 거였어요.",
+    "근데 걔는 세게 때리더라고요.",
+    "아니, 저는 살살 때렸는데 걔는 세게 때리는 거예요."
+   ],
+   "en": [
+    "Yesterday I played a game with Jerry.",
+    "The first game's penalty was to hit the wrist one time.",
+    "I won first, so I gave Jerry a light tap on the wrist as the penalty.",
+    "Next Jerry won, but the penalty was to hit the forehead one time.",
+    "But he hit me hard.",
+    "I mean, I hit him gently, but that guy hit me hard.",
+    "I waited until I won in order to take revenge on him.",
+    "Finally I won, but this time the penalty was to hit the cheek.",
+    "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
+   ],
+   "patterns": [
+    "deora"
    ],
    "pattern": "deora",
    "pattern_en": "I noticed / it turned out (telling what I saw)",
@@ -3391,20 +3520,14 @@
    "added": null
   },
   {
-   "id": "zDV5zTmAKBA",
-   "url": "https://youtu.be/zDV5zTmAKBA",
-   "title": "벌칙이 손목을 때리는 거 였어요",
+   "id": "iKiMIzUc2hE",
+   "url": "https://youtu.be/iKiMIzUc2hE",
+   "title": "벌칙이 손목을 때리는 거 였어요 (Part 3/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "벌칙이 손목을 때리는 거 였어요",
-    "어제 제리하고 게임을 했거든요.",
-    "첫 번째 게임은 벌칙이 손목을 한 대 때리는 거였어요.",
-    "처음에 제가 이겨서 벌칙으로 제리 손목을 살살 한 대 때렸어요.",
-    "그다음에는 제리가 이겼는데, 벌칙이 이마를 한 대 때리는 거였어요.",
-    "근데 걔는 세게 때리더라고요.",
-    "아니, 저는 살살 때렸는데 걔는 세게 때리는 거예요.",
+    "벌칙이 손목을 때리는 거 였어요 (/3)",
     "복수하려고 제가 이길 때까지 기다렸어요.",
     "마침내 제가 이겼는데 이번에는 벌칙이 뺨을 때리는 거였어요.",
     "그래서 제리 뺨을 진짜 세게 때렸어요. 엄청 아파하더라고요."
@@ -3420,15 +3543,10 @@
     "Finally I won, but this time the penalty was to hit the cheek.",
     "So I slapped Jerry really hard on the cheek. He was acting like he was in so much pain."
    ],
-   "patterns": [
-    "past",
-    "deora",
-    "geodeun",
-    "neun_geoya"
-   ],
-   "pattern": "past",
-   "pattern_en": "past tense (did)",
-   "pattern_ko": "-았어요/었어요",
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -3474,19 +3592,17 @@
    "added": null
   },
   {
-   "id": "6fgBL8GjgeQ",
-   "url": "https://youtu.be/6fgBL8GjgeQ",
-   "title": "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요",
+   "id": "w2eP7BetU74",
+   "url": "https://youtu.be/w2eP7BetU74",
+   "title": "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요",
+    "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요 (/2)",
     "제리는 절대 음식을 안 남기는데 엘리스는 항상 음식을 남겨요.",
-    "그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요.",
-    "\"야, 너 왜 다 안 먹고 남겨?\" 엄마가 짜증난 목소리로 엘리스를 혼냈어요.",
-    "\"배불러요. 오빠, 내 거 먹을래?\" 콜",
-    "제리가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요."
+    "오늘 제리가 가족들이랑 (다 같이) 햄버거를 시켜(서) 먹었어요.",
+    "그런데 엘리스가 오늘도 햄버거를 다 안 먹고 남겼어요."
    ],
    "en": [
     "Jerry never leaves food behind, but Alice always leaves food.",
@@ -3510,6 +3626,38 @@
    "pattern": "rang",
    "pattern_en": "with, and",
    "pattern_ko": "-(이)랑 / -하고",
+   "added": null
+  },
+  {
+   "id": "Bn5Lc6arPOc",
+   "url": "https://youtu.be/Bn5Lc6arPOc",
+   "title": "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "오늘 제리가 가족들이랑 다 같이 햄버거를 시켜서 먹었어요 (/2)",
+    "\"야, 너 왜 다 안 먹고 남겨?\" 엄마가 짜증난 목소리로 엘리스를 혼냈어요.",
+    "\"배불러요. 오빠, 내 거 먹을래?\" 콜",
+    "제리가 자기 거 다 먹고 엘리스가 남긴 거도 먹었어요."
+   ],
+   "en": [
+    "Jerry never leaves food behind, but Alice always leaves food.",
+    "Jerry never leaves any food on his plate, but Alice always leaves some.",
+    "Today Jerry, with his family, ordered hamburgers and ate them.",
+    "Today Jerry and his whole family ordered hamburgers together.",
+    "But Alice, today too, didn't eat all the hamburger and left some.",
+    "But once again, Alice didn't finish her hamburger and left some behind.",
+    "\"Hey, why do you not eat it all and leave it?\" Mom, in an annoyed voice, scolded Alice.",
+    "\"Hey, why don't you finish your food?\" Mom scolded Alice in an irritated tone.",
+    "\"I'm full. 오빠, do you want mine?\"    Deal",
+    "Jerry ate all of his own, and also ate what Alice left.",
+    "Jerry finished his own and ate Alice's leftovers too."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -3621,21 +3769,18 @@
    "added": null
   },
   {
-   "id": "EL0FAHmog2s",
-   "url": "https://youtu.be/EL0FAHmog2s",
-   "title": "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든",
+   "id": "AZQy3P7cj8s",
+   "url": "https://youtu.be/AZQy3P7cj8s",
+   "title": "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든",
+    "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든 (/2)",
     "엄마가 쿠키를 여섯 개 만들어서 아이들한테 똑같이 나눠줬어요.",
     "쿠키를 한 사람당 두 개(씩) (나눠)줬어요.",
-    "그래서 엄마가 쿠키를 6개 만들어서 우리한테 똑같이 나눠줬어.",
-    "쿠키를 한 명당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
-    "쿠키를 사람당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
-    "쿠키를 명당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
-    "그래서 엄마한테 더 만들어 달라고 하니까 오늘은 안 된다고 했어."
+    "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든.",
+    "그래서 엄마가 쿠키를 6개 만들어서 우리한테 똑같이 나눠줬어."
    ],
    "en": [
     "Mom made six cookies and divided them equally among the children.",
@@ -3666,17 +3811,90 @@
    "added": null
   },
   {
-   "id": "RELFnmDTdO0",
-   "url": "https://youtu.be/RELFnmDTdO0",
-   "title": "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든",
+   "id": "LrBfm3ji3ks",
+   "url": "https://youtu.be/LrBfm3ji3ks",
+   "title": "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든",
+    "어제 나하고 동생들이 엄마한테 쿠키 만들어 달라고 졸랐거든 (/2)",
+    "쿠키를 한 명당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
+    "쿠키를 사람당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
+    "쿠키를 명당 두 개(씩) 줬는데 너무 적어서 더 먹고 싶었어.",
+    "그래서 엄마한테 더 만들어 달라고 하니까 오늘은 안 된다고 했어."
+   ],
+   "en": [
+    "Mom made six cookies and divided them equally among the children.",
+    "Mom made six cookies and split them evenly between the kids.",
+    "She gave out two cookies per person.",
+    "She gave everyone two cookies each.",
+    "The thing is, yesterday my younger siblings and I begged Mom to make cookies for us.",
+    "See, yesterday my little siblings and I kept nagging Mom to make us some cookies.",
+    "So Mom made six cookies and divided them equally among us.",
+    "So Mom made six cookies and split them evenly between us.",
+    "She gave two cookies per person, but it was too few, so I wanted to eat more.",
+    "She gave us two cookies each, but that was so little I wanted more.",
+    "She gave two cookies per head, but it was too few, so I wanted to eat more.",
+    "She gave us two cookies apiece, but that was so little I wanted more.",
+    "So when I asked Mom to make more, she said not today.",
+    "So I asked Mom to make more, but she said no, not today."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "9yz-8ANkN_k",
+   "url": "https://youtu.be/9yz-8ANkN_k",
+   "title": "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든 (/2)",
     "티나한테 강아지가 다섯 마리 있는데 생일이 다 똑같아요.",
     "우리 집에 강아지가 다섯 마리 있는데 생일이 다 똑같애.",
-    "어제가 생일이라서 강아지들한테 '강아지 쿠키'를 만들어 주고 싶었거든.",
+    "어제가 생일이라서 강아지들한테 '강아지 쿠키'를 만들어 주고 싶었거든."
+   ],
+   "en": [
+    "Tina has five puppies, and their birthdays are all the same.",
+    "Tina has five puppies, and they all share the same birthday.",
+    "There are five puppies at our house, and their birthdays are all the same.",
+    "We have five puppies at home, and they all have the same birthday.",
+    "Yesterday was their birthday, so I wanted to make \"puppy cookies\" for the dogs.",
+    "It was their birthday yesterday, so I wanted to make the pups some \"puppy cookies.\"",
+    "But I didn't know how to make them, so I asked Mom to help me (make them).",
+    "But I had no idea how to make them, so I asked Mom to help.",
+    "So Mom helped me make the cookies.",
+    "So Mom helped out with making the cookies.",
+    "I gave two per puppy, but they kept asking for more.",
+    "I gave each puppy two, but they were begging for more.",
+    "But I thought they shouldn't eat too much, so I didn't make any more.",
+    "But I figured too much wouldn't be good for them, so I didn't make more."
+   ],
+   "patterns": [
+    "iraseo",
+    "ajuseyo",
+    "geodeun",
+    "hante"
+   ],
+   "pattern": "iraseo",
+   "pattern_en": "because it is",
+   "pattern_ko": "-(이)어서 / -(이)라서",
+   "added": null
+  },
+  {
+   "id": "I6X8mI4jDVY",
+   "url": "https://youtu.be/I6X8mI4jDVY",
+   "title": "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "(반말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든 (/2)",
     "근데 만들 줄 몰라서 엄마한테 (만드는 거) 도와달라고 했어.",
     "그래서 엄마가 쿠키 만드는 거 도와주셨어.",
     "한 강아지당 두 개(씩) 줬는데 더 달라고 하더라구.",
@@ -3699,34 +3917,26 @@
     "But I figured too much wouldn't be good for them, so I didn't make more."
    ],
    "patterns": [
-    "iraseo",
     "dallago",
-    "ajuseyo",
-    "geodeun",
-    "ssi_dang",
-    "hante"
+    "ssi_dang"
    ],
-   "pattern": "iraseo",
-   "pattern_en": "because it is",
-   "pattern_ko": "-(이)어서 / -(이)라서",
+   "pattern": "dallago",
+   "pattern_en": "asked (someone) to do for them",
+   "pattern_ko": "-아/어 달라고 했어요",
    "added": null
   },
   {
-   "id": "f_zus_HmkDM",
-   "url": "https://youtu.be/f_zus_HmkDM",
-   "title": "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요",
+   "id": "5f4tz92RdzQ",
+   "url": "https://youtu.be/5f4tz92RdzQ",
+   "title": "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요",
+    "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요 (/2)",
     "저희 집에 강아지가 다섯 마리 있는데 생일이 다 똑같아요.",
     "어제가 생일이라서 제가 강아지들한테 '강아지 쿠키'를 만들어 주고 싶었거든요.",
-    "근데 만들 줄 몰라서 엄마한테 도와달라고 했어요.",
-    "그래서 엄마가 만드는 거 도와주셨어요.",
-    "한 마리당 두 개(씩) 줬는데 더 달라고 하더라구요.",
-    "강아지당 두 개(씩) 줬는데 더 달라고 하더라구요.",
-    "근데 너무 많이 먹으면 안 될 것 같아서 더 안 만들어줬어요."
+    "근데 만들 줄 몰라서 엄마한테 도와달라고 했어요."
    ],
    "en": [
     "There are five puppies at our house, and their birthdays are all the same.",
@@ -3749,7 +3959,6 @@
     "dallago",
     "ajuseyo",
     "geodeun",
-    "ssi_dang",
     "hante"
    ],
    "pattern": "iraseo",
@@ -3758,20 +3967,55 @@
    "added": null
   },
   {
-   "id": "j8owXkzlmZw",
-   "url": "https://youtu.be/j8owXkzlmZw",
-   "title": "제리가 강아지를 사고 싶어해요",
+   "id": "yCi-S_xixqc",
+   "url": "https://youtu.be/yCi-S_xixqc",
+   "title": "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리가 강아지를 사고 싶어해요",
+    "(존댓말) 어제가 생일이라서 강아지들한테 ‘강아지 쿠키’를 만들어 주고 싶었거든요 (/2)",
+    "그래서 엄마가 만드는 거 도와주셨어요.",
+    "한 마리당 두 개(씩) 줬는데 더 달라고 하더라구요.",
+    "강아지당 두 개(씩) 줬는데 더 달라고 하더라구요.",
+    "근데 너무 많이 먹으면 안 될 것 같아서 더 안 만들어줬어요."
+   ],
+   "en": [
+    "There are five puppies at our house, and their birthdays are all the same.",
+    "We have five puppies at home, and they all share the same birthday.",
+    "Yesterday was their birthday, so I wanted to make \"puppy cookies\" for the dogs.",
+    "It was their birthday yesterday, so I wanted to make the pups some \"puppy cookies.\"",
+    "But I didn't know how to make them, so I asked Mom to help.",
+    "But I had no idea how to make them, so I asked Mom for help.",
+    "So Mom helped me make them.",
+    "So Mom helped out with making them.",
+    "I gave two per dog, but they kept asking for more.",
+    "I gave each one two, but they were begging for more.",
+    "I gave two per puppy, but they kept asking for more.",
+    "I gave each puppy two, but they were begging for more.",
+    "But I thought they shouldn't eat too much, so I didn't make any more.",
+    "But I figured too much wouldn't be good for them, so I didn't make more."
+   ],
+   "patterns": [
+    "ssi_dang"
+   ],
+   "pattern": "ssi_dang",
+   "pattern_en": "each, per",
+   "pattern_ko": "-씩 / -당",
+   "added": null
+  },
+  {
+   "id": "kogBj4G9FQ0",
+   "url": "https://youtu.be/kogBj4G9FQ0",
+   "title": "제리가 강아지를 사고 싶어해요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 강아지를 사고 싶어해요 (/2)",
+    "제리가 강아지를 사고 싶어해요.",
     "제리가 검은색 강아지를 사고 싶어해요.",
-    "제리가 검은색 강아지를 한 마리 사고 싶어해요.",
-    "제리가 뭐 사고 싶어해요?",
-    "제리가 무슨 색 강아지를 사고 싶어해요?",
-    "제리가 강아지를 몇 마리 사고 싶어해요?",
-    "한 마리 사고 싶어해요."
+    "제리가 검은색 강아지를 한 마리 사고 싶어해요."
    ],
    "en": [
     "Jerry wants to buy a puppy.",
@@ -3791,17 +4035,84 @@
    "added": null
   },
   {
-   "id": "ofh9H4HdIzA",
-   "url": "https://youtu.be/ofh9H4HdIzA",
-   "title": "민수가 오늘 저녁에 부산에 가야 돼요",
+   "id": "K2YFd6_PJeg",
+   "url": "https://youtu.be/K2YFd6_PJeg",
+   "title": "제리가 강아지를 사고 싶어해요 (Part 2/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "민수가 오늘 저녁에 부산에 가야 돼요",
+    "제리가 강아지를 사고 싶어해요 (/2)",
+    "제리가 뭐 사고 싶어해요?",
+    "제리가 무슨 색 강아지를 사고 싶어해요?",
+    "제리가 강아지를 몇 마리 사고 싶어해요?",
+    "한 마리 사고 싶어해요."
+   ],
+   "en": [
+    "Jerry wants to buy a puppy.",
+    "Jerry wants to buy a black puppy.",
+    "Jerry wants to buy one black puppy.",
+    "What does Jerry want to buy?",
+    "What color puppy does Jerry want to buy?",
+    "How many puppies does Jerry want to buy?",
+    "He wants to buy one."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "_DeuGGtX_L4",
+   "url": "https://youtu.be/_DeuGGtX_L4",
+   "title": "민수가 오늘 저녁에 부산에 가야 돼요 (Part 1/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 오늘 저녁에 부산에 가야 돼요 (/2)",
     "그래서 민수가 오늘 저녁에 부산에 가야 돼요.",
     "민수가 아직 발렌타인 선물을 안 사서 오늘 선물을 사야 돼요.",
-    "백화점이 집에서 멀어서 버스를 타야 돼요.",
+    "백화점이 집에서 멀어서 버스를 타야 돼요."
+   ],
+   "en": [
+    "Tomorrow is Valentine's Day.",
+    "Valentine's Day is tomorrow.",
+    "But Minsu's girlfriend went on a business trip to Busan for a month.",
+    "However, Minsu's girlfriend is away in Busan on a month-long business trip.",
+    "So Minsu has to go to Busan this evening.",
+    "That's why Minsu needs to head down to Busan tonight.",
+    "Minsu hasn't bought a Valentine's gift yet, so he has to buy a gift today.",
+    "Since Minsu hasn't picked out a Valentine's present yet, he needs to get one today.",
+    "The department store is far from home, so he has to take a bus.",
+    "The department store is quite a distance from his place, so he'll have to catch a bus.",
+    "His girlfriend said, \"You don't have to buy a gift. We can just have dinner together.\"",
+    "His girlfriend told him, \"Don't worry about getting me a present. Just having dinner together is enough.\"",
+    "However, Minsu wanted to give her a gift.",
+    "Still, Minsu really wanted to surprise her with something.",
+    "He must not buy an expensive gift.",
+    "He shouldn't buy anything too pricey.",
+    "His girlfriend dislikes expensive gifts. So he will get scolded by his girlfriend.",
+    "His girlfriend hates lavish gifts, and he'll get in trouble if he buys one."
+   ],
+   "patterns": [
+    "aya"
+   ],
+   "pattern": "aya",
+   "pattern_en": "have to",
+   "pattern_ko": "-아/어야 돼요",
+   "added": null
+  },
+  {
+   "id": "NxXc3OfuPX8",
+   "url": "https://youtu.be/NxXc3OfuPX8",
+   "title": "민수가 오늘 저녁에 부산에 가야 돼요 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "민수가 오늘 저녁에 부산에 가야 돼요 (/2)",
     "여자 친구가 \"선물 안 사도 돼. 그냥 저녁 같이 먹으면 돼\"라고 했어요.",
     "비싼 선물을 사면 안 돼요. 여자친구가 비싼 선물을 싫어해요. 그래서 여자친구한테 혼나요."
    ],
@@ -3826,27 +4137,56 @@
     "His girlfriend hates lavish gifts, and he'll get in trouble if he buys one."
    ],
    "patterns": [
-    "aya",
     "ado_dwae",
     "myeon_an",
     "hante"
    ],
-   "pattern": "aya",
-   "pattern_en": "have to",
-   "pattern_ko": "-아/어야 돼요",
+   "pattern": "ado_dwae",
+   "pattern_en": "it's okay to",
+   "pattern_ko": "-아/어도 돼요",
    "added": null
   },
   {
-   "id": "A3gp6p15oaQ",
-   "url": "https://youtu.be/A3gp6p15oaQ",
-   "title": "이번에는  100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구",
+   "id": "1CyhVulrfbw",
+   "url": "https://youtu.be/1CyhVulrfbw",
+   "title": "이번에는 100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구 (Part 1/2)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "이번에는 100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구",
+    "이번에는 100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구 (/2)",
     "러닝(을) 다하고 웨이트를 했거든. 처음에는 ’10kg 바벨’을 한번 들어봤어.",
-    "근데 (바벨이) 나한테 너무 가볍더라구. 그래서 너무 쉽게 들었어.",
+    "근데 (바벨이) 나한테 너무 가볍더라구. 그래서 너무 쉽게 들었어."
+   ],
+   "en": [
+    "I finished running and did weights, you see.",
+    "So, after my run, I did some weight training.",
+    "At first, I tried lifting a '10kg barbell' once.",
+    "First, I tried lifting a 10kg barbell.",
+    "But (the barbell) was too light for me. So I lifted it too easily.",
+    "But it turned out way too light for me, so I lifted it really easily.",
+    "So this time I tried lifting a 100kg barbell, but this time it was too heavy. So I couldn't lift it. So this time I tried lifting a 50kg barbell.",
+    "So next I tried a 100kg barbell, but that was way too heavy and I couldn't lift it. Then I tried 50kg.",
+    "The 50kg barbell was just right for me. So that day I worked out with the 50kg barbell.",
+    "50kg was just right for me, so that day I trained with the 50kg barbell."
+   ],
+   "patterns": [
+    "hante"
+   ],
+   "pattern": "hante",
+   "pattern_en": "to / by (a person)",
+   "pattern_ko": "-한테",
+   "added": null
+  },
+  {
+   "id": "BsUXeNC7f-s",
+   "url": "https://youtu.be/BsUXeNC7f-s",
+   "title": "이번에는 100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구 (Part 2/2)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "이번에는 100kg 바벨을 들어봤는데 이번에는 너무 무겁더라구 (/2)",
     "그래서 이번에는 100kg 바벨을 들어봤는데 이번에는너무 무겁더라구. 그래서 못 들었어.",
     "그래서 이번에는 50kg 바벨을 들어봤어. 50kg 바벨이 나한테 적당했어.",
     "그래서 그 날 50kg 바벨로 운동했어."
@@ -3866,8 +4206,7 @@
    "patterns": [
     "neunde",
     "a_bwatda",
-    "deora",
-    "hante"
+    "deora"
    ],
    "pattern": "neunde",
    "pattern_en": "but / and (giving background)",
@@ -3944,21 +4283,17 @@
    "added": null
   },
   {
-   "id": "Xbw441soIzU",
-   "url": "https://youtu.be/Xbw441soIzU",
-   "title": "S023 new 제리가 강아지를 사러 갔어요",
+   "id": "wg41exRazmc",
+   "url": "https://youtu.be/wg41exRazmc",
+   "title": "S023 new 제리가 강아지를 사러 갔어요 (Part 1/3)",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리가 강아지를 사러 갔어요",
+    "제리가 강아지를 사러 갔어요 (/3)",
+    "제리가 강아지를 사러 갔어요.",
     "제리가 BTS 콘서트(장)에 강아지를 사러 갔어요.",
-    "그런데 콘서트장에 강아지가 없었어요.",
-    "그래서 제리가 많이 실망했어요.",
-    "민수가 일요일에 친구 집에 공부하러 갔어요.",
-    "윤서가 내일 공부하러 갈 거예요.",
-    "민지가 지금 펫샵에 강아지를 사러 가고 있어요.",
-    "진수가 지금 맥도날드에 점심을 먹으러 가고 있어요."
+    "그런데 콘서트장에 강아지가 없었어요."
    ],
    "en": [
     "Jerry went to buy a puppy.",
@@ -3977,6 +4312,63 @@
    "pattern": "past",
    "pattern_en": "past tense (did)",
    "pattern_ko": "-았어요/었어요",
+   "added": null
+  },
+  {
+   "id": "laytI8g17uQ",
+   "url": "https://youtu.be/laytI8g17uQ",
+   "title": "S023 new 제리가 강아지를 사러 갔어요 (Part 2/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 강아지를 사러 갔어요 (/3)",
+    "그래서 제리가 많이 실망했어요.",
+    "민수가 일요일에 친구 집에 공부하러 갔어요.",
+    "윤서가 내일 공부하러 갈 거예요."
+   ],
+   "en": [
+    "Jerry went to buy a puppy.",
+    "Jerry went to the BTS concert (venue) to buy a puppy.",
+    "But there were no puppies at the concert venue.",
+    "So Jerry was very disappointed.",
+    "Minsu went to his friend's house to study on Sunday.",
+    "Yunseo is going to go study tomorrow.",
+    "Minji is going to the pet shop now to buy a puppy.",
+    "Jinsu is going to McDonald's now to eat lunch."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
+   "added": null
+  },
+  {
+   "id": "UKn1QfgdlsY",
+   "url": "https://youtu.be/UKn1QfgdlsY",
+   "title": "S023 new 제리가 강아지를 사러 갔어요 (Part 3/3)",
+   "section": "Shadowing",
+   "tab": "Beginner 2",
+   "playlist": "Korean Shadowing | Beginner 2",
+   "sentences": [
+    "제리가 강아지를 사러 갔어요 (/3)",
+    "민지가 지금 펫샵에 강아지를 사러 가고 있어요.",
+    "진수가 지금 맥도날드에 점심을 먹으러 가고 있어요."
+   ],
+   "en": [
+    "Jerry went to buy a puppy.",
+    "Jerry went to the BTS concert (venue) to buy a puppy.",
+    "But there were no puppies at the concert venue.",
+    "So Jerry was very disappointed.",
+    "Minsu went to his friend's house to study on Sunday.",
+    "Yunseo is going to go study tomorrow.",
+    "Minji is going to the pet shop now to buy a puppy.",
+    "Jinsu is going to McDonald's now to eat lunch."
+   ],
+   "patterns": [],
+   "pattern": null,
+   "pattern_en": null,
+   "pattern_ko": null,
    "added": null
   },
   {
@@ -6598,32 +6990,60 @@
    "added": "2026-12-19"
   },
   {
-   "id": "UKn1QfgdlsY",
-   "url": "https://youtu.be/UKn1QfgdlsY",
-   "title": "S023 new 제리가 강아지를 사러 갔어요 (Part 3/3)",
+   "id": "9A1Rqou_wMw",
+   "url": "https://youtu.be/9A1Rqou_wMw",
+   "title": "제리와 티나의 식당 대화",
    "section": "Shadowing",
    "tab": "Beginner 2",
    "playlist": "Korean Shadowing | Beginner 2",
    "sentences": [
-    "제리가 강아지를 사러 갔어요 (/3)",
-    "민지가 지금 펫샵에 강아지를 사러 가고 있어요.",
-    "진수가 지금 맥도날드에 점심을 먹으러 가고 있어요."
+    "제리와 티나의 식당 대화",
+    "뭐 먹을래? 이거 먹을까?",
+    "음… 맛없을 것 같아.",
+    "이거는? / 이건 너무 매울 것 같아.",
+    "그래? 그럼… 이거는 어때?",
+    "이건 나한테 너무 많을 것 같아.",
+    "그럼 이건 어때? / 좋아, 이거 먹자.",
+    "이번 주말에 뭐 할 거야? / 부모님하고 부산에 갈 것 같아.",
+    "다음 주말에 시간 있어? / 어, 다음 주말에는 시간이 있을 것 같아."
    ],
    "en": [
-    "Jerry went to buy a puppy.",
-    "Jerry went to the BTS concert (venue) to buy a puppy.",
-    "But there were no puppies at the concert venue.",
-    "So Jerry was very disappointed.",
-    "Minsu went to his friend's house to study on Sunday.",
-    "Yunseo is going to go study tomorrow.",
-    "Minji is going to the pet shop now to buy a puppy.",
-    "Jinsu is going to McDonald's now to eat lunch."
+    "Jerry and Tina went to a restaurant.",
+    "What do you want to eat?",
+    "Should we eat this?",
+    "Should we get this?",
+    "Hmm… I think it won't taste good.",
+    "Hmm… I don't think it'll taste good.",
+    "What about this one?",
+    "I think this one will be too spicy.",
+    "Really? Then… how about this one?",
+    "I think this one will be too much for me.",
+    "I think that's more than I can eat.",
+    "Then how about this one?",
+    "Okay, let's eat this.",
+    "Sounds good. Let's get this.",
+    "What are you going to do this weekend?",
+    "What are you doing this weekend?",
+    "I think I'll go to Busan with my parents.",
+    "I'll probably go to Busan with my parents.",
+    "Do you have time next weekend?",
+    "Are you free next weekend?",
+    "Yeah, I think I'll have time next weekend.",
+    "Yeah, I think I'll be free next weekend.",
+    "What do you want to eat? Should we get this?",
+    "What about this one? / I think this one will be too spicy.",
+    "Yeah? Then… how about this one?",
+    "Then how about this one? / Sounds good. Let's get this.",
+    "What are you doing this weekend? / I'll probably go to Busan with my parents.",
+    "Are you free next weekend? / Yeah, I think I'll be free next weekend."
    ],
-   "patterns": [],
-   "pattern": null,
-   "pattern_en": null,
-   "pattern_ko": null,
-   "added": "2026-12-25"
+   "patterns": [
+    "auto_114"
+   ],
+   "pattern": "auto_114",
+   "pattern_en": "I think / probably",
+   "pattern_ko": "-(으)ㄹ 것 같아",
+   "added": "2026-12-28"
   },
   {
    "id": "tPYKTtj2vcM",

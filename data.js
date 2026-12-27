@@ -229,6 +229,7 @@ var VIDEOS = [
     { title: "제리가 요즘에도 아버지랑 일해요?", youtube: "https://youtu.be/4AqhmEnFDig", date: "2026-12-18" },
     { title: "커피숍에 뭐 하러 갔어요?", youtube: "https://youtu.be/RhpKtcqKee0", date: "2026-12-19" },
     { title: "S023 new 제리가 강아지를 사러 갔어요 (Part 3/3)", youtube: "https://youtu.be/UKn1QfgdlsY", full: "https://youtu.be/Xbw441soIzU", date: "2026-12-25" },
+    { title: "제리와 티나의 식당 대화", youtube: "https://youtu.be/9A1Rqou_wMw", date: "2026-12-28" },
   ]},
   { section: "shadowing", playlist: "Korean Shadowing | Beginner 3", ko: "초급 3", videos: [
     { title: "토니가 배고프다고 빵집에 가자는 거야", youtube: "https://youtu.be/tPYKTtj2vcM" },
